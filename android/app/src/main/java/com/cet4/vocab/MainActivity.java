@@ -34,6 +34,7 @@ public class MainActivity extends BridgeActivity {
     private WebView webView;
     private int safeTop = 0;
     private int safeBottom = 0;
+    private int imeHeight = 0;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -55,12 +56,15 @@ public class MainActivity extends BridgeActivity {
         ViewCompat.setOnApplyWindowInsetsListener(decorView, (view, windowInsets) -> {
             Insets bars = windowInsets.getInsets(
                     WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+            Insets ime = windowInsets.getInsets(WindowInsetsCompat.Type.ime());
             float density = getResources().getDisplayMetrics().density;
             safeTop = Math.round(bars.top / density);
             safeBottom = Math.round(bars.bottom / density);
+            imeHeight = Math.round(ime.bottom / density);
             if (webView != null) {
                 webView.post(() -> webView.evaluateJavascript(
-                        "window.__setSafeArea&&window.__setSafeArea(" + safeTop + "," + safeBottom + ")",
+                        "window.__setSafeArea&&window.__setSafeArea(" + safeTop + "," + safeBottom + ");"
+                                + "window.__setImeHeight&&window.__setImeHeight(" + imeHeight + ")",
                         null));
             }
             return windowInsets;
@@ -133,6 +137,11 @@ public class MainActivity extends BridgeActivity {
         @JavascriptInterface
         public String getSafeArea() {
             return "{\"top\":" + safeTop + ",\"bottom\":" + safeBottom + "}";
+        }
+
+        @JavascriptInterface
+        public String getImeHeight() {
+            return String.valueOf(imeHeight);
         }
 
         @JavascriptInterface

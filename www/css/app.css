@@ -3764,7 +3764,7 @@ dialog.md-dialog.stats-dialog {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: calc(var(--keyboard-height, 0px) + 138px);
+  bottom: var(--chat-sheet-bottom, 138px);
   z-index: 61;
   max-height: min(56dvh, calc(var(--visual-height, 100dvh) * 0.62));
   padding: 10px 18px calc(22px + var(--safe-bottom));
@@ -3839,7 +3839,7 @@ dialog.md-dialog.stats-dialog {
     width: min(620px, calc(100vw - 48px));
     transform: translate(-50%, 105%);
     border-radius: 28px;
-    bottom: calc(var(--keyboard-height, 0px) + 84px);
+    bottom: var(--chat-sheet-bottom, 84px);
     padding-bottom: 18px;
   }
   .chat-sheet.is-open { transform: translate(-50%, 0); }
@@ -3849,4 +3849,4 @@ dialog.md-dialog.stats-dialog {
 /* Keyboard-aware mode: hide navbar and keep composer just above IME */
 html.is-keyboard-open .navbar { display: none; }
 html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 12px + var(--safe-bottom)); }
-html.is-keyboard-open .chat-sheet { bottom: calc(var(--keyboard-height, 0px) + 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
+html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }

@@ -215,6 +215,9 @@
       if (window.AndroidTheme && typeof window.AndroidTheme.getSafeArea === 'function') {
         const value = JSON.parse(window.AndroidTheme.getSafeArea() || '{}');
         applySafeArea(value.top, value.bottom);
+        if (typeof window.AndroidTheme.getImeHeight === 'function') {
+          window.__setImeHeight(Number(window.AndroidTheme.getImeHeight()) || 0);
+        }
       }
     } catch (error) {
       /* web preview */
@@ -1779,13 +1782,28 @@
     const root = document.documentElement;
     const viewport = window.visualViewport;
     const layoutHeight = window.innerHeight || root.clientHeight;
-    const height = viewport ? viewport.height : layoutHeight;
     const offsetTop = viewport ? viewport.offsetTop : 0;
-    const keyboard = Math.max(0, layoutHeight - height - offsetTop);
+    const viewportHeight = viewport ? viewport.height : layoutHeight;
+    const nativeIme = parseFloat(getComputedStyle(root).getPropertyValue('--ime-height')) || 0;
+    const keyboard = Math.max(nativeIme, Math.max(0, layoutHeight - viewportHeight - offsetTop));
+    const visibleHeight = Math.max(0, Math.min(viewportHeight, layoutHeight - keyboard));
     root.style.setProperty('--keyboard-height', `${Math.round(keyboard)}px`);
-    root.style.setProperty('--visual-height', `${Math.round(height)}px`);
+    root.style.setProperty('--visual-height', `${Math.round(visibleHeight)}px`);
     root.classList.toggle('is-keyboard-open', keyboard > 24);
+    requestAnimationFrame(() => {
+      const composer = document.querySelector('.chat-composer');
+      if (!composer) return;
+      const top = composer.getBoundingClientRect().top;
+      const sheetBottom = Math.max(0, Math.round(layoutHeight - top + 8));
+      root.style.setProperty('--chat-sheet-bottom', `${sheetBottom}px`);
+    });
   }
+
+  window.__setImeHeight = function (height) {
+    const value = Math.max(0, Number(height) || 0);
+    document.documentElement.style.setProperty('--ime-height', `${Math.round(value)}px`);
+    syncChatViewport();
+  };
 
   function syncChatSheet() {
     const sheet = document.getElementById('chat-sheet');
