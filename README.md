@@ -3,10 +3,10 @@
 词屿：离线 CET-4 单词学习 App：**Capacitor + SQLite/sql.js + Material Design 3**，内置 **6,180** 个去重词条，包含音标、词性、释义、构词/词根/例句 AI 解析、错词本、OpenAPI 设置与页面微动效。
 
 > 交付 APK：`dist/cet4-vocab-debug.apk`（7.7MB，debug 签名，可直接安装）
-> SHA-256：`33522b368177639f4d69f3a93d988049ee80e53765a2b204847546ebf3291092`
+> SHA-256：`01d48bdd889d492d9b789d024d0eb1f13bdb97b700dd855aa03ab52a3c177d86`
 > 包名：`com.cet4.vocab` · minSdk 23 · targetSdk 35 · version 1.0
 > Release 签名包：`dist/cet4-vocab-release.apk`（5.5MB，正式 keystore）
-> Release SHA-256：`9ccab2f1476a391a5cf0d302ca97effcf022f07829f27cb556a5dc5bbc79f5e7`
+> Release SHA-256：`a20ef22df6540e755748194c09f84f230242dad27b72959ea244110f37d8eee3`
 
 ## 预览
 

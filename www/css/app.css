@@ -3712,7 +3712,7 @@ dialog.md-dialog.stats-dialog {
 }
 .chat-composer {
   position: sticky;
-  bottom: calc(78px + var(--safe-bottom));
+  bottom: calc(var(--keyboard-height, 0px) + 78px + var(--safe-bottom));
   display: flex;
   align-items: center;
   gap: 8px;
@@ -3764,9 +3764,9 @@ dialog.md-dialog.stats-dialog {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: 0;
+  bottom: calc(var(--keyboard-height, 0px) + 138px);
   z-index: 61;
-  max-height: 58dvh;
+  max-height: min(56dvh, calc(var(--visual-height, 100dvh) * 0.62));
   padding: 10px 18px calc(22px + var(--safe-bottom));
   border-radius: 28px 28px 0 0;
   background: var(--md-surface-container-low);
@@ -3832,16 +3832,21 @@ dialog.md-dialog.stats-dialog {
 
 @media (min-width: 960px) {
   .chat-page { min-height: calc(100dvh - 210px); }
-  .chat-composer { bottom: 18px; max-width: 760px; }
+  .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 18px); max-width: 760px; }
   .chat-sheet {
     left: 50%;
     right: auto;
     width: min(620px, calc(100vw - 48px));
     transform: translate(-50%, 105%);
     border-radius: 28px;
-    bottom: 18px;
+    bottom: calc(var(--keyboard-height, 0px) + 84px);
     padding-bottom: 18px;
   }
   .chat-sheet.is-open { transform: translate(-50%, 0); }
   .chat-suggestions { grid-template-columns: 1fr 1fr; }
 }
+
+/* Keyboard-aware mode: hide navbar and keep composer just above IME */
+html.is-keyboard-open .navbar { display: none; }
+html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 12px + var(--safe-bottom)); }
+html.is-keyboard-open .chat-sheet { bottom: calc(var(--keyboard-height, 0px) + 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
