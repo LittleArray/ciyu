@@ -3850,3 +3850,31 @@ dialog.md-dialog.stats-dialog {
 html.is-keyboard-open .navbar { display: none; }
 html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 12px + var(--safe-bottom)); }
 html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
+
+/* Translation inside the selectable option after answering */
+.option-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.option-source {
+  color: var(--md-on-surface);
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 750;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.option-meaning {
+  color: var(--md-on-surface-variant);
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.option.is-correct .option-source { color: var(--md-on-success-container); }
+.option.is-wrong .option-source { color: var(--md-on-error-container); }
+.option--word .option-meaning { font-family: var(--font-body); }

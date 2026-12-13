@@ -625,13 +625,17 @@
               return `
                 <button class="${cls}${reverse ? ' option--word' : ''}" style="--i:${index}" type="button" data-action="choose" data-index="${index}" ${ui.locked ? 'disabled' : ''}>
                   <span class="option-letter">${String.fromCharCode(65 + index)}</span>
-                  <span ${reverse ? 'lang="en"' : ''}>${esc(option.text)}</span>
+                  ${ui.locked
+                    ? `<span class="option-copy">
+                         <b class="option-source" lang="en">${esc(option.word || '')}</b>
+                         <span class="option-meaning">${esc(option.meaning || option.text || '')}</span>
+                       </span>`
+                    : `<span ${reverse ? 'lang="en"' : ''}>${esc(option.text)}</span>`}
                   ${mark}
                 </button>`;
             })
             .join('')}
         </div>
-        ${ui.locked && ui.outcome !== 'correct' ? optionGlossaryHTML() : ''}
         ${ui.locked ? answerNoteHTML() : ''}
         ${ui.locked ? revealHTML(word, direction) : ''}`;
     }
@@ -661,24 +665,6 @@
           <button class="btn btn--text btn--icon" type="button" data-action="refresh-analysis" data-id="${esc(word.id)}">
             ${icon('i-refresh')}重新生成
           </button>` : ''}
-      </section>`;
-  }
-
-  function optionGlossaryHTML() {
-    if (!ui.options.length) return '';
-    return `
-      <section class="option-glossary" aria-label="全部选项释义">
-        <div class="option-glossary-head">${icon('i-layers')}全部选项释义</div>
-        ${ui.options
-          .map(
-            (option, index) => `
-            <div class="option-gloss ${option.correct ? 'is-correct' : ''}">
-              <span class="option-gloss-index">${String.fromCharCode(65 + index)}</span>
-              <b class="option-gloss-word" lang="en">${esc(option.word || '')}</b>
-              <span class="option-gloss-meaning">${esc(option.meaning || option.text || '')}</span>
-            </div>`
-          )
-          .join('')}
       </section>`;
   }
 
