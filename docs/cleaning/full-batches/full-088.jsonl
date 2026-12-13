@@ -1,0 +1,20 @@
+{"id":"57067b9ca172044907c6162a","word":"lump","pos":"noun","rank":1761,"meaning":"块(尤指小块)；肿块；笨人","translation":"块(尤指小块)；肿块；笨人 使成块状","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baba172044907c61b90","word":"magnet","pos":"noun","rank":1762,"meaning":"磁体；磁铁","translation":"磁体；磁铁","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615e9","word":"magnetic","pos":"adjective","rank":1763,"meaning":"磁的；有磁性的；有吸引力的","translation":"磁的；有磁性的；有吸引力的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b1b","word":"magnificent","pos":"adjective","rank":1764,"meaning":"华丽的；高尚的；宏伟的","translation":"华丽的；高尚的；宏伟的","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c99","word":"marine","pos":"noun","rank":1765,"meaning":"舰队；水兵；海运业","translation":"舰队；水兵；海运业 海的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c8c","word":"marvelous","pos":"adjective","rank":1766,"meaning":"引起惊异的；不可思议的；非凡的","translation":"引起惊异的；不可思议的；非凡的","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60960","word":"meantime","pos":"noun","rank":1767,"meaning":"其间；其时","translation":"其间；其时 其间","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61206","word":"mechanic","pos":"noun","rank":1768,"meaning":"技工；机修工；机械士","translation":"技工；机修工；机械士","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e6e","word":"melt","pos":"verb","rank":1769,"meaning":"(使)融化；(使)熔化；使软化","translation":"(使)融化；(使)熔化；使软化","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baca172044907c61ced","word":"metric","pos":"adjective","rank":1770,"meaning":"米制的；公制的","translation":"米制的；公制的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aae","word":"ministry","pos":"noun","rank":1771,"meaning":"(政府的)部门","translation":"(政府的)部门","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c614ba","word":"missile","pos":"noun","rank":1772,"meaning":"导弹；发射物","translation":"导弹；发射物","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61661","word":"misunderstand","pos":"verb","rank":1773,"meaning":"误解；误会","translation":"误解；误会","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61532","word":"mode","pos":"noun","rank":1774,"meaning":"方式；模式；样式","translation":"方式；模式；样式","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d5c","word":"molecule","pos":"noun","rank":1775,"meaning":"分子；些微","translation":"分子；些微","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db6","word":"monetary","pos":"adjective","rank":1776,"meaning":"货币的；金钱的","translation":"货币的；金钱的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609d6","word":"motion","pos":"noun","rank":1777,"meaning":"运动；动作","translation":"运动；动作 运动","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db7","word":"muscular","pos":"adjective","rank":1778,"meaning":"肌肉的；强健的","translation":"肌肉的；强健的","flags":[],"action":"keep","score":0}
+{"id":"57067bada172044907c61d0d","word":"navigation","pos":"noun","rank":1779,"meaning":"航海；航空；导航","translation":"航海；航空；导航","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fa8","word":"nest","pos":"noun","rank":1780,"meaning":"巢；窝；休息所","translation":"巢；窝；休息所","flags":[],"action":"keep","score":0}

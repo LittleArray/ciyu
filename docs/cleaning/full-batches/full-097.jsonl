@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61c1b","word":"surplus","pos":"noun","rank":1941,"meaning":"剩余；过剩；盈余","translation":"剩余；过剩；盈余 过剩的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ab9","word":"surroundings","pos":"noun","rank":1942,"meaning":"环境","translation":"环境","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618d2","word":"suspend","pos":"verb","rank":1943,"meaning":"吊；悬挂","translation":"吊；悬挂 延缓","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61114","word":"suspicion","pos":"noun","rank":1944,"meaning":"猜疑；怀疑","translation":"猜疑；怀疑","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bcf","word":"sweater","pos":"noun","rank":1945,"meaning":"厚运动衫；毛线衫","translation":"厚运动衫；毛线衫","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6158c","word":"swift","pos":"noun","rank":1946,"meaning":"雨燕；(梳棉机等的)大滚筒","translation":"雨燕；(梳棉机等的)大滚筒 迅速的；快的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c611b1","word":"syndrome","pos":"noun","rank":1947,"meaning":"综合病症","translation":"综合病症","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6097a","word":"tank","pos":"noun","rank":1948,"meaning":"(盛液体；气体的大容器)桶；箱","translation":"(盛液体；气体的大容器)桶；箱","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c3c","word":"telescope","pos":"noun","rank":1949,"meaning":"望远镜","translation":"望远镜 压缩","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61322","word":"temptation","pos":"noun","rank":1950,"meaning":"诱惑；诱惑物","translation":"诱惑；诱惑物","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe7","word":"tension","pos":"noun","rank":1951,"meaning":"紧张(状态)；不安；拉紧","translation":"紧张(状态)；不安；拉紧","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067be8a172044907c63279","word":"tentative","pos":"noun","rank":1952,"meaning":"试验；假设","translation":"试验；假设 试验性的；试探的","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f36","word":"terminally","pos":"adverb","rank":1953,"meaning":"末尾；一定时期地","translation":"末尾；一定时期地","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c4d","word":"theoretical","pos":"adjective","rank":1954,"meaning":"理论的","translation":"理论的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a5d","word":"therapy","pos":"noun","rank":1955,"meaning":"治疗","translation":"治疗","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c55","word":"thereby","pos":"adverb","rank":1956,"meaning":"因此；从而；在那方面","translation":"因此；从而；在那方面","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6101d","word":"thoughtful","pos":"adjective","rank":1957,"meaning":"深思的；有思想性的；体贴的","translation":"深思的；有思想性的；体贴的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e02","word":"tide","pos":"noun","rank":1958,"meaning":"潮；潮汐；潮流","translation":"潮；潮汐；潮流","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c6c","word":"timber","pos":"noun","rank":1959,"meaning":"木材；木料","translation":"木材；木料","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60708","word":"toast","pos":"noun","rank":1960,"meaning":"烤面包(片)；吐司面包；干杯","translation":"烤面包(片)；吐司面包；干杯 敬酒","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

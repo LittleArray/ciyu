@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c61328","word":"bean","pos":"noun","rank":1141,"meaning":"豆；豆形果实","translation":"豆；豆形果实","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ad6","word":"behalf","pos":"noun","rank":1142,"meaning":"为；利益","translation":"为；利益","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bd0","word":"beneath","pos":"preposition","rank":1143,"meaning":"在...之下","translation":"在...之下 在...之下","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b7da172044907c60a19","word":"blast","pos":"noun","rank":1144,"meaning":"一阵(风)；一股(气流)；爆炸","translation":"一阵(风)；一股(气流)；爆炸","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bbca172044907c62245","word":"blueprint","pos":"noun","rank":1145,"meaning":"蓝图；设计图；计划","translation":"蓝图；设计图；计划 制成蓝图","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607cf","word":"bomb","pos":"noun","rank":1146,"meaning":"炸弹","translation":"炸弹 投弹于；轰炸","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b30","word":"bond","pos":"noun","rank":1147,"meaning":"结合(物)；粘结(剂)；联结","translation":"结合(物)；粘结(剂)；联结","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b96a172044907c6117c","word":"boost","pos":"verb","rank":1148,"meaning":"推进","translation":"推进","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6076a","word":"boring","pos":"noun","rank":1149,"meaning":"钻(孔)","translation":"钻(孔) 令人厌烦的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bbda172044907c6228d","word":"brisk","pos":"adjective","rank":1150,"meaning":"敏锐的；凛冽的；轻快的","translation":"敏锐的；凛冽的；轻快的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61632","word":"bulb","pos":"noun","rank":1151,"meaning":"鳞茎；球形物","translation":"鳞茎；球形物","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bee","word":"cabin","pos":"noun","rank":1152,"meaning":"小屋；船舱","translation":"小屋；船舱","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ad9","word":"cable","pos":"noun","rank":1153,"meaning":"电缆；海底电报；缆","translation":"电缆；海底电报；缆","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d20","word":"calculate","pos":"verb","rank":1154,"meaning":"计算；考虑；计划","translation":"计算；考虑；计划","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d93","word":"calorie","pos":"noun","rank":1155,"meaning":"卡路里","translation":"卡路里","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a31","word":"cancer","pos":"noun","rank":1156,"meaning":"癌；毒瘤","translation":"癌；毒瘤","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c1c","word":"cassette","pos":"noun","rank":1157,"meaning":"盒子；盒式磁带","translation":"盒子；盒式磁带","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6135f","word":"category","pos":"noun","rank":1158,"meaning":"种类；别；范畴","translation":"种类；别；范畴","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61151","word":"cease","pos":"verb","rank":1159,"meaning":"停止；终了","translation":"停止；终了","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61155","word":"certificate","pos":"noun","rank":1160,"meaning":"证书；证明书","translation":"证书；证明书 发给证明书；以证书形式授权给","flags":[],"action":"keep","score":0}

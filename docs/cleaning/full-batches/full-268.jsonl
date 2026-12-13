@@ -1,0 +1,20 @@
+{"id":"57067bd1a172044907c62962","word":"clutch","pos":"verb","rank":5361,"meaning":"抓住；攫住","translation":"抓住；攫住 离合器","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b58","word":"creator","pos":"noun","rank":5362,"meaning":"创建者；创作者","translation":"创建者；创作者","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b44","word":"packet","pos":"noun","rank":5363,"meaning":"小包裹；小捆","translation":"小包裹；小捆；包装","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a6b","word":"sneeze","pos":"noun","rank":5364,"meaning":"喷嚏","translation":"喷嚏 打喷嚏","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618ef","word":"bathe","pos":"verb","rank":5365,"meaning":"沐浴；洗；(光线)充满","translation":"沐浴；洗；(光线)充满 洗澡","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd3a172044907c62a4a","word":"boiler","pos":"noun","rank":5366,"meaning":"煮器(锅；壶的统称)；汽锅","translation":"煮器(锅；壶的统称)；汽锅","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba2a172044907c6187c","word":"motivation","pos":"noun","rank":5367,"meaning":"动机","translation":"动机","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619ae","word":"scanner","pos":"noun","rank":5368,"meaning":"扫描器；扫描仪","translation":"扫描器；扫描仪","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c625bd","word":"sufficiently","pos":"adverb","rank":5369,"meaning":"十分地；充分地","translation":"十分地；充分地","flags":[],"action":"keep","score":0}
+{"id":"57067c4ea172044907c6566f","word":"preferably","pos":"adverb","rank":5370,"meaning":"更适宜","translation":"更适宜","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619ca","word":"rotation","pos":"noun","rank":5371,"meaning":"旋转","translation":"旋转","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617bd","word":"abnormal","pos":"adjective","rank":5372,"meaning":"反常的；变态的","translation":"反常的；变态的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b86","word":"cricket","pos":"noun","rank":5373,"meaning":"蟋蟀；板球","translation":"蟋蟀；板球","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61710","word":"frustration","pos":"noun","rank":5374,"meaning":"挫败；挫折；受挫","translation":"挫败；挫折；受挫","flags":[],"action":"keep","score":0}
+{"id":"57067c5da172044907c658bd","word":"gravely","pos":"adverb","rank":5375,"meaning":"严峻地","translation":"严峻地","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a41","word":"indoors","pos":"adverb","rank":5376,"meaning":"在户内","translation":"在户内","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618d5","word":"unlimited","pos":"adjective","rank":5377,"meaning":"无限的；无约束的","translation":"无限的；无约束的","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c62834","word":"internship","pos":"noun","rank":5378,"meaning":"实习医师；实习医师期","translation":"实习医师；实习医师期","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c627cf","word":"obedience","pos":"noun","rank":5379,"meaning":"服众；顺从","translation":"服众；顺从","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61803","word":"accessory","pos":"noun","rank":5380,"meaning":"附件；零件；附加物","translation":"附件；零件；附加物","flags":[],"action":"keep","score":0}

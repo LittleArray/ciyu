@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c609fe","word":"competition","pos":"noun","rank":121,"meaning":"竞争；竞赛","translation":"竞争；竞赛","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b59","word":"complex","pos":"adjective","rank":122,"meaning":"复杂的；合成的；综合的","translation":"复杂的；合成的；综合的 联合体","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61761","word":"consequence","pos":"noun","rank":123,"meaning":"结果；推理；推论","translation":"结果；推理；推论","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60807","word":"crash","pos":"noun","rank":124,"meaning":"碰撞；坠落；坠毁","translation":"碰撞；坠落；坠毁","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aa4","word":"despite","pos":"preposition","rank":125,"meaning":"不管；尽管；不论","translation":"不管；尽管；不论","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61507","word":"estimate","pos":"verb","rank":126,"meaning":"估计；估价；评估","translation":"估计；估价；评估 估计","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f7c","word":"exception","pos":"noun","rank":127,"meaning":"除外；例外；反对","translation":"除外；例外；反对","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d62","word":"exhaust","pos":"verb","rank":128,"meaning":"用尽；耗尽；抽完","translation":"用尽；耗尽；抽完","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6107f","word":"expense","pos":"noun","rank":129,"meaning":"费用；代价；损失","translation":"费用；代价；损失","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61120","word":"expose","pos":"verb","rank":130,"meaning":"使暴露；受到；使曝光","translation":"使暴露；受到；使曝光 揭露","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613b1","word":"extensive","pos":"adjective","rank":131,"meaning":"广大的；广阔的；广泛的","translation":"广大的；广阔的；广泛的","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61181","word":"extent","pos":"noun","rank":132,"meaning":"广度；宽度；长度","translation":"广度；宽度；长度","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c41","word":"function","pos":"noun","rank":133,"meaning":"官能；功能；作用","translation":"官能；功能；作用","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fdc","word":"impact","pos":"noun","rank":134,"meaning":"碰撞；冲击；冲突","translation":"碰撞；冲击；冲突","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c35","word":"locate","pos":"verb","rank":135,"meaning":"查找...的地点；使...坐落于；位于","translation":"查找...的地点；使...坐落于；位于 定位","flags":["dup_punct:high","ellipsis_placeholder:medium","definitional_calque:medium"],"action":"llm_rewrite","score":71}
+{"id":"57067b78a172044907c6084b","word":"negative","pos":"noun","rank":136,"meaning":"否定；负数；底片","translation":"否定；负数；底片 否定的","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605de","word":"opportunity","pos":"noun","rank":137,"meaning":"机会；时机","translation":"机会；时机","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60899","word":"per","pos":"preposition","rank":138,"meaning":"每；每一；由","translation":"每；每一；由","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614da","word":"reader","pos":"noun","rank":139,"meaning":"读者；读物；读本","translation":"读者；读物；读本","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d28","word":"scale","pos":"noun","rank":140,"meaning":"刻度；衡量；比例","translation":"刻度；衡量；比例","flags":[],"action":"keep","score":0}

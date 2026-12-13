@@ -1,0 +1,20 @@
+{"id":"57067b99a172044907c614bc","word":"pond","pos":"noun","rank":2281,"meaning":"池塘","translation":"池塘 筑成池塘","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61841","word":"popularity","pos":"noun","rank":2282,"meaning":"普及；流行；声望","translation":"普及；流行；声望","flags":[],"action":"keep","score":0}
+{"id":"57067c47a172044907c65340","word":"popularize","pos":"verb","rank":2283,"meaning":"普及","translation":"普及","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b04","word":"possession","pos":"noun","rank":2284,"meaning":"拥有；占有；所有","translation":"拥有；占有；所有","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d80","word":"preceding","pos":"adjective","rank":2285,"meaning":"在前的；前述的","translation":"在前的；前述的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61be8","word":"preface","pos":"noun","rank":2286,"meaning":"序文；绪言；前言","translation":"序文；绪言；前言 作序","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606a8","word":"pregnant","pos":"adjective","rank":2287,"meaning":"怀孕的；重要的；富有意义的","translation":"怀孕的；重要的；富有意义的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6043d","word":"present","pos":"noun","rank":2288,"meaning":"赠品；礼物；现在","translation":"赠品；礼物；现在","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61431","word":"presidential","pos":"adjective","rank":2289,"meaning":"总统的","translation":"总统的","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605c9","word":"pretend","pos":"verb","rank":2290,"meaning":"假装；装扮；(作为藉口或理由)伪称","translation":"假装；装扮；(作为藉口或理由)伪称","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60abf","word":"prevent","pos":"verb","rank":2291,"meaning":"防止；预防","translation":"防止；预防","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b06","word":"priest","pos":"noun","rank":2292,"meaning":"牧师","translation":"牧师","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aba","word":"prime","pos":"noun","rank":2293,"meaning":"最初；青春；精华","translation":"最初；青春；精华 主要的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c0c","word":"procession","pos":"noun","rank":2294,"meaning":"行列；队伍","translation":"行列；队伍","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619c4","word":"productive","pos":"adjective","rank":2295,"meaning":"生产性的；生产的；能产的","translation":"生产性的；生产的；能产的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d93","word":"pronounce","pos":"verb","rank":2296,"meaning":"发音；宣告；断言","translation":"发音；宣告；断言","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bee","word":"proportional","pos":"adjective","rank":2297,"meaning":"比例的；成比例的；相称的","translation":"比例的；成比例的；相称的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c84","word":"prosperous","pos":"adjective","rank":2298,"meaning":"繁荣的","translation":"繁荣的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c6196e","word":"provoke","pos":"verb","rank":2299,"meaning":"激怒；挑拨；煽动","translation":"激怒；挑拨；煽动","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61770","word":"psychologist","pos":"noun","rank":2300,"meaning":"心理学者","translation":"心理学者","flags":[],"action":"keep","score":0}

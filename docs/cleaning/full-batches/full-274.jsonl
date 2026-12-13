@@ -1,0 +1,20 @@
+{"id":"57067bd3a172044907c62a32","word":"spectrum","pos":"noun","rank":5481,"meaning":"光；光谱；型谱 频谱","translation":"光；光谱；型谱 频谱","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dd5","word":"tile","pos":"noun","rank":5482,"meaning":"瓦片；瓷砖","translation":"瓦片；瓷砖","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c62892","word":"transformation","pos":"noun","rank":5483,"meaning":"变化；转化；改","translation":"变化；转化；改","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c6281b","word":"yogurt","pos":"noun","rank":5484,"meaning":"酸奶酪；酵母乳","translation":"酸奶酪；酵母乳","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62703","word":"coupon","pos":"noun","rank":5485,"meaning":"息票；商家的优待券","translation":"息票；商家的优待券","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61b1d","word":"negotiation","pos":"noun","rank":5486,"meaning":"商议；谈判；流通","translation":"商议；谈判；流通","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b4a","word":"suburban","pos":"adjective","rank":5487,"meaning":"郊外的；偏远的","translation":"郊外的；偏远的","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c62456","word":"abrupt","pos":"adjective","rank":5488,"meaning":"突然的；陡峭的；生硬的","translation":"突然的；陡峭的；生硬的","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62956","word":"incorrect","pos":"adjective","rank":5489,"meaning":"错误的；不正确的","translation":"错误的；不正确的","flags":[],"action":"keep","score":0}
+{"id":"57067c7da172044907c66533","word":"needless","pos":"adjective","rank":5490,"meaning":"不需要的；不必要的","translation":"不需要的；不必要的","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627ee","word":"tack","pos":"noun","rank":5491,"meaning":"大头钉；粗缝；行动方针","translation":"大头钉；粗缝；行动方针","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62784","word":"trademark","pos":"noun","rank":5492,"meaning":"商标","translation":"商标","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64ddd","word":"AIDS","pos":"noun","rank":5493,"meaning":"爱滋病；获得性免疫功能丧失综合症","translation":"爱滋病；获得性免疫功能丧失综合症","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bd2a172044907c6298d","word":"aluminum","pos":"noun","rank":5494,"meaning":"铝","translation":"铝","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c621ab","word":"archive","pos":"verb","rank":5495,"meaning":"存档","translation":"存档 档案文件","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c6293f","word":"aide","pos":"noun","rank":5496,"meaning":"助手；副官；侍从武官","translation":"助手；副官；侍从武官","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067bbda172044907c62275","word":"hacker","pos":"noun","rank":5497,"meaning":"电脑黑客","translation":"电脑黑客","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c625da","word":"inevitably","pos":"adverb","rank":5498,"meaning":"不可避免","translation":"不可避免","flags":[],"action":"keep","score":0}
+{"id":"57067bb8a172044907c620e8","word":"preservation","pos":"noun","rank":5499,"meaning":"保存","translation":"保存","flags":[],"action":"keep","score":0}
+{"id":"57067bcaa172044907c626e2","word":"suppress","pos":"verb","rank":5500,"meaning":"镇压；抑制；查禁","translation":"镇压；抑制；查禁","flags":[],"action":"keep","score":0}

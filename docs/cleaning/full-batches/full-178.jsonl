@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60ff0","word":"fortunate","pos":"adjective","rank":3561,"meaning":"幸运的；幸福的","translation":"幸运的；幸福的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ccd","word":"forty","pos":"numeral","rank":3562,"meaning":"四十","translation":"四十；40 四十岁","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60486","word":"forward","pos":"adjective","rank":3563,"meaning":"早的；迅速的；前进的","translation":"早的；迅速的；前进的 转寄","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60299","word":"found","pos":"verb","rank":3564,"meaning":"建立；创立；创办","translation":"建立；创立；创办","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60317","word":"four","pos":"numeral","rank":3565,"meaning":"四；四个；第四(卷","translation":"四；四个；第四(卷","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067c33a172044907c64cce","word":"fourteen","pos":"numeral","rank":3566,"meaning":"十四","translation":"十四","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ccf","word":"fox","pos":"noun","rank":3567,"meaning":"狐狸；狐皮；狡猾的人","translation":"狐狸；狐皮；狡猾的人 奸狡地行动","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60357","word":"free","pos":"adjective","rank":3568,"meaning":"自由的；大方的；免费的","translation":"自由的；大方的；免费的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607b4","word":"freedom","pos":"noun","rank":3569,"meaning":"自由；自主；直率","translation":"自由；自主；直率","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cd0","word":"freeze","pos":"verb","rank":3570,"meaning":"(使)结冰；(使)冷冻；冻结","translation":"(使)结冰；(使)冷冻；冻结","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b6ea172044907c6050a","word":"fresh","pos":"adjective","rank":3571,"meaning":"新鲜的；无经验的；生的","translation":"新鲜的；无经验的；生的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60655","word":"Friday","pos":"noun","rank":3572,"meaning":"星期五","translation":"星期五","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b83a172044907c60d1f","word":"fridge","pos":"noun","rank":3573,"meaning":"电冰箱","translation":"电冰箱","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a6","word":"friend","pos":"noun","rank":3574,"meaning":"朋友；赞助者；助手","translation":"朋友；赞助者；助手","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60789","word":"friendly","pos":"adjective","rank":3575,"meaning":"友好的；友谊的","translation":"友好的；友谊的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a5","word":"friendship","pos":"noun","rank":3576,"meaning":"友谊；友好","translation":"友谊；友好","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e6c","word":"frighten","pos":"verb","rank":3577,"meaning":"使惊吓","translation":"使惊吓 惊恐","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f1","word":"from","pos":"preposition","rank":3578,"meaning":"从；今后；来自","translation":"从；今后；来自","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60339","word":"front","pos":"noun","rank":3579,"meaning":"前面；开头；前线","translation":"前面；开头；前线","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60924","word":"fruit","pos":"noun","rank":3580,"meaning":"水果；果实；果类","translation":"水果；果实；果类","flags":[],"action":"keep","score":0}

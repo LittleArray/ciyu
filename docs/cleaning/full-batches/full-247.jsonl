@@ -1,0 +1,20 @@
+{"id":"57067b8fa172044907c610c0","word":"content","pos":"noun","rank":4941,"meaning":"内容；容量；目录","translation":"内容；容量；目录","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e0b","word":"robe","pos":"noun","rank":4942,"meaning":"长袍；罩衣；礼服","translation":"长袍；罩衣；礼服","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d9e","word":"soil","pos":"noun","rank":4943,"meaning":"土壤；土地；国土","translation":"土壤；土地；国土","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61669","word":"wilderness","pos":"noun","rank":4944,"meaning":"荒野；茫茫一片；大量","translation":"荒野；茫茫一片；大量","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cee","word":"connect","pos":"verb","rank":4945,"meaning":"连接；联合；关连","translation":"连接；联合；关连","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61269","word":"feast","pos":"noun","rank":4946,"meaning":"节日；盛宴；筵席","translation":"节日；盛宴；筵席","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617fa","word":"dwell","pos":"verb","rank":4947,"meaning":"居住；踌躇","translation":"居住；踌躇","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dd8","word":"messenger","pos":"noun","rank":4948,"meaning":"报信者；使者","translation":"报信者；使者","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d97","word":"butcher","pos":"noun","rank":4949,"meaning":"屠夫；屠户","translation":"屠夫；屠户 屠宰；屠杀","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61044","word":"disgrace","pos":"noun","rank":4950,"meaning":"耻辱；失宠；丢脸的人(或事)","translation":"耻辱；失宠；丢脸的人(或事) 玷污","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60fe4","word":"shorts","pos":"noun","rank":4951,"meaning":"短裤","translation":"短裤","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d2d","word":"convenient","pos":"adjective","rank":4952,"meaning":"便利的；方便的","translation":"便利的；方便的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dfe","word":"gracious","pos":"adjective","rank":4953,"meaning":"亲切的；高尚的","translation":"亲切的；高尚的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d8b","word":"sailing","pos":"verb","rank":4954,"meaning":"航行","translation":"航行 航行的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fd9","word":"courtesy","pos":"noun","rank":4955,"meaning":"谦恭；允许；礼貌","translation":"谦恭；允许；礼貌","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f04","word":"groom","pos":"noun","rank":4956,"meaning":"马夫；新郎；男仆","translation":"马夫；新郎；男仆 喂马","flags":[],"action":"keep","score":0}
+{"id":"57067c49a172044907c65417","word":"shepherd","pos":"noun","rank":4957,"meaning":"牧羊人；牧羊狗","translation":"牧羊人；牧羊狗 牧羊；看管","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61098","word":"anonymous","pos":"adjective","rank":4958,"meaning":"匿名的","translation":"匿名的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e90","word":"vast","pos":"adjective","rank":4959,"meaning":"巨大的；辽阔的；大量的","translation":"巨大的；辽阔的；大量的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612ed","word":"African","pos":"noun","rank":4960,"meaning":"非洲人","translation":"非洲人 非洲的","flags":["proper_noun:low"],"action":"review","score":3}

@@ -1,0 +1,20 @@
+{"id":"57067bfda172044907c63998","word":"reliance","pos":"noun","rank":1861,"meaning":"信任；信心；依靠","translation":"信任；信心；依靠","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d4f","word":"repetition","pos":"noun","rank":1862,"meaning":"重复；循环；复制品","translation":"重复；循环；复制品","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d47","word":"resemble","pos":"verb","rank":1863,"meaning":"象；类似","translation":"象；类似","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cde","word":"restrain","pos":"verb","rank":1864,"meaning":"抑制；制止","translation":"抑制；制止","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61b03","word":"restraint","pos":"noun","rank":1865,"meaning":"抑制；制止；克制","translation":"抑制；制止；克制","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce3","word":"restrict","pos":"verb","rank":1866,"meaning":"限制；约束；限定","translation":"限制；约束；限定","flags":[],"action":"keep","score":0}
+{"id":"57067c27a172044907c648ad","word":"retiree","pos":"noun","rank":1867,"meaning":"退休人员；退休者；歇业者","translation":"退休人员；退休者；歇业者","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a9","word":"revenge","pos":"noun","rank":1868,"meaning":"报仇；复仇","translation":"报仇；复仇 替...报仇；复仇","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c80","word":"revenue","pos":"noun","rank":1869,"meaning":"收入；国家的收入；税收","translation":"收入；国家的收入；税收","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61061","word":"rhythm","pos":"noun","rank":1870,"meaning":"节奏；韵律","translation":"节奏；韵律","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61596","word":"ribbon","pos":"noun","rank":1871,"meaning":"缎带；丝带；带","translation":"缎带；丝带；带","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61191","word":"ridge","pos":"noun","rank":1872,"meaning":"背脊；山脊；屋脊","translation":"背脊；山脊；屋脊","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61685","word":"roar","pos":"noun","rank":1873,"meaning":"吼叫；怒号","translation":"吼叫；怒号 吼叫；怒号 滚动","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61192","word":"roller","pos":"noun","rank":1874,"meaning":"滚筒；辊子","translation":"滚筒；辊子","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ff1","word":"rug","pos":"noun","rank":1875,"meaning":"(小)地毯；垫子","translation":"(小)地毯；垫子","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60d49","word":"rumor","pos":"noun","rank":1876,"meaning":"流言；谣言；传闻","translation":"流言；谣言；传闻 谣传","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a9b","word":"rust","pos":"noun","rank":1877,"meaning":"铁锈","translation":"铁锈 (使)生锈","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b40","word":"sack","pos":"noun","rank":1878,"meaning":"大袋；大袋之量；麻布袋","translation":"大袋；大袋之量；麻布袋","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e84","word":"saddle","pos":"noun","rank":1879,"meaning":"鞍；鞍状物","translation":"鞍；鞍状物 承受","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c81","word":"saint","pos":"noun","rank":1880,"meaning":"圣人；道德崇高的人；圣徒","translation":"圣人；道德崇高的人；圣徒 神圣 成为圣徒","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}

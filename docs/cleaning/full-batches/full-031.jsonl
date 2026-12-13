@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61d4c","word":"pollute","pos":"verb","rank":621,"meaning":"弄脏；污染","translation":"弄脏；污染","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606a1","word":"powerful","pos":"adjective","rank":622,"meaning":"强大的；有力的","translation":"强大的；有力的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cd9","word":"preferable","pos":"adjective","rank":623,"meaning":"更可取的；更好的；更优越的","translation":"更可取的；更好的；更优越的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6082e","word":"presence","pos":"noun","rank":624,"meaning":"出席；到场；存在","translation":"出席；到场；存在","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6104a","word":"prior","pos":"adjective","rank":625,"meaning":"优先的；在前的","translation":"优先的；在前的 预先 在","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a53","word":"procedure","pos":"noun","rank":626,"meaning":"程序；手续","translation":"程序；手续","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61919","word":"profitable","pos":"adjective","rank":627,"meaning":"有利可图的","translation":"有利可图的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617e9","word":"proportion","pos":"noun","rank":628,"meaning":"比例；均衡；面积","translation":"比例；均衡；面积","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615f0","word":"prospect","pos":"noun","rank":629,"meaning":"景色；前景；前途","translation":"景色；前景；前途","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eae","word":"protective","pos":"adjective","rank":630,"meaning":"给予保护的；保护的","translation":"给予保护的；保护的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c33","word":"provision","pos":"noun","rank":631,"meaning":"供应；(一批)供应品；预备","translation":"供应；(一批)供应品；预备","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60bf3","word":"pump","pos":"noun","rank":632,"meaning":"泵；抽水机","translation":"泵；抽水机 (用泵)抽(水)；抽吸","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6099e","word":"reaction","pos":"noun","rank":633,"meaning":"反应；反作用；反动(力)","translation":"反应；反作用；反动(力)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c607e5","word":"reality","pos":"noun","rank":634,"meaning":"真实；事实；本体","translation":"真实；事实；本体","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61d06","word":"reduction","pos":"noun","rank":635,"meaning":"减少；缩影；变形","translation":"减少；缩影；变形","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a05","word":"relief","pos":"noun","rank":636,"meaning":"(痛苦等的)减轻；(债务等的)免除；救济","translation":"(痛苦等的)减轻；(债务等的)免除；救济","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b1f","word":"remarkable","pos":"adjective","rank":637,"meaning":"不平常的；非凡的；值得注意的","translation":"不平常的；非凡的；值得注意的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b4c","word":"remote","pos":"adjective","rank":638,"meaning":"遥远的；偏僻的；细微的","translation":"遥远的；偏僻的；细微的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60903","word":"reputation","pos":"noun","rank":639,"meaning":"名誉；名声","translation":"名誉；名声","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608c7","word":"rescue","pos":"verb","rank":640,"meaning":"援救；营救","translation":"援救；营救 援救；营救","flags":[],"action":"keep","score":0}

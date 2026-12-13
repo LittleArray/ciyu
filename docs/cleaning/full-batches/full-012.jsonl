@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60c9a","word":"campaign","pos":"noun","rank":241,"meaning":"战役；(政治或商业性)活动；竞选运动","translation":"战役；(政治或商业性)活动；竞选运动 参加活动","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c6060d","word":"cell","pos":"noun","rank":242,"meaning":"单元；细胞；蜂房","translation":"单元；细胞；蜂房","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618f2","word":"conclude","pos":"verb","rank":243,"meaning":"结束；终止；决定","translation":"结束；终止；决定","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60be3","word":"confident","pos":"adjective","rank":244,"meaning":"自信的；确信的","translation":"自信的；确信的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6129b","word":"consult","pos":"verb","rank":245,"meaning":"商量；商议；请教","translation":"商量；商议；请教","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c0d","word":"contrast","pos":"verb","rank":246,"meaning":"使与...对比；使与...对照","translation":"使与...对比；使与...对照 和...形成对照 对比；对照","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b96a172044907c6117f","word":"contribution","pos":"noun","rank":247,"meaning":"捐献；贡献；投稿","translation":"捐献；贡献；投稿","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a24","word":"data","pos":"noun","rank":248,"meaning":"资料；数据","translation":"资料；数据","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a70","word":"decorate","pos":"verb","rank":249,"meaning":"装饰；为...做室内装修","translation":"装饰；为...做室内装修","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067baca172044907c61cf2","word":"decrease","pos":"noun","rank":250,"meaning":"减少；减少之量","translation":"减少；减少之量 减少","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608fc","word":"detail","pos":"noun","rank":251,"meaning":"细节；详情","translation":"细节；详情 详述；细说","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6104f","word":"discipline","pos":"noun","rank":252,"meaning":"纪律；学科","translation":"纪律；学科 训练","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e74","word":"element","pos":"noun","rank":253,"meaning":"要素；元素；成分","translation":"要素；元素；成分","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f3b","word":"engage","pos":"verb","rank":254,"meaning":"使忙碌；雇佣；预定","translation":"使忙碌；雇佣；预定","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61863","word":"flexible","pos":"adjective","rank":255,"meaning":"柔韧性；易曲的；灵活的","translation":"柔韧性；易曲的；灵活的","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c8f","word":"foundation","pos":"noun","rank":256,"meaning":"基础；根本；建立","translation":"基础；根本；建立","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61eb7","word":"fulfil","pos":"verb","rank":257,"meaning":"实践；履行；实行","translation":"实践；履行；实行","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613f0","word":"fulfill","pos":"verb","rank":258,"meaning":"履行；实现；完成(计划等)","translation":"履行；实现；完成(计划等)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b72a172044907c605db","word":"guilty","pos":"adjective","rank":259,"meaning":"犯罪的；有罪的；心虚的","translation":"犯罪的；有罪的；心虚的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6114d","word":"household","pos":"noun","rank":260,"meaning":"一家人；家庭；家族","translation":"一家人；家庭；家族","flags":[],"action":"keep","score":0}

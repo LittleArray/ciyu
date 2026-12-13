@@ -1,0 +1,20 @@
+{"id":"57067bfea172044907c639f6","word":"authorise","pos":"verb","rank":6021,"meaning":"授权；批准","translation":"授权；批准","flags":[],"action":"keep","score":0}
+{"id":"57067c1ea172044907c64599","word":"expend","pos":"verb","rank":6022,"meaning":"花费；消耗；支出","translation":"花费；消耗；支出","flags":[],"action":"keep","score":0}
+{"id":"57067c11a172044907c64095","word":"impetus","pos":"noun","rank":6023,"meaning":"推动力；促进","translation":"推动力；促进","flags":[],"action":"keep","score":0}
+{"id":"57067bf7a172044907c63613","word":"legislate","pos":"verb","rank":6024,"meaning":"制定法律","translation":"制定法律 通过立法","flags":[],"action":"keep","score":0}
+{"id":"57067bfaa172044907c637df","word":"memorise","pos":"verb","rank":6025,"meaning":"记住；记忆","translation":"记住；记忆","flags":[],"action":"keep","score":0}
+{"id":"57067c06a172044907c63ce9","word":"realisation","pos":"noun","rank":6026,"meaning":"实现；认识","translation":"实现；认识","flags":[],"action":"keep","score":0}
+{"id":"57067bf5a172044907c63501","word":"subsidize","pos":"verb","rank":6027,"meaning":"资助；津贴","translation":"资助；津贴","flags":[],"action":"keep","score":0}
+{"id":"57067bfba172044907c63876","word":"synthesis","pos":"noun","rank":6028,"meaning":"综合；合成","translation":"综合；合成","flags":[],"action":"keep","score":0}
+{"id":"57067bf9a172044907c6370c","word":"criminology","pos":"noun","rank":6029,"meaning":"犯罪学；刑事学","translation":"犯罪学；刑事学","flags":[],"action":"keep","score":0}
+{"id":"57067c08a172044907c63dfa","word":"mediate","pos":"verb","rank":6030,"meaning":"仲裁；调停；作为引起...的媒介","translation":"仲裁；调停；作为引起...的媒介","flags":["dup_punct:high","ellipsis_placeholder:medium","jargon:medium"],"action":"llm_rewrite","score":68}
+{"id":"57067c22a172044907c646b2","word":"sufficiency","pos":"noun","rank":6031,"meaning":"充足；自满；足量","translation":"充足；自满；足量","flags":[],"action":"keep","score":0}
+{"id":"57067bfea172044907c63a15","word":"complementary","pos":"adjective","rank":6032,"meaning":"补充的；补足的","translation":"补充的；补足的","flags":[],"action":"keep","score":0}
+{"id":"57067bfca172044907c63900","word":"deepen","pos":"verb","rank":6033,"meaning":"加深；深化","translation":"加深；深化","flags":[],"action":"keep","score":0}
+{"id":"57067bfea172044907c63a3f","word":"expansive","pos":"adjective","rank":6034,"meaning":"易膨胀的；易扩张的；广阔的","translation":"易膨胀的；易扩张的；广阔的","flags":[],"action":"keep","score":0}
+{"id":"57067c08a172044907c63dbc","word":"fume","pos":"noun","rank":6035,"meaning":"(浓烈或难闻的)烟；气体；一阵愤怒(或不安)","translation":"(浓烈或难闻的)烟；气体；一阵愤怒(或不安) 用烟熏","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bffa172044907c63a5e","word":"insulate","pos":"verb","rank":6036,"meaning":"使绝缘；隔离","translation":"使绝缘；隔离","flags":[],"action":"keep","score":0}
+{"id":"57067c25a172044907c64809","word":"intelligible","pos":"adjective","rank":6037,"meaning":"可理解的","translation":"可理解的","flags":[],"action":"keep","score":0}
+{"id":"57067bfca172044907c63941","word":"interpersonal","pos":"adjective","rank":6038,"meaning":"人与人之间的；关于人与人之间关系的","translation":"人与人之间的；关于人与人之间关系的","flags":[],"action":"keep","score":0}
+{"id":"57067bffa172044907c63a64","word":"jointly","pos":"adverb","rank":6039,"meaning":"共同地；连带地","translation":"共同地；连带地","flags":[],"action":"keep","score":0}
+{"id":"57067c0ca172044907c63f61","word":"periodical","pos":"adjective","rank":6040,"meaning":"周期的；定期的","translation":"周期的；定期的 期刊；杂志","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067bd6a172044907c62af5","word":"trainee","pos":"noun","rank":5681,"meaning":"练习生；新兵","translation":"练习生；新兵","flags":[],"action":"keep","score":0}
+{"id":"57067c03a172044907c63c04","word":"utterance","pos":"noun","rank":5682,"meaning":"意见；说话；发表","translation":"意见；说话；发表","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c62293","word":"aeroplane","pos":"noun","rank":5683,"meaning":"飞机","translation":"飞机","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6223f","word":"citizenship","pos":"noun","rank":5684,"meaning":"公民的身份；公民的职责和权力","translation":"公民的身份；公民的职责和权力","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62edf","word":"digit","pos":"noun","rank":5685,"meaning":"阿拉伯数字；手指或足趾；一指宽(约四分之三英寸)","translation":"阿拉伯数字；手指或足趾；一指宽(约四分之三英寸)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bc3a172044907c62484","word":"disadvantage","pos":"noun","rank":5686,"meaning":"不利；不利条件；缺点","translation":"不利；不利条件；缺点","flags":[],"action":"keep","score":0}
+{"id":"57067c71a172044907c660c7","word":"prohibition","pos":"noun","rank":5687,"meaning":"禁止；阻止；禁酒令","translation":"禁止；阻止；禁酒令","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c622fd","word":"provocation","pos":"noun","rank":5688,"meaning":"激怒；刺激；挑衅","translation":"激怒；刺激；挑衅","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bdd","word":"socialist","pos":"noun","rank":5689,"meaning":"社会主义者；社会党党员","translation":"社会主义者；社会党党员","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62bd6","word":"surname","pos":"noun","rank":5690,"meaning":"姓","translation":"姓 用姓称呼","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c622e9","word":"accessible","pos":"adjective","rank":5691,"meaning":"易接近的；可到达的；易受影响的","translation":"易接近的；可到达的；易受影响的","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62107","word":"contend","pos":"verb","rank":5692,"meaning":"斗争；竞争；主张","translation":"斗争；竞争；主张","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c62565","word":"individually","pos":"adverb","rank":5693,"meaning":"个别地","translation":"个别地","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e63","word":"clothe","pos":"verb","rank":5694,"meaning":"给...穿衣；覆盖","translation":"给...穿衣；覆盖","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bc1a172044907c622f4","word":"slum","pos":"noun","rank":5695,"meaning":"贫民窟","translation":"贫民窟 访问贫民区","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c6239e","word":"trait","pos":"noun","rank":5696,"meaning":"显著的特点；特性","translation":"显著的特点；特性","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e10","word":"vocation","pos":"noun","rank":5697,"meaning":"召唤；号召；天命","translation":"召唤；号召；天命","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62155","word":"Arabian","pos":"adjective","rank":5698,"meaning":"阿拉伯的；阿拉伯人的","translation":"阿拉伯的；阿拉伯人的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bc1a172044907c623d1","word":"aspire","pos":"verb","rank":5699,"meaning":"热望；立志","translation":"热望；立志","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61edd","word":"assert","pos":"verb","rank":5700,"meaning":"断言；声称","translation":"断言；声称","flags":[],"action":"keep","score":0}

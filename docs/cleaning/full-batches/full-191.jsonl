@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6027a","word":"mind","pos":"noun","rank":3821,"meaning":"头脑；智力；精神","translation":"头脑；智力；精神","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cdd","word":"miss","pos":"noun","rank":3822,"meaning":"过错；避免；失败","translation":"过错；避免；失败","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6096e","word":"mix","pos":"verb","rank":3823,"meaning":"使混和；混淆；混合","translation":"使混和；混淆；混合 混合","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6078e","word":"model","pos":"noun","rank":3824,"meaning":"样式；型；模范","translation":"样式；型；模范","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60971","word":"modern","pos":"noun","rank":3825,"meaning":"现代人；有思想的人","translation":"现代人；有思想的人 近代的；现代的","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c60347","word":"moment","pos":"adjective","rank":3826,"meaning":"片刻的；瞬间的；力矩的","translation":"片刻的；瞬间的；力矩的 瞬间","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6074c","word":"Monday","pos":"noun","rank":3827,"meaning":"星期一","translation":"星期一","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c602d1","word":"money","pos":"noun","rank":3828,"meaning":"货币；钱；金钱","translation":"货币；钱；金钱","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608ae","word":"monkey","pos":"noun","rank":3829,"meaning":"猴子","translation":"猴子","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c60405","word":"month","pos":"noun","rank":3830,"meaning":"月","translation":"月","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6020c","word":"more","pos":"adjective","rank":3831,"meaning":"更多的","translation":"更多的 更多 更；更多；更加","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b2","word":"morning","pos":"noun","rank":3832,"meaning":"早晨；上午","translation":"早晨；上午","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602aa","word":"most","pos":"adjective","rank":3833,"meaning":"最多的；多数的；大部分的","translation":"最多的；多数的；大部分的 最","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602de","word":"mother","pos":"noun","rank":3834,"meaning":"母亲；妈妈","translation":"母亲；妈妈","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6080e","word":"mountain","pos":"noun","rank":3835,"meaning":"山；山脉","translation":"山；山脉","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf1","word":"mouse","pos":"noun","rank":3836,"meaning":"鼠；耗子","translation":"鼠；耗子 搜寻","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603f2","word":"mouth","pos":"noun","rank":3837,"meaning":"口；嘴","translation":"口；嘴","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b4","word":"move","pos":"noun","rank":3838,"meaning":"移动；迁居；步骤","translation":"移动；迁居；步骤 移动","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60221","word":"much","pos":"adjective","rank":3839,"meaning":"许多的；大量的","translation":"许多的；大量的 非常；很","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6042a","word":"music","pos":"noun","rank":3840,"meaning":"音乐；乐曲","translation":"音乐；乐曲","flags":[],"action":"keep","score":0}

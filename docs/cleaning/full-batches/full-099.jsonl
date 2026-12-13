@@ -1,0 +1,20 @@
+{"id":"57067be1a172044907c62fd9","word":"vapor","pos":"noun","rank":1981,"meaning":"水汽；水蒸气；无实质之物","translation":"水汽；水蒸气；无实质之物 蒸发","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf0","word":"vapour","pos":"noun","rank":1982,"meaning":"蒸汽；水蒸气","translation":"蒸汽；水蒸气","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c51","word":"variable","pos":"noun","rank":1983,"meaning":"变数；可变物；变量","translation":"变数；可变物；变量 可变的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6149a","word":"verify","pos":"verb","rank":1984,"meaning":"检验；校验；查证","translation":"检验；校验；查证","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6108a","word":"versus","pos":"preposition","rank":1985,"meaning":"对(指诉讼；比赛等中)；与...相对","translation":"对(指诉讼；比赛等中)；与...相对","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low","jargon:medium"],"action":"llm_rewrite","score":77}
+{"id":"57067b8da172044907c60fd1","word":"vicious","pos":"adjective","rank":1986,"meaning":"恶的；不道德的；恶意的","translation":"恶的；不道德的；恶意的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf9","word":"vigorous","pos":"adjective","rank":1987,"meaning":"精力旺盛的；有力的；健壮的","translation":"精力旺盛的；有力的；健壮的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61938","word":"violate","pos":"verb","rank":1988,"meaning":"违犯；亵渎(圣物)；冒犯","translation":"违犯；亵渎(圣物)；冒犯","flags":["qualifier_paren:low","rare_gloss:medium"],"action":"llm_rewrite","score":26}
+{"id":"57067bb0a172044907c61d1f","word":"virtual","pos":"adjective","rank":1989,"meaning":"虚的；实质的；有效的","translation":"虚的；实质的；有效的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aa1","word":"vitamin","pos":"noun","rank":1990,"meaning":"维他命；维生素","translation":"维他命；维生素","flags":[],"action":"keep","score":0}
+{"id":"57067baaa172044907c61b30","word":"vivid","pos":"adjective","rank":1991,"meaning":"生动的；鲜明的；鲜艳的","translation":"生动的；鲜明的；鲜艳的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d38","word":"voltage","pos":"noun","rank":1992,"meaning":"电压；伏特数","translation":"电压；伏特数","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d41","word":"waken","pos":"verb","rank":1993,"meaning":"醒来","translation":"醒来 唤醒","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610eb","word":"warehouse","pos":"noun","rank":1994,"meaning":"仓库；货栈；大商店","translation":"仓库；货栈；大商店 贮入仓库","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e73","word":"warranty","pos":"noun","rank":1995,"meaning":"(正当)理由；(合理)根据；授权","translation":"(正当)理由；(合理)根据；授权","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d44","word":"waterproof","pos":"adjective","rank":1996,"meaning":"防水的；不透水的","translation":"防水的；不透水的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e12","word":"wax","pos":"noun","rank":1997,"meaning":"蜡；蜡状物；增加","translation":"蜡；蜡状物；增加","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b4c","word":"weave","pos":"noun","rank":1998,"meaning":"编法；织法；编织","translation":"编法；织法；编织 编织","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c635a4","word":"weekday","pos":"noun","rank":1999,"meaning":"周日；平日","translation":"周日；平日","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612b3","word":"whale","pos":"noun","rank":2000,"meaning":"鲸","translation":"鲸 捕鲸","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c604e0","word":"marry","pos":"verb","rank":4561,"meaning":"娶；嫁；和...结婚","translation":"娶；嫁；和...结婚","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c6065b","word":"master","pos":"noun","rank":4562,"meaning":"主人；雇主；(男)教师","translation":"主人；雇主；(男)教师","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c32a172044907c64c8e","word":"major","pos":"noun","rank":4563,"meaning":"主修课；成年人；大调","translation":"主修课；成年人；大调 主修的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60414","word":"terrible","pos":"adjective","rank":4564,"meaning":"很糟的；极坏的；可怕的","translation":"很糟的；极坏的；可怕的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6048b","word":"buddy","pos":"noun","rank":4565,"meaning":"密友；伙伴","translation":"密友；伙伴","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60563","word":"letter","pos":"noun","rank":4566,"meaning":"文字；字母；信函","translation":"文字；字母；信函","flags":[],"action":"keep","score":0}
+{"id":"57067c7ca172044907c6650a","word":"tv","pos":"noun","rank":4567,"meaning":"电视；图瓦鲁","translation":"电视；图瓦鲁","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60522","word":"honor","pos":"noun","rank":4568,"meaning":"尊敬；敬意；荣誉","translation":"尊敬；敬意；荣誉","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60413","word":"fair","pos":"adjective","rank":4569,"meaning":"美丽的；女性的；(肤色)白皙的","translation":"美丽的；女性的；(肤色)白皙的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60481","word":"box","pos":"noun","rank":4570,"meaning":"盒子；箱；包厢","translation":"盒子；箱；包厢","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603ec","word":"worried","pos":"adjective","rank":4571,"meaning":"闷闷不乐的","translation":"闷闷不乐的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6057f","word":"plane","pos":"noun","rank":4572,"meaning":"平面；飞机；水平","translation":"平面；飞机；水平","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6045d","word":"calm","pos":"adjective","rank":4573,"meaning":"(天气；海洋等)静的；平静的","translation":"(天气；海洋等)静的；平静的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c6042f","word":"charge","pos":"noun","rank":4574,"meaning":"负荷；电荷；费用","translation":"负荷；电荷；费用","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604bd","word":"ought","pos":"auxiliary","rank":4575,"meaning":"应当；应该","translation":"应当；应该","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60469","word":"fell","pos":"verb","rank":4576,"meaning":"的过去式","translation":"的过去式 击倒；打倒(疾病等)；致于...死地","flags":["grammar_form_only:high"],"action":"llm_rewrite","score":45}
+{"id":"57067c32a172044907c64c8c","word":"chief","pos":"noun","rank":4577,"meaning":"首领；领袖；酋长","translation":"首领；领袖；酋长","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6051f","word":"rock","pos":"noun","rank":4578,"meaning":"岩石；暗礁；石头","translation":"岩石；暗礁；石头","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60458","word":"age","pos":"noun","rank":4579,"meaning":"年龄；成年；使用年限","translation":"年龄；成年；使用年限","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6042e","word":"completely","pos":"adverb","rank":4580,"meaning":"十分；完全地","translation":"十分；完全地","flags":[],"action":"keep","score":0}

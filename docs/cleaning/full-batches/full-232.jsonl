@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60570","word":"due","pos":"noun","rank":4641,"meaning":"应得物；权力；应付款","translation":"应得物；权力；应付款 应得的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605fc","word":"credit","pos":"noun","rank":4642,"meaning":"信任；信用；声望","translation":"信任；信用；声望","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60697","word":"crowd","pos":"noun","rank":4643,"meaning":"人群；群众；一堆(东西)","translation":"人群；群众；一堆(东西)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c605f2","word":"correct","pos":"adjective","rank":4644,"meaning":"正确的；恰当的；端正的","translation":"正确的；恰当的；端正的 改正","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605c2","word":"belong","pos":"verb","rank":4645,"meaning":"属于；住","translation":"属于；住","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60685","word":"center","pos":"noun","rank":4646,"meaning":"中心；中央；中心点","translation":"中心；中央；中心点","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6065c","word":"ticket","pos":"noun","rank":4647,"meaning":"票；入场券","translation":"票；入场券","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60615","word":"ugly","pos":"adjective","rank":4648,"meaning":"丑陋的；难看的","translation":"丑陋的；难看的","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60979","word":"madam","pos":"noun","rank":4649,"meaning":"女士；夫人","translation":"女士；夫人","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e7","word":"student","pos":"noun","rank":4650,"meaning":"(大小学校的)学生；研究者；学者","translation":"(大小学校的)学生；研究者；学者","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c6063d","word":"serve","pos":"verb","rank":4651,"meaning":"当仆人；服务；服役","translation":"当仆人；服务；服役","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60637","word":"condition","pos":"noun","rank":4652,"meaning":"条件；情形；环境","translation":"条件；情形；环境","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60633","word":"meaning","pos":"noun","rank":4653,"meaning":"意义；含意；意图","translation":"意义；含意；意图","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605e4","word":"settle","pos":"noun","rank":4654,"meaning":"有背的长凳","translation":"有背的长凳 安放；使定居；安排","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6065d","word":"block","pos":"noun","rank":4655,"meaning":"木块；石块；块","translation":"木块；石块；块","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606c4","word":"program","pos":"noun","rank":4656,"meaning":"节目；程序；纲要","translation":"节目；程序；纲要","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6063c","word":"lonely","pos":"adjective","rank":4657,"meaning":"孤独的；寂寞的；偏僻的","translation":"孤独的；寂寞的；偏僻的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60811","word":"silence","pos":"noun","rank":4658,"meaning":"静；寂静；沉默","translation":"静；寂静；沉默","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ab5","word":"Russian","pos":"noun","rank":4659,"meaning":"俄国人；俄语","translation":"俄国人；俄语 俄国的；俄国人的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b78a172044907c607be","word":"monster","pos":"noun","rank":4660,"meaning":"怪物；妖怪","translation":"怪物；妖怪","flags":[],"action":"keep","score":0}

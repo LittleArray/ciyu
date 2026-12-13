@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c602c8","word":"worry","pos":"noun","rank":4461,"meaning":"烦恼；忧虑；苦恼","translation":"烦恼；忧虑；苦恼","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603d1","word":"worse","pos":"noun","rank":4462,"meaning":"(人或事)较坏者；更坏的事；更恶劣的事","translation":"(人或事)较坏者；更坏的事；更恶劣的事","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c604d1","word":"worst","pos":"adjective","rank":4463,"meaning":"最坏的；最差的","translation":"最坏的；最差的 最坏；最差","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c3","word":"worth","pos":"preposition","rank":4464,"meaning":"相当...价值","translation":"相当...价值 价值；财产 值钱的；值的看中的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b6da172044907c603ff","word":"write","pos":"verb","rank":4465,"meaning":"书写；著述；写","translation":"书写；著述；写","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60259","word":"wrong","pos":"adjective","rank":4466,"meaning":"错误的；不正当的；道德不好的","translation":"错误的；不正当的；道德不好的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608b8","word":"yard","pos":"noun","rank":4467,"meaning":"院子；码","translation":"院子；码","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6030f","word":"year","pos":"noun","rank":4468,"meaning":"年；年龄；年岁","translation":"年；年龄；年岁","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60763","word":"yellow","pos":"noun","rank":4469,"meaning":"黄色","translation":"黄色 黄色的","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64d03","word":"yes","pos":"interjection","rank":4470,"meaning":"是","translation":"是","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603f4","word":"yesterday","pos":"noun","rank":4471,"meaning":"昨天","translation":"昨天 昨天","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60297","word":"yet","pos":"conjunction","rank":4472,"meaning":"仍；至今；益发","translation":"仍；至今；益发","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601bf","word":"you","pos":"pronoun","rank":4473,"meaning":"你；你们","translation":"你；你们","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6032f","word":"young","pos":"adjective","rank":4474,"meaning":"年轻的；年纪小的；没有经验的","translation":"年轻的；年纪小的；没有经验的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601db","word":"your","pos":"pronoun","rank":4475,"meaning":"你的；你们的","translation":"你的；你们的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60309","word":"yours","pos":"pronoun","rank":4476,"meaning":"你的；你们的","translation":"你的；你们的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6027e","word":"yourself","pos":"pronoun","rank":4477,"meaning":"你自己","translation":"你自己","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a3","word":"zero","pos":"numeral","rank":4478,"meaning":"零点；零度","translation":"零点；零度 零","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d4f","word":"zoo","pos":"noun","rank":4479,"meaning":"动物园","translation":"动物园","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601c4","word":"I","pos":"pronoun","rank":4480,"meaning":"我","translation":"我 字母；碘元素；罗马数字1","flags":[],"action":"keep","score":0}

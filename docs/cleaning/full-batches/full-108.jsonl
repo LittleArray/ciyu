@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c604fb","word":"force","pos":"noun","rank":2161,"meaning":"力量；武力；精力","translation":"力量；武力；精力","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c80","word":"forgetful","pos":"adjective","rank":2162,"meaning":"健忘的；易忘的","translation":"健忘的；易忘的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cac","word":"fraction","pos":"noun","rank":2163,"meaning":"小部分；片断；分数","translation":"小部分；片断；分数","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61671","word":"freight","pos":"noun","rank":2164,"meaning":"货物；船货；运费","translation":"货物；船货；运费","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61071","word":"fry","pos":"noun","rank":2165,"meaning":"油炸食物；油炸锅；鱼苗","translation":"油炸食物；油炸锅；鱼苗","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607a6","word":"funeral","pos":"noun","rank":2166,"meaning":"葬礼；出殡","translation":"葬礼；出殡","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c8a","word":"furthermore","pos":"adverb","rank":2167,"meaning":"此外；而且","translation":"此外；而且","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6108f","word":"fuss","pos":"noun","rank":2168,"meaning":"忙乱；大惊小怪；大惊小怪的人","translation":"忙乱；大惊小怪；大惊小怪的人 忙乱","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b78a172044907c6083c","word":"garbage","pos":"noun","rank":2169,"meaning":"垃圾；废物","translation":"垃圾；废物","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610dd","word":"gathering","pos":"noun","rank":2170,"meaning":"聚集；收款","translation":"聚集；收款","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a98","word":"gear","pos":"noun","rank":2171,"meaning":"齿轮；传动装置","translation":"齿轮；传动装置 调整；(使)适合","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61579","word":"glance","pos":"verb","rank":2172,"meaning":"扫视；匆匆一看","translation":"扫视；匆匆一看 一瞥；眼光","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f70","word":"glorious","pos":"adjective","rank":2173,"meaning":"光荣的；显赫的","translation":"光荣的；显赫的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a0c","word":"golf","pos":"noun","rank":2174,"meaning":"高尔夫球","translation":"高尔夫球 打高尔夫球","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60472","word":"grab","pos":"verb","rank":2175,"meaning":"抢夺；攫取；夺取","translation":"抢夺；攫取；夺取","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca0","word":"grace","pos":"noun","rank":2176,"meaning":"优美；雅致；优雅 格雷斯(女子名)","translation":"优美；雅致；优雅 格雷斯(女子名)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c60816","word":"grave","pos":"noun","rank":2177,"meaning":"墓穴；坟墓","translation":"墓穴；坟墓 严重的；(颜色)黯淡的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d70","word":"greenhouse","pos":"noun","rank":2178,"meaning":"温室；花房","translation":"温室；花房","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61027","word":"guitar","pos":"noun","rank":2179,"meaning":"吉他；六弦琴","translation":"吉他；六弦琴 弹吉他","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c3a","word":"gum","pos":"noun","rank":2180,"meaning":"齿龈；树脂；橡胶","translation":"齿龈；树脂；橡胶","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60ce1","word":"tennis","pos":"noun","rank":4281,"meaning":"网球运动","translation":"网球运动 网球的；用于网球运动的 打网球","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c2c","word":"tent","pos":"noun","rank":4282,"meaning":"帐篷","translation":"帐篷","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60945","word":"term","pos":"noun","rank":4283,"meaning":"学期；期限；期间","translation":"学期；期限；期间","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604cb","word":"test","pos":"noun","rank":4284,"meaning":"测试；试验；检验","translation":"测试；试验；检验 测试","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61527","word":"text","pos":"noun","rank":4285,"meaning":"正文；原文；课文","translation":"正文；原文；课文","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60237","word":"than","pos":"preposition","rank":4286,"meaning":"比","translation":"比 与...相比较","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf5","word":"thank","pos":"verb","rank":4287,"meaning":"感谢；用于表示强制的要求；用将来时","translation":"感谢；用于表示强制的要求；用将来时","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601c8","word":"that","pos":"pronoun","rank":4288,"meaning":"那；那个","translation":"那；那个 那；那个 引导从句","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57e8e7504c91786f32bf7cbf","word":"the","pos":"article","rank":4289,"meaning":"这；那；该","translation":"这；那；该","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61276","word":"theatre","pos":"noun","rank":4290,"meaning":"剧院；戏剧","translation":"剧院；戏剧","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6025f","word":"their","pos":"pronoun","rank":4291,"meaning":"他们的；她们的；它们的","translation":"他们的；她们的；它们的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6100c","word":"theirs","pos":"pronoun","rank":4292,"meaning":"他们的(所有物)；属于他们的(东西)","translation":"他们的(所有物)；属于他们的(东西)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c6020e","word":"them","pos":"pronoun","rank":4293,"meaning":"他们；她们；它们","translation":"他们；她们；它们","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6055f","word":"themselves","pos":"pronoun","rank":4294,"meaning":"他们自己；她们自己；它们自己","translation":"他们自己；她们自己；它们自己","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601fc","word":"then","pos":"adverb","rank":4295,"meaning":"当时；在那时；那么","translation":"当时；在那时；那么","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601d0","word":"there","pos":"adverb","rank":4296,"meaning":"在那里","translation":"在那里","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60231","word":"these","pos":"pronoun","rank":4297,"meaning":"这些","translation":"这些","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c601e8","word":"they","pos":"pronoun","rank":4298,"meaning":"他们；它们","translation":"他们；它们","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60935","word":"thief","pos":"noun","rank":4299,"meaning":"小偷；贼","translation":"小偷；贼","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60890","word":"thin","pos":"adjective","rank":4300,"meaning":"薄的；细的；瘦的","translation":"薄的；细的；瘦的","flags":[],"action":"keep","score":0}

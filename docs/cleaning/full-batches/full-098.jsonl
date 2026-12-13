@@ -1,0 +1,20 @@
+{"id":"57067ba6a172044907c61a17","word":"tolerance","pos":"noun","rank":1961,"meaning":"公差；宽容；忍受","translation":"公差；宽容；忍受","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c6116c","word":"torch","pos":"noun","rank":1962,"meaning":"火把；启发之物","translation":"火把；启发之物 像火炬一样燃烧 用火炬点燃","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dd9","word":"transient","pos":"adjective","rank":1963,"meaning":"短暂的；瞬时的","translation":"短暂的；瞬时的 瞬时现象","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6171b","word":"transition","pos":"noun","rank":1964,"meaning":"转变；转换；跃迁","translation":"转变；转换；跃迁","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c90","word":"tremble","pos":"noun","rank":1965,"meaning":"战栗；颤抖","translation":"战栗；颤抖 战栗；发抖","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616f1","word":"troop","pos":"noun","rank":1966,"meaning":"群；组；多数","translation":"群；组；多数","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617bb","word":"tropical","pos":"adjective","rank":1967,"meaning":"热带的；热情的","translation":"热带的；热情的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ae9","word":"trumpet","pos":"noun","rank":1968,"meaning":"喇叭","translation":"喇叭","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a93","word":"trunk","pos":"noun","rank":1969,"meaning":"干线；树干；躯干","translation":"干线；树干；躯干","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bfe","word":"tube","pos":"noun","rank":1970,"meaning":"管；管子；地铁","translation":"管；管子；地铁","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aad","word":"tune","pos":"noun","rank":1971,"meaning":"曲调；调子；和谐","translation":"曲调；调子；和谐","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61668","word":"tutor","pos":"noun","rank":1972,"meaning":"家庭教师；(大学)指导教师；助教","translation":"家庭教师；(大学)指导教师；助教","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bc5a172044907c62545","word":"uncertainty","pos":"noun","rank":1973,"meaning":"无常；不确定；不可靠","translation":"无常；不确定；不可靠","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cbc","word":"uncover","pos":"verb","rank":1974,"meaning":"揭开；揭露","translation":"揭开；揭露 揭示","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dda","word":"unify","pos":"verb","rank":1975,"meaning":"统一；使成一体","translation":"统一；使成一体","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf8","word":"unity","pos":"noun","rank":1976,"meaning":"团结；联合；统一","translation":"团结；联合；统一","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611b2","word":"universal","pos":"adjective","rank":1977,"meaning":"普遍的；全体的；通用的","translation":"普遍的；全体的；通用的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d29","word":"utilize","pos":"verb","rank":1978,"meaning":"利用","translation":"利用","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61954","word":"utmost","pos":"noun","rank":1979,"meaning":"极限；最大可能；极力","translation":"极限；最大可能；极力 极度的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614b0","word":"vacuum","pos":"noun","rank":1980,"meaning":"真空；空间；真空吸尘器","translation":"真空；空间；真空吸尘器 真空的","flags":[],"action":"keep","score":0}

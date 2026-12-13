@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61d17","word":"outward","pos":"adjective","rank":1341,"meaning":"外面的；外表的；公开的","translation":"外面的；外表的；公开的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e5b","word":"overcome","pos":"verb","rank":1342,"meaning":"战胜；克服；胜过","translation":"战胜；克服；胜过","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c8d","word":"owing","pos":"adjective","rank":1343,"meaning":"由于；该付的；未付的","translation":"由于；该付的；未付的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b6d","word":"ownership","pos":"noun","rank":1344,"meaning":"所有权；物主身份","translation":"所有权；物主身份","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6089f","word":"panic","pos":"noun","rank":1345,"meaning":"惊慌；恐慌；没有理由的","translation":"惊慌；恐慌；没有理由的","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b83a172044907c60c92","word":"parade","pos":"noun","rank":1346,"meaning":"游行；炫耀；阅兵","translation":"游行；炫耀；阅兵","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc8","word":"parliament","pos":"noun","rank":1347,"meaning":"国会；议会","translation":"国会；议会","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630ed","word":"participant","pos":"noun","rank":1348,"meaning":"参与者；共享者","translation":"参与者；共享者 参与的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6153d","word":"participate","pos":"verb","rank":1349,"meaning":"参与；参加；分享","translation":"参与；参加；分享","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6055b","word":"partner","pos":"noun","rank":1350,"meaning":"合伙人；股东；舞伴","translation":"合伙人；股东；舞伴","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6091c","word":"passion","pos":"noun","rank":1351,"meaning":"激情；热情；耶稣的受难和死亡","translation":"激情；热情；耶稣的受难和死亡","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b0a","word":"patch","pos":"noun","rank":1352,"meaning":"片；补缀；碎片","translation":"片；补缀；碎片","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a68","word":"patience","pos":"noun","rank":1353,"meaning":"耐性；忍耐 佩兴斯(女子名)","translation":"耐性；忍耐 佩兴斯(女子名)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c61455","word":"peak","pos":"noun","rank":1354,"meaning":"山顶；顶点；帽舌","translation":"山顶；顶点；帽舌","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617e8","word":"penetrate","pos":"verb","rank":1355,"meaning":"穿透；渗透；看穿","translation":"穿透；渗透；看穿","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61183","word":"pension","pos":"noun","rank":1356,"meaning":"养老金；退休金","translation":"养老金；退休金","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61413","word":"percentage","pos":"noun","rank":1357,"meaning":"百分数；百分率；百分比","translation":"百分数；百分率；百分比","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a88","word":"personality","pos":"noun","rank":1358,"meaning":"个性；人格；人物","translation":"个性；人格；人物","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cc7","word":"petroleum","pos":"noun","rank":1359,"meaning":"石油","translation":"石油","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cc2","word":"phase","pos":"noun","rank":1360,"meaning":"阶段；状态；相","translation":"阶段；状态；相","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067c2da172044907c64a71","word":"hospitalize","pos":"verb","rank":6141,"meaning":"就医","translation":"就医","flags":[],"action":"keep","score":0}
+{"id":"57067c2da172044907c64a84","word":"inaccuracy","pos":"noun","rank":6142,"meaning":"错误","translation":"错误","flags":[],"action":"keep","score":0}
+{"id":"57067c2da172044907c64a94","word":"intellectualize","pos":"adjective","rank":6143,"meaning":"智能化的","translation":"智能化的；赋与理智；使知识化","flags":[],"action":"keep","score":0}
+{"id":"57067c26a172044907c6480a","word":"intensively","pos":"adverb","rank":6144,"meaning":"强烈地；集中地","translation":"强烈地；集中地","flags":[],"action":"keep","score":0}
+{"id":"57067c4ea172044907c6564e","word":"obtainable","pos":"adjective","rank":6145,"meaning":"能得到的；可到手的","translation":"能得到的；可到手的","flags":[],"action":"keep","score":0}
+{"id":"5715f61a84b77fda7e0a5278","word":"sportswoman","pos":"noun","rank":6146,"meaning":"女运动家","translation":"女运动家","flags":[],"action":"keep","score":0}
+{"id":"57067c31a172044907c64c04","word":"utilise","pos":"verb","rank":6147,"meaning":"利用","translation":"利用","flags":[],"action":"keep","score":0}
+{"id":"57067c5da172044907c658e8","word":"centralize","pos":"verb","rank":6148,"meaning":"集聚；集中；施行中央集权","translation":"集聚；集中；施行中央集权 集中于中央(或中心)","flags":[],"action":"keep","score":0}
+{"id":"57067c4ca172044907c6558a","word":"computerise","pos":"verb","rank":6149,"meaning":"计算机化","translation":"计算机化","flags":[],"action":"keep","score":0}
+{"id":"57067c47a172044907c6533e","word":"computerize","pos":"verb","rank":6150,"meaning":"用计算机处理；使计算机化","translation":"用计算机处理；使计算机化","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d87","word":"gaol","pos":"noun","rank":6151,"meaning":"监狱；拘留所","translation":"监狱；拘留所 监禁","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067c6ea172044907c65fca","word":"gasolene","pos":"noun","rank":6152,"meaning":"汽油；挥发油","translation":"汽油；挥发油","flags":[],"action":"keep","score":0}
+{"id":"57067c6ea172044907c65fcf","word":"highjack","pos":"verb","rank":6153,"meaning":"抢劫(走私卡车等)；劫持","translation":"抢劫(走私卡车等)；劫持","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c4ea172044907c65658","word":"overcrowd","pos":"verb","rank":6154,"meaning":"容纳过多的人；使过度拥挤","translation":"容纳过多的人；使过度拥挤","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067c7fa172044907c665ee","word":"pluralism","pos":"noun","rank":6155,"meaning":"复数；兼职","translation":"复数；兼职","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067c4ca172044907c65584","word":"retell","pos":"verb","rank":6156,"meaning":"重讲","translation":"重讲","flags":[],"action":"keep","score":0}
+{"id":"57067c4ca172044907c655a0","word":"rightist","pos":"noun","rank":6157,"meaning":"右派","translation":"右派","flags":[],"action":"keep","score":0}
+{"id":"5c0641a685d7945072699498","word":"Tunisian","pos":"noun","rank":6158,"meaning":"突尼斯人","translation":"突尼斯人 突尼斯的；突尼斯人的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"5c0641a685d7945072699492","word":"Aberdeenshire","pos":"noun","rank":6159,"meaning":"阿伯丁郡","translation":"阿伯丁郡","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067c5fa172044907c659e4","word":"centralise","pos":"verb","rank":6160,"meaning":"集中；中央集权化","translation":"集中；中央集权化","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60cb8","word":"unfair","pos":"adjective","rank":4921,"meaning":"不公平的","translation":"不公平的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61141","word":"mortal","pos":"noun","rank":4922,"meaning":"凡人；人类","translation":"凡人；人类 必死的；致命的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c6d","word":"paperwork","pos":"noun","rank":4923,"meaning":"文书工作","translation":"文书工作","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6152b","word":"ballet","pos":"noun","rank":4924,"meaning":"芭蕾舞；芭蕾舞剧；芭蕾舞乐曲","translation":"芭蕾舞；芭蕾舞剧；芭蕾舞乐曲","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e72","word":"warrior","pos":"noun","rank":4925,"meaning":"战士；勇士；武士","translation":"战士；勇士；武士","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6101f","word":"fraud","pos":"noun","rank":4926,"meaning":"欺骗；欺诈行为；诡计","translation":"欺骗；欺诈行为；诡计","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61233","word":"jeep","pos":"noun","rank":4927,"meaning":"吉普车","translation":"吉普车","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dba","word":"web","pos":"noun","rank":4928,"meaning":"环球网；网；蛛丝","translation":"环球网；网；蛛丝","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dde","word":"gossip","pos":"noun","rank":4929,"meaning":"闲话；闲谈","translation":"闲话；闲谈","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61133","word":"colour","pos":"noun","rank":4930,"meaning":"颜色；气色；风格","translation":"颜色；气色；风格","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ff7","word":"flush","pos":"noun","rank":4931,"meaning":"奔流；晕红；激动","translation":"奔流；晕红；激动","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e01","word":"necklace","pos":"noun","rank":4932,"meaning":"项链","translation":"项链","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ce8","word":"menu","pos":"noun","rank":4933,"meaning":"菜单","translation":"菜单","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61116","word":"dock","pos":"noun","rank":4934,"meaning":"码头；船坞；被告席","translation":"码头；船坞；被告席","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b8fa172044907c61132","word":"helmet","pos":"noun","rank":4935,"meaning":"头盔；钢盔","translation":"头盔；钢盔","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60ded","word":"Atlantic","pos":"noun","rank":4936,"meaning":"大西洋","translation":"大西洋 大西洋的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b83a172044907c60cad","word":"celebration","pos":"noun","rank":4937,"meaning":"庆祝；庆典","translation":"庆祝；庆典","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614ea","word":"swamp","pos":"noun","rank":4938,"meaning":"沼泽；湿地；煤层聚水","translation":"沼泽；湿地；煤层聚水 陷入沼泽","flags":[],"action":"keep","score":0}
+{"id":"57067c5ca172044907c6589f","word":"reed","pos":"noun","rank":4939,"meaning":"芦苇；芦笛；簧片","translation":"芦苇；芦笛；簧片","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cb9","word":"fairly","pos":"adverb","rank":4940,"meaning":"公正地；正当的；公平对待某人","translation":"公正地；正当的；公平对待某人","flags":["someone_placeholder:medium"],"action":"llm_rewrite","score":15}

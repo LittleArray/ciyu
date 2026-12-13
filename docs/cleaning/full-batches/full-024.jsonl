@@ -1,0 +1,20 @@
+{"id":"57067b7ea172044907c60b1c","word":"permanent","pos":"adjective","rank":481,"meaning":"永久的；持久的","translation":"永久的；持久的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613f6","word":"poverty","pos":"noun","rank":482,"meaning":"贫穷；贫困；贫乏","translation":"贫穷；贫困；贫乏","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61303","word":"predict","pos":"verb","rank":483,"meaning":"预知；预言；预报","translation":"预知；预言；预报","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c6176f","word":"prejudice","pos":"noun","rank":484,"meaning":"偏见；成见；损害","translation":"偏见；成见；损害","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61092","word":"primary","pos":"adjective","rank":485,"meaning":"第一位的；主要的；初步的","translation":"第一位的；主要的；初步的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c98","word":"priority","pos":"noun","rank":486,"meaning":"先；前；优先","translation":"先；前；优先","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c23","word":"prohibit","pos":"verb","rank":487,"meaning":"禁止；阻止","translation":"禁止；阻止","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60707","word":"property","pos":"noun","rank":488,"meaning":"财产；所有物；所有权","translation":"财产；所有物；所有权","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e65","word":"purchase","pos":"verb","rank":489,"meaning":"买；购买","translation":"买；购买 买；购买","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dc1","word":"pursue","pos":"verb","rank":490,"meaning":"追赶；追踪；追击","translation":"追赶；追踪；追击","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6046d","word":"quit","pos":"verb","rank":491,"meaning":"离开；辞职；停止","translation":"离开；辞职；停止 离开","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60985","word":"reasonable","pos":"adjective","rank":492,"meaning":"合理的；有道理的；通情达理的","translation":"合理的；有道理的；通情达理的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a7","word":"recall","pos":"verb","rank":493,"meaning":"回忆；回想；记起","translation":"回忆；回想；记起","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c8a","word":"register","pos":"noun","rank":494,"meaning":"记录；登记簿；登记","translation":"记录；登记簿；登记","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e8f","word":"regulate","pos":"verb","rank":495,"meaning":"管制；控制；调节","translation":"管制；控制；调节","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60416","word":"relax","pos":"verb","rank":496,"meaning":"放松；休息；休养","translation":"放松；休息；休养","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d77","word":"resistant","pos":"adjective","rank":497,"meaning":"抵抗的；有抵抗力的","translation":"抵抗的；有抵抗力的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e8e","word":"resort","pos":"verb","rank":498,"meaning":"求助；诉诸；采取(某种手段等)","translation":"求助；诉诸；采取(某种手段等)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c60a6b","word":"respond","pos":"verb","rank":499,"meaning":"回答；响应；作出反应","translation":"回答；响应；作出反应 有反应","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cea","word":"retire","pos":"verb","rank":500,"meaning":"退休；引退；退却","translation":"退休；引退；退却","flags":[],"action":"keep","score":0}

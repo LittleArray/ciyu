@@ -1,0 +1,20 @@
+{"id":"57067b99a172044907c6147f","word":"hut","pos":"noun","rank":981,"meaning":"小屋；棚屋","translation":"小屋；棚屋","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61106","word":"ideal","pos":"noun","rank":982,"meaning":"理想","translation":"理想 理想的；完美的；想象的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e9","word":"identify","pos":"verb","rank":983,"meaning":"识别；鉴别；把...和...看成一样","translation":"识别；鉴别；把...和...看成一样 确定","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067baca172044907c61c31","word":"immense","pos":"adjective","rank":984,"meaning":"极广大的；无边的；非常好的","translation":"极广大的；无边的；非常好的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cd5","word":"immigrant","pos":"adjective","rank":985,"meaning":"(从外国)移来的；移民的；移居的","translation":"(从外国)移来的；移民的；移居的 移民","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba7a172044907c61ad3","word":"import","pos":"noun","rank":986,"meaning":"进口货(常用复数)；进口；输入","translation":"进口货(常用复数)；进口；输入","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b78a172044907c60927","word":"impressive","pos":"adjective","rank":987,"meaning":"给人深刻印象的；感人的","translation":"给人深刻印象的；感人的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c45","word":"incline","pos":"noun","rank":988,"meaning":"倾斜；斜坡；斜面","translation":"倾斜；斜坡；斜面 使倾向于","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60654","word":"incredible","pos":"adjective","rank":989,"meaning":"难以置信的","translation":"难以置信的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d73","word":"inhabitant","pos":"noun","rank":990,"meaning":"居民；居住者","translation":"居民；居住者","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61737","word":"inquiry","pos":"noun","rank":991,"meaning":"质询；调查","translation":"质询；调查","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618c4","word":"insert","pos":"verb","rank":992,"meaning":"插入；嵌入","translation":"插入；嵌入 插入物","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61838","word":"institute","pos":"noun","rank":993,"meaning":"学会；学院；协会","translation":"学会；学院；协会 创立","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ad8","word":"insult","pos":"noun","rank":994,"meaning":"侮辱；凌辱","translation":"侮辱；凌辱 侮辱；凌辱","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c7a","word":"intense","pos":"adjective","rank":995,"meaning":"强烈的；剧烈的；热切的","translation":"强烈的；剧烈的；热切的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614d5","word":"interference","pos":"noun","rank":996,"meaning":"冲突；干涉","translation":"冲突；干涉","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d65","word":"internal","pos":"adjective","rank":997,"meaning":"内在的；国内的","translation":"内在的；国内的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61967","word":"interpretation","pos":"noun","rank":998,"meaning":"解释；阐明；口译","translation":"解释；阐明；口译","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60844","word":"interrupt","pos":"verb","rank":999,"meaning":"打断(正在说话或动作的人)；中断；妨碍","translation":"打断(正在说话或动作的人)；中断；妨碍","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c61263","word":"jewel","pos":"noun","rank":1000,"meaning":"宝石","translation":"宝石","flags":[],"action":"keep","score":0}

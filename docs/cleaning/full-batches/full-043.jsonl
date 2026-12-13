@@ -1,0 +1,20 @@
+{"id":"57067b96a172044907c6117b","word":"utter","pos":"adjective","rank":861,"meaning":"全然的；绝对的","translation":"全然的；绝对的 发出；做声","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61887","word":"vacant","pos":"adjective","rank":862,"meaning":"空的；空白的；空灵的","translation":"空的；空白的；空灵的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a52","word":"version","pos":"noun","rank":863,"meaning":"译文；译本；翻译","translation":"译文；译本；翻译","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61196","word":"virtually","pos":"adverb","rank":864,"meaning":"事实上；实质上","translation":"事实上；实质上","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6148b","word":"visible","pos":"adjective","rank":865,"meaning":"看得见的；明显的；显著的","translation":"看得见的；明显的；显著的 可见物","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d8c","word":"volume","pos":"noun","rank":866,"meaning":"卷；册；体积","translation":"卷；册；体积","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61528","word":"warmth","pos":"noun","rank":867,"meaning":"暖和；温暖；热心","translation":"暖和；温暖；热心","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60741","word":"wise","pos":"adjective","rank":868,"meaning":"英明的；明智的；慎虑的","translation":"英明的；明智的；慎虑的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c91","word":"abundant","pos":"adjective","rank":869,"meaning":"丰富的；充裕的；丰富","translation":"丰富的；充裕的；丰富","flags":["dup_sense:medium"],"action":"auto_fix","score":8}
+{"id":"57067baca172044907c61c41","word":"acquisition","pos":"noun","rank":870,"meaning":"获得；获得物","translation":"获得；获得物","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6140b","word":"admission","pos":"noun","rank":871,"meaning":"允许进入；承认某事之陈述；供认","translation":"允许进入；承认某事之陈述；供认","flags":["someone_placeholder:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baca172044907c61cd2","word":"advertise","pos":"verb","rank":872,"meaning":"做广告；登广告","translation":"做广告；登广告","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a37","word":"agency","pos":"noun","rank":873,"meaning":"代理处；行销处；代理","translation":"代理处；行销处；代理","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a38","word":"alcohol","pos":"noun","rank":874,"meaning":"酒精；酒","translation":"酒精；酒","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618ee","word":"annoy","pos":"verb","rank":875,"meaning":"使苦恼；骚扰","translation":"使苦恼；骚扰","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d2e","word":"appetite","pos":"noun","rank":876,"meaning":"食欲；胃口；欲望","translation":"食欲；胃口；欲望","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bd0","word":"approximate","pos":"adjective","rank":877,"meaning":"近似的；大约的","translation":"近似的；大约的 近似；接近","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c6a","word":"arouse","pos":"verb","rank":878,"meaning":"唤醒；唤起；鼓励","translation":"唤醒；唤起；鼓励","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617c2","word":"assemble","pos":"verb","rank":879,"meaning":"集合；聚集；装配","translation":"集合；聚集；装配 集合","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613e8","word":"assembly","pos":"noun","rank":880,"meaning":"集合；装配；集会","translation":"集合；装配；集会","flags":[],"action":"keep","score":0}

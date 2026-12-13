@@ -1,0 +1,20 @@
+{"id":"57067c33a172044907c64cb1","word":"association","pos":"noun","rank":2081,"meaning":"协会；联合；结交","translation":"协会；联合；结交","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615c1","word":"athletic","pos":"adjective","rank":2082,"meaning":"运动的","translation":"运动的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60508","word":"attack","pos":"noun","rank":2083,"meaning":"进攻；攻击；(用语言)抨击","translation":"进攻；攻击；(用语言)抨击","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c608e2","word":"attempt","pos":"noun","rank":2084,"meaning":"努力；尝试；企图","translation":"努力；尝试；企图 尝试","flags":[],"action":"keep","score":0}
+{"id":"5715eb6984b77fda7e09b8d9","word":"avoidable","pos":"adjective","rank":2085,"meaning":"可避免的","translation":"可避免的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b7f","word":"awareness","pos":"noun","rank":2086,"meaning":"知道；晓得","translation":"知道；晓得","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ea6","word":"balloon","pos":"noun","rank":2087,"meaning":"气球","translation":"气球","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bb4","word":"bargain","pos":"noun","rank":2088,"meaning":"契约；合同；成交商品","translation":"契约；合同；成交商品","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6036f","word":"bet","pos":"noun","rank":2089,"meaning":"赌；打赌","translation":"赌；打赌 赌；赌钱","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b81","word":"blur","pos":"verb","rank":2090,"meaning":"涂污；污损(名誉等)；把(界线","translation":"涂污；污损(名誉等)；把(界线","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b6ea172044907c60589","word":"board","pos":"noun","rank":2091,"meaning":"木板；(供特殊用途的)木板；甲板","translation":"木板；(供特殊用途的)木板；甲板","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067be7a172044907c631e6","word":"bushy","pos":"adjective","rank":2092,"meaning":"灌木茂密的；浓密的","translation":"灌木茂密的；浓密的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606c5","word":"chest","pos":"noun","rank":2093,"meaning":"胸腔；胸膛；箱","translation":"胸腔；胸膛；箱","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d7a","word":"classification","pos":"noun","rank":2094,"meaning":"分类；分级","translation":"分类；分级","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cd3","word":"clerk","pos":"noun","rank":2095,"meaning":"职员；办事员；店员","translation":"职员；办事员；店员","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a02","word":"cling","pos":"verb","rank":2096,"meaning":"粘紧；附着；紧贴","translation":"粘紧；附着；紧贴","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62ed2","word":"collaborate","pos":"verb","rank":2097,"meaning":"合作；通敌","translation":"合作；通敌","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e13","word":"colleague","pos":"noun","rank":2098,"meaning":"同事；同僚","translation":"同事；同僚","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f1b","word":"companion","pos":"noun","rank":2099,"meaning":"同伴；共事者","translation":"同伴；共事者","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f2a","word":"complexity","pos":"noun","rank":2100,"meaning":"复杂(性)；复杂的事物；复杂性","translation":"复杂(性)；复杂的事物；复杂性","flags":["definitional_calque:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}

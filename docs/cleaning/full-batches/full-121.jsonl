@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60be1","word":"sword","pos":"noun","rank":2421,"meaning":"剑","translation":"剑","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62785","word":"symbolic","pos":"adjective","rank":2422,"meaning":"象征的；符号的","translation":"象征的；符号的","flags":[],"action":"keep","score":0}
+{"id":"57067bf8a172044907c636cb","word":"symbolize","pos":"verb","rank":2423,"meaning":"象征；用符号表现","translation":"象征；用符号表现 作为...的象征；采用象征","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c28","word":"sympathize","pos":"verb","rank":2424,"meaning":"同情；共鸣；同感","translation":"同情；共鸣；同感","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b90","word":"tag","pos":"noun","rank":2425,"meaning":"标签；鞋带；绳子等末端的金属物","translation":"标签；鞋带；绳子等末端的金属物","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fdf","word":"technique","pos":"noun","rank":2426,"meaning":"技术；技巧；方法","translation":"技术；技巧；方法","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cc3","word":"temple","pos":"noun","rank":2427,"meaning":"庙；寺；神殿","translation":"庙；寺；神殿","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60678","word":"terrific","pos":"adjective","rank":2428,"meaning":"令人恐怖的","translation":"令人恐怖的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610c6","word":"terror","pos":"noun","rank":2429,"meaning":"恐怖；可怕的人；恐怖时期","translation":"恐怖；可怕的人；恐怖时期","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c49","word":"textile","pos":"noun","rank":2430,"meaning":"纺织品","translation":"纺织品 纺织的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c1a","word":"theme","pos":"noun","rank":2431,"meaning":"(谈话；写作等的)题目；主题","translation":"(谈话；写作等的)题目；主题","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c6090e","word":"therefore","pos":"conjunction","rank":2432,"meaning":"因此；所以","translation":"因此；所以","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c5e","word":"thrive","pos":"verb","rank":2433,"meaning":"兴旺；繁荣；茁壮成长","translation":"兴旺；繁荣；茁壮成长","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616f0","word":"thrust","pos":"noun","rank":2434,"meaning":"插；戳；刺","translation":"插；戳；刺","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cd8","word":"thumb","pos":"noun","rank":2435,"meaning":"拇指","translation":"拇指 以拇指拨弄；笨拙处理；弄坏","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d3f","word":"tissue","pos":"noun","rank":2436,"meaning":"薄的纱织品；薄纸；棉纸","translation":"薄的纱织品；薄纸；棉纸","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d4d","word":"toe","pos":"noun","rank":2437,"meaning":"趾；脚趾；足尖","translation":"趾；脚趾；足尖 以趾踏触","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607d0","word":"tour","pos":"noun","rank":2438,"meaning":"旅行；游历；旅游","translation":"旅行；游历；旅游 旅行","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61011","word":"traditional","pos":"adjective","rank":2439,"meaning":"传统的；惯例的；口传的","translation":"传统的；惯例的；口传的","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6186d","word":"transaction","pos":"noun","rank":2440,"meaning":"办理；处理；会报","translation":"办理；处理；会报","flags":[],"action":"keep","score":0}

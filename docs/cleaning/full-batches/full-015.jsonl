@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c61299","word":"accuse","pos":"verb","rank":301,"meaning":"控告；谴责；非难","translation":"控告；谴责；非难","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6120c","word":"adopt","pos":"verb","rank":302,"meaning":"采用；收养","translation":"采用；收养","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610e2","word":"annual","pos":"noun","rank":303,"meaning":"一年生植物；年刊；年鉴","translation":"一年生植物；年刊；年鉴 一年一次的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b54","word":"appearance","pos":"noun","rank":304,"meaning":"出现；露面；外貌","translation":"出现；露面；外貌","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bc8","word":"approve","pos":"verb","rank":305,"meaning":"赞成；满意","translation":"赞成；满意 批准；通过 批准","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61907","word":"attach","pos":"verb","rank":306,"meaning":"缚上；系上；贴上","translation":"缚上；系上；贴上 配属","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c6115e","word":"automatically","pos":"adverb","rank":307,"meaning":"自动地；机械地","translation":"自动地；机械地","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61d05","word":"beneficial","pos":"adjective","rank":308,"meaning":"有益的；受益的；有使用权的","translation":"有益的；受益的；有使用权的 有益的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64c9f","word":"besides","pos":"preposition","rank":309,"meaning":"此外","translation":"此外 除...之外","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fd3","word":"billion","pos":"numeral","rank":310,"meaning":"十亿(的)","translation":"十亿(的)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606d0","word":"character","pos":"noun","rank":311,"meaning":"(事物的)特性；性质；特征(的总和)","translation":"(事物的)特性；性质；特征(的总和)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60d6c","word":"chemical","pos":"adjective","rank":312,"meaning":"化学的","translation":"化学的 化学制品；化学药品 化学药品","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60634","word":"Christmas","pos":"noun","rank":313,"meaning":"(纪念耶稣基督生的节日；12月25日)圣诞节","translation":"(纪念耶稣基督生的节日；12月25日)圣诞节","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}
+{"id":"57067b9ca172044907c615c7","word":"climate","pos":"noun","rank":314,"meaning":"气候；风土；思潮","translation":"气候；风土；思潮","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61124","word":"compete","pos":"verb","rank":315,"meaning":"比赛；竞争","translation":"比赛；竞争","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c61007","word":"complaint","pos":"noun","rank":316,"meaning":"诉苦；抱怨；牢骚","translation":"诉苦；抱怨；牢骚","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a1","word":"concentrate","pos":"verb","rank":317,"meaning":"集中；浓缩","translation":"集中；浓缩","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c3f","word":"concept","pos":"noun","rank":318,"meaning":"观念；概念","translation":"观念；概念","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cd6","word":"conclusion","pos":"noun","rank":319,"meaning":"结束；缔结；结论","translation":"结束；缔结；结论","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6137e","word":"confuse","pos":"verb","rank":320,"meaning":"搞乱；使糊涂","translation":"搞乱；使糊涂","flags":[],"action":"keep","score":0}

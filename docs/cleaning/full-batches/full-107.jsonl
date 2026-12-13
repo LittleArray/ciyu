@@ -1,0 +1,20 @@
+{"id":"57067bc5a172044907c6252c","word":"eyebrow","pos":"noun","rank":2141,"meaning":"眉毛","translation":"眉毛","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6069f","word":"faith","pos":"noun","rank":2142,"meaning":"信任；信念；宗教信仰","translation":"信任；信念；宗教信仰","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60702","word":"fake","pos":"noun","rank":2143,"meaning":"假货；欺骗","translation":"假货；欺骗 假的 伪造；赝造","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60a9f","word":"fantasy","pos":"noun","rank":2144,"meaning":"幻想；白日梦","translation":"幻想；白日梦","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c63018","word":"fascinate","pos":"verb","rank":2145,"meaning":"使着迷；使神魂颠倒","translation":"使着迷；使神魂颠倒 入迷；极度迷人的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609ec","word":"fascinating","pos":"adjective","rank":2146,"meaning":"迷人的；醉人的；着魔的","translation":"迷人的；醉人的；着魔的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6047b","word":"favor","pos":"noun","rank":2147,"meaning":"好感；宠爱；关切","translation":"好感；宠爱；关切","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a10","word":"favour","pos":"noun","rank":2148,"meaning":"亲切；宠爱","translation":"亲切；宠爱","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c58","word":"fertile","pos":"adjective","rank":2149,"meaning":"肥沃的；富饶的；能繁殖的","translation":"肥沃的；富饶的；能繁殖的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e44","word":"festival","pos":"noun","rank":2150,"meaning":"节日；喜庆日；音乐节","translation":"节日；喜庆日；音乐节","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618a7","word":"fiber","pos":"noun","rank":2151,"meaning":"纤维；光纤","translation":"纤维；光纤","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c25","word":"fibre","pos":"noun","rank":2152,"meaning":"纤维；构造；纤维制品","translation":"纤维；构造；纤维制品","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6109c","word":"flame","pos":"noun","rank":2153,"meaning":"火焰；光辉；光芒","translation":"火焰；光辉；光芒","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607ed","word":"flat","pos":"adjective","rank":2154,"meaning":"平坦的；扁平的；单调的","translation":"平坦的；扁平的；单调的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6147c","word":"flavor","pos":"noun","rank":2155,"meaning":"情味；风味；滋味","translation":"情味；风味；滋味","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c62448","word":"flavour","pos":"noun","rank":2156,"meaning":"滋味；香味","translation":"滋味；香味","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d22","word":"flourish","pos":"verb","rank":2157,"meaning":"繁荣；茂盛；活跃","translation":"繁荣；茂盛；活跃","flags":[],"action":"keep","score":0}
+{"id":"5715ef4c84b77fda7e09f78b","word":"flourishing","pos":"adjective","rank":2158,"meaning":"繁茂的；繁荣的；欣欣向荣的","translation":"繁茂的；繁荣的；欣欣向荣的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610b3","word":"fold","pos":"noun","rank":2159,"meaning":"折；羊栏；折痕","translation":"折；羊栏；折痕","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e6b","word":"folk","pos":"noun","rank":2160,"meaning":"人们；亲属(复数)；民族","translation":"人们；亲属(复数)；民族 民间的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

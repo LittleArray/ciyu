@@ -1,0 +1,20 @@
+{"id":"57067baba172044907c61c07","word":"construct","pos":"verb","rank":321,"meaning":"建造；构造；创立","translation":"建造；构造；创立","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cb7","word":"continuous","pos":"adjective","rank":322,"meaning":"连续的；持续的","translation":"连续的；持续的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619b7","word":"convey","pos":"verb","rank":323,"meaning":"搬运；传达；转让","translation":"搬运；传达；转让","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6088c","word":"convince","pos":"verb","rank":324,"meaning":"使确信；使信服","translation":"使确信；使信服","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c6193d","word":"coordinate","pos":"noun","rank":325,"meaning":"同等者；同等物；坐标(用复数)","translation":"同等者；同等物；坐标(用复数) 同等的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60caf","word":"creative","pos":"adjective","rank":326,"meaning":"创造性的","translation":"创造性的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6071e","word":"criminal","pos":"noun","rank":327,"meaning":"罪犯；犯罪者","translation":"罪犯；犯罪者 犯罪的；犯法的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61af1","word":"criticize","pos":"verb","rank":328,"meaning":"批评；责备","translation":"批评；责备","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eee","word":"define","pos":"verb","rank":329,"meaning":"定义；详细说明","translation":"定义；详细说明","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608bf","word":"deny","pos":"verb","rank":330,"meaning":"否认；拒绝","translation":"否认；拒绝","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6081a","word":"directly","pos":"adverb","rank":331,"meaning":"直接地；立即","translation":"直接地；立即","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615b5","word":"elderly","pos":"adjective","rank":332,"meaning":"过了中年的；稍老的","translation":"过了中年的；稍老的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c8f","word":"emphasis","pos":"noun","rank":333,"meaning":"强调；重点","translation":"强调；重点","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61291","word":"employment","pos":"noun","rank":334,"meaning":"雇用；使用；利用","translation":"雇用；使用；利用","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60565","word":"evidence","pos":"noun","rank":335,"meaning":"明显；显著；明白","translation":"明显；显著；明白","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619e4","word":"excessive","pos":"adjective","rank":336,"meaning":"过多的；过分的；额外","translation":"过多的；过分的；额外","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e4f","word":"explore","pos":"verb","rank":337,"meaning":"探险；探测；探究","translation":"探险；探测；探究","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f5d","word":"exposure","pos":"noun","rank":338,"meaning":"暴露；揭露；暴光","translation":"暴露；揭露；暴光","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067b7da172044907c609bf","word":"fashion","pos":"noun","rank":339,"meaning":"样子；方式；流行","translation":"样子；方式；流行","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61316","word":"gap","pos":"noun","rank":340,"meaning":"缺口；裂口；间隙","translation":"缺口；裂口；间隙","flags":[],"action":"keep","score":0}

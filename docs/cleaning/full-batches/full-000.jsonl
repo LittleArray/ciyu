@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60ef7","word":"author","pos":"noun","rank":1,"meaning":"作家；创造者","translation":"作家；创造者","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60592","word":"following","pos":"adjective","rank":2,"meaning":"下列各项；部下；党羽","translation":"下列各项；部下；党羽 下列的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60742","word":"avoid","pos":"verb","rank":3,"meaning":"避免；消除","translation":"避免；消除","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602f5","word":"means","pos":"noun","rank":4,"meaning":"手段；方法","translation":"手段；方法 意味；想要","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60747","word":"research","pos":"noun","rank":5,"meaning":"研究；调查","translation":"研究；调查 研究；调查","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607d7","word":"statement","pos":"noun","rank":6,"meaning":"声明；陈述；综述","translation":"声明；陈述；综述","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bdc","word":"infer","pos":"verb","rank":7,"meaning":"推断","translation":"推断","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607c3","word":"rate","pos":"noun","rank":8,"meaning":"比率；速度；等级","translation":"比率；速度；等级","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604fa","word":"reading","pos":"noun","rank":9,"meaning":"阅读；知识；读物","translation":"阅读；知识；读物","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60764","word":"attitude","pos":"noun","rank":10,"meaning":"姿势；态度；看法","translation":"姿势；态度；看法","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6039a","word":"finally","pos":"adverb","rank":11,"meaning":"最后；终于；不可更改地","translation":"最后；终于；不可更改地","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f7","word":"involve","pos":"verb","rank":12,"meaning":"包括；笼罩；潜心于","translation":"包括；笼罩；潜心于","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b78a172044907c607db","word":"section","pos":"noun","rank":13,"meaning":"部分；断片；部件","translation":"部分；断片；部件","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b73a172044907c6061e","word":"view","pos":"noun","rank":14,"meaning":"景色；风景；观点","translation":"景色；风景；观点","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607de","word":"create","pos":"verb","rank":15,"meaning":"创造；创作；引起","translation":"创造；创作；引起","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60ba3","word":"effective","pos":"adjective","rank":16,"meaning":"有效的；被实施的；给人深刻印象","translation":"有效的；被实施的；给人深刻印象","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a94","word":"benefit","pos":"noun","rank":17,"meaning":"利益；好处","translation":"利益；好处 有益于；有助于 受益","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60749","word":"process","pos":"noun","rank":18,"meaning":"过程；作用；方法","translation":"过程；作用；方法","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c18","word":"product","pos":"noun","rank":19,"meaning":"产品；产物；乘积","translation":"产品；产物；乘积","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c605a3","word":"writing","pos":"noun","rank":20,"meaning":"笔迹；作品；著述","translation":"笔迹；作品；著述","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}

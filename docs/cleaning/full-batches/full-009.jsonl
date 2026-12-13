@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c60a3c","word":"title","pos":"noun","rank":181,"meaning":"头衔；名称；标题","translation":"头衔；名称；标题","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c81","word":"transform","pos":"verb","rank":182,"meaning":"转换；改变；改造","translation":"转换；改变；改造","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609b2","word":"treatment","pos":"noun","rank":183,"meaning":"待遇；对待；处理","translation":"待遇；对待；处理","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6069e","word":"witness","pos":"noun","rank":184,"meaning":"证人；目击者；证据","translation":"证人；目击者；证据","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bda","word":"absorb","pos":"verb","rank":185,"meaning":"吸收；吸引","translation":"吸收；吸引","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61245","word":"academic","pos":"adjective","rank":186,"meaning":"学院的；理论的","translation":"学院的；理论的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607fc","word":"alarm","pos":"noun","rank":187,"meaning":"警报；惊慌；警告器","translation":"警报；惊慌；警告器 恐吓","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b8b","word":"alike","pos":"adjective","rank":188,"meaning":"相同的；相似的","translation":"相同的；相似的 以同样的方式；类似于","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f7a","word":"associate","pos":"verb","rank":189,"meaning":"使发生联系；使联合","translation":"使发生联系；使联合 交往；结交 合作人","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60642","word":"aware","pos":"adjective","rank":190,"meaning":"知道的；明白的；意识到的","translation":"知道的；明白的；意识到的","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60983","word":"background","pos":"noun","rank":191,"meaning":"背景；后台；不重要或不引人注目的地方或位置","translation":"背景；后台；不重要或不引人注目的地方或位置","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dbd","word":"campus","pos":"noun","rank":192,"meaning":"校园；大学教育","translation":"校园；大学教育","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61033","word":"communicate","pos":"verb","rank":193,"meaning":"沟通；通信；(房间","translation":"沟通；通信；(房间","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b78a172044907c60896","word":"conference","pos":"noun","rank":194,"meaning":"会议；讨论会；协商会","translation":"会议；讨论会；协商会","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c37","word":"constant","pos":"noun","rank":195,"meaning":"常数；恒量","translation":"常数；恒量 不变的；持续的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60537","word":"court","pos":"noun","rank":196,"meaning":"法院；庭院；朝廷","translation":"法院；庭院；朝廷","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d55","word":"emphasize","pos":"verb","rank":197,"meaning":"强调；着重","translation":"强调；着重 强调","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d35","word":"fund","pos":"noun","rank":198,"meaning":"资金；基金","translation":"资金；基金 支助；投资","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c61005","word":"genuine","pos":"adjective","rank":199,"meaning":"真实的；真正的；诚恳的","translation":"真实的；真正的；诚恳的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603cc","word":"handle","pos":"noun","rank":200,"meaning":"柄；把手；把柄","translation":"柄；把手；把柄","flags":[],"action":"keep","score":0}

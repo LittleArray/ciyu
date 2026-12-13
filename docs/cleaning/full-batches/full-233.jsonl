@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c60734","word":"manager","pos":"noun","rank":4661,"meaning":"经理；管理人员；管理器","translation":"经理；管理人员；管理器","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605fd","word":"suggest","pos":"verb","rank":4662,"meaning":"建议；提出；使想起","translation":"建议；提出；使想起","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e9","word":"handsome","pos":"adjective","rank":4663,"meaning":"英俊的；大方的；慷慨的","translation":"英俊的；大方的；慷慨的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6062e","word":"familiar","pos":"adjective","rank":4664,"meaning":"熟悉的；常见的；听惯的","translation":"熟悉的；常见的；听惯的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6074f","word":"player","pos":"noun","rank":4665,"meaning":"做游戏的人；比赛者；演员","translation":"做游戏的人；比赛者；演员","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b78a172044907c607a1","word":"firm","pos":"noun","rank":4666,"meaning":"公司；(合伙)商号","translation":"公司；(合伙)商号 结实的；坚硬的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606b8","word":"market","pos":"noun","rank":4667,"meaning":"市场；销路；行情","translation":"市场；销路；行情 在市场上交易","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607c7","word":"California","pos":"noun","rank":4668,"meaning":"加利福尼亚；加州","translation":"加利福尼亚；加州","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b73a172044907c6067e","word":"lift","pos":"noun","rank":4669,"meaning":"举起；电梯；起重机","translation":"举起；电梯；起重机","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6078d","word":"airport","pos":"noun","rank":4670,"meaning":"小型民用机场；私人飞机降落场","translation":"小型民用机场；私人飞机降落场","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605ff","word":"personally","pos":"adverb","rank":4671,"meaning":"亲自","translation":"亲自","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60664","word":"cheap","pos":"adjective","rank":4672,"meaning":"便宜的；不值钱的","translation":"便宜的；不值钱的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605fa","word":"remind","pos":"verb","rank":4673,"meaning":"提醒；使想起","translation":"提醒；使想起","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60754","word":"spring","pos":"noun","rank":4674,"meaning":"春天；跃起；泉","translation":"春天；跃起；泉","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6070e","word":"fan","pos":"noun","rank":4675,"meaning":"扇子；鼓风机；风扇","translation":"扇子；鼓风机；风扇","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a7e","word":"German","pos":"noun","rank":4676,"meaning":"德国人；德语","translation":"德国人；德语 德国的；德国人的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b73a172044907c60770","word":"unit","pos":"noun","rank":4677,"meaning":"个体；(计量)单位；(军队的)部队单位","translation":"个体；(计量)单位；(军队的)部队单位","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606c1","word":"liar","pos":"noun","rank":4678,"meaning":"(惯于)说谎者","translation":"(惯于)说谎者","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606a0","word":"stomach","pos":"noun","rank":4679,"meaning":"胃；胃口；胃部","translation":"胃；胃口；胃部 容忍","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607bc","word":"charming","pos":"adjective","rank":4680,"meaning":"迷人的；娇媚的","translation":"迷人的；娇媚的","flags":[],"action":"keep","score":0}

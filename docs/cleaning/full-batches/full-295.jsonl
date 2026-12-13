@@ -1,0 +1,20 @@
+{"id":"57067be1a172044907c62fb2","word":"radish","pos":"noun","rank":5901,"meaning":"萝卜","translation":"萝卜","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d21","word":"skyline","pos":"noun","rank":5902,"meaning":"地平线；以天空为背景映出轮廓","translation":"地平线；以天空为背景映出轮廓","flags":[],"action":"keep","score":0}
+{"id":"57067be7a172044907c631c1","word":"terrify","pos":"verb","rank":5903,"meaning":"使恐怖；恐吓","translation":"使恐怖；恐吓","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c63590","word":"tumour","pos":"noun","rank":5904,"meaning":"瘤；肿瘤；肿块","translation":"瘤；肿瘤；肿块","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64ddc","word":"waggon","pos":"noun","rank":5905,"meaning":"货车；车厢","translation":"货车；车厢","flags":[],"action":"keep","score":0}
+{"id":"57067bdca172044907c62db6","word":"adhere","pos":"verb","rank":5906,"meaning":"粘附；胶着；坚持","translation":"粘附；胶着；坚持 坚持","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d40","word":"align","pos":"verb","rank":5907,"meaning":"排列","translation":"排列 使结盟；使成一行","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e48","word":"browse","pos":"verb","rank":5908,"meaning":"浏览；吃草；放牧","translation":"浏览；吃草；放牧","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630a9","word":"depict","pos":"verb","rank":5909,"meaning":"描述；描写","translation":"描述；描写","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c63454","word":"integration","pos":"noun","rank":5910,"meaning":"综合","translation":"综合","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c63058","word":"seaside","pos":"noun","rank":5911,"meaning":"海滨(胜地)；滨海城镇；海边","translation":"海滨(胜地)；滨海城镇；海边 海边的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067be2a172044907c6305f","word":"socialism","pos":"noun","rank":5912,"meaning":"社会主义；社会主义运动","translation":"社会主义；社会主义运动","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e26","word":"substantially","pos":"adverb","rank":5913,"meaning":"充分地","translation":"充分地","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d38","word":"turbulent","pos":"adjective","rank":5914,"meaning":"狂暴的；吵闹的","translation":"狂暴的；吵闹的","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c6308b","word":"annually","pos":"adverb","rank":5915,"meaning":"一年一次；每年","translation":"一年一次；每年","flags":[],"action":"keep","score":0}
+{"id":"57067c80a172044907c66637","word":"MVP","pos":"noun","rank":5916,"meaning":"最优秀选手","translation":"最优秀选手","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bdda172044907c62e8d","word":"organise","pos":"verb","rank":5917,"meaning":"组织；创办","translation":"组织；创办","flags":[],"action":"keep","score":0}
+{"id":"57067be8a172044907c6327b","word":"tourism","pos":"noun","rank":5918,"meaning":"观光事业；游览","translation":"观光事业；游览","flags":[],"action":"keep","score":0}
+{"id":"57067be6a172044907c63128","word":"tuberculosis","pos":"noun","rank":5919,"meaning":"肺结核","translation":"肺结核","flags":[],"action":"keep","score":0}
+{"id":"5715ebf484b77fda7e09d04c","word":"unsuitable","pos":"adjective","rank":5920,"meaning":"不适合的；不相称的","translation":"不适合的；不相称的","flags":[],"action":"keep","score":0}

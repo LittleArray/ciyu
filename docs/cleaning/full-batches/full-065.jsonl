@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60d16","word":"invisible","pos":"adjective","rank":1301,"meaning":"看不见的；无形的","translation":"看不见的；无形的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a3f","word":"invitation","pos":"noun","rank":1302,"meaning":"邀请；招待","translation":"邀请；招待","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61205","word":"journalist","pos":"noun","rank":1303,"meaning":"新闻记者；从事新闻杂志业的人","translation":"新闻记者；从事新闻杂志业的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067c33a172044907c64cad","word":"junior","pos":"noun","rank":1304,"meaning":"年少者；晚辈；下级","translation":"年少者；晚辈；下级","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61562","word":"kindergarten","pos":"noun","rank":1305,"meaning":"幼儿园","translation":"幼儿园 幼儿园的；初级的；启蒙阶段的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c85","word":"lawn","pos":"noun","rank":1306,"meaning":"草地；草坪；(均匀生长于固体培养基的)菌苔","translation":"草地；草坪；(均匀生长于固体培养基的)菌苔","flags":["qualifier_paren:low","jargon:medium"],"action":"llm_rewrite","score":21}
+{"id":"57067b8da172044907c60e80","word":"leap","pos":"verb","rank":1307,"meaning":"跳；跳越；跳跃","translation":"跳；跳越；跳跃 跳跃","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6150a","word":"lease","pos":"noun","rank":1308,"meaning":"租借；租约；租赁物","translation":"租借；租约；租赁物","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c75","word":"legislation","pos":"noun","rank":1309,"meaning":"立法；法律的制定(或通过)","translation":"立法；法律的制定(或通过)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61db2","word":"likelihood","pos":"noun","rank":1310,"meaning":"可能；可能性","translation":"可能；可能性","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db3","word":"literacy","pos":"noun","rank":1311,"meaning":"有文化；有教养；有读写能力","translation":"有文化；有教养；有读写能力","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c76","word":"liver","pos":"noun","rank":1312,"meaning":"居住者；生活优裕的人；肝脏","translation":"居住者；生活优裕的人；肝脏","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b98a172044907c6142f","word":"loaf","pos":"noun","rank":1313,"meaning":"一条面包；块；游荡","translation":"一条面包；块；游荡 游荡","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a55","word":"loan","pos":"noun","rank":1314,"meaning":"(借出的)贷款；借出","translation":"(借出的)贷款；借出 借；借给","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60c05","word":"lobby","pos":"noun","rank":1315,"meaning":"大厅；休息室；游说议员者","translation":"大厅；休息室；游说议员者 游说议员","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ee8","word":"loosen","pos":"verb","rank":1316,"meaning":"解开；放松；松开","translation":"解开；放松；松开","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61234","word":"lung","pos":"noun","rank":1317,"meaning":"肺；呼吸器；肺脏","translation":"肺；呼吸器；肺脏","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e3e","word":"luxury","pos":"noun","rank":1318,"meaning":"奢侈；华贵","translation":"奢侈；华贵","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60df1","word":"medium","pos":"noun","rank":1319,"meaning":"媒体；方法；媒介","translation":"媒体；方法；媒介 中间的","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61754","word":"membership","pos":"noun","rank":1320,"meaning":"成员资格；成员人数","translation":"成员资格；成员人数","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067baba172044907c61be6","word":"frustrate","pos":"verb","rank":2581,"meaning":"挫败；阻挠；使感到灰心","translation":"挫败；阻挠；使感到灰心","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d3f","word":"furnace","pos":"noun","rank":2582,"meaning":"炉子；熔炉","translation":"炉子；熔炉","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d5f","word":"gallon","pos":"noun","rank":2583,"meaning":"加仑","translation":"加仑","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60891","word":"gang","pos":"noun","rank":2584,"meaning":"(一)伙；(一)群","translation":"(一)伙；(一)群","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b97a172044907c6119c","word":"garlic","pos":"noun","rank":2585,"meaning":"大蒜；蒜头","translation":"大蒜；蒜头","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce9","word":"geometry","pos":"noun","rank":2586,"meaning":"几何学","translation":"几何学","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608ce","word":"ghost","pos":"noun","rank":2587,"meaning":"鬼；幽灵","translation":"鬼；幽灵","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609ca","word":"glory","pos":"noun","rank":2588,"meaning":"荣誉；光荣","translation":"荣誉；光荣","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612a4","word":"glow","pos":"verb","rank":2589,"meaning":"发光；发热","translation":"发光；发热","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61334","word":"glue","pos":"noun","rank":2590,"meaning":"胶；胶水","translation":"胶；胶水 胶合；粘贴","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606df","word":"goodness","pos":"noun","rank":2591,"meaning":"仁慈；善良","translation":"仁慈；善良","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ce7","word":"governor","pos":"noun","rank":2592,"meaning":"统治者；管理者；地方长官","translation":"统治者；管理者；地方长官","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619e6","word":"graceful","pos":"adjective","rank":2593,"meaning":"优美的","translation":"优美的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616fc","word":"grape","pos":"noun","rank":2594,"meaning":"葡萄；葡萄树","translation":"葡萄；葡萄树","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bec","word":"graph","pos":"noun","rank":2595,"meaning":"图表；曲线图","translation":"图表；曲线图","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613f1","word":"grind","pos":"verb","rank":2596,"meaning":"磨(碎)；碾(碎)；折磨","translation":"磨(碎)；碾(碎)；折磨","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c8a","word":"gymnasium","pos":"noun","rank":2597,"meaning":"健身房；体育馆","translation":"健身房；体育馆","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61050","word":"ham","pos":"noun","rank":2598,"meaning":"火腿；大腿的后部；大腿及臀部","translation":"火腿；大腿的后部；大腿及臀部","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d12","word":"hammer","pos":"noun","rank":2599,"meaning":"铁锤；槌；锤子","translation":"铁锤；槌；锤子 锤击","flags":[],"action":"keep","score":0}
+{"id":"57067c38a172044907c64deb","word":"harbor","pos":"noun","rank":2600,"meaning":"海港","translation":"海港","flags":[],"action":"keep","score":0}

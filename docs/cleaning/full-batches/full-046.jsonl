@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c6104e","word":"corporate","pos":"adjective","rank":921,"meaning":"社团的；法人的；共同的","translation":"社团的；法人的；共同的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac9","word":"counter","pos":"noun","rank":922,"meaning":"计算器；计数器；计算者","translation":"计算器；计数器；计算者","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6123e","word":"coverage","pos":"noun","rank":923,"meaning":"复盖","translation":"复盖","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617f8","word":"critic","pos":"noun","rank":924,"meaning":"批评家；评论家；吹毛求疵者","translation":"批评家；评论家；吹毛求疵者","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c84","word":"democratic","pos":"adjective","rank":925,"meaning":"民主的；民主主义的；民主政体的","translation":"民主的；民主主义的；民主政体的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d2b","word":"dense","pos":"adjective","rank":926,"meaning":"密集的；浓厚的","translation":"密集的；浓厚的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c9f","word":"density","pos":"noun","rank":927,"meaning":"密度","translation":"密度","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6112a","word":"depression","pos":"noun","rank":928,"meaning":"沮丧；消沉；低气压","translation":"沮丧；消沉；低气压","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bbb","word":"derive","pos":"verb","rank":929,"meaning":"得自","translation":"得自 起源","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c21","word":"destruction","pos":"noun","rank":930,"meaning":"破坏；毁灭","translation":"破坏；毁灭","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61960","word":"destructive","pos":"adjective","rank":931,"meaning":"破坏(性)的","translation":"破坏(性)的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c612b6","word":"detect","pos":"verb","rank":932,"meaning":"察觉；发觉；侦查","translation":"察觉；发觉；侦查","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a8b","word":"device","pos":"noun","rank":933,"meaning":"装置；设计；图案","translation":"装置；设计；图案","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6123f","word":"discharge","pos":"verb","rank":934,"meaning":"卸下；放出；清偿(债务)","translation":"卸下；放出；清偿(债务)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c6146f","word":"disposal","pos":"noun","rank":935,"meaning":"处理；处置；布置","translation":"处理；处置；布置","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d52","word":"dissolve","pos":"verb","rank":936,"meaning":"溶解；解散","translation":"溶解；解散","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e9e","word":"distress","pos":"noun","rank":937,"meaning":"悲痛；穷困；不幸","translation":"悲痛；穷困；不幸","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cbb","word":"diverse","pos":"adjective","rank":938,"meaning":"不同的；变化多的","translation":"不同的；变化多的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610c1","word":"document","pos":"noun","rank":939,"meaning":"公文；文件；文档","translation":"公文；文件；文档","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c93","word":"dominant","pos":"adjective","rank":940,"meaning":"有统治权的；占优势的；支配的","translation":"有统治权的；占优势的；支配的 显性的","flags":[],"action":"keep","score":0}

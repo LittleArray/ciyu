@@ -1,0 +1,20 @@
+{"id":"57067ba1a172044907c617f9","word":"crust","pos":"noun","rank":2541,"meaning":"外壳；硬壳；面包皮","translation":"外壳；硬壳；面包皮 盖以硬皮 结硬皮","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f82","word":"crystal","pos":"adjective","rank":2542,"meaning":"结晶状的","translation":"结晶状的 水晶；水晶饰品；结晶","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aca","word":"cupboard","pos":"noun","rank":2543,"meaning":"食橱；碗碟橱","translation":"食橱；碗碟橱","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61651","word":"currency","pos":"noun","rank":2544,"meaning":"流通","translation":"流通","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61823","word":"dam","pos":"noun","rank":2545,"meaning":"水坝；障碍","translation":"水坝；障碍 控制；筑坝","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6032d","word":"damn","pos":"verb","rank":2546,"meaning":"谴责","translation":"谴责","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609d7","word":"deck","pos":"noun","rank":2547,"meaning":"甲板；舰板；覆盖物","translation":"甲板；舰板；覆盖物","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d5a","word":"diameter","pos":"noun","rank":2548,"meaning":"直径","translation":"直径","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c6174b","word":"dimension","pos":"noun","rank":2549,"meaning":"尺寸；尺度；维(数)","translation":"尺寸；尺度；维(数)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba2a172044907c61862","word":"disgust","pos":"noun","rank":2550,"meaning":"厌恶；嫌恶","translation":"厌恶；嫌恶 令人厌恶；令人反感 使作呕","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617ca","word":"disk","pos":"noun","rank":2551,"meaning":"磁盘；磁碟片；圆板","translation":"磁盘；磁碟片；圆板","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c628af","word":"disc","pos":"noun","rank":2552,"meaning":"圆盘；唱片","translation":"圆盘；唱片 灌唱片","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613d1","word":"drip","pos":"noun","rank":2553,"meaning":"水滴","translation":"水滴 (使)滴下","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605f4","word":"dumb","pos":"adjective","rank":2554,"meaning":"哑的；无说话能力的；不说话的","translation":"哑的；无说话能力的；不说话的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d5d","word":"dusk","pos":"noun","rank":2555,"meaning":"薄暮；黄昏","translation":"薄暮；黄昏","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616d1","word":"dye","pos":"noun","rank":2556,"meaning":"染料；染色","translation":"染料；染色 染 染","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca2","word":"eagle","pos":"noun","rank":2557,"meaning":"鹰；鹰状标饰","translation":"鹰；鹰状标饰","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cb3","word":"earnest","pos":"adjective","rank":2558,"meaning":"认真的；热心的；重要的","translation":"认真的；热心的；重要的 真挚","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c61","word":"elastic","pos":"adjective","rank":2559,"meaning":"弹性的","translation":"弹性的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c79","word":"electron","pos":"noun","rank":2560,"meaning":"电子","translation":"电子","flags":[],"action":"keep","score":0}

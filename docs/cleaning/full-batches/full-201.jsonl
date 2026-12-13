@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c6043e","word":"proud","pos":"adjective","rank":4021,"meaning":"自豪的；得意的；骄傲的","translation":"自豪的；得意的；骄傲的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604bf","word":"public","pos":"noun","rank":4022,"meaning":"公众；(特定的)人群；公共场所","translation":"公众；(特定的)人群；公共场所 公众的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60390","word":"pull","pos":"verb","rank":4023,"meaning":"拉；拖；拔","translation":"拉；拖；拔 拉","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ce9","word":"punish","pos":"verb","rank":4024,"meaning":"惩罚；处罚","translation":"惩罚；处罚","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607b6","word":"pure","pos":"adjective","rank":4025,"meaning":"纯的；纯粹的；纯净的","translation":"纯的；纯粹的；纯净的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c6","word":"push","pos":"noun","rank":4026,"meaning":"推；推动；奋发","translation":"推；推动；奋发","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60232","word":"put","pos":"verb","rank":4027,"meaning":"放；摆；安置","translation":"放；摆；安置","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608fe","word":"quality","pos":"noun","rank":4028,"meaning":"质量；品质；性质","translation":"质量；品质；性质","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62928","word":"quantity","pos":"noun","rank":4029,"meaning":"量；数量","translation":"量；数量","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61534","word":"quarrel","pos":"noun","rank":4030,"meaning":"吵架；反目；怨言","translation":"吵架；反目；怨言","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607e7","word":"quarter","pos":"numeral","rank":4031,"meaning":"四分之一；方向；地区","translation":"四分之一；方向；地区","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606bb","word":"queen","pos":"noun","rank":4032,"meaning":"王后；女王","translation":"王后；女王","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6033a","word":"question","pos":"noun","rank":4033,"meaning":"问题；疑问；询问","translation":"问题；疑问；询问 询问","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603e5","word":"quick","pos":"adjective","rank":4034,"meaning":"快的；迅速的；敏捷的","translation":"快的；迅速的；敏捷的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603de","word":"quiet","pos":"adjective","rank":4035,"meaning":"静止的；宁静的；从容的","translation":"静止的；宁静的；从容的 安静","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60353","word":"quite","pos":"adverb","rank":4036,"meaning":"相当；完全；十分","translation":"相当；完全；十分","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605a9","word":"radio","pos":"noun","rank":4037,"meaning":"无线电通信；无线电接收装置；无线电广播设备","translation":"无线电通信；无线电接收装置；无线电广播设备 用无线电发送","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60612","word":"rain","pos":"noun","rank":4038,"meaning":"雨；下雨；雨天","translation":"雨；下雨；雨天 下雨 使大量落下","flags":[],"action":"keep","score":0}
+{"id":"57067bcaa172044907c626ed","word":"raincoat","pos":"noun","rank":4039,"meaning":"雨衣","translation":"雨衣","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6052a","word":"raise","pos":"noun","rank":4040,"meaning":"上升；高地；提出","translation":"上升；高地；提出 升起","flags":[],"action":"keep","score":0}

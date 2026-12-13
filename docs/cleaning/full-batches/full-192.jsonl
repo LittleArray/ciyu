@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60c91","word":"musical","pos":"adjective","rank":3841,"meaning":"音乐的；悦耳的 音乐喜剧","translation":"音乐的；悦耳的 音乐喜剧","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60264","word":"must","pos":"auxiliary","rank":3842,"meaning":"必须；应当；很可能","translation":"必须；应当；很可能","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601d8","word":"my","pos":"pronoun","rank":3843,"meaning":"我的","translation":"我的 嗳呀!啊呀!；马来西亚","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6029e","word":"myself","pos":"pronoun","rank":3844,"meaning":"我自己；我亲自；我本人","translation":"我自己；我亲自；我本人","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60929","word":"nail","pos":"noun","rank":3845,"meaning":"指甲；钉；钉子","translation":"指甲；钉；钉子 钉","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6026c","word":"name","pos":"noun","rank":3846,"meaning":"名字；名称；姓名","translation":"名字；名称；姓名","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61109","word":"narrow","pos":"noun","rank":3847,"meaning":"狭窄部分；海峡；隘路","translation":"狭窄部分；海峡；隘路 狭窄的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e7","word":"nation","pos":"noun","rank":3848,"meaning":"国家；民族","translation":"国家；民族","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606ed","word":"national","pos":"adjective","rank":3849,"meaning":"国家的；国立 的；民族的","translation":"国家的；国立 的；民族的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61121","word":"native","pos":"noun","rank":3850,"meaning":"本地人；土产；土人","translation":"本地人；土产；土人 本国的","flags":["taboo:high"],"action":"llm_rewrite","score":50}
+{"id":"57067b72a172044907c605ca","word":"natural","pos":"adjective","rank":3851,"meaning":"自然的；自然界的；关于自然界的","translation":"自然的；自然界的；关于自然界的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60412","word":"near","pos":"preposition","rank":3852,"meaning":"亲近的；亲密的；近","translation":"亲近的；亲密的；近","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6066e","word":"nearly","pos":"adverb","rank":3853,"meaning":"几乎；密切地","translation":"几乎；密切地","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b34","word":"neat","pos":"adjective","rank":3854,"meaning":"整洁的；灵巧的；优雅的","translation":"整洁的；灵巧的；优雅的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60579","word":"necessary","pos":"noun","rank":3855,"meaning":"必需品","translation":"必需品 必要的；必需的；必然的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60506","word":"neck","pos":"noun","rank":3856,"meaning":"脖子；颈；颈壮物","translation":"脖子；颈；颈壮物","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60219","word":"need","pos":"noun","rank":3857,"meaning":"需要；必需；必需品","translation":"需要；必需；必需品","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c67","word":"needle","pos":"noun","rank":3858,"meaning":"针","translation":"针","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6183d","word":"neighbour","pos":"noun","rank":3859,"meaning":"邻居","translation":"邻居","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60451","word":"neither","pos":"pronoun","rank":3860,"meaning":"两者都不","translation":"两者都不 既不...又不；也不","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}

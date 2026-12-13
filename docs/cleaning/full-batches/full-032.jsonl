@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60ca3","word":"reverse","pos":"noun","rank":641,"meaning":"相反；背面；反面","translation":"相反；背面；反面","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6150d","word":"selection","pos":"noun","rank":642,"meaning":"选择；挑选；选集","translation":"选择；挑选；选集","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60db2","word":"sensible","pos":"adjective","rank":643,"meaning":"有感觉的；明智的；有判断力的","translation":"有感觉的；明智的；有判断力的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607a8","word":"setting","pos":"noun","rank":644,"meaning":"安置；安装；(太阳)落山","translation":"安置；安装；(太阳)落山","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60f69","word":"shrink","pos":"verb","rank":645,"meaning":"收缩；(使)皱缩；缩短","translation":"收缩；(使)皱缩；缩短","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baca172044907c61cc9","word":"sightseeing","pos":"noun","rank":646,"meaning":"观光","translation":"观光","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6134a","word":"specialist","pos":"noun","rank":647,"meaning":"专门医师；专家","translation":"专门医师；专家","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c04","word":"specialize","pos":"verb","rank":648,"meaning":"专攻；专门研究；使适应特殊目的","translation":"专攻；专门研究；使适应特殊目的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6158a","word":"spelling","pos":"noun","rank":649,"meaning":"拼法；拼写法","translation":"拼法；拼写法","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b45","word":"spoil","pos":"verb","rank":650,"meaning":"损坏；搞糟；宠坏","translation":"损坏；搞糟；宠坏","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b79","word":"stem","pos":"noun","rank":651,"meaning":"茎；干；词干","translation":"茎；干；词干","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608bb","word":"stock","pos":"noun","rank":652,"meaning":"树干；库存；股票","translation":"树干；库存；股票","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d81","word":"stream","pos":"noun","rank":653,"meaning":"溪；川；流","translation":"溪；川；流","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61391","word":"submit","pos":"verb","rank":654,"meaning":"(使)服从；(使)顺从","translation":"(使)服从；(使)顺从 提交；递交","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b82a172044907c60ba2","word":"swallow","pos":"noun","rank":655,"meaning":"燕子；吞咽；喉","translation":"燕子；吞咽；喉 咽","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61054","word":"symbol","pos":"noun","rank":656,"meaning":"符号；记号；象征","translation":"符号；记号；象征","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609c2","word":"tone","pos":"noun","rank":657,"meaning":"音调；音质；语调","translation":"音调；音质；语调","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e8f","word":"transmission","pos":"noun","rank":658,"meaning":"播送；发射；传动","translation":"播送；发射；传动","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c98","word":"troublesome","pos":"adjective","rank":659,"meaning":"麻烦的；讨厌的；棘手的","translation":"麻烦的；讨厌的；棘手的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61298","word":"underestimate","pos":"verb","rank":660,"meaning":"低估；看轻","translation":"低估；看轻 低估","flags":[],"action":"keep","score":0}

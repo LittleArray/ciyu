@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61c27","word":"illustration","pos":"noun","rank":1721,"meaning":"说明；例证；例子","translation":"说明；例证；例子","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613f2","word":"immune","pos":"adjective","rank":1722,"meaning":"免疫的","translation":"免疫的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c6192d","word":"imperative","pos":"noun","rank":1723,"meaning":"命令；诫命；需要","translation":"命令；诫命；需要","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62ac9","word":"index","pos":"noun","rank":1724,"meaning":"索引；指数；指标","translation":"索引；指数；指标","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dac","word":"induce","pos":"verb","rank":1725,"meaning":"劝诱；促使；导致","translation":"劝诱；促使；导致","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d76","word":"infection","pos":"noun","rank":1726,"meaning":"传染；传染病；影响","translation":"传染；传染病；影响","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c4b","word":"inference","pos":"noun","rank":1727,"meaning":"推论","translation":"推论","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ccc","word":"inflation","pos":"noun","rank":1728,"meaning":"胀大；夸张；通货膨胀","translation":"胀大；夸张；通货膨胀","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d18","word":"installation","pos":"noun","rank":1729,"meaning":"安装；装置；就职","translation":"安装；装置；就职","flags":[],"action":"keep","score":0}
+{"id":"57067c05a172044907c63c9c","word":"instalment","pos":"noun","rank":1730,"meaning":"分期付款；就职；装设","translation":"分期付款；就职；装设","flags":[],"action":"keep","score":0}
+{"id":"57067be6a172044907c6317a","word":"installment","pos":"noun","rank":1731,"meaning":"部分","translation":"部分","flags":["thin_gloss:low"],"action":"review","score":4}
+{"id":"57067b8fa172044907c610cf","word":"institution","pos":"noun","rank":1732,"meaning":"公共机构；协会；制度","translation":"公共机构；协会；制度","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dae","word":"instrumental","pos":"adjective","rank":1733,"meaning":"仪器的；器械的；乐器的","translation":"仪器的；器械的；乐器的","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c624ec","word":"intake","pos":"noun","rank":1734,"meaning":"(水管；煤气管等的)入口；进口","translation":"(水管；煤气管等的)入口；进口","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c54","word":"integrate","pos":"verb","rank":1735,"meaning":"使成整体；使一体化；求...的积分","translation":"使成整体；使一体化；求...的积分 结合","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067ba7a172044907c61afb","word":"intellect","pos":"noun","rank":1736,"meaning":"智力","translation":"智力","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61daf","word":"interact","pos":"verb","rank":1737,"meaning":"互相作用；互相影响","translation":"互相作用；互相影响","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617b4","word":"invade","pos":"verb","rank":1738,"meaning":"侵略；侵袭；拥挤","translation":"侵略；侵袭；拥挤","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db0","word":"invariably","pos":"adverb","rank":1739,"meaning":"不变地；总是","translation":"不变地；总是 总是","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c6b","word":"inward","pos":"adverb","rank":1740,"meaning":"向内；在内","translation":"向内；在内 向内的；内在的","flags":[],"action":"keep","score":0}

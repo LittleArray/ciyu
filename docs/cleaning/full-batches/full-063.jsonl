@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61d02","word":"gradual","pos":"adjective","rank":1261,"meaning":"逐渐的；逐步的；渐进的","translation":"逐渐的；逐步的；渐进的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d7d","word":"grammar","pos":"noun","rank":1262,"meaning":"文法；有关原理的书；入门的书","translation":"文法；有关原理的书；入门的书","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf8","word":"grip","pos":"verb","rank":1263,"meaning":"紧握；紧夹","translation":"紧握；紧夹 掌握；控制","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c9c","word":"grocer","pos":"noun","rank":1264,"meaning":"食品商；杂货店","translation":"食品商；杂货店","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a13","word":"gross","pos":"adjective","rank":1265,"meaning":"总的；毛重的","translation":"总的；毛重的 总额","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c62837","word":"habitat","pos":"noun","rank":1266,"meaning":"(动植物的)生活环境；产地；栖息地","translation":"(动植物的)生活环境；产地；栖息地","flags":["qualifier_paren:low","pos_shape_noun:medium"],"action":"llm_rewrite","score":27}
+{"id":"57067c33a172044907c64cb2","word":"halt","pos":"noun","rank":1267,"meaning":"停止；暂停；中断","translation":"停止；暂停；中断 使停止","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e48","word":"hardware","pos":"noun","rank":1268,"meaning":"五金器具；(电脑的)硬件；(电子仪器的)部件","translation":"五金器具；(电脑的)硬件；(电子仪器的)部件","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c614ff","word":"harmony","pos":"noun","rank":1269,"meaning":"协调；融洽","translation":"协调；融洽","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61692","word":"hazard","pos":"noun","rank":1270,"meaning":"冒险；危险；冒险的事","translation":"冒险；危险；冒险的事 冒...的危险","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606a4","word":"heading","pos":"noun","rank":1271,"meaning":"标题","translation":"标题","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618f8","word":"headline","pos":"noun","rank":1272,"meaning":"大字标题","translation":"大字标题","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6118d","word":"heroic","pos":"adjective","rank":1273,"meaning":"英雄的；英勇的","translation":"英雄的；英勇的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ebb","word":"hesitate","pos":"verb","rank":1274,"meaning":"犹豫；踌躇；不愿","translation":"犹豫；踌躇；不愿","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c7e","word":"hollow","pos":"noun","rank":1275,"meaning":"洞；窟窿；山谷","translation":"洞；窟窿；山谷 空的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60361","word":"honey","pos":"noun","rank":1276,"meaning":"(蜂)蜜；蜂蜜","translation":"(蜂)蜜；蜂蜜","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9ba172044907c61583","word":"horizon","pos":"noun","rank":1277,"meaning":"地平线","translation":"地平线 地平(线)；(知识；思想等的)范围","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61584","word":"hostess","pos":"noun","rank":1278,"meaning":"女主人；女房东；女老板","translation":"女主人；女房东；女老板","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6154e","word":"ignorance","pos":"noun","rank":1279,"meaning":"无知；不知","translation":"无知；不知","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e26","word":"ignorant","pos":"adjective","rank":1280,"meaning":"无知的","translation":"无知的","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c604ec","word":"often","pos":"adverb","rank":3901,"meaning":"常常；经常","translation":"常常；经常","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6072e","word":"oil","pos":"noun","rank":3902,"meaning":"油；石油；油类","translation":"油；石油；油类 给(机器等)加油","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce4","word":"okay","pos":"interjection","rank":3903,"meaning":"认可；赞同","translation":"认可；赞同 好的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60278","word":"old","pos":"adjective","rank":3904,"meaning":"年老的；老的；...岁的","translation":"年老的；老的；...岁的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c601c6","word":"on","pos":"preposition","rank":3905,"meaning":"在...之上；依附于；临近","translation":"在...之上；依附于；临近","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c60295","word":"once","pos":"noun","rank":3906,"meaning":"一次；从前；曾经","translation":"一次；从前；曾经 一旦","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601dd","word":"one","pos":"pronoun","rank":3907,"meaning":"一个人；任何人；一方","translation":"一个人；任何人；一方 一","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c628ea","word":"oneself","pos":"pronoun","rank":3908,"meaning":"自己；亲自","translation":"自己；亲自","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60215","word":"only","pos":"adjective","rank":3909,"meaning":"唯一的；单独的；最好的","translation":"唯一的；单独的；最好的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60618","word":"onto","pos":"preposition","rank":3910,"meaning":"在...之上","translation":"在...之上","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c602c1","word":"open","pos":"noun","rank":3911,"meaning":"公开；户外；空旷","translation":"公开；户外；空旷 开着的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ae0","word":"operate","pos":"verb","rank":3912,"meaning":"操作；运转；开动","translation":"操作；运转；开动","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606b2","word":"operation","pos":"noun","rank":3913,"meaning":"运转；操作；实施","translation":"运转；操作；实施","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60617","word":"opinion","pos":"noun","rank":3914,"meaning":"意见；看法；主张","translation":"意见；看法；主张","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a6","word":"opposite","pos":"adjective","rank":3915,"meaning":"相对的；对面的；对立的","translation":"相对的；对面的；对立的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60200","word":"or","pos":"conjunction","rank":3916,"meaning":"或；或者；还是","translation":"或；或者；还是","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60961","word":"orange","pos":"noun","rank":3917,"meaning":"柑；桔；橙","translation":"柑；桔；橙","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6092d","word":"ordinary","pos":"adjective","rank":3918,"meaning":"平常的；普通的；平凡的","translation":"平常的；普通的；平凡的 推事","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60239","word":"other","pos":"adjective","rank":3919,"meaning":"其他的；另外的；从前的","translation":"其他的；另外的；从前的 其他的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce5","word":"otherwise","pos":"adverb","rank":3920,"meaning":"另外；否则；不同地","translation":"另外；否则；不同地","flags":[],"action":"keep","score":0}

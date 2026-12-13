@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f46","word":"equally","pos":"adverb","rank":5041,"meaning":"相等地；平等地；公平地","translation":"相等地；平等地；公平地","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612ee","word":"baggage","pos":"noun","rank":5042,"meaning":"行李；辎重","translation":"行李；辎重","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61288","word":"respectable","pos":"adjective","rank":5043,"meaning":"可敬的；有名望的；高尚的","translation":"可敬的；有名望的；高尚的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c610a0","word":"amongst","pos":"preposition","rank":5044,"meaning":"在...中间；在...之中","translation":"在...中间；在...之中","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b8ca172044907c60de4","word":"backyard","pos":"noun","rank":5045,"meaning":"后院；后庭；(住宅的)场院","translation":"后院；后庭；(住宅的)场院","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c612d9","word":"sponge","pos":"noun","rank":5046,"meaning":"海绵；海绵体；海绵状物","translation":"海绵；海绵体；海绵状物","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e9d","word":"applied","pos":"adjective","rank":5047,"meaning":"应用的；实用的","translation":"应用的；实用的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61369","word":"boxing","pos":"noun","rank":5048,"meaning":"拳击","translation":"拳击","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61449","word":"carrier","pos":"noun","rank":5049,"meaning":"运送者；邮递员；带菌者","translation":"运送者；邮递员；带菌者","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e58","word":"demonstration","pos":"noun","rank":5050,"meaning":"示范；实证","translation":"示范；实证","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613ae","word":"agony","pos":"noun","rank":5051,"meaning":"苦恼；极大的痛苦","translation":"苦恼；极大的痛苦","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ea0","word":"hobby","pos":"noun","rank":5052,"meaning":"业余爱好","translation":"业余爱好","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616c1","word":"submarine","pos":"noun","rank":5053,"meaning":"潜水艇；潜艇","translation":"潜水艇；潜艇 水下的；海底的","flags":[],"action":"keep","score":0}
+{"id":"57067c4ba172044907c65519","word":"swan","pos":"noun","rank":5054,"meaning":"天鹅；杰出的诗人；歌手","translation":"天鹅；杰出的诗人；歌手","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61497","word":"thread","pos":"noun","rank":5055,"meaning":"线；细丝；线索","translation":"线；细丝；线索","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e1c","word":"contain","pos":"verb","rank":5056,"meaning":"包含；容纳；容忍","translation":"包含；容纳；容忍 自制 牵制(敌军) 可被...除尽","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ec0","word":"enforcement","pos":"noun","rank":5057,"meaning":"执行；强制","translation":"执行；强制","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615ba","word":"marble","pos":"noun","rank":5058,"meaning":"大理石；(玩具)弹球.石弹子；雕刻品","translation":"大理石；(玩具)弹球.石弹子；雕刻品","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8fa172044907c61154","word":"promising","pos":"adjective","rank":5059,"meaning":"有希望的；有前途的","translation":"有希望的；有前途的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eed","word":"variety","pos":"noun","rank":5060,"meaning":"变化；多样性；种种","translation":"变化；多样性；种种","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c6081b","word":"highly","pos":"adverb","rank":161,"meaning":"高地；非常","translation":"高地；非常","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60925","word":"hunt","pos":"verb","rank":162,"meaning":"打猎；猎取；搜索","translation":"打猎；猎取；搜索","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d6d","word":"injure","pos":"verb","rank":163,"meaning":"损害；伤害","translation":"损害；伤害 伤害","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605f8","word":"local","pos":"adjective","rank":164,"meaning":"地方的；当地的；局部的","translation":"地方的；当地的；局部的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61943","word":"manufacture","pos":"verb","rank":165,"meaning":"制造；加工","translation":"制造；加工 制造；制造业","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60840","word":"owner","pos":"noun","rank":166,"meaning":"所有者；业主","translation":"所有者；业主","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fd0","word":"phrase","pos":"noun","rank":167,"meaning":"短语；习语；惯用语","translation":"短语；习语；惯用语","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60596","word":"pressure","pos":"noun","rank":168,"meaning":"压；压力；电压","translation":"压；压力；电压","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60497","word":"private","pos":"adjective","rank":169,"meaning":"私人的；私有的；私营的","translation":"私人的；私有的；私营的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6083b","word":"protection","pos":"noun","rank":170,"meaning":"保护","translation":"保护","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613c9","word":"publish","pos":"verb","rank":171,"meaning":"出版；刊印","translation":"出版；刊印 公布；发表","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610e0","word":"rarely","pos":"adverb","rank":172,"meaning":"很少地；罕有地","translation":"很少地；罕有地","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6064c","word":"recognize","pos":"verb","rank":173,"meaning":"认可；承认；公认","translation":"认可；承认；公认","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cee","word":"resource","pos":"noun","rank":174,"meaning":"资源；财力；办法","translation":"资源；财力；办法","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d54","word":"reveal","pos":"verb","rank":175,"meaning":"展现；显示；揭示","translation":"展现；显示；揭示","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e7","word":"spot","pos":"noun","rank":176,"meaning":"班点；污点；地点","translation":"班点；污点；地点","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067b73a172044907c60787","word":"staff","pos":"noun","rank":177,"meaning":"棒；杖；杆","translation":"棒；杖；杆","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b73a172044907c60706","word":"style","pos":"noun","rank":178,"meaning":"风格；时尚；文体","translation":"风格；时尚；文体","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607bf","word":"target","pos":"noun","rank":179,"meaning":"目标；对象；靶子","translation":"目标；对象；靶子","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bb9","word":"technology","pos":"noun","rank":180,"meaning":"工艺；科技；技术","translation":"工艺；科技；技术","flags":[],"action":"keep","score":0}

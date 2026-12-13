@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60d27","word":"promotion","pos":"noun","rank":4901,"meaning":"促进；发扬；提升","translation":"促进；发扬；提升","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611a4","word":"tribe","pos":"noun","rank":4902,"meaning":"部落；部族","translation":"部落；部族","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b60","word":"include","pos":"verb","rank":4903,"meaning":"包括；包含","translation":"包括；包含","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d22","word":"bucket","pos":"noun","rank":4904,"meaning":"桶；一桶的量；铲斗","translation":"桶；一桶的量；铲斗","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe8","word":"serial","pos":"adjective","rank":4905,"meaning":"连续的","translation":"连续的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6118c","word":"greatly","pos":"adverb","rank":4906,"meaning":"很；非常","translation":"很；非常","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6109f","word":"verdict","pos":"noun","rank":4907,"meaning":"(陪审团的)裁决；判决；判断","translation":"(陪审团的)裁决；判决；判断","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ca172044907c60e0e","word":"consciousness","pos":"noun","rank":4908,"meaning":"意识；知觉；自觉","translation":"意识；知觉；自觉","flags":[],"action":"keep","score":0}
+{"id":"57067c3ea172044907c6508a","word":"announcer","pos":"noun","rank":4909,"meaning":"广播员；告知者；报幕员","translation":"广播员；告知者；报幕员","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610fa","word":"traitor","pos":"noun","rank":4910,"meaning":"叛逆者；叛国者","translation":"叛逆者；叛国者","flags":[],"action":"keep","score":0}
+{"id":"57067c66a172044907c65ca5","word":"ouch","pos":"interjection","rank":4911,"meaning":"哎唷!痛呀!","translation":"哎唷!痛呀!","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e1e","word":"pumpkin","pos":"noun","rank":4912,"meaning":"南瓜","translation":"南瓜","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe0","word":"amusing","pos":"adjective","rank":4913,"meaning":"有趣的","translation":"有趣的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fea","word":"airplane","pos":"noun","rank":4914,"meaning":"飞机","translation":"飞机","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d8f","word":"Canada","pos":"noun","rank":4915,"meaning":"加拿大","translation":"加拿大","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b8ca172044907c60e30","word":"deed","pos":"noun","rank":4916,"meaning":"行为；事实；功绩","translation":"行为；事实；功绩","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ca7","word":"closely","pos":"adverb","rank":4917,"meaning":"接近地","translation":"接近地","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dbe","word":"coin","pos":"noun","rank":4918,"meaning":"硬币","translation":"硬币 铸造(硬币)","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61146","word":"whisper","pos":"noun","rank":4919,"meaning":"耳语；私语；密谈","translation":"耳语；私语；密谈","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d2c","word":"constantly","pos":"adverb","rank":4920,"meaning":"不变地；经常地；坚持不懈地","translation":"不变地；经常地；坚持不懈地","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c602db","word":"whatever","pos":"pronoun","rank":4421,"meaning":"凡是...；无论什么","translation":"凡是...；无论什么 无论怎样的；无论哪一种的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b99a172044907c614f7","word":"wheat","pos":"noun","rank":4422,"meaning":"小麦；小麦色；淡黄色","translation":"小麦；小麦色；淡黄色","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6083f","word":"wheel","pos":"noun","rank":4423,"meaning":"轮；车轮；轮子","translation":"轮；车轮；轮子","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601ef","word":"when","pos":"conjunction","rank":4424,"meaning":"就在那个时候；在...的时候","translation":"就在那个时候；在...的时候 什么时候；...的时候 什么时侯","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c6060b","word":"whenever","pos":"conjunction","rank":4425,"meaning":"无论何时；随时","translation":"无论何时；随时 只要","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64d01","word":"where","pos":"adverb","rank":4426,"meaning":"什么地方；在哪里；...的(地方)","translation":"什么地方；在哪里；...的(地方)","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b73a172044907c606da","word":"wherever","pos":"conjunction","rank":4427,"meaning":"无论那里；无论什么情况下","translation":"无论那里；无论什么情况下","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60498","word":"whether","pos":"conjunction","rank":4428,"meaning":"是否；不管；无论","translation":"是否；不管；无论","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60286","word":"which","pos":"pronoun","rank":4429,"meaning":"哪个；哪几个；...的","translation":"哪个；哪几个；...的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c6028a","word":"while","pos":"conjunction","rank":4430,"meaning":"一会儿；时间","translation":"一会儿；时间 当...的时候；虽然 消磨 直到","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603b7","word":"white","pos":"noun","rank":4431,"meaning":"白色；蛋白；白种人","translation":"白色；蛋白；白种人 白(色)的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601ed","word":"who","pos":"pronoun","rank":4432,"meaning":"谁；那...的(人) 世界卫生组织","translation":"谁；那...的(人) 世界卫生组织","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b69a172044907c60292","word":"whole","pos":"noun","rank":4433,"meaning":"全部；全体；整体","translation":"全部；全体；整体","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60689","word":"whom","pos":"pronoun","rank":4434,"meaning":"谁","translation":"谁","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60491","word":"whose","pos":"pronoun","rank":4435,"meaning":"谁的；那(些)人的","translation":"谁的；那(些)人的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c34a172044907c64d02","word":"why","pos":"adverb","rank":4436,"meaning":"为什么；...的(理由)","translation":"为什么；...的(理由) (表吃惊；满意等)哎呀!什么?","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b73a172044907c6078f","word":"wide","pos":"adjective","rank":4437,"meaning":"宽的；广阔的；张大的","translation":"宽的；广阔的；张大的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60322","word":"wife","pos":"noun","rank":4438,"meaning":"妻子","translation":"妻子","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60558","word":"wild","pos":"adjective","rank":4439,"meaning":"野性的；野生的；野蛮的","translation":"野性的；野生的；野蛮的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60212","word":"will","pos":"auxiliary","rank":4440,"meaning":"意志；决心；意向","translation":"意志；决心；意向","flags":[],"action":"keep","score":0}

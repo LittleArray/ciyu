@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c609c1","word":"satisfied","pos":"adjective","rank":4781,"meaning":"感到满意的","translation":"感到满意的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6099c","word":"advance","pos":"noun","rank":4782,"meaning":"前进；提升；预付款","translation":"前进；提升；预付款 前进","flags":[],"action":"keep","score":0}
+{"id":"57067c4aa172044907c654bb","word":"marshal","pos":"noun","rank":4783,"meaning":"元帅；典礼官；执行官","translation":"元帅；典礼官；执行官","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a8a","word":"thick","pos":"adjective","rank":4784,"meaning":"厚的；粗的；稠的","translation":"厚的；粗的；稠的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609f7","word":"meanwhile","pos":"noun","rank":4785,"meaning":"其间；其时","translation":"其间；其时","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6099f","word":"role","pos":"noun","rank":4786,"meaning":"角色；任务","translation":"角色；任务","flags":[],"action":"keep","score":0}
+{"id":"57067c48a172044907c653e0","word":"previously","pos":"adverb","rank":4787,"meaning":"先前；以前","translation":"先前；以前","flags":[],"action":"keep","score":0}
+{"id":"57067c84a172044907c667d2","word":"thanksgiving","pos":"noun","rank":4788,"meaning":"感谢；感恩祈祷","translation":"感谢；感恩祈祷","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c7d","word":"mall","pos":"noun","rank":4789,"meaning":"购物商场；商业街；林荫路","translation":"购物商场；商业街；林荫路","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6092c","word":"odds","pos":"noun","rank":4790,"meaning":"可能的机会；成败的可能性；优势","translation":"可能的机会；成败的可能性；优势","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b8c","word":"cowboy","pos":"noun","rank":4791,"meaning":"牛仔；牧童；美国西部牧人","translation":"牛仔；牧童；美国西部牧人","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608c2","word":"ignore","pos":"verb","rank":4792,"meaning":"不理睬；忽视；(因证据不足而)驳回诉讼","translation":"不理睬；忽视；(因证据不足而)驳回诉讼","flags":["qualifier_paren:low","jargon:medium"],"action":"llm_rewrite","score":21}
+{"id":"57067b78a172044907c60872","word":"latest","pos":"adjective","rank":4793,"meaning":"最近的","translation":"最近的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c9d","word":"concert","pos":"noun","rank":4794,"meaning":"音乐会；一致","translation":"音乐会；一致","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6090c","word":"yell","pos":"verb","rank":4795,"meaning":"大叫；忍不住笑；呼喊","translation":"大叫；忍不住笑；呼喊 叫着说 叫声","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608dd","word":"provide","pos":"verb","rank":4796,"meaning":"供应；供给；准备","translation":"供应；供给；准备","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e1","word":"neighbor","pos":"noun","rank":4797,"meaning":"邻居；邻国","translation":"邻居；邻国","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ab7","word":"aim","pos":"noun","rank":4798,"meaning":"目标；目的；瞄准","translation":"目标；目的；瞄准 对...瞄准","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60954","word":"demand","pos":"noun","rank":4799,"meaning":"要求；需求(量)；需要","translation":"要求；需求(量)；需要 要求","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b67","word":"pound","pos":"noun","rank":4800,"meaning":"磅；英镑；重击","translation":"磅；英镑；重击","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067bc2a172044907c62440","word":"hardened","pos":"adjective","rank":2181,"meaning":"变硬的；坚毅的","translation":"变硬的；坚毅的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c9e","word":"heal","pos":"verb","rank":2182,"meaning":"治愈；医治；结束","translation":"治愈；医治；结束","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602c2","word":"hell","pos":"noun","rank":2183,"meaning":"地狱；苦境；阴间","translation":"地狱；苦境；阴间","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61174","word":"herd","pos":"noun","rank":2184,"meaning":"兽群；牧群","translation":"兽群；牧群 把...赶在一起放牧；成群","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607b0","word":"hire","pos":"noun","rank":2185,"meaning":"租金；工钱；租用","translation":"租金；工钱；租用","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615e4","word":"historic","pos":"adjective","rank":2186,"meaning":"历史上著名的；有历史性的","translation":"历史上著名的；有历史性的","flags":[],"action":"keep","score":0}
+{"id":"57067c11a172044907c64089","word":"horrify","pos":"verb","rank":2187,"meaning":"使恐怖；使极度厌恶；惊骇","translation":"使恐怖；使极度厌恶；惊骇","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ff6","word":"humanity","pos":"noun","rank":2188,"meaning":"人性；人类；博爱","translation":"人性；人类；博爱","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61eb1","word":"humid","pos":"adjective","rank":2189,"meaning":"充满潮湿的；湿润的；多湿气的","translation":"充满潮湿的；湿润的；多湿气的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ccb","word":"humorous","pos":"adjective","rank":2190,"meaning":"富幽默感的；滑稽的；诙谐的","translation":"富幽默感的；滑稽的；诙谐的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6184d","word":"idle","pos":"adjective","rank":2191,"meaning":"空闲的；懒惰的；停顿的","translation":"空闲的；懒惰的；停顿的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6142c","word":"imaginary","pos":"adjective","rank":2192,"meaning":"假想的；想象的；虚构的","translation":"假想的；想象的；虚构的","flags":["typo:high"],"action":"llm_rewrite","score":30}
+{"id":"57067b97a172044907c61223","word":"impatient","pos":"adjective","rank":2193,"meaning":"不耐烦的；急躁的；不耐心的","translation":"不耐烦的；急躁的；不耐心的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf4","word":"implement","pos":"noun","rank":2194,"meaning":"工具；器具","translation":"工具；器具 贯彻；实现 执行","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61d07","word":"implication","pos":"noun","rank":2195,"meaning":"牵连；含意；暗示","translation":"牵连；含意；暗示","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf3","word":"industrialize","pos":"verb","rank":2196,"meaning":"使工业化","translation":"使工业化 工业化","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a8a","word":"ingredient","pos":"noun","rank":2197,"meaning":"成分；因素","translation":"成分；因素","flags":[],"action":"keep","score":0}
+{"id":"57067bdca172044907c62df2","word":"inherent","pos":"adjective","rank":2198,"meaning":"固有的；内在的；与生俱来的","translation":"固有的；内在的；与生俱来的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61636","word":"injection","pos":"noun","rank":2199,"meaning":"注射；注射剂；(毛细血管等的)充血","translation":"注射；注射剂；(毛细血管等的)充血","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61dad","word":"inland","pos":"adjective","rank":2200,"meaning":"内陆的；国内的","translation":"内陆的；国内的 在内地；向内地 内地","flags":[],"action":"keep","score":0}

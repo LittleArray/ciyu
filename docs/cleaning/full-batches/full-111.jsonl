@@ -1,0 +1,20 @@
+{"id":"57067ba7a172044907c61ad6","word":"literary","pos":"adjective","rank":2221,"meaning":"文学(上)的；从事写作的；文艺的","translation":"文学(上)的；从事写作的；文艺的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c61265","word":"lodge","pos":"noun","rank":2222,"meaning":"门房；(猎人住的)山林小屋；(游览区的)旅馆","translation":"门房；(猎人住的)山林小屋；(游览区的)旅馆","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60e8d","word":"logic","pos":"noun","rank":2223,"meaning":"逻辑；逻辑学；逻辑性","translation":"逻辑；逻辑学；逻辑性","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6069d","word":"magic","pos":"noun","rank":2224,"meaning":"魔法；巫术；戏法","translation":"魔法；巫术；戏法 魔术的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e6","word":"mass","pos":"noun","rank":2225,"meaning":"块；大多数；质量","translation":"块；大多数；质量","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cba","word":"massive","pos":"adjective","rank":2226,"meaning":"厚重的；大块的；魁伟的","translation":"厚重的；大块的；魁伟的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615ea","word":"masterpiece","pos":"noun","rank":2227,"meaning":"杰作；名著","translation":"杰作；名著","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a8d","word":"mathematics","pos":"noun","rank":2228,"meaning":"数学","translation":"数学","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61638","word":"mechanism","pos":"noun","rank":2229,"meaning":"机械装置；机构；机制","translation":"机械装置；机构；机制","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619ec","word":"merchant","pos":"noun","rank":2230,"meaning":"商人；批发商；贸易商","translation":"商人；批发商；贸易商","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61404","word":"microwave","pos":"noun","rank":2231,"meaning":"微波(波长为1毫米至30厘米的高频电磁波)","translation":"微波(波长为1毫米至30厘米的高频电磁波)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067beca172044907c633a7","word":"migrate","pos":"verb","rank":2232,"meaning":"移动；移往；移植","translation":"移动；移往；移植","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62374","word":"minimize","pos":"verb","rank":2233,"meaning":"将...减到最少","translation":"将...减到最少 最小化","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b83a172044907c60d14","word":"minister","pos":"noun","rank":2234,"meaning":"部长；大臣","translation":"部长；大臣","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c63465","word":"misbehave","pos":"verb","rank":2235,"meaning":"(使)行为无礼貌；(使)行为不端","translation":"(使)行为无礼貌；(使)行为不端","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baca172044907c61cd4","word":"mislead","pos":"verb","rank":2236,"meaning":"误导","translation":"误导","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bb6","word":"monitor","pos":"noun","rank":2237,"meaning":"班长；监听器；监视器","translation":"班长；监听器；监视器","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61738","word":"monthly","pos":"adjective","rank":2238,"meaning":"每月的","translation":"每月的 每月一次 月刊","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6145f","word":"mortgage","pos":"noun","rank":2239,"meaning":"抵押","translation":"抵押 抵押","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c8d","word":"mount","pos":"noun","rank":2240,"meaning":"乘用马；衬纸；山","translation":"乘用马；衬纸；山","flags":[],"action":"keep","score":0}

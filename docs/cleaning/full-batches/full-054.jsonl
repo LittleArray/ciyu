@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c613fa","word":"sympathetic","pos":"adjective","rank":1081,"meaning":"有同情心的；合意的；赞成的","translation":"有同情心的；合意的；赞成的 交感神经","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ae1","word":"temporary","pos":"adjective","rank":1082,"meaning":"暂时的；临时的；临时性","translation":"暂时的；临时的；临时性","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f6a","word":"tender","pos":"adjective","rank":1083,"meaning":"嫩的；温柔的；软弱的","translation":"嫩的；温柔的；软弱的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d4c","word":"tense","pos":"adjective","rank":1084,"meaning":"紧张的；拉紧的","translation":"紧张的；拉紧的 (使)紧张；(使)拉紧 时态","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b09","word":"territory","pos":"noun","rank":1085,"meaning":"领土；版图；地域","translation":"领土；版图；地域","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607a2","word":"theory","pos":"noun","rank":1086,"meaning":"理论；学说；...论","translation":"理论；学说；...论","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b9ba172044907c61555","word":"tidy","pos":"noun","rank":1087,"meaning":"椅子的背罩；装杂碎的容器","translation":"椅子的背罩；装杂碎的容器 整齐的；整洁的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a80","word":"tragedy","pos":"noun","rank":1088,"meaning":"悲剧；惨案；悲惨","translation":"悲剧；惨案；悲惨","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609df","word":"trail","pos":"noun","rank":1089,"meaning":"踪迹；痕迹；形迹","translation":"踪迹；痕迹；形迹 跟踪","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61730","word":"transplant","pos":"verb","rank":1090,"meaning":"移植；移种；移民","translation":"移植；移种；移民","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607a7","word":"trial","pos":"noun","rank":1091,"meaning":"试验；考验；审讯","translation":"试验；考验；审讯","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6120b","word":"trousers","pos":"noun","rank":1092,"meaning":"裤子；长裤","translation":"裤子；长裤","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61031","word":"twin","pos":"noun","rank":1093,"meaning":"双胞胎中一人；孪生子","translation":"双胞胎中一人；孪生子 双胞胎的；一对的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cd2","word":"underground","pos":"adjective","rank":1094,"meaning":"地下的；地面下的；秘密的","translation":"地下的；地面下的；秘密的 地铁 在地下","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6189e","word":"unemployment","pos":"noun","rank":1095,"meaning":"失业；失业人数","translation":"失业；失业人数","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60939","word":"universe","pos":"noun","rank":1096,"meaning":"宇宙；世界；万物","translation":"宇宙；世界；万物","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c9a","word":"usage","pos":"noun","rank":1097,"meaning":"使用；用法","translation":"使用；用法","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608c9","word":"useless","pos":"adjective","rank":1098,"meaning":"无用的；无效的；无益的","translation":"无用的；无效的；无益的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce2","word":"utility","pos":"noun","rank":1099,"meaning":"效用；有用","translation":"效用；有用","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6151d","word":"vague","pos":"adjective","rank":1100,"meaning":"含糊的；不清楚的；茫然的","translation":"含糊的；不清楚的；茫然的","flags":[],"action":"keep","score":0}

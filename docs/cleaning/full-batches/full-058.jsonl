@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c607c0","word":"chase","pos":"noun","rank":1161,"meaning":"追赶；追击","translation":"追赶；追击 追赶；追逐","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac8","word":"chill","pos":"noun","rank":1162,"meaning":"寒意；寒战；寒心","translation":"寒意；寒战；寒心 寒冷的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b6c","word":"chip","pos":"noun","rank":1163,"meaning":"碎片；筹码","translation":"碎片；筹码 削成碎片；碎裂 芯片","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b83","word":"circumstance","pos":"noun","rank":1164,"meaning":"环境；详情；境况","translation":"环境；详情；境况","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610bf","word":"civilian","pos":"noun","rank":1165,"meaning":"平民；公务员；文官","translation":"平民；公务员；文官 民间的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613ed","word":"classical","pos":"adjective","rank":1166,"meaning":"古典的；正统派的；古典文学的","translation":"古典的；正统派的；古典文学的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d6d","word":"cliff","pos":"noun","rank":1167,"meaning":"悬崖；绝壁","translation":"悬崖；绝壁","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6128f","word":"clumsy","pos":"adjective","rank":1168,"meaning":"笨拙的","translation":"笨拙的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d96","word":"cognitive","pos":"adjective","rank":1169,"meaning":"认知的；认识的；有感知的","translation":"认知的；认识的；有感知的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b36","word":"collective","pos":"adjective","rank":1170,"meaning":"集体的","translation":"集体的 集体","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aa7","word":"collision","pos":"noun","rank":1171,"meaning":"碰撞；冲突","translation":"碰撞；冲突","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c9b","word":"commander","pos":"noun","rank":1172,"meaning":"司令官；指挥官","translation":"司令官；指挥官","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c57","word":"commission","pos":"noun","rank":1173,"meaning":"委任；委托；代办(权)","translation":"委任；委托；代办(权)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61ce7","word":"compel","pos":"verb","rank":1174,"meaning":"强迫；迫使","translation":"强迫；迫使","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d98","word":"concise","pos":"adjective","rank":1175,"meaning":"简明的；简练的","translation":"简明的；简练的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611b7","word":"confront","pos":"verb","rank":1176,"meaning":"使面临；对抗","translation":"使面临；对抗","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6076c","word":"connection","pos":"noun","rank":1177,"meaning":"连接；关系；接线","translation":"连接；关系；接线","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d9a","word":"consequent","pos":"adjective","rank":1178,"meaning":"作为结果的；随之发生的","translation":"作为结果的；随之发生的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d21","word":"consequently","pos":"adverb","rank":1179,"meaning":"从而；因此","translation":"从而；因此","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c02","word":"conservation","pos":"noun","rank":1180,"meaning":"保存；保持；守恒","translation":"保存；保持；守恒","flags":[],"action":"keep","score":0}

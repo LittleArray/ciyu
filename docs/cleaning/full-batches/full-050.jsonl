@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c612f7","word":"justify","pos":"verb","rank":1001,"meaning":"证明...是正当的","translation":"证明...是正当的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067c32a172044907c64c98","word":"lane","pos":"noun","rank":1002,"meaning":"(乡间)小路；巷；里弄","translation":"(乡间)小路；巷；里弄","flags":["qualifier_paren:low","rare_gloss:medium"],"action":"llm_rewrite","score":26}
+{"id":"57067b7da172044907c609ba","word":"laundry","pos":"noun","rank":1003,"meaning":"洗衣店；要洗的衣服；洗熨","translation":"洗衣店；要洗的衣服；洗熨","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615ce","word":"layer","pos":"noun","rank":1004,"meaning":"层；阶层","translation":"层；阶层","flags":[],"action":"keep","score":0}
+{"id":"57067c05a172044907c63cad","word":"layoff","pos":"noun","rank":1005,"meaning":"临时解雇；操作停止；活动停止期间","translation":"临时解雇；操作停止；活动停止期间","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d35","word":"liberate","pos":"verb","rank":1006,"meaning":"解放；释放","translation":"解放；释放","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fcf","word":"lightning","pos":"noun","rank":1007,"meaning":"闪电 (\"闪电\") 英国第一种超音速喷气式战斗机；英60年代的主力机种。","translation":"闪电 (\"闪电\") 英国第一种超音速喷气式战斗机；英60年代的主力机种。","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60c51","word":"loyalty","pos":"noun","rank":1008,"meaning":"忠诚；忠心","translation":"忠诚；忠心","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f86","word":"luggage","pos":"noun","rank":1009,"meaning":"行李；皮箱","translation":"行李；皮箱","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6105a","word":"mankind","pos":"noun","rank":1010,"meaning":"人类；男性；男子","translation":"人类；男性；男子","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d4e","word":"margin","pos":"noun","rank":1011,"meaning":"页边的空白；(湖；池等的)边缘","translation":"页边的空白；(湖；池等的)边缘","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b2e","word":"mayor","pos":"noun","rank":1012,"meaning":"市长","translation":"市长","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61178","word":"mechanical","pos":"adjective","rank":1013,"meaning":"机械的；机械制的；机械似的","translation":"机械的；机械制的；机械似的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d78","word":"medal","pos":"noun","rank":1014,"meaning":"奖章；勋章；纪念章","translation":"奖章；勋章；纪念章 授予...奖章","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61474","word":"mild","pos":"adjective","rank":1015,"meaning":"温和的；温柔的；淡味的","translation":"温和的；温柔的；淡味的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c82","word":"modify","pos":"verb","rank":1016,"meaning":"更改；修改","translation":"更改；修改 修改","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60baf","word":"network","pos":"noun","rank":1017,"meaning":"网络；网状物；广播网","translation":"网络；网状物；广播网","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c95","word":"nevertheless","pos":"conjunction","rank":1018,"meaning":"然而；不过","translation":"然而；不过 仍然；不过","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c59","word":"observer","pos":"noun","rank":1019,"meaning":"观测者；观察员；遵守者","translation":"观测者；观察员；遵守者","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619f2","word":"obstacle","pos":"noun","rank":1020,"meaning":"障碍；妨害物","translation":"障碍；妨害物","flags":[],"action":"keep","score":0}

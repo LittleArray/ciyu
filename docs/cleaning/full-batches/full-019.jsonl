@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f08","word":"semester","pos":"noun","rank":381,"meaning":"学期","translation":"学期","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607f2","word":"sensitive","pos":"adjective","rank":382,"meaning":"敏感的；灵敏的；感光的","translation":"敏感的；灵敏的；感光的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60caa","word":"severe","pos":"adjective","rank":383,"meaning":"严厉的；严格的；剧烈的","translation":"严厉的；严格的；剧烈的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60575","word":"somehow","pos":"adverb","rank":384,"meaning":"不知何故","translation":"不知何故","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f99","word":"strategy","pos":"noun","rank":385,"meaning":"策略；军略","translation":"策略；军略","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b7ea172044907c60b13","word":"suggestion","pos":"noun","rank":386,"meaning":"提议；意见；暗示","translation":"提议；意见；暗示","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60779","word":"switch","pos":"noun","rank":387,"meaning":"开关；电闸；转换","translation":"开关；电闸；转换 转换","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b63","word":"tax","pos":"noun","rank":388,"meaning":"税；税款；税金","translation":"税；税款；税金 对...征税","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c32","word":"temper","pos":"noun","rank":389,"meaning":"(钢等)韧度；回火；性情","translation":"(钢等)韧度；回火；性情","flags":["qualifier_paren:low","rare_gloss:medium","jargon:medium"],"action":"llm_rewrite","score":38}
+{"id":"57067b79a172044907c6096f","word":"transfer","pos":"noun","rank":390,"meaning":"迁移；移动；传递","translation":"迁移；移动；传递","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f90","word":"transport","pos":"noun","rank":391,"meaning":"传送器；运输；运输机","translation":"传送器；运输；运输机","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60af1","word":"unique","pos":"adjective","rank":392,"meaning":"唯一的；独特的","translation":"唯一的；独特的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607d3","word":"unusual","pos":"adjective","rank":393,"meaning":"不平常的；与众不同的；不寻常的","translation":"不平常的；与众不同的；不寻常的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610ca","word":"wealthy","pos":"adjective","rank":394,"meaning":"富有的；丰裕的；充分的","translation":"富有的；丰裕的；充分的 富人","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f0","word":"abandon","pos":"verb","rank":395,"meaning":"放弃；遗弃","translation":"放弃；遗弃；放任","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b69","word":"absolute","pos":"adjective","rank":396,"meaning":"完全的；绝对的","translation":"完全的；绝对的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607df","word":"access","pos":"noun","rank":397,"meaning":"通路；访问；入门","translation":"通路；访问；入门 存取","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61742","word":"accustomed","pos":"adjective","rank":398,"meaning":"通常的；习惯的；按照风俗习惯的","translation":"通常的；习惯的；按照风俗习惯的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61557","word":"achievement","pos":"noun","rank":399,"meaning":"成就；功绩","translation":"成就；功绩","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dc4","word":"administration","pos":"noun","rank":400,"meaning":"管理；经营；衅]网络管理","translation":"网络管理","flags":["trunc_paren:high","stray_bracket:high"],"action":"auto_fix","score":80}

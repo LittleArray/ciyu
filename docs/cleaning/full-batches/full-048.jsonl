@@ -1,0 +1,20 @@
+{"id":"57067b8fa172044907c61149","word":"extend","pos":"verb","rank":961,"meaning":"扩充；延伸；伸展","translation":"扩充；延伸；伸展","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619b9","word":"external","pos":"adjective","rank":962,"meaning":"外部的；客观的；外用的","translation":"外部的；客观的；外用的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ff5","word":"faithful","pos":"adjective","rank":963,"meaning":"守信的；忠实的；详确的","translation":"守信的；忠实的；详确的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60693","word":"fancy","pos":"adjective","rank":964,"meaning":"奇特的；异样的","translation":"奇特的；异样的 想象；设想","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f15","word":"fare","pos":"noun","rank":965,"meaning":"费用；旅客；食物","translation":"费用；旅客；食物 遭遇","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf8","word":"fashionable","pos":"adjective","rank":966,"meaning":"流行的；时髦的","translation":"流行的；时髦的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61382","word":"fleet","pos":"noun","rank":967,"meaning":"舰队(尤指有固定活动地区的舰队)；港湾；小河","translation":"舰队(尤指有固定活动地区的舰队)；港湾；小河 快速的","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b7da172044907c609b9","word":"forth","pos":"adverb","rank":968,"meaning":"往前；向外","translation":"往前；向外","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60af6","word":"frame","pos":"noun","rank":969,"meaning":"结构；体格","translation":"结构；体格 构成；设计","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c8b","word":"fruitful","pos":"adjective","rank":970,"meaning":"果实结得多的；多产的；富有成效的","translation":"果实结得多的；多产的；富有成效的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6136a","word":"gasoline","pos":"noun","rank":971,"meaning":"汽油","translation":"汽油","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6127b","word":"grain","pos":"noun","rank":972,"meaning":"谷物；谷类；谷粒","translation":"谷物；谷类；谷粒","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60288","word":"guy","pos":"noun","rank":973,"meaning":"家伙；人 盖伊(男子名)","translation":"家伙；人 盖伊(男子名)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d63","word":"hardship","pos":"noun","rank":974,"meaning":"困苦；艰难；辛苦","translation":"困苦；艰难；辛苦","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf0","word":"hint","pos":"noun","rank":975,"meaning":"暗示；提示；线索","translation":"暗示；提示；线索","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fb1","word":"hopeless","pos":"adjective","rank":976,"meaning":"没有希望的；绝望的；不可救药","translation":"没有希望的；绝望的；不可救药","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61051","word":"horror","pos":"noun","rank":977,"meaning":"惊骇；恐怖；惨事","translation":"惊骇；恐怖；惨事","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6142a","word":"housing","pos":"noun","rank":978,"meaning":"供给住宅；住宅群；机架","translation":"供给住宅；住宅群；机架","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60975","word":"humor","pos":"noun","rank":979,"meaning":"幽默；心情；诙谐","translation":"幽默；心情；诙谐 迎合","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61500","word":"humour","pos":"noun","rank":980,"meaning":"幽默；诙谐","translation":"幽默；诙谐","flags":[],"action":"keep","score":0}

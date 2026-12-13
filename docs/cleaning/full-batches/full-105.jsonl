@@ -1,0 +1,20 @@
+{"id":"57067bc3a172044907c6248a","word":"conclusive","pos":"adjective","rank":2101,"meaning":"确实的；最后的；决定性的","translation":"确实的；最后的；决定性的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e14","word":"confidential","pos":"adjective","rank":2102,"meaning":"秘密的；机密的","translation":"秘密的；机密的","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c64","word":"consistency","pos":"noun","rank":2103,"meaning":"连结；结合；坚固性","translation":"连结；结合；坚固性","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067b9da172044907c61724","word":"continent","pos":"noun","rank":2104,"meaning":"大陆；陆地","translation":"大陆；陆地","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b8ea172044907c6103b","word":"cooperation","pos":"noun","rank":2105,"meaning":"合作；协作","translation":"合作；协作","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61068","word":"curtain","pos":"noun","rank":2106,"meaning":"窗帘；门帘","translation":"窗帘；门帘 装上门帘","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d9f","word":"deficiency","pos":"noun","rank":2107,"meaning":"缺乏；不足","translation":"缺乏；不足","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b26","word":"description","pos":"noun","rank":2108,"meaning":"描写；记述；形容","translation":"描写；记述；形容","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a9b","word":"design","pos":"noun","rank":2109,"meaning":"设计；图案；花样","translation":"设计；图案；花样","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a67","word":"determined","pos":"adjective","rank":2110,"meaning":"坚决的；决定了的","translation":"坚决的；决定了的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61025","word":"devoted","pos":"adjective","rank":2111,"meaning":"投入的；深爱的","translation":"投入的；深爱的","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6219e","word":"diagnose","pos":"verb","rank":2112,"meaning":"诊断","translation":"诊断","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c62053","word":"diminish","pos":"verb","rank":2113,"meaning":"(使)减少；(使)变小","translation":"(使)减少；(使)变小","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bcca172044907c6283f","word":"disclose","pos":"verb","rank":2114,"meaning":"揭露；透露","translation":"揭露；透露","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c62697","word":"disperse","pos":"verb","rank":2115,"meaning":"(使)分散；(使)散开；疏散","translation":"(使)分散；(使)散开；疏散","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b97a172044907c612d4","word":"distract","pos":"verb","rank":2116,"meaning":"转移","translation":"转移","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61847","word":"distribution","pos":"noun","rank":2117,"meaning":"分配；分发；配给物","translation":"分配；分发；配给物","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6110f","word":"ditch","pos":"noun","rank":2118,"meaning":"沟；沟渠；壕沟","translation":"沟；沟渠；壕沟","flags":[],"action":"keep","score":0}
+{"id":"57067bfca172044907c6390c","word":"diversify","pos":"verb","rank":2119,"meaning":"使多样化；作多样性的投资","translation":"使多样化；作多样性的投资","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f1d","word":"divide","pos":"verb","rank":2120,"meaning":"分；划分；分开","translation":"分；划分；分开","flags":[],"action":"keep","score":0}

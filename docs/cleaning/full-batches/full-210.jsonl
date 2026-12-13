@@ -1,0 +1,20 @@
+{"id":"57067c34a172044907c64cf4","word":"southern","pos":"adjective","rank":4201,"meaning":"南的；南方的","translation":"南的；南方的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6058e","word":"space","pos":"noun","rank":4202,"meaning":"空间；间隔；距离","translation":"空间；间隔；距离","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60352","word":"speak","pos":"verb","rank":4203,"meaning":"说话；谈话；说明事实","translation":"说话；谈话；说明事实","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60378","word":"special","pos":"noun","rank":4204,"meaning":"特派员；专车；专刊","translation":"特派员；专车；专刊 特别的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60718","word":"speech","pos":"noun","rank":4205,"meaning":"演说；讲话 语音","translation":"演说；讲话 语音","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60684","word":"speed","pos":"noun","rank":4206,"meaning":"迅速；速度；速率","translation":"迅速；速度；速率 加快","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60812","word":"spell","pos":"noun","rank":4207,"meaning":"符咒；魅力；一段时间","translation":"符咒；魅力；一段时间","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603f1","word":"spend","pos":"verb","rank":4208,"meaning":"花费；消耗；用尽","translation":"花费；消耗；用尽 度过","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6060a","word":"spirit","pos":"noun","rank":4209,"meaning":"精神；灵魂；幽灵","translation":"精神；灵魂；幽灵","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e54","word":"spoon","pos":"noun","rank":4210,"meaning":"匙；调羹；勺子","translation":"匙；调羹；勺子","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6098d","word":"sport","pos":"noun","rank":4211,"meaning":"运动；运动会","translation":"运动；运动会","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606b5","word":"spread","pos":"noun","rank":4212,"meaning":"伸展；展开；传播","translation":"伸展；展开；传播","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60726","word":"square","pos":"noun","rank":4213,"meaning":"正方形；广场；平方","translation":"正方形；广场；平方","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6211f","word":"stair","pos":"noun","rank":4214,"meaning":"(阶梯的某)一级；楼梯","translation":"(阶梯的某)一级；楼梯","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60318","word":"stand","pos":"noun","rank":4215,"meaning":"停止；抵抗的状态；立场","translation":"停止；抵抗的状态；立场","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b78a172044907c60912","word":"standard","pos":"noun","rank":4216,"meaning":"旗；军旗；标准","translation":"旗；军旗；标准","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60542","word":"star","pos":"noun","rank":4217,"meaning":"星；恒星；明星","translation":"星；恒星；明星","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6029d","word":"start","pos":"noun","rank":4218,"meaning":"动身；出发点；开始","translation":"动身；出发点；开始","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60431","word":"state","pos":"noun","rank":4219,"meaning":"情形；状态；国家","translation":"情形；状态；国家","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c8","word":"station","pos":"noun","rank":4220,"meaning":"位置；岗位；地位","translation":"位置；岗位；地位","flags":[],"action":"keep","score":0}

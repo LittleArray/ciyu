@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60cfb","word":"oxygen","pos":"noun","rank":1801,"meaning":"氧","translation":"氧","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6107a","word":"pad","pos":"noun","rank":1802,"meaning":"垫；衬垫；便笺簿","translation":"垫；衬垫；便笺簿 加上衬垫","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6055e","word":"pants","pos":"noun","rank":1803,"meaning":"裤子；短裤","translation":"裤子；短裤","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dbc","word":"paperback","pos":"noun","rank":1804,"meaning":"平装本；纸面本","translation":"平装本；纸面本","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61412","word":"parallel","pos":"adjective","rank":1805,"meaning":"平行的；相同的；类似的","translation":"平行的；相同的；类似的","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c6242f","word":"parcel","pos":"noun","rank":1806,"meaning":"小包；包裹","translation":"小包；包裹 打包；捆扎","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dd1","word":"passport","pos":"noun","rank":1807,"meaning":"护照","translation":"护照","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dbd","word":"pedestrian","pos":"noun","rank":1808,"meaning":"步行者","translation":"步行者 徒步的；呆板的；通俗的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cdf","word":"peer","pos":"noun","rank":1809,"meaning":"同等的人；贵族","translation":"同等的人；贵族 凝视；窥视 与...同等","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dbe","word":"permissible","pos":"adjective","rank":1810,"meaning":"可允许的；可容许程度的","translation":"可允许的；可容许程度的","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6225e","word":"petrol","pos":"noun","rank":1811,"meaning":"汽油","translation":"汽油","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d1a","word":"physicist","pos":"noun","rank":1812,"meaning":"物理学者；唯物论者","translation":"物理学者；唯物论者","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dbf","word":"physiological","pos":"adjective","rank":1813,"meaning":"生理学的；生理学上的","translation":"生理学的；生理学上的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cac","word":"pierce","pos":"verb","rank":1814,"meaning":"刺穿；刺破；穿透","translation":"刺穿；刺破；穿透","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bac","word":"pitch","pos":"noun","rank":1815,"meaning":"程度；斜度；树脂","translation":"程度；斜度；树脂","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60966","word":"plastic","pos":"noun","rank":1816,"meaning":"塑胶；可塑体；塑料制品","translation":"塑胶；可塑体；塑料制品","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61304","word":"platform","pos":"noun","rank":1817,"meaning":"(车站)月台；讲台；讲坛 平台","translation":"(车站)月台；讲台；讲坛 平台","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64caa","word":"plus","pos":"preposition","rank":1818,"meaning":"加上","translation":"加上 正的；加的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613a6","word":"portable","pos":"adjective","rank":1819,"meaning":"轻便的；手提(式)的；便携式的","translation":"轻便的；手提(式)的；便携式的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d7b","word":"postage","pos":"noun","rank":1820,"meaning":"邮资","translation":"邮资","flags":[],"action":"keep","score":0}

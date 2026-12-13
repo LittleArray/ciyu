@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c611c3","word":"promote","pos":"verb","rank":61,"meaning":"促进；发扬；提升","translation":"促进；发扬；提升","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c23","word":"provided","pos":"conjunction","rank":62,"meaning":"倘若","translation":"倘若","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614dc","word":"relate","pos":"verb","rank":63,"meaning":"叙述；讲；使联系","translation":"叙述；讲；使联系","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60553","word":"crime","pos":"noun","rank":64,"meaning":"犯罪；犯罪行为；罪行","translation":"犯罪；犯罪行为；罪行","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617c7","word":"decline","pos":"verb","rank":65,"meaning":"下倾；下降；下垂","translation":"下倾；下降；下垂 拒绝","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b99a172044907c6147b","word":"efficient","pos":"adjective","rank":66,"meaning":"(直接)生效的；有效率的；能干的","translation":"(直接)生效的；有效率的；能干的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c614a0","word":"essential","pos":"adjective","rank":67,"meaning":"本质的；实质的；基本的","translation":"本质的；实质的；基本的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61293","word":"feature","pos":"noun","rank":68,"meaning":"面貌的一部分(眼；口；鼻等)特征","translation":"面貌的一部分(眼；口；鼻等)特征","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60aa2","word":"financial","pos":"adjective","rank":69,"meaning":"财政的；金融的","translation":"财政的；金融的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60931","word":"grant","pos":"verb","rank":70,"meaning":"同意；准予；承认(某事为真)","translation":"同意；准予；承认(某事为真)","flags":["someone_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}
+{"id":"57067b78a172044907c608ff","word":"range","pos":"noun","rank":71,"meaning":"山脉；行列；范围","translation":"山脉；行列；范围","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6071f","word":"recently","pos":"adverb","rank":72,"meaning":"最近","translation":"最近","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6126d","word":"regardless","pos":"adverb","rank":73,"meaning":"不管；不顾；不注意","translation":"不管；不顾；不注意","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b78a172044907c60881","word":"source","pos":"noun","rank":74,"meaning":"来源；水源；消息来源","translation":"来源；水源；消息来源","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a66","word":"adult","pos":"noun","rank":75,"meaning":"成人；成年人","translation":"成人；成年人 成人的；成熟的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607e4","word":"advantage","pos":"noun","rank":76,"meaning":"优势；有利条件；利益","translation":"优势；有利条件；利益","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a59","word":"appropriate","pos":"adjective","rank":77,"meaning":"适当的","translation":"适当的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bd4","word":"consumer","pos":"noun","rank":78,"meaning":"消费者","translation":"消费者","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b92","word":"critical","pos":"adjective","rank":79,"meaning":"评论的；鉴定的；批评的","translation":"评论的；鉴定的；批评的","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b98a172044907c6143a","word":"expand","pos":"verb","rank":80,"meaning":"使膨胀；详述；扩张","translation":"使膨胀；详述；扩张 张开","flags":[],"action":"keep","score":0}

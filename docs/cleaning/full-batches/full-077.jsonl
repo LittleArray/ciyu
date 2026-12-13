@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60d8e","word":"bubble","pos":"noun","rank":1541,"meaning":"泡沫；幻想的计划","translation":"泡沫；幻想的计划 起泡；潺潺的流","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c1e","word":"calculator","pos":"noun","rank":1542,"meaning":"计算机；计算器","translation":"计算机；计算器","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cc4","word":"capture","pos":"noun","rank":1543,"meaning":"捕获；战利品","translation":"捕获；战利品 俘获；夺取","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c7c","word":"carpenter","pos":"noun","rank":1544,"meaning":"木匠","translation":"木匠","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f4d","word":"carriage","pos":"noun","rank":1545,"meaning":"马车；客车；运费","translation":"马车；客车；运费","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61748","word":"cartoon","pos":"noun","rank":1546,"meaning":"(报刊上的)政治性漫画；讽刺画；卡通画","translation":"(报刊上的)政治性漫画；讽刺画；卡通画","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba2a172044907c618da","word":"catalog","pos":"noun","rank":1547,"meaning":"目录；目录册","translation":"目录；目录册 编目录","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c62846","word":"catalogue","pos":"noun","rank":1548,"meaning":"目录","translation":"目录","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6136b","word":"cement","pos":"noun","rank":1549,"meaning":"水泥；接合剂","translation":"水泥；接合剂 接合；用水泥涂","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b22","word":"ceremony","pos":"noun","rank":1550,"meaning":"典礼；仪式；礼节","translation":"典礼；仪式；礼节","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c8f","word":"chapter","pos":"noun","rank":1551,"meaning":"(书籍)章","translation":"(书籍)章","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60ad2","word":"charity","pos":"noun","rank":1552,"meaning":"慈善；施舍；慈善团体","translation":"慈善；施舍；慈善团体","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bdf","word":"chemist","pos":"noun","rank":1553,"meaning":"化学家；药剂师","translation":"化学家；药剂师","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d2f","word":"chew","pos":"verb","rank":1554,"meaning":"咀爵(食物等)","translation":"咀爵(食物等) 咀嚼；认真考虑","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60bd1","word":"chin","pos":"noun","rank":1555,"meaning":"下巴；下颚","translation":"下巴；下颚","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cb8","word":"china","pos":"noun","rank":1556,"meaning":"中国；瓷器","translation":"中国；瓷器","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cae","word":"Christian","pos":"noun","rank":1557,"meaning":"基督徒；信徒","translation":"基督徒；信徒 基督教的；信基督教的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067baca172044907c61cb5","word":"cite","pos":"verb","rank":1558,"meaning":"引用；引证；提名表扬","translation":"引用；引证；提名表扬","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615dd","word":"clap","pos":"noun","rank":1559,"meaning":"拍手声；霹雳声","translation":"拍手声；霹雳声 鼓掌；轻拍","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619db","word":"clarify","pos":"verb","rank":1560,"meaning":"澄清；阐明","translation":"澄清；阐明","flags":[],"action":"keep","score":0}

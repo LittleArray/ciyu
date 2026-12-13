@@ -1,0 +1,20 @@
+{"id":"57067b7ea172044907c60af9","word":"snake","pos":"noun","rank":4181,"meaning":"蛇","translation":"蛇 迂回前进","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608c1","word":"snow","pos":"noun","rank":4182,"meaning":"雪","translation":"雪 下雪","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601d7","word":"so","pos":"conjunction","rank":4183,"meaning":"因而；所以；那么","translation":"因而；所以；那么","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b20","word":"soap","pos":"noun","rank":4184,"meaning":"肥皂；简单对象访问协议","translation":"肥皂；简单对象访问协议","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61137","word":"sock","pos":"noun","rank":4185,"meaning":"短袜；鞋内衬底；轻软鞋","translation":"短袜；鞋内衬底；轻软鞋","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606a7","word":"soft","pos":"adjective","rank":4186,"meaning":"软的；柔软的；温和的","translation":"软的；柔软的；温和的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60864","word":"soldier","pos":"noun","rank":4187,"meaning":"士兵；军人","translation":"士兵；军人","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608b0","word":"solid","pos":"noun","rank":4188,"meaning":"固体；立体","translation":"固体；立体 固体的；实心的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f9","word":"some","pos":"pronoun","rank":4189,"meaning":"一些；少许；若干","translation":"一些；少许；若干","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c602c4","word":"somebody","pos":"pronoun","rank":4190,"meaning":"重要人物；有名气的人","translation":"重要人物；有名气的人 有人；某人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c6027f","word":"someone","pos":"pronoun","rank":4191,"meaning":"有人；某人","translation":"有人；某人","flags":["someone_placeholder:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c60204","word":"something","pos":"pronoun","rank":4192,"meaning":"某事；某物","translation":"某事；某物 有点象；大约","flags":["someone_placeholder:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c60346","word":"sometimes","pos":"adverb","rank":4193,"meaning":"不时；有时","translation":"不时；有时","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603a1","word":"somewhere","pos":"adverb","rank":4194,"meaning":"某处；在某处","translation":"某处；在某处","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60301","word":"son","pos":"noun","rank":4195,"meaning":"儿子；女婿；(长者对年轻男子的称呼)孩子","translation":"儿子；女婿；(长者对年轻男子的称呼)孩子","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c6050e","word":"song","pos":"noun","rank":4196,"meaning":"歌；歌曲","translation":"歌；歌曲","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602d7","word":"soon","pos":"adverb","rank":4197,"meaning":"立刻；不久；快","translation":"立刻；不久；快","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60228","word":"sorry","pos":"adjective","rank":4198,"meaning":"遗憾的；对不起的；可怜的","translation":"遗憾的；对不起的；可怜的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e5","word":"soul","pos":"noun","rank":4199,"meaning":"灵魂；心灵；精神","translation":"灵魂；心灵；精神","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf3","word":"south","pos":"noun","rank":4200,"meaning":"南部；南","translation":"南部；南 南的；南方的 在南方","flags":[],"action":"keep","score":0}

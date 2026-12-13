@@ -1,0 +1,20 @@
+{"id":"57067be5a172044907c6309b","word":"circumference","pos":"noun","rank":5821,"meaning":"圆周；周围","translation":"圆周；周围","flags":[],"action":"keep","score":0}
+{"id":"57067bb8a172044907c620bf","word":"collide","pos":"verb","rank":5822,"meaning":"碰撞；抵触","translation":"碰撞；抵触","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61ff9","word":"conserve","pos":"verb","rank":5823,"meaning":"保存；保藏","translation":"保存；保藏","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d1e","word":"draught","pos":"noun","rank":5824,"meaning":"拖；拉；一网(鱼)","translation":"拖；拉；一网(鱼)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb2a172044907c61ebe","word":"famed","pos":"adjective","rank":5825,"meaning":"著名的；闻名的","translation":"著名的；闻名的","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f19","word":"forceful","pos":"adjective","rank":5826,"meaning":"有力的；有说服力的","translation":"有力的；有说服力的","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f17","word":"fundamentally","pos":"adverb","rank":5827,"meaning":"基础地；根本地","translation":"基础地；根本地","flags":[],"action":"keep","score":0}
+{"id":"57067beca172044907c63392","word":"indefinite","pos":"adjective","rank":5828,"meaning":"模糊的；不确定的；不定的","translation":"模糊的；不确定的；不定的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dba","word":"nutritious","pos":"adjective","rank":5829,"meaning":"有营养成分的；营养的","translation":"有营养成分的；营养的","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e34","word":"outskirts","pos":"noun","rank":5830,"meaning":"边界；(尤指)市郊","translation":"边界；(尤指)市郊","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb1a172044907c61e20","word":"speciality","pos":"noun","rank":5831,"meaning":"特性；特质；专业","translation":"特性；特质；专业","flags":[],"action":"keep","score":0}
+{"id":"57067bdaa172044907c62cbc","word":"wary","pos":"adjective","rank":5832,"meaning":"机警的","translation":"机警的","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e5b","word":"detach","pos":"verb","rank":5833,"meaning":"分开；分离；分遣","translation":"分开；分离；分遣","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c27","word":"innermost","pos":"adjective","rank":5834,"meaning":"最里面的；内心的；秘密的","translation":"最里面的；内心的；秘密的","flags":[],"action":"keep","score":0}
+{"id":"5715f30084b77fda7e0a26cd","word":"Lansing","pos":"noun","rank":5835,"meaning":"兰辛(美国密执根州首府)","translation":"兰辛(美国密执根州首府)","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}
+{"id":"57067bd7a172044907c62ba9","word":"locomotive","pos":"noun","rank":5836,"meaning":"机车；火车头","translation":"机车；火车头 运动的","flags":[],"action":"keep","score":0}
+{"id":"57067be8a172044907c6325f","word":"sandstorm","pos":"noun","rank":5837,"meaning":"沙暴；沙漠地带的暴风沙","translation":"沙暴；沙漠地带的暴风沙","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c6306b","word":"thickness","pos":"noun","rank":5838,"meaning":"厚度；浓度；稠密","translation":"厚度；浓度；稠密","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62cd8","word":"degrade","pos":"verb","rank":5839,"meaning":"(使)降级；(使)堕落；(使)退化","translation":"(使)降级；(使)堕落；(使)退化","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb0a172044907c61de6","word":"hourly","pos":"adjective","rank":5840,"meaning":"每小时的；每小时一次的；时时的","translation":"每小时的；每小时一次的；时时的 每小时一次","flags":[],"action":"keep","score":0}

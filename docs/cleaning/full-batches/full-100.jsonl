@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60bb3","word":"whistle","pos":"noun","rank":2001,"meaning":"口哨；汽笛；口哨声","translation":"口哨；汽笛；口哨声","flags":[],"action":"keep","score":0}
+{"id":"58720f6f45bbdd00237faab8","word":"wickedness","pos":"noun","rank":2002,"meaning":"邪恶；不道德","translation":"邪恶；不道德","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d78","word":"widen","pos":"verb","rank":2003,"meaning":"加宽；放宽；扩展","translation":"加宽；放宽；扩展","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61797","word":"wool","pos":"noun","rank":2004,"meaning":"羊毛；毛织品；毛线","translation":"羊毛；毛织品；毛线","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d5f","word":"worthless","pos":"adjective","rank":2005,"meaning":"无价值的；无益的","translation":"无价值的；无益的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b19","word":"wreck","pos":"noun","rank":2006,"meaning":"失事船(或飞机)；残骸；(船","translation":"失事船(或飞机)；残骸；(船","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067bb0a172044907c61d8a","word":"yearly","pos":"adjective","rank":2007,"meaning":"每年的","translation":"每年的；每年","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6092b","word":"aboard","pos":"adverb","rank":2008,"meaning":"在船(飞机；车)上；上船(飞机","translation":"在船(飞机；车)上；上船(飞机","flags":["trunc_paren:high"],"action":"llm_rewrite","score":40}
+{"id":"57067baca172044907c61d00","word":"accord","pos":"noun","rank":2009,"meaning":"一致；符合；调和","translation":"一致；符合；调和","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c3e","word":"accordance","pos":"noun","rank":2010,"meaning":"一致；和谐","translation":"一致；和谐","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61096","word":"acid","pos":"noun","rank":2011,"meaning":"酸；迷幻药","translation":"酸；迷幻药；酸的","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c6177e","word":"acute","pos":"adjective","rank":2012,"meaning":"敏锐的；急性的；剧烈","translation":"敏锐的；急性的；剧烈","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c87","word":"alliance","pos":"noun","rank":2013,"meaning":"联盟；联合","translation":"联盟；联合","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61438","word":"alongside","pos":"adverb","rank":2014,"meaning":"在旁","translation":"在旁 横靠","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612db","word":"ambassador","pos":"noun","rank":2015,"meaning":"大使","translation":"大使","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cad","word":"amid","pos":"preposition","rank":2016,"meaning":"在...中","translation":"在...中","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b8da172044907c60fbc","word":"applause","pos":"noun","rank":2017,"meaning":"鼓掌欢迎；欢呼","translation":"鼓掌欢迎；欢呼","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cb4","word":"arithmetic","pos":"noun","rank":2018,"meaning":"算术；算法","translation":"算术；算法","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c7b","word":"ash","pos":"noun","rank":2019,"meaning":"灰；灰烬；岑树","translation":"灰；灰烬；岑树","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615c2","word":"atomic","pos":"adjective","rank":2020,"meaning":"原子的；原子能的；微粒子的","translation":"原子的；原子能的；微粒子的","flags":[],"action":"keep","score":0}

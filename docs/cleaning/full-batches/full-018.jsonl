@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60d67","word":"observe","pos":"verb","rank":361,"meaning":"观察；观测；遵守","translation":"观察；观测；遵守","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615a8","word":"optimistic","pos":"adjective","rank":362,"meaning":"乐观的","translation":"乐观的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61040","word":"pace","pos":"noun","rank":363,"meaning":"(一)步；速度；步调","translation":"(一)步；速度；步调","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b8ea172044907c61041","word":"perspective","pos":"noun","rank":364,"meaning":"透视画法；透视图；远景","translation":"透视画法；透视图；远景","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611f9","word":"phenomenon","pos":"noun","rank":365,"meaning":"现象","translation":"现象","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ed0","word":"pose","pos":"noun","rank":366,"meaning":"姿势；姿态","translation":"姿势；姿态 (使...)摆好姿势；形成","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60868","word":"possibility","pos":"noun","rank":367,"meaning":"可能性；可能发生的事物","translation":"可能性；可能发生的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8da172044907c60eb8","word":"presentation","pos":"noun","rank":368,"meaning":"介绍；陈述；赠送","translation":"介绍；陈述；赠送","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b46","word":"primarily","pos":"adverb","rank":369,"meaning":"首先；起初；主要地","translation":"首先；起初；主要地","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f68","word":"profession","pos":"noun","rank":370,"meaning":"职业；专业；表白","translation":"职业；专业；表白","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b8ea172044907c61093","word":"proposal","pos":"noun","rank":371,"meaning":"提议；建议","translation":"提议；建议","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6125b","word":"reject","pos":"noun","rank":372,"meaning":"被拒之人；被弃之物；不合格品","translation":"被拒之人；被弃之物；不合格品","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606cb","word":"release","pos":"noun","rank":373,"meaning":"释放；让渡；豁免","translation":"释放；让渡；豁免","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612a0","word":"relieve","pos":"verb","rank":374,"meaning":"减轻；解除；援救","translation":"减轻；解除；援救","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6191a","word":"reluctant","pos":"adjective","rank":375,"meaning":"不顾的；勉强的；难得到的","translation":"不顾的；勉强的；难得到的","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61168","word":"remark","pos":"noun","rank":376,"meaning":"备注；评论；注意","translation":"备注；评论；注意","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b24","word":"reporter","pos":"noun","rank":377,"meaning":"记者；通讯员","translation":"记者；通讯员","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a69","word":"represent","pos":"verb","rank":378,"meaning":"表现；描绘；声称","translation":"表现；描绘；声称","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61904","word":"retain","pos":"verb","rank":379,"meaning":"保持；保留","translation":"保持；保留","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e2","word":"security","pos":"noun","rank":380,"meaning":"安全","translation":"安全","flags":[],"action":"keep","score":0}

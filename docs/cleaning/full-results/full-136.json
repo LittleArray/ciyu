@@ -1,0 +1,22 @@
+{"batch":"full-136","items":[
+{"id":"57067b8da172044907c60f2b","word":"shallow","before":"浅的；浅薄的","after":"浅的；浅薄的","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067baca172044907c61d08","word":"shiver","before":"颤抖；打碎；碎裂","after":"发抖；颤抖","confidence":0.89,"reason":"打碎碎裂为误义，改为常用说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067baca172044907c61ca0","word":"shrug","before":"耸肩","after":"耸肩","confidence":0.89,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067ba1a172044907c61791","word":"sigh","before":"叹息；叹息声","after":"叹气；叹息","confidence":0.87,"reason":"叹息声偏具体，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60b65","word":"sin","before":"违背习俗；不合情理之事；过失","after":"罪过；罪恶","confidence":0.9,"reason":"原释全为冗长误义，改为核心说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067ba1a172044907c61844","word":"skate","before":"冰鞋；溜冰；老马","after":"滑冰；冰鞋","confidence":0.89,"reason":"老马为误义，改为常用两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b97a172044907c61238","word":"slam","before":"砰地关上；砰地放下；猛力抨击","after":"猛关；砰地关上；抨击","confidence":0.87,"reason":"第二义重复，第三义精简","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60f42","word":"sorrow","before":"悲哀；悲痛","after":"悲哀；悲痛","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067baca172044907c61ca5","word":"sow","before":"大母猪","after":"母猪；播种","confidence":0.88,"reason":"单义偏窄，补入常用动词义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067bb0a172044907c61d3a","word":"spade","before":"铲；铁锹","after":"铁锹；铲子","confidence":0.87,"reason":"铲字单用，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60ab2","word":"spin","before":"旋转；纺；纺纱","after":"旋转；纺纱","confidence":0.87,"reason":"纺与纺纱重复，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b78a172044907c608f2","word":"spit","before":"唾液","after":"唾液；吐口水","confidence":0.87,"reason":"补充常用的动词义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bbc","word":"steamer","before":"汽船；蒸汽机","after":"汽船；蒸锅","confidence":0.87,"reason":"蒸汽机为误义，改为常用的蒸锅","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b97a172044907c6125c","word":"steer","before":"驾驶；掌舵","after":"驾驶；掌舵","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b8da172044907c60e86","word":"sting","before":"刺；刺痛；针刺","after":"刺；蜇；刺痛","confidence":0.88,"reason":"针刺与刺重复，改为常用蜇","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c615b0","word":"static","before":"静态的；静力的 静电噪声","after":"静态的；静止的","confidence":0.89,"reason":"删除残迹义项，改为常用说法","flags_addressed":["dup_punct:high"],"decision":"rewrite"},
+{"id":"57067bdca172044907c62da4","word":"systematic","before":"系统的；体系的","after":"系统的；有条理的","confidence":0.87,"reason":"体系的偏生硬，改为有条理的","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067c35a172044907c64dc7","word":"systematical","before":"组织性的；系统的","after":"系统的；有条理的","confidence":0.88,"reason":"组织性的偏误，改为常用说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067baca172044907c61ccd","word":"thermometer","before":"温度计；体温计","after":"温度计；体温计","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b7da172044907c60a99","word":"torture","before":"折磨；痛苦；拷问","after":"折磨；拷问","confidence":0.87,"reason":"痛苦偏泛，精简为两义","flags_addressed":["vague_gloss"],"decision":"rewrite"}
+]}

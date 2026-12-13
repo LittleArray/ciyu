@@ -1,0 +1,20 @@
+{"id":"57067c36a172044907c64dd9","word":"emigrant","pos":"noun","rank":6121,"meaning":"移居外国者；移民","translation":"移居外国者；移民","flags":[],"action":"keep","score":0}
+{"id":"57067c2ea172044907c64af4","word":"normalize","pos":"verb","rank":6122,"meaning":"规格化","translation":"规格化","flags":[],"action":"keep","score":0}
+{"id":"57067c21a172044907c646ad","word":"subdivide","pos":"verb","rank":6123,"meaning":"再分；细分","translation":"再分；细分","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64de1","word":"VCD","pos":"noun","rank":6124,"meaning":"视频高密光盘","translation":"视频高密光盘","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067c29a172044907c64946","word":"accountancy","pos":"noun","rank":6125,"meaning":"会计师之职；会计学","translation":"会计师之职；会计学","flags":[],"action":"keep","score":0}
+{"id":"5aa744b999b3e008536fd0c4","word":"ASL","pos":"noun","rank":6126,"meaning":"美国手语","translation":"美国手语","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067c82a172044907c66709","word":"dispirit","pos":"verb","rank":6127,"meaning":"使沮丧；使气馁","translation":"使沮丧；使气馁","flags":[],"action":"keep","score":0}
+{"id":"57067c24a172044907c647a8","word":"exemplify","pos":"verb","rank":6128,"meaning":"例证；例示；作为...例子","translation":"例证；例示；作为...例子","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067c7fa172044907c665e9","word":"fourfold","pos":"adjective","rank":6129,"meaning":"四倍的；四重的","translation":"四倍的；四重的 四倍；四重","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c47","word":"italic","pos":"adjective","rank":6130,"meaning":"斜体的","translation":"斜体的 印欧语系；意大利语族；斜体字","flags":[],"action":"keep","score":0}
+{"id":"57067c21a172044907c6463a","word":"outermost","pos":"adjective","rank":6131,"meaning":"最外面的；最远的","translation":"最外面的；最远的","flags":[],"action":"keep","score":0}
+{"id":"57067c48a172044907c653c3","word":"remonstrate","pos":"verb","rank":6132,"meaning":"抗议","translation":"抗议","flags":[],"action":"keep","score":0}
+{"id":"57067c28a172044907c648d8","word":"specialization","pos":"noun","rank":6133,"meaning":"特殊化；专门化；特化作用","translation":"特殊化；专门化；特化作用","flags":[],"action":"keep","score":0}
+{"id":"57067c30a172044907c64ba7","word":"spokeswoman","pos":"noun","rank":6134,"meaning":"女发言人；女代言人","translation":"女发言人；女代言人","flags":[],"action":"keep","score":0}
+{"id":"57067c28a172044907c648df","word":"standardize","pos":"verb","rank":6135,"meaning":"使符合标准；使标准化","translation":"使符合标准；使标准化","flags":[],"action":"keep","score":0}
+{"id":"57067c29a172044907c6492b","word":"videophone","pos":"noun","rank":6136,"meaning":"电视电话","translation":"电视电话","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067c31a172044907c64c14","word":"aggress","pos":"verb","rank":6137,"meaning":"攻击；侵犯","translation":"攻击；侵犯","flags":[],"action":"keep","score":0}
+{"id":"57067c29a172044907c6495d","word":"anticlockwise","pos":"adjective","rank":6138,"meaning":"逆时针的(地)","translation":"逆时针的(地)","flags":["qualifier_paren:low","pos_shape_adj:medium"],"action":"llm_rewrite","score":27}
+{"id":"57067c31a172044907c64c20","word":"cigaret","pos":"noun","rank":6139,"meaning":"香烟","translation":"香烟","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61da7","word":"guidepost","pos":"noun","rank":6140,"meaning":"路标；路牌","translation":"路标；路牌","flags":[],"action":"keep","score":0}

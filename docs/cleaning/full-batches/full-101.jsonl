@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c6141f","word":"await","pos":"verb","rank":2021,"meaning":"等候","translation":"等候","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf3","word":"bacon","pos":"noun","rank":2022,"meaning":"咸肉；熏肉","translation":"咸肉；熏肉","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e68","word":"balcony","pos":"noun","rank":2023,"meaning":"阳台；包厢；(戏院)楼厅","translation":"阳台；包厢；(戏院)楼厅","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba1a172044907c61809","word":"bankrupt","pos":"noun","rank":2024,"meaning":"破产者","translation":"破产者 破产了的；完全丧失 使破产","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf4","word":"battery","pos":"noun","rank":2025,"meaning":"电池；殴打","translation":"电池；殴打","flags":[],"action":"keep","score":0}
+{"id":"57067c38a172044907c64de8","word":"bible","pos":"noun","rank":2026,"meaning":"圣经","translation":"圣经","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fd8","word":"bid","pos":"verb","rank":2027,"meaning":"出价；投标；祝愿","translation":"出价；投标；祝愿","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611f2","word":"blend","pos":"verb","rank":2028,"meaning":"混和","translation":"混和 混和","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f80","word":"boot","pos":"noun","rank":2029,"meaning":"(长统)靴；靴子","translation":"(长统)靴；靴子 导入","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c87","word":"breadth","pos":"noun","rank":2030,"meaning":"宽度；(布的)幅宽；(船)幅","translation":"宽度；(布的)幅宽；(船)幅","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8fa172044907c610d3","word":"breast","pos":"noun","rank":2031,"meaning":"胸部；乳房；胸怀","translation":"胸部；乳房；胸怀","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ed7","word":"brick","pos":"noun","rank":2032,"meaning":"砖；砖块；砖形物(如茶砖","translation":"砖；砖块；砖形物(如茶砖","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b7da172044907c609c8","word":"bride","pos":"noun","rank":2033,"meaning":"新娘","translation":"新娘","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606bf","word":"brilliant","pos":"adjective","rank":2034,"meaning":"灿烂的；闪耀的；有才气的","translation":"灿烂的；闪耀的；有才气的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c1","word":"bunch","pos":"noun","rank":2035,"meaning":"串；束","translation":"串；束 捆成一束","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6137c","word":"bundle","pos":"noun","rank":2036,"meaning":"捆；束；包","translation":"捆；束；包 捆扎","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ff4","word":"bureau","pos":"noun","rank":2037,"meaning":"办公桌；衣柜 局；办公署","translation":"办公桌；衣柜 局；办公署","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612be","word":"calendar","pos":"noun","rank":2038,"meaning":"日历；历法","translation":"日历；历法","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607f7","word":"candy","pos":"noun","rank":2039,"meaning":"糖果；冰糖","translation":"糖果；冰糖 蜜饯；糖煮(水果)","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618d9","word":"cashier","pos":"noun","rank":2040,"meaning":"(商店等的)出纳员；(银行或公司的)司库","translation":"(商店等的)出纳员；(银行或公司的)司库","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

@@ -1,0 +1,22 @@
+{"batch":"full-125","items":[
+{"id":"57067b78a172044907c607fb","word":"bloody","before":"血腥的；嗜杀的；有血的","after":"血腥的；残忍的","confidence":0.87,"reason":"有血的偏直译，嗜杀改为常用残忍的","flags_addressed":["definitional_calque"],"decision":"rewrite"},
+{"id":"57067b97a172044907c611e6","word":"blouse","before":"宽松的上衣；似衬衫的上衣","after":"女衬衫","confidence":0.89,"reason":"原释冗长，改为常用说法","flags_addressed":["verbose_gloss"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c6101b","word":"bounce","before":"(使)反跳；弹起；(指支票)被银行退票","after":"弹起；反弹","confidence":0.89,"reason":"删除括号语法注与专业义","flags_addressed":["grammar_note:high"],"decision":"rewrite"},
+{"id":"57067b96a172044907c6115f","word":"brake","before":"闸；刹车","after":"刹车；制动器","confidence":0.88,"reason":"闸为单字，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c6108c","word":"breeze","before":"微风；煤屑；焦炭渣","after":"微风","confidence":0.91,"reason":"煤屑焦炭渣为误义，只留常用义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bdb","word":"brow","before":"眉毛；额；(面部)表情","after":"额头；眉毛","confidence":0.88,"reason":"删除括号义项，按常用度重排","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bd8","word":"bulk","before":"大小；体积；大批","after":"大量；体积；大部分","confidence":0.87,"reason":"大小偏泛，补入常用大部分","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b73a172044907c60772","word":"bullet","before":"子弹","after":"子弹","confidence":0.94,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067b82a172044907c60bbe","word":"bump","before":"撞击；肿块","after":"碰撞；肿块","confidence":0.87,"reason":"撞击偏动作，改为常用碰撞","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b97a172044907c611f3","word":"butterfly","before":"蝴蝶 蝶泳","after":"蝴蝶；蝶泳","confidence":0.88,"reason":"删除空格残迹，改用全角分隔","flags_addressed":["dup_punct:high"],"decision":"rewrite"},
+{"id":"57067b78a172044907c607a4","word":"cab","before":"出租马车；出租汽车；计程车","after":"出租车；驾驶室","confidence":0.88,"reason":"删除旧义与重复义，改为常用说法","flags_addressed":["archaic_gloss"],"decision":"rewrite"},
+{"id":"57067ba6a172044907c61997","word":"cabbage","before":"甘蓝；卷心菜","after":"卷心菜；甘蓝","confidence":0.87,"reason":"仅调整义项顺序，卷心菜为最常用义","flags_addressed":["sense_order"],"decision":"rewrite"},
+{"id":"57067b9da172044907c616e0","word":"camel","before":"骆驼；(打捞用的)浮筒","after":"骆驼","confidence":0.92,"reason":"删除括号里的生僻义","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b97a172044907c61220","word":"canal","before":"运河；小道；导管","after":"运河；渠道","confidence":0.88,"reason":"小道为误义，导管改为常用渠道","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b97a172044907c6123c","word":"cargo","before":"船货；(车；船","after":"货物；货船","confidence":0.9,"reason":"修复被截断的括号义项","flags_addressed":["trunc_paren:high"],"decision":"rewrite"},
+{"id":"57067baca172044907c61ca3","word":"centimetre","before":"厘米；公分","after":"厘米","confidence":0.89,"reason":"公分为旧称，只留规范用字","flags_addressed":["archaic_gloss"],"decision":"rewrite"},
+{"id":"57067c03a172044907c63c3b","word":"centimeter","before":"厘米","after":"厘米","confidence":0.93,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067b7ea172044907c60b29","word":"champion","before":"冠军；拥护者；战士","after":"冠军；拥护者","confidence":0.88,"reason":"战士偏误，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b82a172044907c60c03","word":"chop","before":"砍；排骨；官印","after":"砍；切碎；排骨","confidence":0.88,"reason":"官印为误义，补入常用切碎","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b6ea172044907c6056e","word":"Christ","before":"救世主(特指耶稣基督)","after":"基督","confidence":0.91,"reason":"删除括号解释，改为通行译名","flags_addressed":["qualifier_paren:low","proper_noun:low"],"decision":"rewrite"}
+]}

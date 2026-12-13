@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "note": "人工撰写的代表性样例（48 条），用于校准 LLM 重写标准；不是全量重写结果。每条 before 必须与 www/assets/cet4.db 当前 meaning 完全一致，validate-rewrites.mjs 会校验。",
+    "policyVersion": "policy-1.0",
+    "authoredBy": "design subagent (manual review of full DB + source CSVs)",
+    "targets": "meaning 列（quiz 选项文本）；translation 列在第二阶段同步收敛"
+  },
+  "items": [
+    {
+      "word": "item",
+      "category": "structural",
+      "before": "(可分类或列举的)项目；条款；(消息",
+      "after": "项目；条款；一件物品",
+      "reason": "第三个义项在按 “/” 切分括号时被截断，只剩“(消息”。补全为独立义项，不再使用括号限定。",
+      "confidence": 0.95
+    },
+    {
+      "word": "accommodation",
+      "category": "structural",
+      "before": "住处；膳宿；(车",
+      "after": "住处；住宿；膳宿",
+      "reason": "“(车/船/飞机上的)座位”义被截断成“(车”，对四级学习者也无价值；换成核心的“住宿”。",
+      "confidence": 0.93
+    },
+    {
+      "word": "altitude",
+      "category": "structural",
+      "before": "(尤指海拔)高度；高处(海拔甚高的地方)；(等级",
+      "after": "高度；海拔",
+      "reason": "三处括号全被截断，后两个义项是英文词典的解释性文字，不是中文词目。",
+      "confidence": 0.95
+    },
+    {
+      "word": "characteristic",
+      "category": "structural",
+      "before": "表示特",
+      "after": "典型的；特有的",
+      "reason": "释义在“表示特征”处被截成“表示特”，且词性被标成副词；应恢复形容词义。",
+      "confidence": 0.96,
+      "pos": "adjective"
+    },
+    {
+      "word": "administration",
+      "category": "structural",
+      "before": "管理；经营；衅]网络管理",
+      "after": "管理；行政部门",
+      "reason": "残留 “衅]” 与拼接串“网络管理”，属清洗残渣；第三个义项换成常用的“行政部门”。",
+      "confidence": 0.9
+    },
+    {
+      "word": "enormous",
+      "category": "obscure_sense",
+      "before": "巨大的；庞大的；极恶的",
+      "after": "巨大的；庞大的",
+      "reason": "“极恶的”是 enormous 的废弃义（enormous crime），现代英语已不用，且与核心义冲突。",
+      "confidence": 0.96
+    },
+    {
+      "word": "community",
+      "category": "outdated_sense",
+      "before": "公社；团体；社会",
+      "after": "社区；团体；社会",
+      "reason": "“公社”是 commune 的旧译与特定历史词，现代常用义是“社区”。",
+      "confidence": 0.94
+    },
+    {
+      "word": "feature",
+      "category": "archaic_sense",
+      "before": "面貌的一部分(眼；口；鼻等)特征",
+      "after": "特点；特征；特色",
+      "reason": "“面貌的一部分（眼、口、鼻等）”是 19 世纪词典的解剖学解释，现代只用“特征/特点”。",
+      "confidence": 0.95
+    },
+    {
+      "word": "crisis",
+      "category": "archaic_sense",
+      "before": "疾病的转折点(或转好或恶化)；决定性时刻；危机",
+      "after": "危机；紧要关头",
+      "reason": "医学旧义“疾病的转折点”已废弃；“决定性时刻”是英文定义的直译。",
+      "confidence": 0.94
+    },
+    {
+      "word": "image",
+      "category": "wrong_primary",
+      "before": "图象；肖像；偶像",
+      "after": "图像；形象；影像",
+      "reason": "“偶像”是古义；现代核心是“形象/图像”，且“图象”为旧字形。",
+      "confidence": 0.92
+    },
+    {
+      "word": "organize",
+      "category": "archaic_sense",
+      "before": "组织；使有机化；给予生机",
+      "after": "组织；安排；筹办",
+      "reason": "“使有机化/给予生机”是 organize 的哲学-生物学旧义，学习者完全用不到。",
+      "confidence": 0.94
+    },
+    {
+      "word": "profession",
+      "category": "archaic_sense",
+      "before": "职业；专业；表白",
+      "after": "职业；专业",
+      "reason": "“表白”对应 profession of faith（信仰表白），是宗教语境旧义。",
+      "confidence": 0.93
+    },
+    {
+      "word": "affection",
+      "category": "archaic_sense",
+      "before": "友爱；爱情；影响",
+      "after": "喜爱；感情",
+      "reason": "“影响”是 affection 的 17 世纪义；现代核心是“喜爱、感情”。",
+      "confidence": 0.9
+    },
+    {
+      "word": "mutton",
+      "category": "taboo",
+      "before": "羊肉；绵羊；女性生殖器",
+      "after": "羊肉",
+      "reason": "第三义项为粗俗俚语义，不适合学习词库；且“绵羊”是 sheep，属误收。",
+      "confidence": 0.98
+    },
+    {
+      "word": "staff",
+      "category": "wrong_primary",
+      "before": "棒；杖；杆",
+      "after": "全体员工；职员",
+      "reason": "给出的全是 staff 的“棍棒”本义，而四级核心义是“全体职员”。",
+      "confidence": 0.95
+    },
+    {
+      "word": "issue",
+      "category": "missing_core_sense",
+      "before": "出版；发行；(报刊等)期",
+      "after": "问题；议题；期号",
+      "reason": "最常用的“问题/议题”完全缺失，现有义项是 issue 的动词名物化用法。",
+      "confidence": 0.95
+    },
+    {
+      "word": "decline",
+      "category": "missing_core_sense",
+      "before": "下倾；下降；下垂",
+      "after": "下降；拒绝；衰退",
+      "reason": "“拒绝”这一高频义缺失；“下倾/下垂”是物理描写，非词义。",
+      "confidence": 0.94
+    },
+    {
+      "word": "critical",
+      "category": "missing_core_sense",
+      "before": "评论的；鉴定的；批评的",
+      "after": "关键的；批评的；危急的",
+      "reason": "四级高频义“关键的/危急的”缺失，现有三个义项都偏“评论”。",
+      "confidence": 0.95
+    },
+    {
+      "word": "performance",
+      "category": "missing_core_sense",
+      "before": "履行；执行；成绩",
+      "after": "表演；表现；业绩",
+      "reason": "“表演”这一核心义缺失；“履行/执行”是 perform 的正式用法。",
+      "confidence": 0.94
+    },
+    {
+      "word": "link",
+      "category": "wrong_primary",
+      "before": "链环；连结物；火把",
+      "after": "联系；链接；环节",
+      "reason": "“火把”是 torch 的误收义；现代核心是“联系/链接”。",
+      "confidence": 0.93
+    },
+    {
+      "word": "campaign",
+      "category": "exam_style",
+      "before": "战役；(政治或商业性)活动；竞选运动",
+      "after": "运动；战役；竞选活动",
+      "reason": "括号里是词典式的分类说明；把最常用的“运动”放首位，去掉说明性文字。",
+      "confidence": 0.9
+    },
+    {
+      "word": "writing",
+      "category": "wrong_primary",
+      "before": "笔迹；作品；著述",
+      "after": "写作；作品；文字",
+      "reason": "“笔迹”是 handwriting；“著述”书面语过重。核心义是“写作”。",
+      "confidence": 0.93
+    },
+    {
+      "word": "spot",
+      "category": "typo",
+      "before": "班点；污点；地点",
+      "after": "地点；斑点；污点",
+      "reason": "“班点”是“斑点”的错字；另把最常用的“地点”提前。",
+      "confidence": 0.96
+    },
+    {
+      "word": "instance",
+      "category": "wrong_sense",
+      "before": "实例；建议；要求",
+      "after": "实例；例子；情况",
+      "reason": "“建议/要求”对应 instance 的罕见法律义；改为“例子/情况”。",
+      "confidence": 0.9
+    },
+    {
+      "word": "reject",
+      "category": "definitional_calque",
+      "before": "被拒之人；被弃之物；不合格品",
+      "after": "废品；不合格品",
+      "reason": "“被拒之人/被弃之物”是英文被动定义的直译，中文不这样称呼物；保留名词义“废品”。",
+      "confidence": 0.88
+    },
+    {
+      "word": "reluctant",
+      "category": "wrong_sense",
+      "before": "不顾的；勉强的；难得到的",
+      "after": "不情愿的；勉强的",
+      "reason": "“不顾的”是 regardless 的义；“难得到的”是 rare。",
+      "confidence": 0.94
+    },
+    {
+      "word": "regardless",
+      "category": "pos_shape",
+      "before": "不管；不顾；不注意",
+      "after": "不管；不顾",
+      "reason": "“不注意”是 disregard；且 regardless 是副词，不是形容词。",
+      "confidence": 0.9,
+      "pos": "adverb"
+    },
+    {
+      "word": "highly",
+      "category": "wrong_sense",
+      "before": "高地；非常",
+      "after": "非常；高度地",
+      "reason": "“高地”是 highland 的误收；highly 只有程度义。",
+      "confidence": 0.97
+    },
+    {
+      "word": "facilitate",
+      "category": "exam_style",
+      "before": "(不以人作主语的)使容易；使便利；推动",
+      "after": "促进；使便利",
+      "reason": "括号里是语法说明（“不以人作主语”），属应试体；改成自然的中文释义。",
+      "confidence": 0.92
+    },
+    {
+      "word": "submit",
+      "category": "exam_style",
+      "before": "(使)服从；(使)顺从",
+      "after": "提交；服从",
+      "reason": "“(使)”是词典的及物/不及物说明；“提交”是四级最常用义，原释完全缺失。",
+      "confidence": 0.94
+    },
+    {
+      "word": "swell",
+      "category": "exam_style",
+      "before": "(使)膨胀；增大",
+      "after": "膨胀；肿胀；增大",
+      "reason": "去掉“(使)”说明，补上更常用的“肿胀”。",
+      "confidence": 0.9
+    },
+    {
+      "word": "render",
+      "category": "obscure_sense",
+      "before": "呈递；归还；着色",
+      "after": "使成为；提供；呈现",
+      "reason": "三个义项都是古旧/专业义（render = 涂抹灰泥、归还），四级核心是“使成为/提供”。",
+      "confidence": 0.86
+    },
+    {
+      "word": "raw",
+      "category": "wrong_pos_sense",
+      "before": "生肉；擦伤处；身上的痛处",
+      "after": "生的；未加工的；原料",
+      "reason": "按名词义收词，但 raw 的核心是形容词；名词义只保留“原料”。",
+      "confidence": 0.88,
+      "pos": "adjective"
+    },
+    {
+      "word": "mute",
+      "category": "obscure_sense",
+      "before": "哑巴；哑音字母；拒不答辩的被告",
+      "after": "沉默的；无声的；静音",
+      "reason": "“拒不答辩的被告”是英美法古义；“哑巴”带贬义，宜改为“沉默的/无声的”。",
+      "confidence": 0.87
+    },
+    {
+      "word": "sharp",
+      "category": "wrong_pos_sense",
+      "before": "高调；内行；利刃",
+      "after": "锋利的；尖锐的；急剧的",
+      "reason": "收了三个边缘名词义，形容词核心义全缺。",
+      "confidence": 0.9,
+      "pos": "adjective"
+    },
+    {
+      "word": "but",
+      "category": "calque",
+      "before": "除...以外",
+      "after": "但是；可是；除…以外",
+      "reason": "“...”应统一为中文省略号；且缺少最常用的连词义。",
+      "confidence": 0.92
+    },
+    {
+      "word": "let",
+      "category": "missing_core_sense",
+      "before": "假设；出租；允许",
+      "after": "让；允许；出租",
+      "reason": "最常用的使役义“让”缺失，却把数学“假设”放首位。",
+      "confidence": 0.93
+    },
+    {
+      "word": "contradictory",
+      "category": "definitional_calque",
+      "before": "反驳的；反对的；抗辩的",
+      "after": "矛盾的；对立的",
+      "reason": "三个义项都是“反驳/抗辩”的法律-逻辑用法，真正的核心义“矛盾的”缺失。",
+      "confidence": 0.9
+    },
+    {
+      "word": "Negro",
+      "category": "taboo",
+      "before": "黑人",
+      "after": "黑人（过时且含冒犯意味，不宜使用）",
+      "reason": "纯释义会让学习者误用；必须以语用提示呈现，避免冒犯。",
+      "confidence": 0.9
+    },
+    {
+      "word": "Christmas",
+      "category": "exam_style",
+      "before": "(纪念耶稣基督生的节日；12月25日)圣诞节",
+      "after": "圣诞节",
+      "reason": "括号里是百科式解释，且句子被拼进括号；词条只需给出对应词。",
+      "confidence": 0.95
+    },
+    {
+      "word": "August",
+      "category": "homograph",
+      "before": "令人敬畏的；威严的",
+      "after": "八月",
+      "reason": "大写 August 是月份；现有释义来自小写 august（令人敬畏的），属同形词混入。",
+      "confidence": 0.94,
+      "pos": "noun"
+    },
+    {
+      "word": "temper",
+      "category": "jargon",
+      "before": "(钢等)韧度；回火；性情",
+      "after": "脾气；性情；情绪",
+      "reason": "“韧度/回火”是金属热处理术语，对四级学习者无价值。",
+      "confidence": 0.92
+    },
+    {
+      "word": "strategy",
+      "category": "outdated_sense",
+      "before": "策略；军略",
+      "after": "策略；战略",
+      "reason": "“军略”是日语借词旧译，现代汉语用“战略”。",
+      "confidence": 0.94
+    },
+    {
+      "word": "indispensable",
+      "category": "definitional_calque",
+      "before": "不可缺少之物",
+      "after": "必不可少的；不可或缺的",
+      "reason": "只给了名词化的“之物”，形容词义才是常用形式。",
+      "confidence": 0.91,
+      "pos": "adjective"
+    },
+    {
+      "word": "dizzy",
+      "category": "structural",
+      "before": "(指人)晕眩的；昏乱的；(指地点",
+      "after": "头晕的；眩晕的",
+      "reason": "“(指地点…)”被截断；“(指人)”是用法说明，中文可直接省略。",
+      "confidence": 0.93
+    },
+    {
+      "word": "locate",
+      "category": "calque",
+      "before": "查找...的地点；使...坐落于；位于",
+      "after": "找出…的位置；位于；坐落于",
+      "reason": "“查找...的地点”是英文句型直译；改为自然中文并统一省略号。",
+      "confidence": 0.9
+    },
+    {
+      "word": "theory",
+      "category": "calque",
+      "before": "理论；学说；...论",
+      "after": "理论；学说",
+      "reason": "“...论”是英文后缀 -ism/-theory 的占位写法，不能作为独立义项。",
+      "confidence": 0.93
+    },
+    {
+      "word": "which",
+      "category": "calque",
+      "before": "哪个；哪几个；...的",
+      "after": "哪个；哪些",
+      "reason": "“...的”是关系代词句型的占位，不是词义。",
+      "confidence": 0.9
+    }
+  ]
+}

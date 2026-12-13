@@ -1,0 +1,20 @@
+{"id":"57067ba1a172044907c61828","word":"memorize","pos":"verb","rank":1321,"meaning":"记住；记忆","translation":"记住；记忆","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611ac","word":"mill","pos":"noun","rank":1322,"meaning":"压榨机；磨坊；磨粉机","translation":"压榨机；磨坊；磨粉机","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6083a","word":"miserable","pos":"adjective","rank":1323,"meaning":"痛苦的；悲惨的；可怜","translation":"痛苦的；悲惨的；可怜","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61987","word":"mixture","pos":"noun","rank":1324,"meaning":"混合；混合物；混合剂","translation":"混合；混合物；混合剂","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e4b","word":"mobile","pos":"adjective","rank":1325,"meaning":"可移动的；易变的；机动的","translation":"可移动的；易变的；机动的 运动物体","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c43","word":"moderate","pos":"adjective","rank":1326,"meaning":"中等的；适度的；适中的","translation":"中等的；适度的；适中的 缓和","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cb4","word":"monopoly","pos":"noun","rank":1327,"meaning":"垄断；垄断者；专利权","translation":"垄断；垄断者；专利权","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6066f","word":"mood","pos":"noun","rank":1328,"meaning":"心情；情绪；语气","translation":"心情；情绪；语气","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c6e","word":"multiply","pos":"verb","rank":1329,"meaning":"繁殖；乘；增加","translation":"繁殖；乘；增加","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ecf","word":"negotiate","pos":"verb","rank":1330,"meaning":"(与某人)商议；谈判；磋商","translation":"(与某人)商议；谈判；磋商","flags":["someone_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}
+{"id":"57067b78a172044907c6085e","word":"nerve","pos":"noun","rank":1331,"meaning":"神经；胆量；勇气","translation":"神经；胆量；勇气","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613a3","word":"neutral","pos":"noun","rank":1332,"meaning":"中立者；中立国；非彩色","translation":"中立者；中立国；非彩色","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613e3","word":"numerous","pos":"adjective","rank":1333,"meaning":"众多的；许多的；无数的","translation":"众多的；许多的；无数的","flags":[],"action":"keep","score":0}
+{"id":"57067bada172044907c61d0c","word":"occurrence","pos":"noun","rank":1334,"meaning":"发生；出现；事件","translation":"发生；出现；事件","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6133f","word":"offend","pos":"verb","rank":1335,"meaning":"犯罪；冒犯；违反","translation":"犯罪；冒犯；违反","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f76","word":"opera","pos":"noun","rank":1336,"meaning":"歌剧","translation":"歌剧","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61698","word":"orbit","pos":"noun","rank":1337,"meaning":"轨道；势力范围；生活常规","translation":"轨道；势力范围；生活常规","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61374","word":"outcome","pos":"noun","rank":1338,"meaning":"结果；成果","translation":"结果；成果","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610df","word":"outer","pos":"adjective","rank":1339,"meaning":"外部的；外面的；远离中心的","translation":"外部的；外面的；远离中心的 (射击)环外命中","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d88","word":"outstanding","pos":"adjective","rank":1340,"meaning":"突出的；显著的","translation":"突出的；显著的","flags":[],"action":"keep","score":0}

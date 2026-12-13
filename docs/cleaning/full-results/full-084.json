@@ -1,0 +1,22 @@
+{"batch":"full-084","items":[
+{"id":"57067ba1a172044907c6180e","word":"frontier","before":"国境；边疆；边境","after":"边境；边疆；前沿","confidence":0.87,"reason":"国境与边境重复，补入常用前沿","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b99a172044907c61466","word":"frustrated","before":"失败的；落空的","after":"沮丧的；受挫的","confidence":0.9,"reason":"原释为误义，改为核心说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60dd0","word":"fur","before":"毛皮；毛；软毛","after":"毛皮；软毛","confidence":0.88,"reason":"毛字单用，精简为两义","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b97a172044907c61235","word":"fuse","before":"保险丝；熔丝","after":"保险丝；导火线","confidence":0.87,"reason":"熔丝与保险丝重复，改为常用导火线","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b97a172044907c61230","word":"gallery","before":"走廊；戏院；教堂等中最高的楼座","after":"画廊；美术馆","confidence":0.9,"reason":"原释为生僻建筑义，改为核心义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b9da172044907c616a5","word":"gardener","before":"园丁","after":"园丁；园艺爱好者","confidence":0.86,"reason":"补充常用的园艺爱好者","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067ba7a172044907c61a59","word":"gaze","before":"盯；凝视","after":"凝视；注视","confidence":0.88,"reason":"盯字单用，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067c32a172044907c64c85","word":"gene","before":"因子；基因 吉恩(男子名)","after":"基因","confidence":0.92,"reason":"删除混入的人名与旧译因子","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b73a172044907c606ca","word":"genius","before":"天才；天赋；天才人物","after":"天才；天赋","confidence":0.87,"reason":"天才人物与天才重复，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067bb0a172044907c61d71","word":"germ","before":"微生物；细菌","after":"细菌；病菌；萌芽","confidence":0.87,"reason":"微生物偏宽，补入常用萌芽","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6082d","word":"giant","before":"巨人；大力士；巨大的动物或植物","after":"巨人；巨头；巨大的","confidence":0.88,"reason":"第三义冗长，改为常用说法","flags_addressed":["verbose_gloss"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c61047","word":"glove","before":"手套","after":"手套","confidence":0.94,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067b72a172044907c605ae","word":"grand","before":"盛大的；豪华的；重大的","after":"盛大的；宏大的；重大的","confidence":0.86,"reason":"豪华偏误，改为常用的宏大的","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b73a172044907c60776","word":"grateful","before":"感激的；感谢的","after":"感激的；感谢的","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b8ea172044907c61035","word":"gratitude","before":"感谢的心情","after":"感激；感谢","confidence":0.89,"reason":"感谢的心情为直译，改为常用说法","flags_addressed":["definitional_calque"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60e7f","word":"gravity","before":"地心引力；重力","after":"重力；严重性","confidence":0.87,"reason":"地心引力与重力重复，补入常用严重性","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60de5","word":"greedy","before":"贪吃的；贪婪的；渴望的","after":"贪婪的；贪吃的","confidence":0.87,"reason":"渴望的偏中性，精简为两义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067c32a172044907c64c90","word":"gulf","before":"海湾；深渊；漩涡","after":"海湾；鸿沟","confidence":0.87,"reason":"漩涡为误义，深渊改为常用鸿沟","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60ae9","word":"gym","before":"体育馆；体操","after":"健身房；体育馆","confidence":0.87,"reason":"体操为误义，改为常用健身房","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60ec1","word":"handful","before":"一把；少数","after":"一把；少量","confidence":0.87,"reason":"少数改为常用的少量","flags_addressed":["unnatural_chinese"],"decision":"rewrite"}
+]}

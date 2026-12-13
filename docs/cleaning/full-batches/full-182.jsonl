@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c6064e","word":"health","pos":"noun","rank":3641,"meaning":"健康；健康状态；兴旺","translation":"健康；健康状态；兴旺","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60785","word":"healthy","pos":"adjective","rank":3642,"meaning":"健康的；健壮的；有益于健康的","translation":"健康的；健壮的；有益于健康的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6033b","word":"heart","pos":"noun","rank":3643,"meaning":"心；心脏；中心","translation":"心；心脏；中心","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605b3","word":"heaven","pos":"noun","rank":3644,"meaning":"天；天空；天堂","translation":"天；天空；天堂","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d08","word":"height","pos":"noun","rank":3645,"meaning":"高度；海拔；高地(常用复数)","translation":"高度；海拔；高地(常用复数)","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067c33a172044907c64cd3","word":"hello","pos":"interjection","rank":3646,"meaning":"喂；哈罗","translation":"喂；哈罗","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60238","word":"help","pos":"noun","rank":3647,"meaning":"帮忙；补救办法；助手","translation":"帮忙；补救办法；助手","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60218","word":"her","pos":"pronoun","rank":3648,"meaning":"她的；她","translation":"她的；她","flags":["dup_sense:medium"],"action":"auto_fix","score":8}
+{"id":"57067b69a172044907c601d2","word":"here","pos":"adverb","rank":3649,"meaning":"在这里；此时；这时","translation":"在这里；此时；这时","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60956","word":"hers","pos":"pronoun","rank":3650,"meaning":"她的","translation":"她的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6053f","word":"herself","pos":"pronoun","rank":3651,"meaning":"她自己；她本人亲自","translation":"她自己；她本人亲自","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cd4","word":"hi","pos":"interjection","rank":3652,"meaning":"嗨!(引人注意时的喊声；打招呼)","translation":"嗨!(引人注意时的喊声；打招呼)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60484","word":"hide","pos":"noun","rank":3653,"meaning":"兽皮；皮革","translation":"兽皮；皮革 剥...的皮；痛打","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60344","word":"high","pos":"noun","rank":3654,"meaning":"高度；高处","translation":"高度；高处 高的；高原的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607e1","word":"hill","pos":"noun","rank":3655,"meaning":"小山；丘陵；斜坡","translation":"小山；丘陵；斜坡","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601fd","word":"him","pos":"pronoun","rank":3656,"meaning":"他","translation":"他","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60387","word":"himself","pos":"pronoun","rank":3657,"meaning":"他自己；他亲自","translation":"他自己；他亲自","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6020b","word":"his","pos":"pronoun","rank":3658,"meaning":"他的","translation":"他的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6046a","word":"history","pos":"noun","rank":3659,"meaning":"历史；历史学；过去的事(的记载)","translation":"历史；历史学；过去的事(的记载)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60306","word":"hit","pos":"noun","rank":3660,"meaning":"打击；打；碰撞","translation":"打击；打；碰撞","flags":[],"action":"keep","score":0}

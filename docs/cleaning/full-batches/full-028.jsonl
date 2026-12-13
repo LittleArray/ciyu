@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c61026","word":"emotion","pos":"noun","rank":561,"meaning":"情绪；情感；感情","translation":"情绪；情感；感情","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c64","word":"enforce","pos":"verb","rank":562,"meaning":"强迫；执行；坚持","translation":"强迫；执行；坚持","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60888","word":"engine","pos":"noun","rank":563,"meaning":"发动机；机车；火车头","translation":"发动机；机车；火车头","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614e2","word":"enthusiasm","pos":"noun","rank":564,"meaning":"狂热；热心；积极性","translation":"狂热；热心；积极性","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb1","word":"equip","pos":"verb","rank":565,"meaning":"装备；配备；训练","translation":"装备；配备；训练","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617cb","word":"essay","pos":"verb","rank":566,"meaning":"企图；尝试","translation":"企图；尝试 企图；散文","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c1d","word":"expansion","pos":"noun","rank":567,"meaning":"扩充；开展；膨胀","translation":"扩充；开展；膨胀","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61087","word":"fame","pos":"noun","rank":568,"meaning":"名声；名望；传说","translation":"名声；名望；传说","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6097c","word":"federal","pos":"adjective","rank":569,"meaning":"联邦的；联合的；联邦制的","translation":"联邦的；联合的；联邦制的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fd6","word":"fee","pos":"noun","rank":570,"meaning":"费(会费；学费等)；酬金","translation":"费(会费；学费等)；酬金","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60f9e","word":"forbid","pos":"verb","rank":571,"meaning":"禁止；不许","translation":"禁止；不许 禁止","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fce","word":"formal","pos":"adjective","rank":572,"meaning":"外形的；正式的；合礼仪的","translation":"外形的；正式的；合礼仪的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61963","word":"fundamental","pos":"adjective","rank":573,"meaning":"基础的；基本的","translation":"基础的；基本的 基本原则；基本原理","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614a8","word":"globe","pos":"noun","rank":574,"meaning":"球体；地球仪；地球","translation":"球体；地球仪；地球","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614fe","word":"grasp","pos":"verb","rank":575,"meaning":"抓住；抓紧；掌握","translation":"抓住；抓紧；掌握","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60818","word":"guarantee","pos":"noun","rank":576,"meaning":"保证；保证书；担保","translation":"保证；保证书；担保","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611cb","word":"historical","pos":"adjective","rank":577,"meaning":"历史(上)的；有关历史的","translation":"历史(上)的；有关历史的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60600","word":"horrible","pos":"adjective","rank":578,"meaning":"可怕的；恐怖的；讨厌的","translation":"可怕的；恐怖的；讨厌的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60832","word":"illegal","pos":"adjective","rank":579,"meaning":"违法的；不合规定的","translation":"违法的；不合规定的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615b7","word":"independence","pos":"noun","rank":580,"meaning":"独立；自主","translation":"独立；自主","flags":[],"action":"keep","score":0}

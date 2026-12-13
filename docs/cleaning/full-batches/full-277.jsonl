@@ -1,0 +1,20 @@
+{"id":"57067bd3a172044907c62a22","word":"commend","pos":"verb","rank":5541,"meaning":"称赞；表扬；推荐","translation":"称赞；表扬；推荐","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62774","word":"discomfort","pos":"noun","rank":5542,"meaning":"不便之处；不适","translation":"不便之处；不适","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c76","word":"exceeding","pos":"adjective","rank":5543,"meaning":"非常的；极度的；胜过的","translation":"非常的；极度的；胜过的","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627fd","word":"pioneer","pos":"noun","rank":5544,"meaning":"先驱；倡导者；先遣兵","translation":"先驱；倡导者；先遣兵","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e86","word":"situated","pos":"adjective","rank":5545,"meaning":"位于；被置于境遇；处于...的立场","translation":"位于；被置于境遇；处于...的立场","flags":["dup_punct:high","ellipsis_placeholder:medium","pos_shape_adj:medium"],"action":"llm_rewrite","score":74}
+{"id":"57067bd2a172044907c629f7","word":"confrontation","pos":"noun","rank":5546,"meaning":"面对；面对面；对质","translation":"面对；面对面；对质","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62974","word":"outdoor","pos":"adjective","rank":5547,"meaning":"室外的；户外的；野外的","translation":"室外的；户外的；野外的","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c6289d","word":"receptionist","pos":"noun","rank":5548,"meaning":"招待员；传达员","translation":"招待员；传达员","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62734","word":"fringe","pos":"noun","rank":5549,"meaning":"边缘；须边；刘海","translation":"边缘；须边；刘海 边缘的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d48","word":"scold","pos":"verb","rank":5550,"meaning":"责骂；申斥；斥责","translation":"责骂；申斥；斥责","flags":[],"action":"keep","score":0}
+{"id":"57067bc3a172044907c6248d","word":"caress","pos":"noun","rank":5551,"meaning":"爱抚；接吻","translation":"爱抚；接吻 抚爱","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c624f8","word":"envious","pos":"adjective","rank":5552,"meaning":"嫉妒的；羡慕的","translation":"嫉妒的；羡慕的","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62323","word":"snowman","pos":"noun","rank":5553,"meaning":"雪人","translation":"雪人","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c623c3","word":"extraordinarily","pos":"adverb","rank":5554,"meaning":"格外地","translation":"格外地","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c62528","word":"gasp","pos":"verb","rank":5555,"meaning":"喘息；气喘","translation":"喘息；气喘 气吁吁地说","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61da9","word":"iceberg","pos":"noun","rank":5556,"meaning":"冰山；冷冰冰的人","translation":"冰山；冷冰冰的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bd1a172044907c6292a","word":"photographic","pos":"adjective","rank":5557,"meaning":"照相的","translation":"照相的","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c62201","word":"steadily","pos":"adverb","rank":5558,"meaning":"稳定地；有规则地","translation":"稳定地；有规则地","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c62457","word":"vibration","pos":"noun","rank":5559,"meaning":"振动；颤动；摇动","translation":"振动；颤动；摇动","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c627ba","word":"widely","pos":"adverb","rank":5560,"meaning":"广泛地；普遍地；广博地","translation":"广泛地；普遍地；广博地","flags":[],"action":"keep","score":0}

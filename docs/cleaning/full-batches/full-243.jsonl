@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c61020","word":"Latin","pos":"noun","rank":4861,"meaning":"拉丁文；拉丁语；拉丁语族的","translation":"拉丁文；拉丁语；拉丁语族的 拉丁文的","flags":["pos_shape_noun:medium","proper_noun:low"],"action":"llm_rewrite","score":21}
+{"id":"57067b7da172044907c60a47","word":"halfway","pos":"adjective","rank":4862,"meaning":"中途的；部分的；不彻底的","translation":"中途的；部分的；不彻底的 半路地","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ad1","word":"shove","pos":"noun","rank":4863,"meaning":"推；挤","translation":"推；挤 推挤；猛推","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b91","word":"blanket","pos":"noun","rank":4864,"meaning":"毯子","translation":"毯子 覆盖","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ed8","word":"cannon","pos":"noun","rank":4865,"meaning":"大炮；加农炮","translation":"大炮；加农炮 炮轰","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c2b","word":"measure","pos":"noun","rank":4866,"meaning":"尺寸；量度器；量度标准","translation":"尺寸；量度器；量度标准","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bbc","word":"motor","pos":"noun","rank":4867,"meaning":"发动机；电动机","translation":"发动机；电动机","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64dd4","word":"hail","pos":"noun","rank":4868,"meaning":"冰雹；致敬；招呼","translation":"冰雹；致敬；招呼","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b98","word":"unconscious","pos":"adjective","rank":4869,"meaning":"不省人事；未发觉的；无意识的","translation":"不省人事；未发觉的；无意识的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b32","word":"thirsty","pos":"adjective","rank":4870,"meaning":"口渴的；渴望的；热望的","translation":"口渴的；渴望的；热望的","flags":[],"action":"keep","score":0}
+{"id":"57067c45a172044907c652c0","word":"hawk","pos":"noun","rank":4871,"meaning":"鹰；掠夺他人的人；鹰派成员","translation":"鹰；掠夺他人的人；鹰派成员 放鹰","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b7ea172044907c60acf","word":"incredibly","pos":"adverb","rank":4872,"meaning":"不能相信地","translation":"不能相信地","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c72","word":"rap","pos":"noun","rank":4873,"meaning":"叩击；轻拍；轻敲","translation":"叩击；轻拍；轻敲","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bbd","word":"slightly","pos":"adverb","rank":4874,"meaning":"些微地；苗条地","translation":"些微地；苗条地","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d5a","word":"carpet","pos":"noun","rank":4875,"meaning":"地毯","translation":"地毯","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bd4","word":"active","pos":"adjective","rank":4876,"meaning":"积极的；能起作用的；现行的","translation":"积极的；能起作用的；现行的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61049","word":"porch","pos":"noun","rank":4877,"meaning":"门廊；走廊","translation":"门廊；走廊","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c58","word":"medication","pos":"noun","rank":4878,"meaning":"药物治疗；药物处理；药物","translation":"药物治疗；药物处理；药物","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d47","word":"realise","pos":"verb","rank":4879,"meaning":"觉悟；明白","translation":"觉悟；明白","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61066","word":"Greek","pos":"adjective","rank":4880,"meaning":"希腊的；希腊人的；希腊语的","translation":"希腊的；希腊人的；希腊语的 希腊人","flags":["proper_noun:low"],"action":"review","score":3}

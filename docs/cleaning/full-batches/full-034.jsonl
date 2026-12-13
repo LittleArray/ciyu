@@ -1,0 +1,20 @@
+{"id":"57067b6da172044907c60408","word":"appreciate","pos":"verb","rank":681,"meaning":"赏识；鉴赏；感激","translation":"赏识；鉴赏；感激 增值","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613c2","word":"architect","pos":"noun","rank":682,"meaning":"建筑师","translation":"建筑师","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c6195b","word":"arise","pos":"verb","rank":683,"meaning":"出现；发生；起因于","translation":"出现；发生；起因于","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d41","word":"arrangement","pos":"noun","rank":684,"meaning":"排列；安排","translation":"排列；安排","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6057e","word":"arrest","pos":"verb","rank":685,"meaning":"逮捕；拘留；吸引","translation":"逮捕；拘留；吸引 逮捕","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067b97a172044907c611fe","word":"artificial","pos":"adjective","rank":686,"meaning":"人造的；假的；非原产地的","translation":"人造的；假的；非原产地的","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067b82a172044907c60c20","word":"assistance","pos":"noun","rank":687,"meaning":"协助；援助；补助","translation":"协助；援助；补助","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611c6","word":"athlete","pos":"noun","rank":688,"meaning":"运动员；运动选手","translation":"运动员；运动选手","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c9d","word":"attain","pos":"verb","rank":689,"meaning":"达到；获得","translation":"达到；获得 达到","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e93","word":"attraction","pos":"noun","rank":690,"meaning":"吸引；吸引力；吸引人的事物","translation":"吸引；吸引力；吸引人的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b78a172044907c608b2","word":"awfully","pos":"adverb","rank":691,"meaning":"非常；很；十分","translation":"非常；很；十分","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aa4","word":"bacteria","pos":"noun","rank":692,"meaning":"细菌","translation":"细菌","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fee","word":"betray","pos":"verb","rank":693,"meaning":"出卖；背叛；泄露(秘密)","translation":"出卖；背叛；泄露(秘密)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c61198","word":"biology","pos":"noun","rank":694,"meaning":"生物学；生物(总称)","translation":"生物学；生物(总称)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c608fb","word":"bound","pos":"noun","rank":695,"meaning":"跃进；跳；范围","translation":"跃进；跳；范围","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b51","word":"brand","pos":"noun","rank":696,"meaning":"商标；牌子；烙印","translation":"商标；牌子；烙印 打火印","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d23","word":"burden","pos":"noun","rank":697,"meaning":"担子；负担","translation":"担子；负担 负担","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61573","word":"cautious","pos":"adjective","rank":698,"meaning":"谨慎的；小心的","translation":"谨慎的；小心的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60916","word":"channel","pos":"noun","rank":699,"meaning":"海峡；水道；沟","translation":"海峡；水道；沟","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bfe","word":"characterize","pos":"verb","rank":700,"meaning":"表现...的特色；刻画的...性格","translation":"表现...的特色；刻画的...性格","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}

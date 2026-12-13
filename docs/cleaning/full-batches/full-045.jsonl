@@ -1,0 +1,20 @@
+{"id":"57067b9ba172044907c61544","word":"cheerful","pos":"adjective","rank":901,"meaning":"愉快的；高兴的","translation":"愉快的；高兴的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a6f","word":"civil","pos":"adjective","rank":902,"meaning":"全民的；市民的；公民的","translation":"全民的；市民的；公民的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d51","word":"classify","pos":"verb","rank":903,"meaning":"分类；分等","translation":"分类；分等","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60761","word":"client","pos":"noun","rank":904,"meaning":"顾客；客户；委托人","translation":"顾客；客户；委托人","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60be9","word":"combination","pos":"noun","rank":905,"meaning":"结合；联合；合并","translation":"结合；联合；合并","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c4a","word":"commitment","pos":"noun","rank":906,"meaning":"委托事项；许诺；承担义务","translation":"委托事项；许诺；承担义务","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c63","word":"comparable","pos":"adjective","rank":907,"meaning":"可比较的；比得上的","translation":"可比较的；比得上的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a1e","word":"competent","pos":"adjective","rank":908,"meaning":"有能力的；胜任的","translation":"有能力的；胜任的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf9","word":"component","pos":"noun","rank":909,"meaning":"成分","translation":"成分 组成的；构成的","flags":["thin_gloss:low"],"action":"review","score":4}
+{"id":"57067baca172044907c61cef","word":"compose","pos":"verb","rank":910,"meaning":"组成；写作；排字","translation":"组成；写作；排字","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6137d","word":"concentration","pos":"noun","rank":911,"meaning":"集中；集合；专心","translation":"集中；集合；专心","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bfb","word":"conduct","pos":"noun","rank":912,"meaning":"行为；操行","translation":"行为；操行 引导；管理","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615b1","word":"considerate","pos":"adjective","rank":913,"meaning":"考虑周到的","translation":"考虑周到的","flags":[],"action":"keep","score":0}
+{"id":"57067c2aa172044907c649b7","word":"constraint","pos":"noun","rank":914,"meaning":"约束；强制；局促","translation":"约束；强制；局促","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aef","word":"consume","pos":"verb","rank":915,"meaning":"消耗；消费；消灭","translation":"消耗；消费；消灭","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c86","word":"contemporary","pos":"noun","rank":916,"meaning":"同时代的人","translation":"同时代的人 当代的；同时代的","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baca172044907c61cf3","word":"continual","pos":"adjective","rank":917,"meaning":"连续的；频繁的；持续不断的","translation":"连续的；频繁的；持续不断的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cab","word":"controversy","pos":"noun","rank":918,"meaning":"论争；辩论；论战","translation":"论争；辩论；论战","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61067","word":"convention","pos":"noun","rank":919,"meaning":"大会；协定；习俗","translation":"大会；协定；习俗","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cb6","word":"cooperate","pos":"verb","rank":920,"meaning":"合作；协作","translation":"合作；协作","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c612b4","word":"definition","pos":"noun","rank":1201,"meaning":"定义；解说；精确度","translation":"定义；解说；精确度","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc4","word":"delegate","pos":"noun","rank":1202,"meaning":"代表","translation":"代表 委派...为代表","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a21","word":"dependent","pos":"adjective","rank":1203,"meaning":"依靠的；依赖的；由...决定的","translation":"依靠的；依赖的；由...决定的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067ba7a172044907c61b16","word":"desirable","pos":"adjective","rank":1204,"meaning":"值得要的；合意的；令人想要的","translation":"值得要的；合意的；令人想要的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60790","word":"desperate","pos":"adjective","rank":1205,"meaning":"不顾一切的；拚死的；令人绝望的","translation":"不顾一切的；拚死的；令人绝望的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6122c","word":"detailed","pos":"adjective","rank":1206,"meaning":"详细的；逐条的","translation":"详细的；逐条的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617c9","word":"determination","pos":"noun","rank":1207,"meaning":"决心；果断","translation":"决心；果断","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c9e","word":"devise","pos":"verb","rank":1208,"meaning":"设计；发明；图谋","translation":"设计；发明；图谋","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fef","word":"dial","pos":"noun","rank":1209,"meaning":"刻度盘；钟面；转盘","translation":"刻度盘；钟面；转盘","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615a1","word":"dim","pos":"adjective","rank":1210,"meaning":"暗淡的；模糊的；无光泽的","translation":"暗淡的；模糊的；无光泽的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6166e","word":"diplomatic","pos":"adjective","rank":1211,"meaning":"外交的；老练的","translation":"外交的；老练的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cb6","word":"discard","pos":"verb","rank":1212,"meaning":"丢弃；抛弃","translation":"丢弃；抛弃 放弃","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61172","word":"discount","pos":"noun","rank":1213,"meaning":"折扣","translation":"折扣","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f25","word":"disorder","pos":"noun","rank":1214,"meaning":"杂乱；混乱；无秩序状态","translation":"杂乱；混乱；无秩序状态 扰乱","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61691","word":"dispose","pos":"verb","rank":1215,"meaning":"处理；处置；部署","translation":"处理；处置；部署 布置","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6170e","word":"distinction","pos":"noun","rank":1216,"meaning":"区别；差别；级别","translation":"区别；差别；级别","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627e3","word":"distinctive","pos":"adjective","rank":1217,"meaning":"与众不同的；有特色的","translation":"与众不同的；有特色的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6106e","word":"dive","pos":"verb","rank":1218,"meaning":"潜水；跳水；下潜","translation":"潜水；跳水；下潜","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bbd","word":"dormitory","pos":"noun","rank":1219,"meaning":"宿舍","translation":"宿舍","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c4f","word":"downward","pos":"adjective","rank":1220,"meaning":"向下的","translation":"向下的","flags":[],"action":"keep","score":0}

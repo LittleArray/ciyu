@@ -1,0 +1,20 @@
+{"id":"57067b99a172044907c614dd","word":"sensation","pos":"noun","rank":5081,"meaning":"感觉；感情；感动","translation":"感觉；感情；感动","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f43","word":"attract","pos":"verb","rank":5082,"meaning":"吸引","translation":"吸引 有吸引力；引起注意","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6110e","word":"disagree","pos":"verb","rank":5083,"meaning":"不一致；不适宜","translation":"不一致；不适宜","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ef0","word":"hike","pos":"verb","rank":5084,"meaning":"远足；飞起；步行","translation":"远足；飞起；步行 远足","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61870","word":"bosom","pos":"noun","rank":5085,"meaning":"胸部；胸；胸怀","translation":"胸部；胸；胸怀","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eef","word":"fitting","pos":"adjective","rank":5086,"meaning":"适合的；相称的；适宜的","translation":"适合的；相称的；适宜的 试穿","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61480","word":"inspection","pos":"noun","rank":5087,"meaning":"检查；视察","translation":"检查；视察","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61167","word":"quest","pos":"noun","rank":5088,"meaning":"寻求","translation":"寻求","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ee7","word":"disappointment","pos":"noun","rank":5089,"meaning":"失望","translation":"失望","flags":[],"action":"keep","score":0}
+{"id":"57067c44a172044907c65262","word":"beware","pos":"verb","rank":5090,"meaning":"小心；谨防","translation":"小心；谨防","flags":[],"action":"keep","score":0}
+{"id":"57067c38a172044907c64df9","word":"dusty","pos":"adjective","rank":5091,"meaning":"满是灰尘的；积满灰尘的；粉末状的","translation":"满是灰尘的；积满灰尘的；粉末状的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ec9","word":"slack","pos":"noun","rank":5092,"meaning":"松弛；静止；淡季","translation":"松弛；静止；淡季","flags":[],"action":"keep","score":0}
+{"id":"57067c50a172044907c65723","word":"brace","pos":"noun","rank":5093,"meaning":"支柱；带子；振作精神","translation":"支柱；带子；振作精神 支住","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ed5","word":"tasty","pos":"adjective","rank":5094,"meaning":"好吃的；可口的","translation":"好吃的；可口的 好吃的东西；吸引人的东西","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614ab","word":"majority","pos":"noun","rank":5095,"meaning":"多数；大半","translation":"多数；大半 成年","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61511","word":"voyage","pos":"noun","rank":5096,"meaning":"航程；航空；航海记","translation":"航程；航空；航海记","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611e4","word":"sadness","pos":"noun","rank":5097,"meaning":"悲哀；悲伤","translation":"悲哀；悲伤","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c627b9","word":"absorbed","pos":"adjective","rank":5098,"meaning":"全神贯注的；一心一意的","translation":"全神贯注的；一心一意的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6157c","word":"surf","pos":"noun","rank":5099,"meaning":"海浪；拍岸浪","translation":"海浪；拍岸浪 作冲浪运动 在激浪上驾(船)；在...冲浪","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61702","word":"owl","pos":"noun","rank":5100,"meaning":"猫头鹰；枭；惯于晚上活动的人","translation":"猫头鹰；枭；惯于晚上活动的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}

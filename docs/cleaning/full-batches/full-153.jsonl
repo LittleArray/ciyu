@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c611bc","word":"juicy","pos":"adjective","rank":3061,"meaning":"多汁的；潮湿的；有趣的","translation":"多汁的；潮湿的；有趣的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a73","word":"junk","pos":"noun","rank":3062,"meaning":"垃圾；舢板","translation":"垃圾；舢板","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b98a172044907c613e1","word":"kin","pos":"noun","rank":3063,"meaning":"家属(集合称)；亲戚；同族","translation":"家属(集合称)；亲戚；同族","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd1a172044907c628ee","word":"knit","pos":"verb","rank":3064,"meaning":"编织；密接；结合","translation":"编织；密接；结合","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c48","word":"lame","pos":"adjective","rank":3065,"meaning":"跛足的；僵痛的；不完全的","translation":"跛足的；僵痛的；不完全的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe3","word":"massage","pos":"noun","rank":3066,"meaning":"按摩","translation":"按摩 按摩","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ad7","word":"melon","pos":"noun","rank":3067,"meaning":"(各种的)瓜","translation":"(各种的)瓜","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba2a172044907c618c9","word":"misfortune","pos":"noun","rank":3068,"meaning":"不幸；灾祸","translation":"不幸；灾祸","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61606","word":"mop","pos":"noun","rank":3069,"meaning":"拖把(俗称地拖)；洗碗","translation":"拖把(俗称地拖)；洗碗 用拖把拖洗；擦","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b79","word":"nap","pos":"noun","rank":3070,"meaning":"(白天)小睡；打盹；细毛","translation":"(白天)小睡；打盹；细毛","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c02a172044907c63b90","word":"narrate","pos":"verb","rank":3071,"meaning":"叙述；讲述；作解说","translation":"叙述；讲述；作解说","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d52","word":"naughty","pos":"adjective","rank":3072,"meaning":"顽皮的；淘气的；不听话的","translation":"顽皮的；淘气的；不听话的","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64de4","word":"norm","pos":"noun","rank":3073,"meaning":"标准；规范","translation":"标准；规范","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61179","word":"nude","pos":"adjective","rank":3074,"meaning":"裸体的；裸的；与生俱有的","translation":"裸体的；裸的；与生俱有的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61adc","word":"odor","pos":"noun","rank":3075,"meaning":"气味；名声","translation":"气味；名声","flags":[],"action":"keep","score":0}
+{"id":"57067be7a172044907c63198","word":"odour","pos":"noun","rank":3076,"meaning":"气味；香味；臭味","translation":"气味；香味；臭味","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611c0","word":"orphan","pos":"noun","rank":3077,"meaning":"孤儿；失去生母的幼小动物","translation":"孤儿；失去生母的幼小动物 无双亲的；孤儿的 使成孤儿","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617b7","word":"overdue","pos":"adjective","rank":3078,"meaning":"迟到的","translation":"迟到的","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c62430","word":"ozone","pos":"noun","rank":3079,"meaning":"新鲜的空气；臭氧","translation":"新鲜的空气；臭氧","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e99","word":"pastime","pos":"noun","rank":3080,"meaning":"消遣；娱乐","translation":"消遣；娱乐","flags":[],"action":"keep","score":0}

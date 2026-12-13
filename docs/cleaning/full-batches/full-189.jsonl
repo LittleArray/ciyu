@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c605f0","word":"loud","pos":"adjective","rank":3781,"meaning":"高声的；不断的；喧吵的","translation":"高声的；不断的；喧吵的 高声地","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60252","word":"love","pos":"noun","rank":3782,"meaning":"爱；热爱；爱情","translation":"爱；热爱；爱情","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6045b","word":"lovely","pos":"adjective","rank":3783,"meaning":"可爱的；有趣的","translation":"可爱的；有趣的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e3","word":"low","pos":"noun","rank":3784,"meaning":"低；低价；牛叫声","translation":"低；低价；牛叫声 低的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6037a","word":"luck","pos":"noun","rank":3785,"meaning":"运气；好运；幸运","translation":"运气；好运；幸运","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60436","word":"lunch","pos":"noun","rank":3786,"meaning":"午餐","translation":"午餐","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60525","word":"machine","pos":"noun","rank":3787,"meaning":"机器；机械；机动车辆","translation":"机器；机械；机动车辆","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60833","word":"magazine","pos":"noun","rank":3788,"meaning":"杂志；期刊；军火库","translation":"杂志；期刊；军火库","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606fb","word":"mail","pos":"noun","rank":3789,"meaning":"邮件；邮政；盔甲","translation":"邮件；邮政；盔甲 邮寄","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6157a","word":"mailbox","pos":"noun","rank":3790,"meaning":"邮筒；邮箱","translation":"邮筒；邮箱","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60626","word":"main","pos":"noun","rank":3791,"meaning":"主要部分；体力；力量","translation":"主要部分；体力；力量","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60207","word":"make","pos":"verb","rank":3792,"meaning":"制造；安排；使成为","translation":"制造；安排；使成为","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6021e","word":"man","pos":"noun","rank":3793,"meaning":"男人；人类；人","translation":"男人；人类；人","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a0","word":"many","pos":"pronoun","rank":3794,"meaning":"多数；群众","translation":"多数；群众 许多的 许多人；许多","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6088d","word":"map","pos":"noun","rank":3795,"meaning":"地图；图","translation":"地图；图 绘制地图 由 工具生成的一种文本文件；其中包含有被连接的程序的某些信息","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60909","word":"march","pos":"noun","rank":3796,"meaning":"行军；步伐；进行曲","translation":"行军；步伐；进行曲 进军","flags":[],"action":"keep","score":0}
+{"id":"57067c11a172044907c640bf","word":"maths","pos":"noun","rank":3797,"meaning":"数学","translation":"数学","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a4","word":"matter","pos":"noun","rank":3798,"meaning":"事件；问题；物质","translation":"事件；问题；物质","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cdb","word":"May","pos":"auxiliary","rank":3799,"meaning":"可能；也许；可以","translation":"可能；也许；可以","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067c33a172044907c64cdc","word":"maybe","pos":"adverb","rank":3800,"meaning":"大概；或许","translation":"大概；或许 疑虑","flags":[],"action":"keep","score":0}

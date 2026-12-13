@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60fdb","word":"hostage","pos":"noun","rank":4841,"meaning":"人质；抵押品","translation":"人质；抵押品","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bcd","word":"adventure","pos":"noun","rank":4842,"meaning":"冒险；冒险的经历","translation":"冒险；冒险的经历 冒险","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bf5","word":"construction","pos":"noun","rank":4843,"meaning":"建筑；建筑物；解释","translation":"建筑；建筑物；解释","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c63","word":"ad","pos":"noun","rank":4844,"meaning":"广告；安道尔；防空 公元","translation":"广告；安道尔；防空 公元","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a83","word":"literally","pos":"adverb","rank":4845,"meaning":"照字面意义；逐字地","translation":"照字面意义；逐字地","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cb0","word":"labor","pos":"noun","rank":4846,"meaning":"劳动；努力；工作","translation":"劳动；努力；工作","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610fe","word":"Germany","pos":"noun","rank":4847,"meaning":"德国","translation":"德国","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b82a172044907c60c61","word":"goods","pos":"noun","rank":4848,"meaning":"货物；工具","translation":"货物；工具","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f92","word":"divine","pos":"adjective","rank":4849,"meaning":"神的；神圣的；非凡的","translation":"神的；神圣的；非凡的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a5c","word":"properly","pos":"adverb","rank":4850,"meaning":"适当地；完全地","translation":"适当地；完全地","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c56","word":"unable","pos":"adjective","rank":4851,"meaning":"不能的；不会的","translation":"不能的；不会的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f72","word":"cherry","pos":"noun","rank":4852,"meaning":"樱桃；樱桃树；如樱桃的鲜红色","translation":"樱桃；樱桃树；如樱桃的鲜红色","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b39","word":"unfortunate","pos":"adjective","rank":4853,"meaning":"不幸的；不合宜的；不吉利的","translation":"不幸的；不合宜的；不吉利的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61084","word":"cart","pos":"noun","rank":4854,"meaning":"大车；手推车","translation":"大车；手推车 用车装载","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b0c","word":"backwards","pos":"adverb","rank":4855,"meaning":"向后","translation":"向后","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610e9","word":"poem","pos":"noun","rank":4856,"meaning":"诗；象诗一样；美丽的东西","translation":"诗；象诗一样；美丽的东西","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8da172044907c61001","word":"Jewish","pos":"adjective","rank":4857,"meaning":"犹太人的；犹太族的","translation":"犹太人的；犹太族的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067c44a172044907c65226","word":"transcript","pos":"noun","rank":4858,"meaning":"抄本","translation":"抄本","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b83a172044907c60d44","word":"faint","pos":"noun","rank":4859,"meaning":"昏晕；昏倒","translation":"昏晕；昏倒 虚落地；衰弱的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d19","word":"pole","pos":"noun","rank":4860,"meaning":"棒；柱；杆","translation":"棒；柱；杆","flags":[],"action":"keep","score":0}

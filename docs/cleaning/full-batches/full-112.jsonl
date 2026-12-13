@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60cc1","word":"multiple","pos":"adjective","rank":2241,"meaning":"多样的；多重的","translation":"多样的；多重的 倍数；若干 成倍增加","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e1","word":"murder","pos":"noun","rank":2242,"meaning":"谋杀；凶杀","translation":"谋杀；凶杀 谋杀","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610b7","word":"mutual","pos":"adjective","rank":2243,"meaning":"相互的；共有的","translation":"相互的；共有的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f07","word":"myth","pos":"noun","rank":2244,"meaning":"神话；神话式的人物(或事物)；虚构的故事","translation":"神话；神话式的人物(或事物)；虚构的故事","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606a2","word":"naked","pos":"adjective","rank":2245,"meaning":"裸体的；无遮盖的；无装饰的","translation":"裸体的；无遮盖的；无装饰的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cd8","word":"namely","pos":"adverb","rank":2246,"meaning":"即；也就是","translation":"即；也就是","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61f00","word":"narrative","pos":"adjective","rank":2247,"meaning":"叙述性的","translation":"叙述性的 叙述","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c93","word":"navy","pos":"noun","rank":2248,"meaning":"海军","translation":"海军","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60ba6","word":"nephew","pos":"noun","rank":2249,"meaning":"侄子；外甥","translation":"侄子；外甥","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cc4","word":"nitrogen","pos":"noun","rank":2250,"meaning":"氮","translation":"氮","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6075e","word":"nonsense","pos":"noun","rank":2251,"meaning":"胡说；废话","translation":"胡说；废话","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617b6","word":"northeast","pos":"noun","rank":2252,"meaning":"东北","translation":"东北 东北的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6183e","word":"notebook","pos":"noun","rank":2253,"meaning":"笔记簿；笔记本","translation":"笔记簿；笔记本","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61112","word":"notify","pos":"verb","rank":2254,"meaning":"通报","translation":"通报","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c63470","word":"nourish","pos":"verb","rank":2255,"meaning":"滋养；使健壮；怀有(希望","translation":"滋养；使健壮；怀有(希望","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067bb7a172044907c62096","word":"nutrition","pos":"noun","rank":2256,"meaning":"营养；营养学","translation":"营养；营养学","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6103f","word":"occur","pos":"verb","rank":2257,"meaning":"发生；出现","translation":"发生；出现","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61683","word":"operational","pos":"adjective","rank":2258,"meaning":"操作的；运作的","translation":"操作的；运作的","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c6282f","word":"optimism","pos":"noun","rank":2259,"meaning":"乐观；乐观主义","translation":"乐观；乐观主义","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611cf","word":"orchestra","pos":"noun","rank":2260,"meaning":"管弦乐队；乐队演奏处","translation":"管弦乐队；乐队演奏处","flags":[],"action":"keep","score":0}

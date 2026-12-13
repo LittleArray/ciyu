@@ -1,0 +1,20 @@
+{"id":"57067b72a172044907c605e0","word":"rule","pos":"noun","rank":4081,"meaning":"规则；惯例；统治","translation":"规则；惯例；统治","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616ee","word":"ruler","pos":"noun","rank":4082,"meaning":"统治者；管理者；尺","translation":"统治者；管理者；尺","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b1","word":"run","pos":"noun","rank":4083,"meaning":"跑；赛跑；奔跑","translation":"跑；赛跑；奔跑","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604f1","word":"sad","pos":"adjective","rank":4084,"meaning":"忧愁的；悲哀的","translation":"忧愁的；悲哀的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e0","word":"safety","pos":"noun","rank":4085,"meaning":"安全；保险；安全设备","translation":"安全；保险；安全设备","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61010","word":"sail","pos":"verb","rank":4086,"meaning":"航行(于)","translation":"航行(于) 启航；开船 帆；篷","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c607eb","word":"sale","pos":"noun","rank":4087,"meaning":"出售；卖出；贱卖","translation":"出售；卖出；贱卖","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609f9","word":"salt","pos":"noun","rank":4088,"meaning":"食盐；风趣；刺激","translation":"食盐；风趣；刺激 含盐的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60280","word":"same","pos":"adjective","rank":4089,"meaning":"同一的；相同的；无变化的","translation":"同一的；相同的；无变化的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609eb","word":"sand","pos":"noun","rank":4090,"meaning":"沙；沙子；沙滩","translation":"沙；沙子；沙滩","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ed2","word":"satisfy","pos":"verb","rank":4091,"meaning":"满足；使满意；说服","translation":"满足；使满意；说服","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60645","word":"Saturday","pos":"noun","rank":4092,"meaning":"星期六","translation":"星期六","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c60294","word":"saw","pos":"noun","rank":4093,"meaning":"锯","translation":"锯 锯 的过去式","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60203","word":"say","pos":"verb","rank":4094,"meaning":"说；讲；背诵","translation":"说；讲；背诵","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6055d","word":"scene","pos":"noun","rank":4095,"meaning":"现场；场面；情景","translation":"现场；场面；情景","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60766","word":"science","pos":"noun","rank":4096,"meaning":"科学；自然科学；理科","translation":"科学；自然科学；理科","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d05","word":"scientist","pos":"noun","rank":4097,"meaning":"科学家","translation":"科学家","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60648","word":"sea","pos":"noun","rank":4098,"meaning":"海洋；大浪；大量","translation":"海洋；大浪；大量","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605d3","word":"search","pos":"noun","rank":4099,"meaning":"搜寻；查究","translation":"搜寻；查究 搜索；探求","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60463","word":"seat","pos":"noun","rank":4100,"meaning":"座；座位；所在地","translation":"座；座位；所在地","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}

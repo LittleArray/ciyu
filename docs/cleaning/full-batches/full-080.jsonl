@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61d24","word":"curriculum","pos":"noun","rank":1601,"meaning":"课程","translation":"课程","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6051e","word":"darling","pos":"noun","rank":1602,"meaning":"心爱的人；亲爱的","translation":"心爱的人；亲爱的","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b98a172044907c61330","word":"dash","pos":"noun","rank":1603,"meaning":"少量(搀加物)；冲撞；破折号","translation":"少量(搀加物)；冲撞；破折号","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60d34","word":"daylight","pos":"noun","rank":1604,"meaning":"日光；白昼；白天","translation":"日光；白昼；白天","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61332","word":"deadline","pos":"noun","rank":1605,"meaning":"最终期限","translation":"最终期限","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cc9","word":"deadly","pos":"adjective","rank":1606,"meaning":"致命的；势不两立的；死一般的","translation":"致命的；势不两立的；死一般的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d9d","word":"decisive","pos":"adjective","rank":1607,"meaning":"决定性的","translation":"决定性的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c6193e","word":"declaration","pos":"noun","rank":1608,"meaning":"宣布；宣言；声明","translation":"宣布；宣言；声明","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60473","word":"definitely","pos":"adverb","rank":1609,"meaning":"明确地；干脆地","translation":"明确地；干脆地","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ca2","word":"delete","pos":"verb","rank":1610,"meaning":"删除","translation":"删除","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61397","word":"democracy","pos":"noun","rank":1611,"meaning":"民主政治；民主主义","translation":"民主政治；民主主义","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d7f","word":"dentist","pos":"noun","rank":1612,"meaning":"牙科医生","translation":"牙科医生","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d69","word":"descend","pos":"verb","rank":1613,"meaning":"下来；下降；遗传(指财产","translation":"下来；下降；遗传(指财产","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b8da172044907c60f66","word":"despair","pos":"noun","rank":1614,"meaning":"绝望；失望；令人失望的人(事物)","translation":"绝望；失望；令人失望的人(事物) 绝望","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60ae2","word":"dessert","pos":"noun","rank":1615,"meaning":"餐后甜点","translation":"餐后甜点","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb4","word":"detection","pos":"noun","rank":1616,"meaning":"察觉；发觉；侦查","translation":"察觉；发觉；侦查","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60786","word":"detective","pos":"noun","rank":1617,"meaning":"侦探","translation":"侦探 侦探的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c88","word":"diagram","pos":"noun","rank":1618,"meaning":"图表","translation":"图表","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d59","word":"dialect","pos":"noun","rank":1619,"meaning":"方言；语调","translation":"方言；语调","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cc1","word":"dictate","pos":"verb","rank":1620,"meaning":"口述；口授；使听写","translation":"口述；口授；使听写","flags":[],"action":"keep","score":0}

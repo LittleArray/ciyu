@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c60305","word":"everyone","pos":"pronoun","rank":3481,"meaning":"每个人；人人","translation":"每个人；人人","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60253","word":"everything","pos":"pronoun","rank":3482,"meaning":"每件事物；万事","translation":"每件事物；万事","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60513","word":"everywhere","pos":"adverb","rank":3483,"meaning":"各处；到处","translation":"各处；到处","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d63","word":"exam","pos":"noun","rank":3484,"meaning":"考试；测验","translation":"考试；测验","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614b5","word":"examination","pos":"noun","rank":3485,"meaning":"考试；检查；细查","translation":"考试；检查；细查","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d11","word":"examine","pos":"verb","rank":3486,"meaning":"检查；调查；考试","translation":"检查；调查；考试","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606bd","word":"example","pos":"noun","rank":3487,"meaning":"例子；实例；例题","translation":"例子；实例；例题","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60566","word":"excellent","pos":"adjective","rank":3488,"meaning":"卓越的；极好的","translation":"卓越的；极好的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60397","word":"except","pos":"preposition","rank":3489,"meaning":"除；把...除外；反对","translation":"除；把...除外；反对","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c60673","word":"exciting","pos":"adjective","rank":3490,"meaning":"令人兴奋的；使人激动的","translation":"令人兴奋的；使人激动的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cca","word":"excuse","pos":"verb","rank":3491,"meaning":"原谅；申辩；做为...的托辞","translation":"原谅；申辩；做为...的托辞","flags":["dup_punct:high","ellipsis_placeholder:medium","typo:high"],"action":"llm_rewrite","score":85}
+{"id":"57067b7da172044907c609be","word":"exercise","pos":"noun","rank":3492,"meaning":"练习；习题；训练","translation":"练习；习题；训练","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616fa","word":"exhibition","pos":"noun","rank":3493,"meaning":"表现；展览会；展览品","translation":"表现；展览会；展览品","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60739","word":"exist","pos":"verb","rank":3494,"meaning":"存在；生存；生活","translation":"存在；生存；生活","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c1","word":"expect","pos":"verb","rank":3495,"meaning":"期待；预期；盼望","translation":"期待；预期；盼望","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60701","word":"expensive","pos":"adjective","rank":3496,"meaning":"花费的；昂贵的","translation":"花费的；昂贵的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604f8","word":"experience","pos":"noun","rank":3497,"meaning":"经验；体验；经历","translation":"经验；体验；经历","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bef","word":"experiment","pos":"noun","rank":3498,"meaning":"实验；试验","translation":"实验；试验 进行实验；做试验","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603b1","word":"explain","pos":"verb","rank":3499,"meaning":"解释；说明","translation":"解释；说明","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6089a","word":"explanation","pos":"noun","rank":3500,"meaning":"解释；解说；说明","translation":"解释；解说；说明","flags":[],"action":"keep","score":0}

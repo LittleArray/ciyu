@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f0a","word":"stir","pos":"noun","rank":1921,"meaning":"轰动；搅动；监牢","translation":"轰动；搅动；监牢 动","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6138e","word":"strap","pos":"noun","rank":1922,"meaning":"带；皮带","translation":"带；皮带 用带缚住；用带捆扎","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ab7","word":"strategic","pos":"adjective","rank":1923,"meaning":"战略的；战略上的","translation":"战略的；战略上的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b3c","word":"string","pos":"noun","rank":1924,"meaning":"线；细绳；一串","translation":"线；细绳；一串","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bd2","word":"stripe","pos":"noun","rank":1925,"meaning":"斑纹；条纹","translation":"斑纹；条纹","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bdd","word":"stroke","pos":"noun","rank":1926,"meaning":"击；敲；报时的钟声","translation":"击；敲；报时的钟声","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6141d","word":"substantial","pos":"adjective","rank":1927,"meaning":"坚固的；实质的；真实的","translation":"坚固的；实质的；真实的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61de0","word":"succession","pos":"noun","rank":1928,"meaning":"连续；继承；继任","translation":"连续；继承；继任","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bfa","word":"successive","pos":"adjective","rank":1929,"meaning":"继承的；连续的","translation":"继承的；连续的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606ce","word":"suck","pos":"verb","rank":1930,"meaning":"吸；吮；吸取","translation":"吸；吮；吸取","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607b8","word":"suicide","pos":"noun","rank":1931,"meaning":"自杀；自毁；给自己带来伤害或损失的行为","translation":"自杀；自毁；给自己带来伤害或损失的行为","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baba172044907c61bff","word":"summarize","pos":"verb","rank":1932,"meaning":"概述；总结；摘要而言","translation":"概述；总结；摘要而言","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c01","word":"summary","pos":"noun","rank":1933,"meaning":"摘要；概要","translation":"摘要；概要","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613d7","word":"sunlight","pos":"noun","rank":1934,"meaning":"日光；阳光；日照","translation":"日光；阳光；日照","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612d1","word":"sunrise","pos":"noun","rank":1935,"meaning":"日出","translation":"日出","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f7f","word":"sunset","pos":"noun","rank":1936,"meaning":"日落；晚年","translation":"日落；晚年","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf2","word":"sunshine","pos":"noun","rank":1937,"meaning":"阳光","translation":"阳光","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6172d","word":"superficial","pos":"adjective","rank":1938,"meaning":"表面的；肤浅的；浅薄的","translation":"表面的；肤浅的；浅薄的","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62749","word":"surge","pos":"noun","rank":1939,"meaning":"巨涌；汹涌；澎湃","translation":"巨涌；汹涌；澎湃 汹涌","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608c5","word":"surgery","pos":"noun","rank":1940,"meaning":"外科；外科学；手术室","translation":"外科；外科学；手术室","flags":[],"action":"keep","score":0}

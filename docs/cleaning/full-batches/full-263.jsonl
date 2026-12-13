@@ -1,0 +1,20 @@
+{"id":"57067b9ba172044907c61580","word":"cultural","pos":"adjective","rank":5261,"meaning":"文化的","translation":"文化的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61ba7","word":"disposition","pos":"noun","rank":5262,"meaning":"部署","translation":"部署","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617b1","word":"fiddle","pos":"noun","rank":5263,"meaning":"小提琴；无意识而不停地拨弄","translation":"小提琴；无意识而不停地拨弄 虚度时光；拉小提琴 拉小提琴","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6162e","word":"specially","pos":"adverb","rank":5264,"meaning":"特别地；临时地","translation":"特别地；临时地","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618b4","word":"torment","pos":"noun","rank":5265,"meaning":"痛苦","translation":"痛苦 折磨","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61650","word":"cripple","pos":"noun","rank":5266,"meaning":"跛子","translation":"跛子 削弱","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61944","word":"Olympic","pos":"adjective","rank":5267,"meaning":"奥林匹亚的；奥林匹斯山的","translation":"奥林匹亚的；奥林匹斯山的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b9da172044907c616bd","word":"prop","pos":"noun","rank":5268,"meaning":"支持者；倚靠人；道具","translation":"支持者；倚靠人；道具","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617cd","word":"frequent","pos":"adjective","rank":5269,"meaning":"时常发生的；频繁的","translation":"时常发生的；频繁的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61788","word":"luncheon","pos":"noun","rank":5270,"meaning":"午宴；正式的午餐","translation":"午宴；正式的午餐","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62abe","word":"tread","pos":"noun","rank":5271,"meaning":"踏；步态；梯级","translation":"踏；步态；梯级","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c628d1","word":"feeble","pos":"adjective","rank":5272,"meaning":"虚弱的；衰弱的；无力的","translation":"虚弱的；衰弱的；无力的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619e8","word":"hen","pos":"noun","rank":5273,"meaning":"母鸡；雌鸟","translation":"母鸡；雌鸟","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61825","word":"Indian","pos":"adjective","rank":5274,"meaning":"印度的；印度人的；印第安人的","translation":"印度的；印度人的；印第安人的 印度人","flags":["taboo:high","proper_noun:low"],"action":"llm_rewrite","score":53}
+{"id":"57067b9ba172044907c61581","word":"cynical","pos":"adjective","rank":5275,"meaning":"愤世嫉俗的","translation":"愤世嫉俗的","flags":[],"action":"keep","score":0}
+{"id":"57067c45a172044907c652bb","word":"mercury","pos":"noun","rank":5276,"meaning":"水银；汞；墨丘利神(众神的信使)","translation":"水银；汞；墨丘利神(众神的信使)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba5a172044907c61931","word":"opposition","pos":"noun","rank":5277,"meaning":"反对；敌对；相反","translation":"反对；敌对；相反","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61952","word":"uncertain","pos":"adjective","rank":5278,"meaning":"无常的；不确定的；不可预测的","translation":"无常的；不确定的；不可预测的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616f3","word":"vein","pos":"noun","rank":5279,"meaning":"血管；静脉；叶脉","translation":"血管；静脉；叶脉","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61655","word":"verge","pos":"verb","rank":5280,"meaning":"濒临","translation":"濒临 边缘","flags":[],"action":"keep","score":0}

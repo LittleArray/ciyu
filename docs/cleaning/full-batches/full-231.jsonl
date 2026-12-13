@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60582","word":"heavy","pos":"adjective","rank":4621,"meaning":"重的；繁重的；巨大的","translation":"重的；繁重的；巨大的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606ef","word":"battle","pos":"noun","rank":4622,"meaning":"战役(指大规模会战)；战争","translation":"战役(指大规模会战)；战争 作战；战斗","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b72a172044907c605ad","word":"immediately","pos":"adverb","rank":4623,"meaning":"立即；马上；直接地","translation":"立即；马上；直接地","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60580","word":"address","pos":"noun","rank":4624,"meaning":"地址；致辞；演讲","translation":"地址；致辞；演讲","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605e7","word":"nature","pos":"noun","rank":4625,"meaning":"自然；自然界；大自然","translation":"自然；自然界；大自然","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60539","word":"treat","pos":"noun","rank":4626,"meaning":"宴请；款待；请客","translation":"宴请；款待；请客 视为","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6067c","word":"coat","pos":"noun","rank":4627,"meaning":"外套；(动物的)皮毛；(植物的)表皮","translation":"外套；(动物的)皮毛；(植物的)表皮","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60571","word":"excited","pos":"adjective","rank":4628,"meaning":"兴奋的","translation":"兴奋的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60636","word":"hero","pos":"noun","rank":4629,"meaning":"英雄；男主角；男主人公","translation":"英雄；男主角；男主人公","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606d2","word":"moon","pos":"noun","rank":4630,"meaning":"月球；月亮；卫星","translation":"月球；月亮；卫星","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605cd","word":"match","pos":"noun","rank":4631,"meaning":"火柴；比赛；竞赛","translation":"火柴；比赛；竞赛","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605fb","word":"beyond","pos":"preposition","rank":4632,"meaning":"在(到)...较远的一边；超过；那一边","translation":"在(到)...较远的一边；超过；那一边 在远处 远处","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b73a172044907c606c7","word":"stage","pos":"noun","rank":4633,"meaning":"舞台；戏剧；活动场所","translation":"舞台；戏剧；活动场所","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6073f","word":"bridge","pos":"noun","rank":4634,"meaning":"桥；船桥；鼻梁","translation":"桥；船桥；鼻梁","flags":[],"action":"keep","score":0}
+{"id":"57067c43a172044907c651d3","word":"apparently","pos":"adverb","rank":4635,"meaning":"显然地","translation":"显然地","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60586","word":"apologize","pos":"verb","rank":4636,"meaning":"道歉；辩白","translation":"道歉；辩白","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605cc","word":"perfectly","pos":"adjective","rank":4637,"meaning":"极佳地；完美的","translation":"极佳地；完美的 很；完全","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6070d","word":"nurse","pos":"noun","rank":4638,"meaning":"护士；保姆","translation":"护士；保姆 护理；看护 照料","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60594","word":"allow","pos":"verb","rank":4639,"meaning":"允许；承认","translation":"允许；承认","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606af","word":"pool","pos":"noun","rank":4640,"meaning":"池；撞球；联营","translation":"池；撞球；联营","flags":[],"action":"keep","score":0}

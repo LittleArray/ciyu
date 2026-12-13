@@ -1,0 +1,20 @@
+{"id":"57067ba0a172044907c6174e","word":"dove","pos":"noun","rank":3041,"meaning":"鸽子","translation":"鸽子 的过去式","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c623c8","word":"dual","pos":"adjective","rank":3042,"meaning":"双的；二重的；双重","translation":"双的；二重的；双重","flags":[],"action":"keep","score":0}
+{"id":"57067c3ba172044907c64f22","word":"dynasty","pos":"noun","rank":3043,"meaning":"朝代；王朝","translation":"朝代；王朝","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61783","word":"elite","pos":"noun","rank":3044,"meaning":"精华；精锐；中坚分子","translation":"精华；精锐；中坚分子","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61da4","word":"enrich","pos":"verb","rank":3045,"meaning":"使富足；使肥沃；装饰","translation":"使富足；使肥沃；装饰","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612dd","word":"erase","pos":"verb","rank":3046,"meaning":"抹去；擦掉；消磁","translation":"抹去；擦掉；消磁","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c0a","word":"excel","pos":"verb","rank":3047,"meaning":"优秀；胜过他人","translation":"优秀；胜过他人","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630ba","word":"factual","pos":"adjective","rank":3048,"meaning":"事实的；实际的","translation":"事实的；实际的","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c623fe","word":"fossil","pos":"noun","rank":3049,"meaning":"化石；僵化的事物","translation":"化石；僵化的事物 化石的；陈腐的","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8fa172044907c6114b","word":"gamble","pos":"noun","rank":3050,"meaning":"冒险","translation":"冒险 赌博；投机；孤注一掷","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61876","word":"gender","pos":"noun","rank":3051,"meaning":"性；性别；性交","translation":"性；性别；性交","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62b1f","word":"geology","pos":"noun","rank":3052,"meaning":"地质学；地质概况","translation":"地质学；地质概况","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60808","word":"gorgeous","pos":"adjective","rank":3053,"meaning":"华丽的；灿烂的","translation":"华丽的；灿烂的","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618a8","word":"grin","pos":"noun","rank":3054,"meaning":"露齿笑；裂口笑","translation":"露齿笑；裂口笑 露齿而笑","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62b22","word":"handbook","pos":"noun","rank":3055,"meaning":"手册；便览","translation":"手册；便览","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613d3","word":"heir","pos":"noun","rank":3056,"meaning":"继承人；后嗣","translation":"继承人；后嗣","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60639","word":"insane","pos":"adjective","rank":3057,"meaning":"患精神病的；精神病患者的；极愚蠢的","translation":"患精神病的；精神病患者的；极愚蠢的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61517","word":"irony","pos":"noun","rank":3058,"meaning":"反话；讽刺；讽刺之事","translation":"反话；讽刺；讽刺之事","flags":[],"action":"keep","score":0}
+{"id":"57067be6a172044907c6317e","word":"irrigate","pos":"verb","rank":3059,"meaning":"灌溉；修水利；冲洗伤口","translation":"灌溉；修水利；冲洗伤口","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ad4","word":"jog","pos":"noun","rank":3060,"meaning":"轻推；轻撞；漫步","translation":"轻推；轻撞；漫步 轻推","flags":[],"action":"keep","score":0}

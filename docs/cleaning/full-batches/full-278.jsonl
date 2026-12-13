@@ -1,0 +1,20 @@
+{"id":"57067bc6a172044907c62578","word":"wildlife","pos":"noun","rank":5561,"meaning":"野生动植物","translation":"野生动植物","flags":[],"action":"keep","score":0}
+{"id":"57067c4ba172044907c65517","word":"democrat","pos":"noun","rank":5562,"meaning":"民主党人","translation":"民主党人 美国民主党的","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c626a6","word":"waterfall","pos":"noun","rank":5563,"meaning":"瀑布；瀑布似的东西","translation":"瀑布；瀑布似的东西","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bc3a172044907c624cf","word":"checkpoint","pos":"noun","rank":5564,"meaning":"检查站；车站的行李房","translation":"检查站；车站的行李房","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c6269f","word":"chopsticks","pos":"noun","rank":5565,"meaning":"筷子","translation":"筷子","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627fa","word":"postal","pos":"adjective","rank":5566,"meaning":"邮政的；邮局的","translation":"邮政的；邮局的","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c62653","word":"firewood","pos":"noun","rank":5567,"meaning":"木柴；柴火","translation":"木柴；柴火","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c6256a","word":"fitness","pos":"noun","rank":5568,"meaning":"适当；适切性","translation":"适当；适切性","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c6297a","word":"Midwest","pos":"noun","rank":5569,"meaning":"中西部","translation":"中西部","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bcba172044907c62796","word":"premium","pos":"noun","rank":5570,"meaning":"额外费用；奖金；奖赏","translation":"额外费用；奖金；奖赏","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d40","word":"agriculture","pos":"noun","rank":5571,"meaning":"农业；农艺；农学","translation":"农业；农艺；农学","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c62229","word":"heroism","pos":"noun","rank":5572,"meaning":"英雄品质；英勇；勇敢的事迹","translation":"英雄品质；英勇；勇敢的事迹","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c627b8","word":"administrative","pos":"noun","rank":5573,"meaning":"行政法庭","translation":"行政法庭；行政法","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c627ac","word":"consecutive","pos":"adjective","rank":5574,"meaning":"连续的；联贯的","translation":"连续的；联贯的","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c62553","word":"pianist","pos":"noun","rank":5575,"meaning":"钢琴家；钢琴演奏家","translation":"钢琴家；钢琴演奏家","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62791","word":"relaxation","pos":"noun","rank":5576,"meaning":"松弛；放宽；缓和","translation":"松弛；放宽；缓和","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c6266c","word":"startling","pos":"adjective","rank":5577,"meaning":"令人吃惊的","translation":"令人吃惊的","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62bf9","word":"Chile","pos":"noun","rank":5578,"meaning":"智利","translation":"智利","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bcba172044907c62722","word":"plausible","pos":"adjective","rank":5579,"meaning":"似是而非的","translation":"似是而非的","flags":[],"action":"keep","score":0}
+{"id":"57067bcaa172044907c626ee","word":"porcelain","pos":"noun","rank":5580,"meaning":"瓷器；瓷","translation":"瓷器；瓷 瓷制的；精美的","flags":[],"action":"keep","score":0}

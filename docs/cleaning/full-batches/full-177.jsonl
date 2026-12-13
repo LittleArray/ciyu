@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60448","word":"fix","pos":"verb","rank":3541,"meaning":"使固定；装置；修理","translation":"使固定；装置；修理","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b5a","word":"flag","pos":"noun","rank":3542,"meaning":"旗；标记","translation":"旗；标记 标记","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60640","word":"flight","pos":"noun","rank":3543,"meaning":"飞行；逃走；飞跃","translation":"飞行；逃走；飞跃","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60426","word":"floor","pos":"noun","rank":3544,"meaning":"(房间；走廊等的)地面；地板","translation":"(房间；走廊等的)地面；地板","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c609d8","word":"flower","pos":"noun","rank":3545,"meaning":"花；开花的植物；花卉","translation":"花；开花的植物；花卉","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603ab","word":"follow","pos":"verb","rank":3546,"meaning":"跟随；追随；沿...而行","translation":"跟随；追随；沿...而行","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b7ea172044907c60b64","word":"fond","pos":"adjective","rank":3547,"meaning":"喜爱的；多情的；喜欢的","translation":"喜爱的；多情的；喜欢的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60399","word":"food","pos":"noun","rank":3548,"meaning":"食物；养料","translation":"食物；养料","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6047c","word":"fool","pos":"noun","rank":3549,"meaning":"愚人；白痴；莽汉","translation":"愚人；白痴；莽汉","flags":["taboo:high"],"action":"llm_rewrite","score":50}
+{"id":"57067b79a172044907c6095c","word":"foolish","pos":"adjective","rank":3550,"meaning":"愚蠢的；傻的；笨的","translation":"愚蠢的；傻的；笨的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604de","word":"foot","pos":"noun","rank":3551,"meaning":"足；底部；英尺","translation":"足；底部；英尺","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60889","word":"football","pos":"noun","rank":3552,"meaning":"足球；橄榄球","translation":"足球；橄榄球","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601c3","word":"for","pos":"preposition","rank":3553,"meaning":"(表示目的)为了；因为；至于","translation":"(表示目的)为了；因为；至于","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c608e8","word":"foreign","pos":"adjective","rank":3554,"meaning":"外国的；外交的；外国产的","translation":"外国的；外交的；外国产的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b4a","word":"forest","pos":"noun","rank":3555,"meaning":"森林；林木；御猎场","translation":"森林；林木；御猎场 森林的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60425","word":"forever","pos":"adverb","rank":3556,"meaning":"永远；永恒；永久","translation":"永远；永恒；永久","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602cf","word":"forget","pos":"verb","rank":3557,"meaning":"忘记；忽略","translation":"忘记；忽略 忘记；忘形","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6049e","word":"forgive","pos":"verb","rank":3558,"meaning":"原谅；饶恕；宽免(某人)之债务","translation":"原谅；饶恕；宽免(某人)之债务","flags":["someone_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}
+{"id":"57067b8fa172044907c610d6","word":"fork","pos":"noun","rank":3559,"meaning":"叉；耙；叉形物","translation":"叉；耙；叉形物","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605dd","word":"form","pos":"noun","rank":3560,"meaning":"形状；形态；外形","translation":"形状；形态；外形","flags":[],"action":"keep","score":0}

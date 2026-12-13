@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60dca","word":"ritual","pos":"noun","rank":4961,"meaning":"典礼；(宗教)仪式；礼节","translation":"典礼；(宗教)仪式；礼节 典礼的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60e94","word":"custom","pos":"noun","rank":4962,"meaning":"习惯；风俗；海关","translation":"习惯；风俗；海关","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f26","word":"grandson","pos":"noun","rank":4963,"meaning":"孙子","translation":"孙子","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610ba","word":"stab","pos":"noun","rank":4964,"meaning":"刺；刺伤的伤口；一阵突然而强烈的感觉","translation":"刺；刺伤的伤口；一阵突然而强烈的感觉","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61297","word":"savage","pos":"adjective","rank":4965,"meaning":"野蛮的；未开化的；凶猛的","translation":"野蛮的；未开化的；凶猛的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f2c","word":"shrimp","pos":"noun","rank":4966,"meaning":"小虾","translation":"小虾 捕虾","flags":[],"action":"keep","score":0}
+{"id":"57067c4ca172044907c65538","word":"cape","pos":"noun","rank":4967,"meaning":"海角；岬","translation":"海角；岬","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61094","word":"relative","pos":"noun","rank":4968,"meaning":"亲戚；关系词；相关物","translation":"亲戚；关系词；相关物","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f83","word":"determine","pos":"verb","rank":4969,"meaning":"决定；确定；测定","translation":"决定；确定；测定","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60db4","word":"hack","pos":"verb","rank":4970,"meaning":"砍","translation":"砍 出租","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f9b","word":"compare","pos":"verb","rank":4971,"meaning":"比较；相比；比喻","translation":"比较；相比；比喻 比较","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60efd","word":"furious","pos":"adjective","rank":4972,"meaning":"狂怒的；狂暴的；激烈的","translation":"狂怒的；狂暴的；激烈的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe1","word":"improve","pos":"verb","rank":4973,"meaning":"改善；改进","translation":"改善；改进","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e52","word":"reunion","pos":"noun","rank":4974,"meaning":"团圆；重聚","translation":"团圆；重聚","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614ec","word":"tick","pos":"noun","rank":4975,"meaning":"滴答声；记号；勾号","translation":"滴答声；记号；勾号","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6129e","word":"Ohio","pos":"noun","rank":4976,"meaning":"俄亥俄州(美国州名)","translation":"俄亥俄州(美国州名)","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}
+{"id":"57067b8da172044907c60ec4","word":"salute","pos":"noun","rank":4977,"meaning":"(尤指军队等之)举手礼；升降旗致敬；呜礼炮等","translation":"(尤指军队等之)举手礼；升降旗致敬；呜礼炮等","flags":["grammar_note:high","typo:high"],"action":"auto_fix","score":55}
+{"id":"57067c33a172044907c64cb6","word":"stern","pos":"adjective","rank":4978,"meaning":"严厉的；苛刻的","translation":"严厉的；苛刻的 船尾","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ee0","word":"briefcase","pos":"noun","rank":4979,"meaning":"(扁平的；柔韧的；装文件","translation":"(扁平的；柔韧的；装文件","flags":["trunc_paren:high","leading_paren_cut:high"],"action":"auto_fix","score":80}
+{"id":"57067b8da172044907c60fc4","word":"presume","pos":"verb","rank":4980,"meaning":"假定；假设；认为","translation":"假定；假设；认为","flags":[],"action":"keep","score":0}

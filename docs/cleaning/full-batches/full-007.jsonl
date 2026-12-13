@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c6089c","word":"shift","pos":"noun","rank":141,"meaning":"移动；轮班；移位","translation":"移动；轮班；移位","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cc8","word":"alternative","pos":"noun","rank":142,"meaning":"二中择一；可供选择的办法；事物","translation":"二中择一；可供选择的办法；事物 选择性的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6055a","word":"apartment","pos":"noun","rank":143,"meaning":"公寓住宅；单元住宅；房间","translation":"公寓住宅；单元住宅；房间","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b7b","word":"appeal","pos":"noun","rank":144,"meaning":"请求；呼吁；上诉","translation":"请求；呼吁；上诉","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60662","word":"assume","pos":"verb","rank":145,"meaning":"假定；设想；采取","translation":"假定；设想；采取","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61064","word":"capacity","pos":"noun","rank":146,"meaning":"容量；生产量；智能","translation":"容量；生产量；智能","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c60","word":"communication","pos":"noun","rank":147,"meaning":"传达；信息；交通","translation":"传达；信息；交通","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60732","word":"complicated","pos":"adjective","rank":148,"meaning":"复杂的；难解的","translation":"复杂的；难解的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6072a","word":"concern","pos":"verb","rank":149,"meaning":"涉及；关系到","translation":"涉及；关系到 (利害)关系；关心","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614c4","word":"considerable","pos":"adjective","rank":150,"meaning":"相当大(或多)的；值得考虑的；相当可观的","translation":"相当大(或多)的；值得考虑的；相当可观的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8fa172044907c610fb","word":"consideration","pos":"noun","rank":151,"meaning":"体谅；考虑；需要考虑的事项","translation":"体谅；考虑；需要考虑的事项","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6053d","word":"contact","pos":"noun","rank":152,"meaning":"接触；联系","translation":"接触；联系 接触；联系","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609fb","word":"crisis","pos":"noun","rank":153,"meaning":"疾病的转折点(或转好或恶化)；决定性时刻；危机","translation":"疾病的转折点(或转好或恶化)；决定性时刻；危机","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b79a172044907c6097f","word":"current","pos":"adjective","rank":154,"meaning":"当前的；通用的；流通的","translation":"当前的；通用的；流通的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61451","word":"decade","pos":"noun","rank":155,"meaning":"十年；十","translation":"十年；十","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618a6","word":"differ","pos":"verb","rank":156,"meaning":"不一致；不同","translation":"不一致；不同","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62916","word":"distinguish","pos":"verb","rank":157,"meaning":"区别；辨别","translation":"区别；辨别","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61be0","word":"entitle","pos":"verb","rank":158,"meaning":"给...权利(或资格)；给...题名；给...称号","translation":"给...权利(或资格)；给...题名；给...称号 授权","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b8ca172044907c60dfc","word":"establish","pos":"verb","rank":159,"meaning":"建立；设立；安置","translation":"建立；设立；安置","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606c0","word":"harm","pos":"verb","rank":160,"meaning":"伤害；损害","translation":"伤害；损害 伤害；损害","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60dc6","word":"factor","pos":"noun","rank":81,"meaning":"因素；要素；因数","translation":"因素；要素；因数","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bea","word":"limited","pos":"adjective","rank":82,"meaning":"有限的；狭窄的；缺乏创见的","translation":"有限的；狭窄的；缺乏创见的 高级快车","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60921","word":"performance","pos":"noun","rank":83,"meaning":"履行；执行；成绩","translation":"履行；执行；成绩","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b78a172044907c608eb","word":"potential","pos":"adjective","rank":84,"meaning":"潜在的；可能的；势的","translation":"潜在的；可能的；势的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c6e","word":"profit","pos":"noun","rank":85,"meaning":"利润；益处；得益","translation":"利润；益处；得益 得益","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6078c","word":"project","pos":"noun","rank":86,"meaning":"计划；方案；事业","translation":"计划；方案；事业","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e11","word":"reserve","pos":"noun","rank":87,"meaning":"储备(物)；储藏量；预备队","translation":"储备(物)；储藏量；预备队 储备","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c608f0","word":"specific","pos":"adjective","rank":88,"meaning":"特效药；细节","translation":"特效药；细节 详细而精确的；明确的","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b78a172044907c608d7","word":"threat","pos":"noun","rank":89,"meaning":"恐吓；凶兆；威胁","translation":"恐吓；凶兆；威胁","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60630","word":"account","pos":"noun","rank":90,"meaning":"计算；帐目；说明","translation":"计算；帐目；说明","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067b8da172044907c60feb","word":"application","pos":"noun","rank":91,"meaning":"请求；申请；申请表","translation":"请求；申请；申请表","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60afa","word":"apply","pos":"verb","rank":92,"meaning":"申请；应用","translation":"申请；应用 申请；适用","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6093a","word":"argument","pos":"noun","rank":93,"meaning":"争论；辩论；论据","translation":"争论；辩论；论据","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f6","word":"belief","pos":"noun","rank":94,"meaning":"信任；信心；信仰","translation":"信任；信心；信仰","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60914","word":"cancel","pos":"verb","rank":95,"meaning":"取消；删去","translation":"取消；删去","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605ef","word":"career","pos":"noun","rank":96,"meaning":"(原意:道路；轨道)事业；生涯","translation":"(原意:道路；轨道)事业；生涯","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c6093b","word":"challenge","pos":"noun","rank":97,"meaning":"挑战","translation":"挑战 向...挑战","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f65","word":"compound","pos":"noun","rank":98,"meaning":"混合物；化合物","translation":"混合物；化合物 复合的 混合；配合","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c7b","word":"comprehension","pos":"noun","rank":99,"meaning":"理解；包含","translation":"理解；包含","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6160f","word":"cope","pos":"verb","rank":100,"meaning":"(善于)应付；(善于)处理","translation":"(善于)应付；(善于)处理","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

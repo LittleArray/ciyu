@@ -1,0 +1,20 @@
+{"id":"57067bd3a172044907c62a84","word":"siege","pos":"noun","rank":2981,"meaning":"包围；围城；长期努力","translation":"包围；围城；长期努力","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c48","word":"skyscraper","pos":"noun","rank":2982,"meaning":"摩天楼；高丛的烟囱","translation":"摩天楼；高丛的烟囱","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c6266e","word":"sparkle","pos":"verb","rank":2983,"meaning":"发火花；(使)闪耀；(香槟酒等)发泡","translation":"发火花；(使)闪耀；(香槟酒等)发泡","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b98a172044907c613bf","word":"splash","pos":"noun","rank":2984,"meaning":"溅；飞溅；斑点","translation":"溅；飞溅；斑点 溅","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6141c","word":"spontaneous","pos":"adjective","rank":2985,"meaning":"自发的；自然产生的","translation":"自发的；自然产生的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b7a","word":"straightforward","pos":"adverb","rank":2986,"meaning":"正直地","translation":"正直地","flags":[],"action":"keep","score":0}
+{"id":"57067bcaa172044907c626e4","word":"stride","pos":"verb","rank":2987,"meaning":"大步走(过)；跨过；大步行走","translation":"大步走(过)；跨过；大步行走 步幅","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bc1a172044907c623a2","word":"strive","pos":"verb","rank":2988,"meaning":"努力；奋斗；力争","translation":"努力；奋斗；力争","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dd3","word":"telecommunication","pos":"noun","rank":2989,"meaning":"电","translation":"电；电讯信局","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bd3","word":"throughout","pos":"preposition","rank":2990,"meaning":"遍及；贯穿","translation":"遍及；贯穿 到处；始终","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6160b","word":"toll","pos":"noun","rank":2991,"meaning":"通行税(费)；费；代价","translation":"通行税(费)；费；代价","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba6a172044907c619fd","word":"transit","pos":"noun","rank":2992,"meaning":"经过；通行；搬运","translation":"经过；通行；搬运","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a52","word":"trifle","pos":"noun","rank":2993,"meaning":"琐事；少量；蛋糕","translation":"琐事；少量；蛋糕","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c621b5","word":"trolley","pos":"noun","rank":2994,"meaning":"电车；(电车)滚轮；手推车","translation":"电车；(电车)滚轮；手推车","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bcba172044907c62712","word":"undermine","pos":"verb","rank":2995,"meaning":"破坏","translation":"破坏","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c6229a","word":"vendor","pos":"noun","rank":2996,"meaning":"卖主","translation":"卖主","flags":[],"action":"keep","score":0}
+{"id":"57067beca172044907c633e6","word":"veto","pos":"noun","rank":2997,"meaning":"否决；禁止；否决权","translation":"否决；禁止；否决权 否决","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cec","word":"ward","pos":"noun","rank":2998,"meaning":"守卫；保卫；保护","translation":"守卫；保卫；保护","flags":[],"action":"keep","score":0}
+{"id":"57067c03a172044907c63c0a","word":"watertight","pos":"adjective","rank":2999,"meaning":"不漏水的；水密的","translation":"不漏水的；水密的","flags":[],"action":"keep","score":0}
+{"id":"57067bfba172044907c638b0","word":"zoology","pos":"noun","rank":3000,"meaning":"动物学；生态","translation":"动物学；生态","flags":[],"action":"keep","score":0}

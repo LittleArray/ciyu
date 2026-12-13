@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c61082","word":"banana","pos":"noun","rank":3181,"meaning":"香蕉","translation":"香蕉","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605bc","word":"bank","pos":"noun","rank":3182,"meaning":"银行；堤；岸","translation":"银行；堤；岸","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6076b","word":"base","pos":"noun","rank":3183,"meaning":"底部；基础；根据地","translation":"底部；基础；根据地","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067bcba172044907c62707","word":"basin","pos":"noun","rank":3184,"meaning":"盆；盆地；水池","translation":"盆；盆地；水池","flags":["dup_sense:medium"],"action":"auto_fix","score":8}
+{"id":"57067b82a172044907c60c73","word":"basket","pos":"noun","rank":3185,"meaning":"篮；一篮","translation":"篮；一篮","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c94","word":"basketball","pos":"noun","rank":3186,"meaning":"篮球；篮球运动","translation":"篮球；篮球运动","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6077d","word":"bath","pos":"noun","rank":3187,"meaning":"沐浴；浴室","translation":"沐浴；浴室","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60538","word":"bathroom","pos":"noun","rank":3188,"meaning":"浴室；盥洗室","translation":"浴室；盥洗室","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601c9","word":"be","pos":"auxiliary","rank":3189,"meaning":"是；在；存在","translation":"是；在；存在","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6066c","word":"beach","pos":"noun","rank":3190,"meaning":"海滩","translation":"海滩","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603d6","word":"beat","pos":"noun","rank":3191,"meaning":"敲打；拍子；巡逻区域","translation":"敲打；拍子；巡逻区域 打","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60310","word":"beautiful","pos":"adjective","rank":3192,"meaning":"美丽的；很好的","translation":"美丽的；很好的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605f1","word":"beauty","pos":"noun","rank":3193,"meaning":"美；美景；美好的东西","translation":"美；美景；美好的东西","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c6022a","word":"because","pos":"conjunction","rank":3194,"meaning":"因为","translation":"因为","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c6","word":"become","pos":"verb","rank":3195,"meaning":"变成；成为；变得","translation":"变成；成为；变得 适合","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60367","word":"bed","pos":"noun","rank":3196,"meaning":"床；基础；路基","translation":"床；基础；路基","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609b4","word":"beef","pos":"noun","rank":3197,"meaning":"牛肉","translation":"牛肉","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6054c","word":"beer","pos":"noun","rank":3198,"meaning":"啤酒","translation":"啤酒","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60229","word":"before","pos":"preposition","rank":3199,"meaning":"在前；以前","translation":"在前；以前 在...之前 在...之前；与其...宁可","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6059d","word":"beg","pos":"verb","rank":3200,"meaning":"请求；乞求","translation":"请求；乞求","flags":[],"action":"keep","score":0}

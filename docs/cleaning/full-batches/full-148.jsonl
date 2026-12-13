@@ -1,0 +1,20 @@
+{"id":"57067bbba172044907c62129","word":"paradox","pos":"noun","rank":2961,"meaning":"似非而是的论点；自相矛盾的话","translation":"似非而是的论点；自相矛盾的话","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62971","word":"patent","pos":"noun","rank":2962,"meaning":"专利权；执照；专利品","translation":"专利权；执照；专利品 特许的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61301","word":"payroll","pos":"noun","rank":2963,"meaning":"薪水册","translation":"薪水册","flags":[],"action":"keep","score":0}
+{"id":"57067bfaa172044907c637f7","word":"persevere","pos":"verb","rank":2964,"meaning":"坚持","translation":"坚持","flags":[],"action":"keep","score":0}
+{"id":"57067bfda172044907c63979","word":"pessimism","pos":"noun","rank":2965,"meaning":"悲观；悲观主义","translation":"悲观；悲观主义","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fc3","word":"petty","pos":"adjective","rank":2966,"meaning":"小的；不重要的；小规模的","translation":"小的；不重要的；小规模的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61419","word":"pirate","pos":"noun","rank":2967,"meaning":"海盗；盗印者；盗版者","translation":"海盗；盗印者；盗版者","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61091","word":"pistol","pos":"noun","rank":2968,"meaning":"手枪","translation":"手枪","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ee5","word":"plague","pos":"noun","rank":2969,"meaning":"瘟疫；麻烦；苦恼","translation":"瘟疫；麻烦；苦恼","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61525","word":"plumbing","pos":"noun","rank":2970,"meaning":"铅工业；铅管品制造","translation":"铅工业；铅管品制造","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c62031","word":"proclaim","pos":"verb","rank":2971,"meaning":"宣布；声明；显示","translation":"宣布；声明；显示","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62faf","word":"proficient","pos":"noun","rank":2972,"meaning":"精通","translation":"精通","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e93","word":"prose","pos":"noun","rank":2973,"meaning":"散文","translation":"散文","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62127","word":"proverb","pos":"noun","rank":2974,"meaning":"谚语","translation":"谚语","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a57","word":"reap","pos":"verb","rank":2975,"meaning":"收割；收获","translation":"收割；收获","flags":[],"action":"keep","score":0}
+{"id":"57067baaa172044907c61b24","word":"refrain","pos":"noun","rank":2976,"meaning":"重复；叠句；副歌","translation":"重复；叠句；副歌 节制","flags":[],"action":"keep","score":0}
+{"id":"57067bfda172044907c6399a","word":"renovate","pos":"verb","rank":2977,"meaning":"革新；刷新；修复","translation":"革新；刷新；修复","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61773","word":"runway","pos":"noun","rank":2978,"meaning":"飞机跑道；斜坡跑道；河道","translation":"飞机跑道；斜坡跑道；河道","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608af","word":"secretary","pos":"noun","rank":2979,"meaning":"秘书；书记；部长","translation":"秘书；书记；部长","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617ba","word":"shuttle","pos":"noun","rank":2980,"meaning":"往返汽车(列车；飞机)；航天飞机","translation":"往返汽车(列车；飞机)；航天飞机","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

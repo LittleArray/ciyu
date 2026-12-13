@@ -1,0 +1,20 @@
+{"id":"57067c33a172044907c64cc0","word":"biscuit","pos":"noun","rank":2801,"meaning":"饼干；小点心","translation":"饼干；小点心","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c6040c","word":"bitch","pos":"noun","rank":2802,"meaning":"母狗；母狼；母狐","translation":"母狗；母狼；母狐","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f89","word":"blond","pos":"adjective","rank":2803,"meaning":"金发的","translation":"金发的 白肤碧眼金发的人","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c0d","word":"blonde","pos":"adjective","rank":2804,"meaning":"色白的；碧眼的","translation":"色白的；碧眼的 金发碧眼的女人","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618d8","word":"blossom","pos":"noun","rank":2805,"meaning":"花(尤指结果实者)；花开的状态；兴旺期","translation":"花(尤指结果实者)；花开的状态；兴旺期 开花","flags":["definitional_calque:medium","grammar_note:high"],"action":"llm_rewrite","score":40}
+{"id":"57067b8ea172044907c61042","word":"bonus","pos":"noun","rank":2806,"meaning":"奖金；红利","translation":"奖金；红利","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c97","word":"booth","pos":"noun","rank":2807,"meaning":"货摊；售货亭；棚","translation":"货摊；售货亭；棚","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617f5","word":"bowel","pos":"noun","rank":2808,"meaning":"肠","translation":"肠 内部；同情心","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61448","word":"brag","pos":"noun","rank":2809,"meaning":"吹牛","translation":"吹牛","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f5b","word":"bribe","pos":"noun","rank":2810,"meaning":"贿赂","translation":"贿赂 贿赂；向...行贿","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c62411","word":"bridegroom","pos":"noun","rank":2811,"meaning":"新郎","translation":"新郎","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62964","word":"brochure","pos":"noun","rank":2812,"meaning":"小册子","translation":"小册子","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618bf","word":"broker","pos":"noun","rank":2813,"meaning":"掮客；经纪人","translation":"掮客；经纪人","flags":["rare_gloss:low"],"action":"review","score":8}
+{"id":"57067ba6a172044907c619da","word":"brunch","pos":"noun","rank":2814,"meaning":"早午餐","translation":"早午餐","flags":[],"action":"keep","score":0}
+{"id":"57067c48a172044907c653b8","word":"buck","pos":"noun","rank":2815,"meaning":"元；雄鹿；公羊","translation":"元；雄鹿；公羊","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6145a","word":"buckle","pos":"noun","rank":2816,"meaning":"带扣","translation":"带扣 扣住；变弯曲","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61633","word":"bulletin","pos":"noun","rank":2817,"meaning":"公告；报告","translation":"公告；报告","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61780","word":"bumper","pos":"noun","rank":2818,"meaning":"缓冲器；保险杆","translation":"缓冲器；保险杆；丰收的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61821","word":"bypass","pos":"noun","rank":2819,"meaning":"旁路","translation":"旁路 设旁路；迂回","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61ed9","word":"bystander","pos":"noun","rank":2820,"meaning":"看热闹的人；旁观者","translation":"看热闹的人；旁观者","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}

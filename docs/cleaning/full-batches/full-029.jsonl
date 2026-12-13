@@ -1,0 +1,20 @@
+{"id":"57067bada172044907c61d0f","word":"indifferent","pos":"adjective","rank":581,"meaning":"无关紧要的","translation":"无关紧要的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bd5","word":"indispensable","pos":"noun","rank":582,"meaning":"不可缺少之物","translation":"不可缺少之物 不可缺少的；绝对必要的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ef1","word":"inevitable","pos":"adjective","rank":583,"meaning":"不可避免的；必然的","translation":"不可避免的；必然的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac2","word":"intelligent","pos":"adjective","rank":584,"meaning":"聪明的；伶俐的；有才智的","translation":"聪明的；伶俐的；有才智的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aab","word":"intensity","pos":"noun","rank":585,"meaning":"强烈；剧烈；强度 亮度","translation":"强烈；剧烈；强度 亮度","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a09","word":"interpret","pos":"verb","rank":586,"meaning":"解释；说明；口译","translation":"解释；说明；口译","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611cd","word":"introduction","pos":"noun","rank":587,"meaning":"介绍；传入；初步","translation":"介绍；传入；初步","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61852","word":"isolate","pos":"verb","rank":588,"meaning":"使隔离；使孤立；使绝缘","translation":"使隔离；使孤立；使绝缘","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60be6","word":"jam","pos":"noun","rank":589,"meaning":"果酱；拥挤；堵塞","translation":"果酱；拥挤；堵塞","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6099a","word":"judgment","pos":"noun","rank":590,"meaning":"判断","translation":"判断","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6180f","word":"judgement","pos":"noun","rank":591,"meaning":"审判；判决；判断力","translation":"审判；判决；判断力","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc7","word":"latter","pos":"adjective","rank":592,"meaning":"后面的；(两者中)后者的；较后的","translation":"后面的；(两者中)后者的；较后的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60d13","word":"launch","pos":"noun","rank":593,"meaning":"下水；汽艇；发射","translation":"下水；汽艇；发射","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6086b","word":"leading","pos":"adjective","rank":594,"meaning":"领导的；第一位的；最主要的","translation":"领导的；第一位的；最主要的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c7b","word":"lean","pos":"noun","rank":595,"meaning":"倾斜；倾斜度；倚靠","translation":"倾斜；倾斜度；倚靠","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a8c","word":"leisure","pos":"noun","rank":596,"meaning":"空闲；闲暇；悠闲","translation":"空闲；闲暇；悠闲","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61615","word":"licence","pos":"noun","rank":597,"meaning":"执照；许可证；特许","translation":"执照；许可证；特许 许可","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60781","word":"license","pos":"noun","rank":598,"meaning":"许可(证)；执照","translation":"许可(证)；执照 许可；特许 许可","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c6086c","word":"location","pos":"noun","rank":599,"meaning":"位置；场所；特定区域","translation":"位置；场所；特定区域","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6114e","word":"manual","pos":"noun","rank":600,"meaning":"手册；指南","translation":"手册；指南 手的；手动的","flags":[],"action":"keep","score":0}

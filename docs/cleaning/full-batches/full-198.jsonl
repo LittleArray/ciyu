@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6032c","word":"person","pos":"noun","rank":3961,"meaning":"人；身体；容貌","translation":"人；身体；容貌","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c6040e","word":"personal","pos":"adjective","rank":3962,"meaning":"私人的；个人的；亲自的","translation":"私人的；个人的；亲自的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e2","word":"pet","pos":"noun","rank":3963,"meaning":"宠物；受宠爱的人；不悦","translation":"宠物；受宠爱的人；不悦 宠爱的","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c60341","word":"phone","pos":"noun","rank":3964,"meaning":"电话；电话机","translation":"电话；电话机 (给...)打电话","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608bc","word":"photo","pos":"noun","rank":3965,"meaning":"照片","translation":"照片","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ccc","word":"photograph","pos":"noun","rank":3966,"meaning":"照片","translation":"照片","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f29","word":"physics","pos":"noun","rank":3967,"meaning":"物理学","translation":"物理学","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a22","word":"piano","pos":"noun","rank":3968,"meaning":"钢琴","translation":"钢琴","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6032a","word":"pick","pos":"noun","rank":3969,"meaning":"精选；掘；鹤嘴锄","translation":"精选；掘；鹤嘴锄 摘","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d26","word":"picnic","pos":"noun","rank":3970,"meaning":"野餐","translation":"野餐 (去)野餐","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603d9","word":"picture","pos":"noun","rank":3971,"meaning":"画；图画；照片","translation":"画；图画；照片","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a4","word":"pie","pos":"noun","rank":3972,"meaning":"馅饼；杂乱；喜鹊","translation":"馅饼；杂乱；喜鹊","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60730","word":"pig","pos":"noun","rank":3973,"meaning":"猪；猪肉；贪婪的人","translation":"猪；猪肉；贪婪的人 生小猪","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aee","word":"pile","pos":"noun","rank":3974,"meaning":"堆；大堆；高大建筑","translation":"堆；大堆；高大建筑","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60880","word":"pink","pos":"noun","rank":3975,"meaning":"粉红色；石竹花；化身","translation":"粉红色；石竹花；化身","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6085b","word":"pity","pos":"verb","rank":3976,"meaning":"(觉得)可怜","translation":"(觉得)可怜 憾事；怜悯；同情","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60256","word":"place","pos":"noun","rank":3977,"meaning":"地方；地点；位置","translation":"地方；地点；位置","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603a0","word":"plan","pos":"noun","rank":3978,"meaning":"计划；设计图；平面图","translation":"计划；设计图；平面图 计划","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61190","word":"playground","pos":"noun","rank":3979,"meaning":"运动场；操场","translation":"运动场；操场","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6088a","word":"pleasant","pos":"adjective","rank":3980,"meaning":"令人愉快的；舒适的","translation":"令人愉快的；舒适的","flags":[],"action":"keep","score":0}

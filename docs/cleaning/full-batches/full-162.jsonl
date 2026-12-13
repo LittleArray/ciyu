@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60504","word":"breakfast","pos":"noun","rank":3241,"meaning":"早餐","translation":"早餐 进早餐","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605b5","word":"breath","pos":"noun","rank":3242,"meaning":"呼吸；气息；气味","translation":"呼吸；气息；气味","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6061a","word":"breathe","pos":"verb","rank":3243,"meaning":"呼吸；发出","translation":"呼吸；发出","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60624","word":"bright","pos":"adjective","rank":3244,"meaning":"明亮的；辉煌的；欢快的","translation":"明亮的；辉煌的；欢快的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a9","word":"bring","pos":"verb","rank":3245,"meaning":"拿来；带来；产生","translation":"拿来；带来；产生","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60af4","word":"broad","pos":"adjective","rank":3246,"meaning":"宽的；阔的；广泛的","translation":"宽的；阔的；广泛的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60da5","word":"broadcast","pos":"noun","rank":3247,"meaning":"广播；播音","translation":"广播；播音 播撒(种子)；广播 (无线电或电视)广播 播送","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60383","word":"brother","pos":"noun","rank":3248,"meaning":"兄弟","translation":"兄弟","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cc1","word":"brown","pos":"noun","rank":3249,"meaning":"褐色","translation":"褐色 褐色的；棕色的 (使)成褐色；晒黑","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a4a","word":"brush","pos":"noun","rank":3250,"meaning":"刷子；毛刷；画笔","translation":"刷子；毛刷；画笔 刷","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605d8","word":"build","pos":"verb","rank":3251,"meaning":"建造；建筑","translation":"建造；建筑 构造；体格","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6046b","word":"building","pos":"noun","rank":3252,"meaning":"建筑物；营造物(如房屋；大楼","translation":"建筑物；营造物(如房屋；大楼","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b6ea172044907c6059f","word":"burn","pos":"verb","rank":3253,"meaning":"烧；烧焦；点(灯)","translation":"烧；烧焦；点(灯)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c608d5","word":"bury","pos":"verb","rank":3254,"meaning":"埋葬；掩埋；隐藏","translation":"埋葬；掩埋；隐藏","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605d5","word":"bus","pos":"noun","rank":3255,"meaning":"公共汽车；总线","translation":"公共汽车；总线","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cd9","word":"bush","pos":"noun","rank":3256,"meaning":"矮树丛；(机械)衬套","translation":"矮树丛；(机械)衬套","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c602fb","word":"business","pos":"noun","rank":3257,"meaning":"商业；买卖；交易","translation":"商业；买卖；交易","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603d5","word":"busy","pos":"adjective","rank":3258,"meaning":"忙碌的；热闹的；临时占用的","translation":"忙碌的；热闹的；临时占用的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601d4","word":"but","pos":"preposition","rank":3259,"meaning":"除...以外","translation":"除...以外 而是；但是 几乎；仅仅","flags":["dup_punct:high","ellipsis_placeholder:medium","core_sense_missing:high"],"action":"llm_rewrite","score":89}
+{"id":"57067b79a172044907c6097b","word":"butter","pos":"noun","rank":3260,"meaning":"黄油；牛油","translation":"黄油；牛油 涂黄油于...上","flags":[],"action":"keep","score":0}

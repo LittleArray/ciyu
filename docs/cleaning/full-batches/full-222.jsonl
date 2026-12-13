@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60540","word":"willing","pos":"adjective","rank":4441,"meaning":"乐意的；自愿的；心甘情愿的","translation":"乐意的；自愿的；心甘情愿的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6041b","word":"win","pos":"verb","rank":4442,"meaning":"(获)胜；赢得；劝诱","translation":"(获)胜；赢得；劝诱","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60465","word":"window","pos":"noun","rank":4443,"meaning":"窗；窗口","translation":"窗；窗口","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605eb","word":"wine","pos":"noun","rank":4444,"meaning":"葡萄酒；酒","translation":"葡萄酒；酒","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a54","word":"wing","pos":"noun","rank":4445,"meaning":"翅；翅膀；翼","translation":"翅；翅膀；翼","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60852","word":"winter","pos":"noun","rank":4446,"meaning":"冬；冬季；萧条期","translation":"冬；冬季；萧条期","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60919","word":"wipe","pos":"verb","rank":4447,"meaning":"擦；揩；擦去","translation":"擦；揩；擦去","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60873","word":"wire","pos":"noun","rank":4448,"meaning":"金属丝；电线；电报","translation":"金属丝；电线；电报","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60311","word":"wish","pos":"noun","rank":4449,"meaning":"愿望；心愿；请求","translation":"愿望；心愿；请求","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601d3","word":"with","pos":"preposition","rank":4450,"meaning":"有；以；用","translation":"有；以；用","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604fc","word":"within","pos":"preposition","rank":4451,"meaning":"内部；里头","translation":"内部；里头 在内部；在内心里 在...之内","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6028d","word":"without","pos":"preposition","rank":4452,"meaning":"没有；不；(表条件)如果没有","translation":"没有；不；(表条件)如果没有","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c602bc","word":"woman","pos":"noun","rank":4453,"meaning":"女人；妇女；女仆","translation":"女人；妇女；女仆 女人的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6039d","word":"wonder","pos":"noun","rank":4454,"meaning":"奇迹；惊奇；惊愕","translation":"奇迹；惊奇；惊愕 对...感到惊讶","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603b6","word":"wonderful","pos":"adjective","rank":4455,"meaning":"令人惊奇的；奇妙的；极好的","translation":"令人惊奇的；奇妙的；极好的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608e0","word":"wood","pos":"noun","rank":4456,"meaning":"木头；木材；树木","translation":"木头；木材；树木","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e1b","word":"wooden","pos":"adjective","rank":4457,"meaning":"木制的","translation":"木制的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60300","word":"word","pos":"noun","rank":4458,"meaning":"字；词；话","translation":"字；词；话","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6023f","word":"work","pos":"noun","rank":4459,"meaning":"工作；劳动；操作","translation":"工作；劳动；操作","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c9c","word":"worker","pos":"noun","rank":4460,"meaning":"工人","translation":"工人","flags":[],"action":"keep","score":0}

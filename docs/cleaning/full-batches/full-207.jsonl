@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60410","word":"short","pos":"noun","rank":4141,"meaning":"简略；短路；短裤","translation":"简略；短路；短裤 短的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6035e","word":"shot","pos":"noun","rank":4142,"meaning":"开枪；射击；子弹","translation":"开枪；射击；子弹","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60211","word":"should","pos":"auxiliary","rank":4143,"meaning":"应该；将要","translation":"应该；将要","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60be7","word":"shout","pos":"verb","rank":4144,"meaning":"呼喊；呼叫","translation":"呼喊；呼叫 呼喊；呼叫","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60287","word":"show","pos":"noun","rank":4145,"meaning":"表示；展览；炫耀","translation":"表示；展览；炫耀","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60667","word":"shower","pos":"noun","rank":4146,"meaning":"阵雨；淋浴；(一)阵","translation":"阵雨；淋浴；(一)阵","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067c34a172044907c64cf0","word":"shut","pos":"verb","rank":4147,"meaning":"关上；闭上；关闭","translation":"关上；闭上；关闭","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60943","word":"shy","pos":"adjective","rank":4148,"meaning":"怕羞的；畏缩的；害羞的","translation":"怕羞的；畏缩的；害羞的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6037e","word":"sick","pos":"noun","rank":4149,"meaning":"病人","translation":"病人 不舒服；有病的；恶心的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6032b","word":"side","pos":"noun","rank":4150,"meaning":"边；旁边；面","translation":"边；旁边；面","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6058c","word":"sight","pos":"noun","rank":4151,"meaning":"视力；视觉；见","translation":"视力；视觉；见","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603a6","word":"sign","pos":"noun","rank":4152,"meaning":"标记；符号；记号","translation":"标记；符号；记号","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608ad","word":"silent","pos":"adjective","rank":4153,"meaning":"寂静的；沉默的；无声的","translation":"寂静的；沉默的；无声的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61016","word":"silk","pos":"noun","rank":4154,"meaning":"丝绸","translation":"丝绸","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60535","word":"silly","pos":"adjective","rank":4155,"meaning":"愚蠢的；无聊的；失去知觉的","translation":"愚蠢的；无聊的；失去知觉的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60817","word":"silver","pos":"noun","rank":4156,"meaning":"银；银子","translation":"银；银子 镀银","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c6040a","word":"simple","pos":"adjective","rank":4157,"meaning":"简单的；简易的；朴素的","translation":"简单的；简易的；朴素的","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605ce","word":"simply","pos":"adverb","rank":4158,"meaning":"简单地；完全；简直","translation":"简单地；完全；简直","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a2","word":"since","pos":"preposition","rank":4159,"meaning":"以后；后来；以前","translation":"以后；后来；以前 自从","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6056a","word":"sing","pos":"verb","rank":4160,"meaning":"唱；演唱","translation":"唱；演唱","flags":[],"action":"keep","score":0}

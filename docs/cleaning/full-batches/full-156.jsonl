@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c60930","word":"actual","pos":"adjective","rank":3121,"meaning":"实际的；真实的；现行的","translation":"实际的；真实的；现行的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60657","word":"add","pos":"verb","rank":3122,"meaning":"增加；添加；计算...总和","translation":"增加；添加；计算...总和","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b6ea172044907c6058b","word":"advice","pos":"noun","rank":3123,"meaning":"忠告；建议；通知","translation":"忠告；建议；通知","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b4e","word":"advise","pos":"verb","rank":3124,"meaning":"劝告；忠告；警告","translation":"劝告；忠告；警告","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6085c","word":"affair","pos":"noun","rank":3125,"meaning":"事务；事件；私事","translation":"事务；事件；私事","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60314","word":"afraid","pos":"adjective","rank":3126,"meaning":"害怕；担心","translation":"害怕；担心","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c60241","word":"after","pos":"preposition","rank":3127,"meaning":"在…之后；在…后面；模仿","translation":"在…之后；在…后面；模仿","flags":["ellipsis_placeholder:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b6ea172044907c60444","word":"afternoon","pos":"noun","rank":3128,"meaning":"午后；下午","translation":"午后；下午 下午的；晚期","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6022f","word":"again","pos":"adverb","rank":3129,"meaning":"又；再次；此外","translation":"又；再次；此外","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6033f","word":"against","pos":"preposition","rank":3130,"meaning":"相反；反对；逆着","translation":"相反；反对；逆着","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602c0","word":"ago","pos":"adverb","rank":3131,"meaning":"以前的；以往的","translation":"以前的；以往的","flags":["pos_shape_adv:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b6ea172044907c60494","word":"agree","pos":"verb","rank":3132,"meaning":"同意；赞成...的意见；与...一致","translation":"同意；赞成...的意见；与...一致","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b7da172044907c60a0e","word":"agreement","pos":"noun","rank":3133,"meaning":"同意；一致；协定","translation":"同意；一致；协定","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60329","word":"ahead","pos":"adjective","rank":3134,"meaning":"在前；向前；提前","translation":"在前；向前；提前","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c60388","word":"alive","pos":"adjective","rank":3135,"meaning":"活着的；活泼的","translation":"活着的；活泼的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f7","word":"all","pos":"adjective","rank":3136,"meaning":"全部的；所有的；整个的","translation":"全部的；所有的；整个的 完全","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60312","word":"almost","pos":"adverb","rank":3137,"meaning":"几乎；差不多","translation":"几乎；差不多","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602bd","word":"alone","pos":"adjective","rank":3138,"meaning":"单独的；独一无二的；孤独的","translation":"单独的；独一无二的；孤独的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60350","word":"along","pos":"preposition","rank":3139,"meaning":"往前；向前","translation":"往前；向前 顺着；沿着","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a28","word":"aloud","pos":"adverb","rank":3140,"meaning":"大声地","translation":"大声地","flags":[],"action":"keep","score":0}

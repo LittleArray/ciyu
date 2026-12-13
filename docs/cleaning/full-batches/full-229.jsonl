@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60454","word":"lead","pos":"verb","rank":4581,"meaning":"领导；引导；致使","translation":"领导；引导；致使 领导","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604bc","word":"fly","pos":"noun","rank":4582,"meaning":"苍蝇；两翼昆虫；飞行","translation":"苍蝇；两翼昆虫；飞行 飞翔","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604fe","word":"ice","pos":"noun","rank":4583,"meaning":"冰冻食品","translation":"冰冻食品 冰冻；覆以冰 结冰；内燃机","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60411","word":"instead","pos":"adverb","rank":4584,"meaning":"代替；改为；抵作","translation":"代替；改为；抵作","flags":[],"action":"keep","score":0}
+{"id":"57067c5ca172044907c658a3","word":"angel","pos":"noun","rank":4585,"meaning":"天使；完善可爱的人","translation":"天使；完善可爱的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b6ea172044907c6050f","word":"arm","pos":"noun","rank":4586,"meaning":"臂；臂状物；衣袖","translation":"臂；臂状物；衣袖","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cba","word":"mark","pos":"noun","rank":4587,"meaning":"标志；分数；痕迹","translation":"标志；分数；痕迹","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6046c","word":"broken","pos":"adjective","rank":4588,"meaning":"坏掉的；患病的；被制服的","translation":"坏掉的；患病的；被制服的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6047a","word":"offer","pos":"noun","rank":4589,"meaning":"出价；提议；意图","translation":"出价；提议；意图 提供","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60569","word":"marriage","pos":"noun","rank":4590,"meaning":"结婚；婚姻；婚姻生活","translation":"结婚；婚姻；婚姻生活","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a4","word":"accident","pos":"noun","rank":4591,"meaning":"意外事件；事故","translation":"意外事件；事故","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6047d","word":"amazing","pos":"adjective","rank":4592,"meaning":"令人惊异的","translation":"令人惊异的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60503","word":"suddenly","pos":"adverb","rank":4593,"meaning":"突然地","translation":"突然地","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60523","word":"arms","pos":"noun","rank":4594,"meaning":"武器；兵种","translation":"武器；兵种","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60482","word":"owe","pos":"verb","rank":4595,"meaning":"欠(债等)；受到...的思想；感激","translation":"欠(债等)；受到...的思想；感激","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b6ea172044907c60496","word":"prove","pos":"verb","rank":4596,"meaning":"证明；证实；检验","translation":"证明；证实；检验","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60528","word":"park","pos":"noun","rank":4597,"meaning":"公园；停车场；炮场","translation":"公园；停车场；炮场 停放(汽车等)","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60485","word":"share","pos":"noun","rank":4598,"meaning":"共享；参与；一份","translation":"共享；参与；一份","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604d2","word":"dying","pos":"adjective","rank":4599,"meaning":"垂死的","translation":"垂死的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604b6","word":"normal","pos":"noun","rank":4600,"meaning":"正规；常态；法线","translation":"正规；常态；法线 正常的","flags":[],"action":"keep","score":0}

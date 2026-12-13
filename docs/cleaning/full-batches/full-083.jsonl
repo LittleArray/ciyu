@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61cea","word":"eyesight","pos":"noun","rank":1661,"meaning":"视力；目力","translation":"视力；目力","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6152f","word":"fabric","pos":"noun","rank":1662,"meaning":"织品；织物；布","translation":"织品；织物；布","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c622c9","word":"facilitate","pos":"verb","rank":1663,"meaning":"(不以人作主语的)使容易；使便利；推动","translation":"(不以人作主语的)使容易；使便利；推动","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b82a172044907c60bbb","word":"facility","pos":"noun","rank":1664,"meaning":"容易；简易；灵巧","translation":"容易；简易；灵巧","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c6c","word":"fairy","pos":"noun","rank":1665,"meaning":"仙女；精灵；漂亮姑娘","translation":"仙女；精灵；漂亮姑娘 仙女的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c39","word":"famine","pos":"noun","rank":1666,"meaning":"饥荒；饥饿；严重的缺乏","translation":"饥荒；饥饿；严重的缺乏","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61105","word":"farewell","pos":"noun","rank":1667,"meaning":"辞别；再见；再会","translation":"辞别；再见；再会 再会","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60824","word":"fate","pos":"noun","rank":1668,"meaning":"天数；命运；运气","translation":"天数；命运；运气 注定","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c00","word":"faulty","pos":"adjective","rank":1669,"meaning":"有过失的；有缺点的；不完美的","translation":"有过失的；有缺点的；不完美的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612b7","word":"fax","pos":"noun","rank":1670,"meaning":"传真","translation":"传真；调制解调器","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61ba9","word":"fearful","pos":"adjective","rank":1671,"meaning":"可怕的；吓人的；恐怕的","translation":"可怕的；吓人的；恐怕的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a85","word":"feedback","pos":"noun","rank":1672,"meaning":"回授；反馈；反应","translation":"回授；反馈；反应","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c62654","word":"fertilizer","pos":"noun","rank":1673,"meaning":"肥料(尤指化学肥料)；受精媒介物","translation":"肥料(尤指化学肥料)；受精媒介物","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067ba6a172044907c61980","word":"flour","pos":"noun","rank":1674,"meaning":"面粉","translation":"面粉","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610c3","word":"fluid","pos":"noun","rank":1675,"meaning":"流动性；流度","translation":"流动性；流度 流动的；不固定的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61670","word":"formation","pos":"noun","rank":1676,"meaning":"形成；构成；编队","translation":"形成；构成；编队","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61214","word":"formula","pos":"noun","rank":1677,"meaning":"公式；规则；客套语","translation":"公式；规则；客套语","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067baba172044907c61bed","word":"fortnight","pos":"noun","rank":1678,"meaning":"两星期","translation":"两星期","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a17","word":"forum","pos":"noun","rank":1679,"meaning":"古罗马城镇的广场(或市场)；论坛；法庭","translation":"古罗马城镇的广场(或市场)；论坛；法庭","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c612ad","word":"frequency","pos":"noun","rank":1680,"meaning":"频率；周率；发生次数","translation":"频率；周率；发生次数","flags":[],"action":"keep","score":0}

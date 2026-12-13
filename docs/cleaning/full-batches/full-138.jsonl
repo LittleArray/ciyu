@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60bb2","word":"whip","pos":"noun","rank":2761,"meaning":"鞭子；车夫","translation":"鞭子；车夫 鞭打；抽打","flags":[],"action":"keep","score":0}
+{"id":"57067be8a172044907c6328d","word":"abolish","pos":"verb","rank":2762,"meaning":"废止；废除(法律；制度","translation":"废止；废除(法律；制度","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067bc7a172044907c62663","word":"accountable","pos":"adjective","rank":2763,"meaning":"应负责的；有责任的；可解释的","translation":"应负责的；有责任的；可解释的","flags":[],"action":"keep","score":0}
+{"id":"57067c17a172044907c64312","word":"accustom","pos":"verb","rank":2764,"meaning":"使习惯于","translation":"使习惯于","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62940","word":"administer","pos":"verb","rank":2765,"meaning":"管理；给予；执行","translation":"管理；给予；执行","flags":[],"action":"keep","score":0}
+{"id":"57067bfea172044907c639e4","word":"affluent","pos":"adjective","rank":2766,"meaning":"丰富的；富裕的","translation":"丰富的；富裕的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dd4","word":"aisle","pos":"noun","rank":2767,"meaning":"走廊；过道","translation":"走廊；过道","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e2b","word":"album","pos":"noun","rank":2768,"meaning":"集邮本；照相簿；签名纪念册","translation":"集邮本；照相簿；签名纪念册","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62741","word":"algebra","pos":"noun","rank":2769,"meaning":"代数学","translation":"代数学","flags":[],"action":"keep","score":0}
+{"id":"57067c03a172044907c63c17","word":"allege","pos":"verb","rank":2770,"meaning":"宣称；断言","translation":"宣称；断言","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a8d","word":"alley","pos":"noun","rank":2771,"meaning":"小路；巷；(花园里两边有树篱的)小径","translation":"小路；巷；(花园里两边有树篱的)小径","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd1a172044907c6296b","word":"ample","pos":"adjective","rank":2772,"meaning":"充足的；丰富的","translation":"充足的；丰富的","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c6200a","word":"anew","pos":"adverb","rank":2773,"meaning":"重新；再","translation":"重新；再","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c625f0","word":"apparatus","pos":"noun","rank":2774,"meaning":"器械；设备；仪器","translation":"器械；设备；仪器","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c62006","word":"aptitude","pos":"noun","rank":2775,"meaning":"恰当；智能；聪明","translation":"恰当；智能；聪明","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6210d","word":"astronomy","pos":"noun","rank":2776,"meaning":"天文学","translation":"天文学","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c621a8","word":"atop","pos":"adverb","rank":2777,"meaning":"在顶上","translation":"在顶上 在...的顶上","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61246","word":"attic","pos":"noun","rank":2778,"meaning":"阁楼；顶楼；(耳的)鼓室上的隐窝","translation":"阁楼；顶楼；(耳的)鼓室上的隐窝 (古希腊)雅典 的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bcba172044907c6270a","word":"auditorium","pos":"noun","rank":2779,"meaning":"听众席；观众席；会堂","translation":"听众席；观众席；会堂","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6134b","word":"authentic","pos":"adjective","rank":2780,"meaning":"可信的","translation":"可信的","flags":[],"action":"keep","score":0}

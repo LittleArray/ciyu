@@ -1,0 +1,20 @@
+{"id":"57067b9da172044907c616d5","word":"mat","pos":"noun","rank":2641,"meaning":"席子；垫子","translation":"席子；垫子 铺席子","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a5","word":"mate","pos":"noun","rank":2642,"meaning":"配偶；对手；助手","translation":"配偶；对手；助手 使配对","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c92","word":"mathematical","pos":"adjective","rank":2643,"meaning":"数学的；精确的","translation":"数学的；精确的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c70","word":"measurement","pos":"noun","rank":2644,"meaning":"测量法；度量；(量得的)尺寸","translation":"测量法；度量；(量得的)尺寸","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c32a172044907c64c96","word":"memorial","pos":"noun","rank":2645,"meaning":"纪念物；纪念馆；纪念议事","translation":"纪念物；纪念馆；纪念议事","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a9","word":"mercy","pos":"noun","rank":2646,"meaning":"仁慈；宽恕；怜悯","translation":"仁慈；宽恕；怜悯","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c97","word":"merry","pos":"adjective","rank":2647,"meaning":"欢乐的；愉快的","translation":"欢乐的；愉快的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613bc","word":"microphone","pos":"noun","rank":2648,"meaning":"扩音器；麦克风","translation":"扩音器；麦克风","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a5e","word":"microscope","pos":"noun","rank":2649,"meaning":"显微镜","translation":"显微镜","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c623ee","word":"millimeter","pos":"noun","rank":2650,"meaning":"毫米","translation":"毫米","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c48","word":"millimetre","pos":"noun","rank":2651,"meaning":"毫米","translation":"毫米","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f05","word":"minus","pos":"adjective","rank":2652,"meaning":"负的；减的","translation":"负的；减的 减去 负数","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60820","word":"miracle","pos":"noun","rank":2653,"meaning":"奇迹；奇事","translation":"奇迹；奇事","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61865","word":"mist","pos":"noun","rank":2654,"meaning":"薄雾","translation":"薄雾","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6069a","word":"mister","pos":"noun","rank":2655,"meaning":"先生","translation":"先生","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bfd","word":"moist","pos":"adjective","rank":2656,"meaning":"潮湿的","translation":"潮湿的 潮湿","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c76","word":"moisture","pos":"noun","rank":2657,"meaning":"潮湿；湿气","translation":"潮湿；湿气","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615d1","word":"mold","pos":"noun","rank":2658,"meaning":"模子；铸型","translation":"模子；铸型 浇铸；塑造","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf5","word":"mould","pos":"noun","rank":2659,"meaning":"肥土；壤土；霉","translation":"肥土；壤土；霉","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61b1c","word":"monument","pos":"noun","rank":2660,"meaning":"纪念碑","translation":"纪念碑","flags":[],"action":"keep","score":0}

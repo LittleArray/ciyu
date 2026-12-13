@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c609af","word":"sink","pos":"verb","rank":4161,"meaning":"沉下；(使)下沉","translation":"沉下；(使)下沉 水槽；水池 接收器","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b69a172044907c60303","word":"sir","pos":"noun","rank":4162,"meaning":"先生；阁下；(对爵士或男爵前的尊称)爵士","translation":"先生；阁下；(对爵士或男爵前的尊称)爵士","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6da172044907c603ee","word":"sister","pos":"noun","rank":4163,"meaning":"姐妹；姐；女会员","translation":"姐妹；姐；女会员","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602d8","word":"sit","pos":"verb","rank":4164,"meaning":"(使)就座；(使)坐","translation":"(使)就座；(使)坐","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b6ea172044907c60456","word":"situation","pos":"noun","rank":4165,"meaning":"情形；境遇；(建筑物等的)位置","translation":"情形；境遇；(建筑物等的)位置","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c6034b","word":"six","pos":"numeral","rank":4166,"meaning":"六；六个","translation":"六；六个","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf1","word":"sixteen","pos":"numeral","rank":4167,"meaning":"十六","translation":"十六","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf2","word":"sixty","pos":"numeral","rank":4168,"meaning":"六十","translation":"六十","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6057d","word":"size","pos":"noun","rank":4169,"meaning":"大小；尺寸；(衣服等)尺码","translation":"大小；尺寸；(衣服等)尺码 依大小排列","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ea172044907c6107c","word":"skill","pos":"noun","rank":4170,"meaning":"技能；技巧；熟练","translation":"技能；技巧；熟练","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605e1","word":"skin","pos":"noun","rank":4171,"meaning":"皮；皮肤；兽皮","translation":"皮；皮肤；兽皮","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60694","word":"sky","pos":"noun","rank":4172,"meaning":"天；天空","translation":"天；天空","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b56","word":"slave","pos":"noun","rank":4173,"meaning":"奴隶","translation":"奴隶 辛勤努力","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60331","word":"sleep","pos":"verb","rank":4174,"meaning":"睡；睡觉","translation":"睡；睡觉 睡眠","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60474","word":"slow","pos":"adjective","rank":4175,"meaning":"慢的；迟钝的；不活跃的","translation":"慢的；迟钝的；不活跃的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6039f","word":"small","pos":"adjective","rank":4176,"meaning":"小的；少的","translation":"小的；少的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60418","word":"smart","pos":"noun","rank":4177,"meaning":"刺痛；痛苦","translation":"刺痛；痛苦 巧妙的；聪明的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6046f","word":"smell","pos":"noun","rank":4178,"meaning":"气味；臭味；嗅觉","translation":"气味；臭味；嗅觉 嗅","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60559","word":"smile","pos":"verb","rank":4179,"meaning":"微笑","translation":"微笑 微笑","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60524","word":"smoke","pos":"noun","rank":4180,"meaning":"烟；烟尘；烟幕","translation":"烟；烟尘；烟幕 抽烟","flags":[],"action":"keep","score":0}

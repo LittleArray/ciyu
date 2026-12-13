@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c60991","word":"classic","pos":"noun","rank":1561,"meaning":"杰作；名著","translation":"杰作；名著 第一流的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60942","word":"clue","pos":"noun","rank":1562,"meaning":"线索","translation":"线索","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a17","word":"coach","pos":"noun","rank":1563,"meaning":"四轮大马车；长途汽车；教练","translation":"四轮大马车；长途汽车；教练 训练","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d8b","word":"coarse","pos":"adjective","rank":1564,"meaning":"粗糙的；粗鄙的","translation":"粗糙的；粗鄙的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611a9","word":"collapse","pos":"noun","rank":1565,"meaning":"倒塌；崩溃；失败","translation":"倒塌；崩溃；失败","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61148","word":"column","pos":"noun","rank":1566,"meaning":"圆柱；柱壮物；专栏","translation":"圆柱；柱壮物；专栏","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d07","word":"combat","pos":"noun","rank":1567,"meaning":"战斗；格斗","translation":"战斗；格斗 战斗；搏斗","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619dc","word":"combine","pos":"verb","rank":1568,"meaning":"(使)联合；(使)结合","translation":"(使)联合；(使)结合 联合企业；联合收割机 联合收割机","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b9ca172044907c61658","word":"commerce","pos":"noun","rank":1569,"meaning":"商业","translation":"商业","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb9","word":"comprehensive","pos":"adjective","rank":1570,"meaning":"全面的；广泛的；能充分理解的","translation":"全面的；广泛的；能充分理解的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c3b","word":"compress","pos":"verb","rank":1571,"meaning":"压缩；摘要叙述","translation":"压缩；摘要叙述 (外科)敷布","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cb8","word":"comprise","pos":"verb","rank":1572,"meaning":"包含；由...组成","translation":"包含；由...组成","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b8ca172044907c60df9","word":"compromise","pos":"noun","rank":1573,"meaning":"妥协；折衷","translation":"妥协；折衷 妥协；折衷","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6190a","word":"conceal","pos":"verb","rank":1574,"meaning":"隐藏；隐蔽；隐瞒","translation":"隐藏；隐蔽；隐瞒 隐蔽","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d66","word":"concede","pos":"verb","rank":1575,"meaning":"勉强；承认；退让","translation":"勉强；承认；退让 让步","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619dd","word":"conductor","pos":"noun","rank":1576,"meaning":"领导者；经理；指挥管弦乐队","translation":"领导者；经理；指挥管弦乐队","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a8f","word":"confess","pos":"verb","rank":1577,"meaning":"承认；坦白；忏悔","translation":"承认；坦白；忏悔","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c89","word":"confine","pos":"verb","rank":1578,"meaning":"限制；禁闭","translation":"限制；禁闭 界限；边界","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61104","word":"congratulate","pos":"verb","rank":1579,"meaning":"祝贺；庆贺；恭喜","translation":"祝贺；庆贺；恭喜","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c6117d","word":"conquer","pos":"verb","rank":1580,"meaning":"征服；战胜；占领","translation":"征服；战胜；占领","flags":[],"action":"keep","score":0}

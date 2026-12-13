@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60fc2","word":"peanut","pos":"noun","rank":4881,"meaning":"花生","translation":"花生","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fc1","word":"gently","pos":"adverb","rank":4882,"meaning":"轻轻地；逐渐地","translation":"轻轻地；逐渐地","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c04","word":"experienced","pos":"verb","rank":4883,"meaning":"经历","translation":"经历 富有经验的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cdb","word":"defeat","pos":"noun","rank":4884,"meaning":"击败；战胜；失败","translation":"击败；战胜；失败 击败","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b76","word":"immediate","pos":"adjective","rank":4885,"meaning":"直接的；紧接的；紧靠的","translation":"直接的；紧接的；紧靠的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61134","word":"comic","pos":"noun","rank":4886,"meaning":"滑稽演员","translation":"滑稽演员 滑稽的；喜剧的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d72","word":"crossing","pos":"verb","rank":4887,"meaning":"横越","translation":"横越 横越；交叉口","flags":[],"action":"keep","score":0}
+{"id":"57067c4da172044907c655a6","word":"superman","pos":"noun","rank":4888,"meaning":"具有超人能力的人；超人","translation":"具有超人能力的人；超人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8da172044907c60f81","word":"branch","pos":"noun","rank":4889,"meaning":"枝；分枝；分部","translation":"枝；分枝；分部","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d25","word":"perfume","pos":"noun","rank":4890,"meaning":"香味；芳香；香水","translation":"香味；芳香；香水 使发香","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614bf","word":"Roman","pos":"adjective","rank":4891,"meaning":"罗马的；罗马人的","translation":"罗马的；罗马人的 罗马人；罗马字体","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b8da172044907c60fec","word":"arrival","pos":"noun","rank":4892,"meaning":"到来；到达；到达者","translation":"到来；到达；到达者","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d51","word":"industry","pos":"noun","rank":4893,"meaning":"工业；产业；行业","translation":"工业；产业；行业","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d57","word":"skirt","pos":"noun","rank":4894,"meaning":"裙子","translation":"裙子 环绕","flags":[],"action":"keep","score":0}
+{"id":"57067c45a172044907c652b7","word":"buffalo","pos":"noun","rank":4895,"meaning":"(印度；非洲等的)水牛 美洲野牛","translation":"(印度；非洲等的)水牛 美洲野牛","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60f73","word":"delightful","pos":"adjective","rank":4896,"meaning":"令人愉快的；可喜的","translation":"令人愉快的；可喜的","flags":[],"action":"keep","score":0}
+{"id":"57067c48a172044907c653cc","word":"hopefully","pos":"adverb","rank":4897,"meaning":"有希望地；有前途地","translation":"有希望地；有前途地","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bff","word":"annoying","pos":"adjective","rank":4898,"meaning":"恼人的；讨厌的","translation":"恼人的；讨厌的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6102e","word":"obey","pos":"verb","rank":4899,"meaning":"服从；顺从","translation":"服从；顺从","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61395","word":"utterly","pos":"adverb","rank":4900,"meaning":"完全地；绝对地；彻底地","translation":"完全地；绝对地；彻底地","flags":[],"action":"keep","score":0}

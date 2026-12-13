@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61d04","word":"queue","pos":"noun","rank":1041,"meaning":"行列；长队；队列","translation":"行列；长队；队列 排队","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610b9","word":"rack","pos":"noun","rank":1042,"meaning":"架；行李架；拷问台","translation":"架；行李架；拷问台","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61357","word":"rail","pos":"noun","rank":1043,"meaning":"横杆；围栏；扶手","translation":"横杆；围栏；扶手","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c4f","word":"raw","pos":"noun","rank":1044,"meaning":"生肉；擦伤处；身上的痛处","translation":"生肉；擦伤处；身上的痛处 未加工的","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b99a172044907c6150c","word":"realistic","pos":"adjective","rank":1045,"meaning":"现实(主义)的","translation":"现实(主义)的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60c96","word":"reception","pos":"noun","rank":1046,"meaning":"接待；招待会；接收","translation":"接待；招待会；接收","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61526","word":"recognition","pos":"noun","rank":1047,"meaning":"赞誉；承认；重视","translation":"赞誉；承认；重视","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c56","word":"refine","pos":"verb","rank":1048,"meaning":"精炼；精制；使文雅高尚","translation":"精炼；精制；使文雅高尚","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612e8","word":"reflection","pos":"noun","rank":1049,"meaning":"反射；映象；倒影","translation":"反射；映象；倒影","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c34","word":"reinforce","pos":"verb","rank":1050,"meaning":"加强；增援；补充","translation":"加强；增援；补充","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612e1","word":"relevant","pos":"adjective","rank":1051,"meaning":"有关的；相应的","translation":"有关的；相应的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c45","word":"religion","pos":"noun","rank":1052,"meaning":"宗教；信仰","translation":"宗教；信仰","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61075","word":"rely","pos":"verb","rank":1053,"meaning":"依赖；依靠；信赖","translation":"依赖；依靠；信赖","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c72","word":"renew","pos":"verb","rank":1054,"meaning":"使更新；使恢复；重申","translation":"使更新；使恢复；重申","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614f4","word":"representative","pos":"noun","rank":1055,"meaning":"代表","translation":"代表 典型的；有代表性的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d2e","word":"reproduce","pos":"verb","rank":1056,"meaning":"繁殖；再生；复制","translation":"繁殖；再生；复制","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61493","word":"resolve","pos":"noun","rank":1057,"meaning":"决心","translation":"决心 决心；决定；决心要","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce4","word":"respectively","pos":"adverb","rank":1058,"meaning":"分别地；各个地","translation":"分别地；各个地","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61236","word":"resume","pos":"noun","rank":1059,"meaning":"摘要；概略；履历","translation":"摘要；概略；履历 再继续","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e83","word":"rod","pos":"noun","rank":1060,"meaning":"杆；棒","translation":"杆；棒","flags":[],"action":"keep","score":0}

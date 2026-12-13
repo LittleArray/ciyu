@@ -1,0 +1,281 @@
+{
+  "batch": "llm_rewrite-14dd546f52.jsonl",
+  "items": [
+    {
+      "id": "57067b82a172044907c60c76",
+      "word": "liver",
+      "before": "居住者；生活优裕的人；肝脏",
+      "after": "肝脏",
+      "pos": "noun",
+      "confidence": 0.97,
+      "reason": "原首义居住者、生活优裕的人是把词尾当成后缀的误拆，四级核心义只有肝脏",
+      "flags_addressed": [
+        "definitional_calque",
+        "core_sense_missing"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b82a172044907c60c1e",
+      "word": "wisdom",
+      "before": "智慧；明智的行为；学识",
+      "after": "智慧；才智；明智",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "删除定义式的明智的行为，补上更常用的才智，语义仍是智慧本身",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b7ea172044907c60aaa",
+      "word": "beast",
+      "before": "兽；畜牲；人面兽心的人",
+      "after": "野兽；畜生",
+      "pos": "noun",
+      "confidence": 0.88,
+      "reason": "人面兽心的人是定义式直译，改为通行的野兽与畜生两义，去掉冗余",
+      "flags_addressed": [
+        "definitional_calque",
+        "rare_gloss"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067bb0a172044907c61d27",
+      "word": "boast",
+      "before": "自夸；值得夸耀的事物",
+      "after": "夸耀；自夸；引以为荣",
+      "pos": "verb",
+      "confidence": 0.86,
+      "reason": "四级考的是动词夸耀，原词性标名词且混入翻译残留，改动词并去重复义项",
+      "flags_addressed": [
+        "definitional_calque",
+        "pos_wrong"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067c32a172044907c64c81",
+      "word": "saint",
+      "before": "圣人；道德崇高的人；圣徒",
+      "after": "圣人；圣徒",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "道德崇高的人是圣人一词的定义复述，删除后只留宗教与品行两常用义",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b78a172044907c607b8",
+      "word": "suicide",
+      "before": "自杀；自毁；给自己带来伤害或损失的行为",
+      "after": "自杀；自毁",
+      "pos": "noun",
+      "confidence": 0.93,
+      "reason": "第三条给自己带来伤害或损失的行为是逐词解义，删去只留自杀与自毁",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b8ea172044907c610a2",
+      "word": "comedy",
+      "before": "喜剧；喜剧性的事情",
+      "after": "喜剧；喜剧性事件",
+      "pos": "noun",
+      "confidence": 0.85,
+      "reason": "喜剧性的事情改为更自然的喜剧性事件，保留两个常用义不凑数",
+      "flags_addressed": [
+        "definitional_calque"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b8ea172044907c6108f",
+      "word": "fuss",
+      "before": "忙乱；大惊小怪；大惊小怪的人",
+      "after": "大惊小怪；忙乱",
+      "pos": "noun",
+      "confidence": 0.88,
+      "reason": "按常用度把大惊小怪提到首位，删掉大惊小怪的人这一同源重复义",
+      "flags_addressed": [
+        "definitional_calque",
+        "duplicate_sense"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b8fa172044907c6112f",
+      "word": "satisfaction",
+      "before": "满意；满足；令人满意的事物",
+      "after": "满意；满足",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "令人满意的事物是英文定义直译，删除后保留满意与满足两个核心义",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b78a172044907c60835",
+      "word": "nightmare",
+      "before": "梦魇；恶梦；可怕的事物",
+      "after": "噩梦；梦魇；可怕的经历",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "恶梦改为规范写法噩梦，可怕的事物改译可怕的经历，去掉生硬直译",
+      "flags_addressed": [
+        "definitional_calque"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b8ca172044907c60dda",
+      "word": "sailor",
+      "before": "海员；水手；不大会晕船的人",
+      "after": "水手；海员",
+      "pos": "noun",
+      "confidence": 0.92,
+      "reason": "不大会晕船的人属词典趣闻义，应试无用，删除只留水手与海员",
+      "flags_addressed": [
+        "definitional_calque",
+        "rare_gloss"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b9ba172044907c6157d",
+      "word": "veteran",
+      "before": "老兵；老手；富有经验的人",
+      "after": "老兵；老手",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "富有经验的人与老手同义重复，合并后保留老兵与老手两条",
+      "flags_addressed": [
+        "definitional_calque",
+        "duplicate_sense"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067bb2a172044907c61ed9",
+      "word": "bystander",
+      "before": "看热闹的人；旁观者",
+      "after": "旁观者；看客",
+      "pos": "noun",
+      "confidence": 0.88,
+      "reason": "看热闹的人是口语化解释，替换为通行译法看客并调整常用度顺序",
+      "flags_addressed": [
+        "definitional_calque"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b8ca172044907c60dee",
+      "word": "cheek",
+      "before": "颊；厚颜；类似颊的事物",
+      "after": "脸颊；厚脸皮",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "颊改为现代常用的脸颊，类似颊的事物是无用直译，厚颜改说厚脸皮",
+      "flags_addressed": [
+        "definitional_calque",
+        "rare_gloss"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067bd1a172044907c628f7",
+      "word": "diplomat",
+      "before": "外交官；有外交手腕的人；有权谋的人",
+      "after": "外交官；善交际的人",
+      "pos": "noun",
+      "confidence": 0.87,
+      "reason": "有权谋的人带贬义且过时，第二条改为善交际的人并删除重叠义项",
+      "flags_addressed": [
+        "definitional_calque",
+        "dated_gloss"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067c3ea172044907c65073",
+      "word": "lily",
+      "before": "百合；百合花；洁白的东西",
+      "after": "百合；百合花",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "洁白的东西是比喻性直译，四级只需百合与百合花两义",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067ba1a172044907c617f6",
+      "word": "certainty",
+      "before": "确定；确实的事情",
+      "after": "确定性；必然的事",
+      "pos": "noun",
+      "confidence": 0.85,
+      "reason": "单独的确定作名词不自然，改为确定性与必然的事两个常用说法",
+      "flags_addressed": [
+        "definitional_calque"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067b82a172044907c60c27",
+      "word": "clown",
+      "before": "小丑；粗鲁愚蠢的人",
+      "after": "小丑；丑角",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "粗鲁愚蠢的人是带主观评价的定义式释义，替换为通行的丑角",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067bcba172044907c62739",
+      "word": "dew",
+      "before": "露；露水般的东西；清新",
+      "after": "露水；露珠",
+      "pos": "noun",
+      "confidence": 0.9,
+      "reason": "露水般的东西与清新是引申直译，收敛为露水与露珠两个实在义",
+      "flags_addressed": [
+        "definitional_calque",
+        "rare_gloss"
+      ],
+      "decision": "rewrite"
+    },
+    {
+      "id": "57067bc2a172044907c623fe",
+      "word": "fossil",
+      "before": "化石；僵化的事物",
+      "after": "化石；老顽固",
+      "pos": "noun",
+      "confidence": 0.8,
+      "reason": "僵化的事物是定义式直译，改用比喻义老顽固，删除混入的形容词残条",
+      "flags_addressed": [
+        "definitional_calque",
+        "bare_definition"
+      ],
+      "decision": "rewrite"
+    }
+  ]
+}

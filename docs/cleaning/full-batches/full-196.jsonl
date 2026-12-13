@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c60216","word":"our","pos":"pronoun","rank":3921,"meaning":"我们的","translation":"我们的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60629","word":"ours","pos":"pronoun","rank":3922,"meaning":"我们的","translation":"我们的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60512","word":"ourselves","pos":"pronoun","rank":3923,"meaning":"我们自己","translation":"我们自己","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e0","word":"out","pos":"adjective","rank":3924,"meaning":"外面的；下台的；出局的","translation":"外面的；下台的；出局的 在外","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b42","word":"outdoors","pos":"noun","rank":3925,"meaning":"户外","translation":"户外 在户外；在野外","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6020d","word":"over","pos":"preposition","rank":3926,"meaning":"结束；越过；从头到尾","translation":"结束；越过；从头到尾 在...之上","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c623ea","word":"overcoat","pos":"noun","rank":3927,"meaning":"外套大衣","translation":"外套大衣","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60276","word":"own","pos":"adjective","rank":3928,"meaning":"自己的；特有的；(不用所有格)嫡亲的","translation":"自己的；特有的；(不用所有格)嫡亲的","flags":["grammar_note:high","rare_gloss:medium"],"action":"llm_rewrite","score":42}
+{"id":"57067b97a172044907c612ff","word":"ox","pos":"noun","rank":3929,"meaning":"牛；公牛","translation":"牛；公牛","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e1","word":"page","pos":"noun","rank":3930,"meaning":"页；记录；事件","translation":"页；记录；事件","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60449","word":"pain","pos":"noun","rank":3931,"meaning":"痛苦；疼；痛","translation":"痛苦；疼；痛","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60756","word":"paint","pos":"noun","rank":3932,"meaning":"油漆；颜料；涂料","translation":"油漆；颜料；涂料 油漆","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609c5","word":"painting","pos":"noun","rank":3933,"meaning":"上油漆；着色；绘画","translation":"上油漆；着色；绘画","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60641","word":"pair","pos":"noun","rank":3934,"meaning":"一对；一双","translation":"一对；一双","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c4c","word":"palace","pos":"noun","rank":3935,"meaning":"宫；宫殿","translation":"宫；宫殿","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6105f","word":"pale","pos":"noun","rank":3936,"meaning":"栅栏；界线；范围","translation":"栅栏；界线；范围","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fac","word":"pan","pos":"noun","rank":3937,"meaning":"平底锅；盘子；面板 潘(半人半羊的山林和畜牧之神)","translation":"平底锅；盘子；面板 潘(半人半羊的山林和畜牧之神)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60552","word":"pardon","pos":"verb","rank":3938,"meaning":"原谅；宽恕","translation":"原谅；宽恕 原谅；宽恕","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60ba8","word":"parent","pos":"noun","rank":3939,"meaning":"双亲；父亲(或母亲)","translation":"双亲；父亲(或母亲)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60712","word":"particular","pos":"noun","rank":3940,"meaning":"细节；详细","translation":"细节；详细 特殊的；特别的","flags":[],"action":"keep","score":0}

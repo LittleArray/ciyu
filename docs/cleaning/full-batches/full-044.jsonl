@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61c66","word":"assess","pos":"verb","rank":881,"meaning":"估定；评定","translation":"估定；评定","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6185d","word":"assign","pos":"verb","rank":882,"meaning":"分配；指派","translation":"分配；指派 赋值 将驱动器符重定向至第二个驱动器符","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61019","word":"assist","pos":"verb","rank":883,"meaning":"援助；帮助","translation":"援助；帮助","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60871","word":"assure","pos":"verb","rank":884,"meaning":"断然地说；确告；保证","translation":"断然地说；确告；保证","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604cc","word":"awful","pos":"adjective","rank":885,"meaning":"可怕的；威严的；极度的","translation":"可怕的；威严的；极度的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f1","word":"band","pos":"noun","rank":886,"meaning":"带子；镶边；波段","translation":"带子；镶边；波段","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f88","word":"barrel","pos":"noun","rank":887,"meaning":"桶","translation":"桶 装入桶内","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612a2","word":"beam","pos":"noun","rank":888,"meaning":"梁；桁条；(光线的)束","translation":"梁；桁条；(光线的)束","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d91","word":"beforehand","pos":"adverb","rank":889,"meaning":"预先","translation":"预先","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cfc","word":"bleed","pos":"verb","rank":890,"meaning":"使出血；放血","translation":"使出血；放血","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613ce","word":"bloom","pos":"noun","rank":891,"meaning":"花；旺盛；青春","translation":"花；旺盛；青春 (使)开花","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6102b","word":"bore","pos":"noun","rank":892,"meaning":"令人讨厌的人；怒潮；枪膛","translation":"令人讨厌的人；怒潮；枪膛","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b9ca172044907c6160e","word":"breakthrough","pos":"noun","rank":893,"meaning":"突破","translation":"突破","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f2","word":"cabinet","pos":"noun","rank":894,"meaning":"(有抽屉或格子的)橱柜；内阁","translation":"(有抽屉或格子的)橱柜；内阁 内阁的；小巧的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c60831","word":"capable","pos":"adjective","rank":895,"meaning":"有能力的；能干的；有可能的","translation":"有能力的；能干的；有可能的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615db","word":"carbon","pos":"noun","rank":896,"meaning":"碳；(一张)复写纸","translation":"碳；(一张)复写纸","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60518","word":"cash","pos":"noun","rank":897,"meaning":"现金","translation":"现金 兑现","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60df7","word":"casual","pos":"adjective","rank":898,"meaning":"偶然的；不经意的；临时的","translation":"偶然的；不经意的；临时的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a1f","word":"charm","pos":"noun","rank":899,"meaning":"吸引力；(女人的)魔力；魅力","translation":"吸引力；(女人的)魔力；魅力","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ea172044907c6102f","word":"chart","pos":"noun","rank":900,"meaning":"海图；图表","translation":"海图；图表 制图","flags":[],"action":"keep","score":0}

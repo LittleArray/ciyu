@@ -1,0 +1,20 @@
+{"id":"57067b6da172044907c603c2","word":"rather","pos":"adverb","rank":4041,"meaning":"宁愿；宁可；更正确","translation":"宁愿；宁可；更正确","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64ceb","word":"ray","pos":"noun","rank":4042,"meaning":"光线；闪烁；微量","translation":"光线；闪烁；微量 射出光线","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604f7","word":"reach","pos":"noun","rank":4043,"meaning":"延伸；区域；河段","translation":"延伸；区域；河段","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60327","word":"read","pos":"verb","rank":4044,"meaning":"读；阅读；理解","translation":"读；阅读；理解","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60298","word":"ready","pos":"adjective","rank":4045,"meaning":"有准备的；准备完毕的；甘心的","translation":"有准备的；准备完毕的；甘心的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6028f","word":"real","pos":"adjective","rank":4046,"meaning":"真的；真实的；不动产的","translation":"真的；真实的；不动产的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60443","word":"realize","pos":"verb","rank":4047,"meaning":"认识到；了解；实现","translation":"认识到；了解；实现","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60225","word":"really","pos":"adverb","rank":4048,"meaning":"真正地；实在地；(表语气)真的吗?","translation":"真正地；实在地；(表语气)真的吗?","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c60a4e","word":"recent","pos":"adjective","rank":4049,"meaning":"新近的；近来的","translation":"新近的；近来的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60471","word":"record","pos":"noun","rank":4050,"meaning":"履历；档案；诉状","translation":"履历；档案；诉状","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603ef","word":"red","pos":"noun","rank":4051,"meaning":"红色；红衣服；红颜料","translation":"红色；红衣服；红颜料","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61208","word":"reduce","pos":"verb","rank":4052,"meaning":"减少；缩小；简化","translation":"减少；缩小；简化","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60846","word":"refuse","pos":"verb","rank":4053,"meaning":"拒绝；谢绝","translation":"拒绝；谢绝 废物；垃圾","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60753","word":"regret","pos":"noun","rank":4054,"meaning":"遗憾；悔恨；抱歉","translation":"遗憾；悔恨；抱歉","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60656","word":"regular","pos":"adjective","rank":4055,"meaning":"规则的；有秩序的；经常的","translation":"规则的；有秩序的；经常的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61405","word":"relation","pos":"noun","rank":4056,"meaning":"关系；联系；叙述","translation":"关系；联系；叙述","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60267","word":"remember","pos":"verb","rank":4057,"meaning":"回忆起；铭记；纪念","translation":"回忆起；铭记；纪念 记得","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60876","word":"remove","pos":"verb","rank":4058,"meaning":"移动；开除；移交","translation":"移动；开除；移交 迁移","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c61002","word":"repair","pos":"noun","rank":4059,"meaning":"修理；修补","translation":"修理；修补 修理；修补","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606d3","word":"repeat","pos":"noun","rank":4060,"meaning":"重复；反复","translation":"重复；反复 重做；复述","flags":[],"action":"keep","score":0}

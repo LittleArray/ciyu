@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60fae","word":"cave","pos":"noun","rank":3281,"meaning":"洞穴；窑洞","translation":"洞穴；窑洞 凹陷；投降 挖洞","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fcc","word":"cent","pos":"noun","rank":3282,"meaning":"(货币单位)分；分币","translation":"(货币单位)分；分币","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cc3","word":"central","pos":"adjective","rank":3283,"meaning":"中心的；中央的；重要的","translation":"中心的；中央的；重要的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f3","word":"centre","pos":"noun","rank":3284,"meaning":"中心；中央；中心区","translation":"中心；中央；中心区 集中","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60915","word":"century","pos":"noun","rank":3285,"meaning":"世纪；百年；百个","translation":"世纪；百年；百个","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60433","word":"certain","pos":"adjective","rank":3286,"meaning":"确定的；某一个；无疑的","translation":"确定的；某一个；无疑的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603f3","word":"certainly","pos":"adverb","rank":3287,"meaning":"的确；(口语)当然；行","translation":"的确；(口语)当然；行","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c608f6","word":"chain","pos":"noun","rank":3288,"meaning":"链(条)；镣铐；一连串","translation":"链(条)；镣铐；一连串","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cc4","word":"chairman","pos":"noun","rank":3289,"meaning":"主席；会长","translation":"主席；会长","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6167e","word":"chalk","pos":"noun","rank":3290,"meaning":"粉笔；白垩","translation":"粉笔；白垩 用粉笔写；和以白垩","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ee","word":"chance","pos":"noun","rank":3291,"meaning":"机会；可能性；偶然性","translation":"机会；可能性；偶然性","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609b1","word":"chat","pos":"verb","rank":3292,"meaning":"聊天","translation":"聊天 聊天","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602f2","word":"check","pos":"noun","rank":3293,"meaning":"阻止；制止；控制","translation":"阻止；制止；控制","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60905","word":"cheer","pos":"noun","rank":3294,"meaning":"愉快；欢呼","translation":"愉快；欢呼 (使)快活；(对)欢呼","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606ee","word":"cheese","pos":"noun","rank":3295,"meaning":"干酪；头等的人或事物","translation":"干酪；头等的人或事物","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61147","word":"chemistry","pos":"noun","rank":3296,"meaning":"化学","translation":"化学","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615fd","word":"cheque","pos":"noun","rank":3297,"meaning":"支票","translation":"支票","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605c5","word":"chicken","pos":"noun","rank":3298,"meaning":"小鸡；小鸟；鸡肉","translation":"小鸡；小鸟；鸡肉","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603ea","word":"child","pos":"noun","rank":3299,"meaning":"孩子；儿女；子孙","translation":"孩子；儿女；子孙","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616cc","word":"chimney","pos":"noun","rank":3300,"meaning":"烟囱；灯罩","translation":"烟囱；灯罩","flags":[],"action":"keep","score":0}

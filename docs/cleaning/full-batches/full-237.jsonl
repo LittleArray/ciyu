@@ -1,0 +1,20 @@
+{"id":"57067b79a172044907c60958","word":"library","pos":"noun","rank":4741,"meaning":"图书馆；藏书室；库","translation":"图书馆；藏书室；库","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60981","word":"journey","pos":"noun","rank":4742,"meaning":"旅行；旅程","translation":"旅行；旅程 旅行","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6089d","word":"couch","pos":"noun","rank":4743,"meaning":"(文学)床；睡椅","translation":"(文学)床；睡椅 (用语言)表达","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c609a2","word":"hop","pos":"verb","rank":4744,"meaning":"单脚跳；(鸟；蛙等)跳跃","translation":"单脚跳；(鸟；蛙等)跳跃 蛇麻草","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c60a6a","word":"writer","pos":"noun","rank":4745,"meaning":"作者；作家；复写器","translation":"作者；作家；复写器","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60884","word":"entirely","pos":"adverb","rank":4746,"meaning":"完全地；全然地；一概地","translation":"完全地；全然地；一概地","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607ba","word":"exact","pos":"adjective","rank":4747,"meaning":"精确的；准确的；原样的","translation":"精确的；准确的；原样的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6082a","word":"value","pos":"noun","rank":4748,"meaning":"价值；估价；评价","translation":"价值；估价；评价","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60809","word":"manage","pos":"verb","rank":4749,"meaning":"处理；应付过去","translation":"处理；应付过去 管理；控制","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a79","word":"robbery","pos":"noun","rank":4750,"meaning":"抢掠；抢夺","translation":"抢掠；抢夺","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609d9","word":"cure","pos":"verb","rank":4751,"meaning":"治愈；治疗","translation":"治愈；治疗 治愈；痊愈","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60867","word":"material","pos":"noun","rank":4752,"meaning":"材料；原料；物资","translation":"材料；原料；物资","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a09","word":"Spanish","pos":"adjective","rank":4753,"meaning":"西班牙的；西班牙人的；西班牙语的","translation":"西班牙的；西班牙人的；西班牙语的 西班牙人","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b7da172044907c60a6e","word":"turkey","pos":"noun","rank":4754,"meaning":"火鸡；无用的东西 土耳其","translation":"火鸡；无用的东西 土耳其","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60901","word":"prize","pos":"noun","rank":4755,"meaning":"奖赏；奖金；奖品","translation":"奖赏；奖金；奖品","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a16","word":"youth","pos":"noun","rank":4756,"meaning":"青春；青年时期；初期","translation":"青春；青年时期；初期","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60839","word":"delicious","pos":"adjective","rank":4757,"meaning":"美味的","translation":"美味的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60874","word":"downtown","pos":"adverb","rank":4758,"meaning":"在市区；往市区","translation":"在市区；往市区 市区的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a8","word":"bored","pos":"adjective","rank":4759,"meaning":"无聊的；无趣的；烦人的","translation":"无聊的；无趣的；烦人的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a4c","word":"bug","pos":"noun","rank":4760,"meaning":"小虫；臭虫；缺陷","translation":"小虫；臭虫；缺陷","flags":[],"action":"keep","score":0}

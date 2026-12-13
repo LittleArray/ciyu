@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60e5e","word":"tin","pos":"noun","rank":4321,"meaning":"锡；马口铁；罐","translation":"锡；马口铁；罐 涂锡于 锡制的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60717","word":"tiny","pos":"adjective","rank":4322,"meaning":"很少的；微小的","translation":"很少的；微小的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d61","word":"tire","pos":"noun","rank":4323,"meaning":"疲劳；劳累；轮胎","translation":"疲劳；劳累；轮胎","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601bd","word":"to","pos":"preposition","rank":4324,"meaning":"向；往；给...","translation":"向；往；给...","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b99a172044907c61462","word":"tobacco","pos":"noun","rank":4325,"meaning":"烟草；烟草制品；抽烟","translation":"烟草；烟草制品；抽烟","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60289","word":"today","pos":"adverb","rank":4326,"meaning":"今天；现今","translation":"今天；现今 今天；现今","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60291","word":"together","pos":"adverb","rank":4327,"meaning":"共同；一起；合起来","translation":"共同；一起；合起来","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607b5","word":"toilet","pos":"noun","rank":4328,"meaning":"盥洗室；梳洗","translation":"盥洗室；梳洗","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614f5","word":"tomato","pos":"noun","rank":4329,"meaning":"番茄；西红柿","translation":"番茄；西红柿","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602d0","word":"tomorrow","pos":"adverb","rank":4330,"meaning":"明天见","translation":"明天见 明天；未来","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610bb","word":"ton","pos":"noun","rank":4331,"meaning":"吨；大量；许多","translation":"吨；大量；许多","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f4","word":"tongue","pos":"noun","rank":4332,"meaning":"舌头；舌状物；语言","translation":"舌头；舌状物；语言","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602c6","word":"tonight","pos":"adverb","rank":4333,"meaning":"今晚；今夜","translation":"今晚；今夜 今晚","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60209","word":"too","pos":"adverb","rank":4334,"meaning":"也；太过份","translation":"也；太过份","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fa3","word":"tool","pos":"noun","rank":4335,"meaning":"工具；用具；爪牙","translation":"工具；用具；爪牙","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ceb","word":"tooth","pos":"noun","rank":4336,"meaning":"牙齿","translation":"牙齿","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60398","word":"top","pos":"noun","rank":4337,"meaning":"顶部；顶端；极点","translation":"顶部；顶端；极点","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6061f","word":"total","pos":"noun","rank":4338,"meaning":"总数；合计","translation":"总数；合计 总的；全部的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6036e","word":"touch","pos":"noun","rank":4339,"meaning":"触；触觉；接触","translation":"触；触觉；接触","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611ee","word":"tourist","pos":"noun","rank":4340,"meaning":"旅行者；旅游者","translation":"旅行者；旅游者","flags":[],"action":"keep","score":0}

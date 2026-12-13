@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c60a5b","word":"highway","pos":"noun","rank":201,"meaning":"公路；大路","translation":"公路；大路","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6184e","word":"imply","pos":"verb","rank":202,"meaning":"暗示；意味","translation":"暗示；意味","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6095d","word":"incident","pos":"noun","rank":203,"meaning":"事件；事变","translation":"事件；事变 附带的；易于发生的","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6097d","word":"instance","pos":"noun","rank":204,"meaning":"实例；建议；要求","translation":"实例；建议；要求","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60733","word":"lower","pos":"adjective","rank":205,"meaning":"较低的；下级的；下等的","translation":"较低的；下级的；下等的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c89","word":"management","pos":"noun","rank":206,"meaning":"经营；管理；处理","translation":"经营；管理；处理","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60705","word":"male","pos":"adjective","rank":207,"meaning":"男的；雄的；男性","translation":"男的；雄的；男性","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d91","word":"notion","pos":"noun","rank":208,"meaning":"概念；观念；想法","translation":"概念；观念；想法","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e51","word":"objective","pos":"noun","rank":209,"meaning":"目标；目的；(显微镜的)(接)物镜","translation":"目标；目的；(显微镜的)(接)物镜","flags":["grammar_note:high","jargon:medium"],"action":"llm_rewrite","score":38}
+{"id":"57067b73a172044907c606ad","word":"obvious","pos":"adjective","rank":210,"meaning":"明显的；显而易见的","translation":"明显的；显而易见的","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c629c3","word":"outline","pos":"noun","rank":211,"meaning":"大纲；轮廓；略图","translation":"大纲；轮廓；略图","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610d8","word":"principle","pos":"noun","rank":212,"meaning":"法则；原则；原理","translation":"法则；原则；原理","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b36","word":"propose","pos":"verb","rank":213,"meaning":"计划；建议；向...提议","translation":"计划；建议；向...提议","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b8ea172044907c61089","word":"rank","pos":"noun","rank":214,"meaning":"等级；横列；阶级","translation":"等级；横列；阶级 繁茂的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a12","word":"recommend","pos":"verb","rank":215,"meaning":"推荐；介绍；劝告","translation":"推荐；介绍；劝告","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61359","word":"reflect","pos":"verb","rank":216,"meaning":"反射；反映；表现","translation":"反射；反映；表现","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a1c","word":"response","pos":"noun","rank":217,"meaning":"回答；响应；反应","translation":"回答；响应；反应","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a1d","word":"reward","pos":"noun","rank":218,"meaning":"报酬；奖金","translation":"报酬；奖金 酬劳；奖赏","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61935","word":"shortage","pos":"noun","rank":219,"meaning":"不足；缺乏","translation":"不足；缺乏","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608de","word":"solve","pos":"verb","rank":220,"meaning":"解决；解答","translation":"解决；解答","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60ef3","word":"riot","pos":"noun","rank":2341,"meaning":"暴乱；骚动；(植物","translation":"暴乱；骚动；(植物","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b8da172044907c60fc5","word":"roast","pos":"verb","rank":2342,"meaning":"烤；烘；烘烤","translation":"烤；烘；烘烤","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60610","word":"rough","pos":"adjective","rank":2343,"meaning":"粗糙的；粗略的；大致的","translation":"粗糙的；粗略的；大致的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc1","word":"rouse","pos":"verb","rank":2344,"meaning":"唤醒；激起；使振奋","translation":"唤醒；激起；使振奋","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606be","word":"ruin","pos":"verb","rank":2345,"meaning":"(使)破产；(使)堕落；毁灭","translation":"(使)破产；(使)堕落；毁灭 毁灭","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b8fa172044907c6112f","word":"satisfaction","pos":"noun","rank":2346,"meaning":"满意；满足；令人满意的事物","translation":"满意；满足；令人满意的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b7ea172044907c60b68","word":"sauce","pos":"noun","rank":2347,"meaning":"沙司；酱油；调味料","translation":"沙司；酱油；调味料 调味","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612e3","word":"sausage","pos":"noun","rank":2348,"meaning":"香肠；腊肠","translation":"香肠；腊肠","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6111a","word":"scandal","pos":"noun","rank":2349,"meaning":"丑行；丑闻；诽谤","translation":"丑行；丑闻；诽谤","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60682","word":"scare","pos":"verb","rank":2350,"meaning":"惊吓；受惊；威吓","translation":"惊吓；受惊；威吓 惊恐","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d4a","word":"scientific","pos":"adjective","rank":2351,"meaning":"科学的","translation":"科学的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60797","word":"score","pos":"noun","rank":2352,"meaning":"得分；乐谱；抓痕","translation":"得分；乐谱；抓痕","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bb8","word":"seal","pos":"noun","rank":2353,"meaning":"封铅；封条；印","translation":"封铅；封条；印","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c1a","word":"segment","pos":"noun","rank":2354,"meaning":"段；节；片断","translation":"段；节；片断 分割","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64caf","word":"senate","pos":"noun","rank":2355,"meaning":"参议院；上院","translation":"参议院；上院","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c79","word":"senator","pos":"noun","rank":2356,"meaning":"参议员；(大学的)评议员；(古罗马的)元老院议员","translation":"参议员；(大学的)评议员；(古罗马的)元老院议员","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c6092e","word":"sentence","pos":"noun","rank":2357,"meaning":"句子；判决；宣判","translation":"句子；判决；宣判","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067b7ea172044907c60b08","word":"session","pos":"noun","rank":2358,"meaning":"会议；开庭","translation":"会议；开庭","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c62994","word":"shameless","pos":"adjective","rank":2359,"meaning":"不知羞耻的","translation":"不知羞耻的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b5d","word":"shave","pos":"verb","rank":2360,"meaning":"剃；刮；削刮","translation":"剃；刮；削刮 刨","flags":[],"action":"keep","score":0}

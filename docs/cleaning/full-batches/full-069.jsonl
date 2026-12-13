@@ -1,0 +1,20 @@
+{"id":"57067ba6a172044907c6196d","word":"province","pos":"noun","rank":1381,"meaning":"省(一个国家的大行政区)","translation":"省(一个国家的大行政区)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61cd0","word":"punctual","pos":"adjective","rank":1382,"meaning":"严守时刻的；准时的","translation":"严守时刻的；准时的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ae2","word":"purity","pos":"noun","rank":1383,"meaning":"纯净；纯洁；纯度","translation":"纯净；纯洁；纯度","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c24","word":"rabbit","pos":"noun","rank":1384,"meaning":"兔；野兔","translation":"兔；野兔","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614d9","word":"radiation","pos":"noun","rank":1385,"meaning":"发散；发光；发热","translation":"发散；发光；发热","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60df3","word":"raid","pos":"noun","rank":1386,"meaning":"袭击；搜捕","translation":"袭击；搜捕；奇袭","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d5e","word":"random","pos":"noun","rank":1387,"meaning":"随意；任意","translation":"随意；任意 任意的；随便的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6106c","word":"react","pos":"verb","rank":1388,"meaning":"起反应；起作用；反抗","translation":"起反应；起作用；反抗","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d43","word":"readily","pos":"adverb","rank":1389,"meaning":"乐意地；欣然；容易地","translation":"乐意地；欣然；容易地","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c60","word":"recession","pos":"noun","rank":1390,"meaning":"撤回；退回；退后","translation":"撤回；退回；退后","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61029","word":"recovery","pos":"noun","rank":1391,"meaning":"恢复；痊愈；防御","translation":"恢复；痊愈；防御","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61756","word":"recruit","pos":"noun","rank":1392,"meaning":"新兵；新分子；新会员","translation":"新兵；新分子；新会员 使恢复","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a12","word":"referee","pos":"noun","rank":1393,"meaning":"仲裁人；调解人；裁判员","translation":"仲裁人；调解人；裁判员 仲裁","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067b7ea172044907c60afc","word":"religious","pos":"adjective","rank":1394,"meaning":"信奉宗教的；虔诚的；宗教上的","translation":"信奉宗教的；虔诚的；宗教上的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619f7","word":"remedy","pos":"noun","rank":1395,"meaning":"药物；治疗法；补救","translation":"药物；治疗法；补救","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fb3","word":"reservation","pos":"noun","rank":1396,"meaning":"保留；(旅馆房间等)预定；预约","translation":"保留；(旅馆房间等)预定；预约","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61dc9","word":"residential","pos":"adjective","rank":1397,"meaning":"住宅的；与居住有关的","translation":"住宅的；与居住有关的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611e3","word":"resign","pos":"noun","rank":1398,"meaning":"辞去(职务)","translation":"辞去(职务) 辞去；辞职","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd6a172044907c62ac2","word":"retail","pos":"noun","rank":1399,"meaning":"零售","translation":"零售 零售的 零售；转述 零售 以零售方式","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62970","word":"revive","pos":"verb","rank":1400,"meaning":"(使)苏醒；(使)复兴；(使)复活","translation":"(使)苏醒；(使)复兴；(使)复活","flags":["grammar_note:high"],"action":"auto_fix","score":25}

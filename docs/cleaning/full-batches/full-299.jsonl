@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61ddd","word":"vita","pos":"noun","rank":5981,"meaning":"个人简历；生活；生命","translation":"个人简历；生活；生命","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c6342a","word":"distort","pos":"verb","rank":5982,"meaning":"弄歪(嘴脸等)；扭曲；歪曲(真理","translation":"弄歪(嘴脸等)；扭曲；歪曲(真理","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067be7a172044907c63208","word":"eventual","pos":"adjective","rank":5983,"meaning":"可能的；最后的；结局的","translation":"可能的；最后的；结局的","flags":[],"action":"keep","score":0}
+{"id":"57067bfea172044907c63a3c","word":"exclusion","pos":"noun","rank":5984,"meaning":"排除；除外；被排除在外的事物","translation":"排除；除外；被排除在外的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bfca172044907c63942","word":"inverse","pos":"adjective","rank":5985,"meaning":"倒转的；反转的","translation":"倒转的；反转的 反面 倒转","flags":[],"action":"keep","score":0}
+{"id":"57067beba172044907c632f4","word":"obesity","pos":"noun","rank":5986,"meaning":"肥胖；肥大","translation":"肥胖；肥大","flags":[],"action":"keep","score":0}
+{"id":"57067c0aa172044907c63e71","word":"vigour","pos":"noun","rank":5987,"meaning":"活力；元气；气势","translation":"活力；元气；气势","flags":[],"action":"keep","score":0}
+{"id":"57067bfba172044907c638df","word":"bookmark","pos":"noun","rank":5988,"meaning":"书签","translation":"书签","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c63572","word":"evoke","pos":"verb","rank":5989,"meaning":"唤起；引起；博得","translation":"唤起；引起；博得","flags":[],"action":"keep","score":0}
+{"id":"57067bf7a172044907c63615","word":"loom","pos":"noun","rank":5990,"meaning":"织布机；织机","translation":"织布机；织机 隐现；迫近","flags":[],"action":"keep","score":0}
+{"id":"57067bf5a172044907c634e6","word":"proficiency","pos":"noun","rank":5991,"meaning":"熟练；精通；熟练程度","translation":"熟练；精通；熟练程度","flags":[],"action":"keep","score":0}
+{"id":"57067bfba172044907c638d5","word":"cordless","pos":"noun","rank":5992,"meaning":"不用电线的","translation":"不用电线的","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067bf9a172044907c63769","word":"correlate","pos":"verb","rank":5993,"meaning":"使相互关联","translation":"使相互关联 和...相关","flags":[],"action":"keep","score":0}
+{"id":"57067bf5a172044907c6348a","word":"developmental","pos":"adjective","rank":5994,"meaning":"发展的","translation":"发展的","flags":[],"action":"keep","score":0}
+{"id":"57067bf7a172044907c63623","word":"incidence","pos":"noun","rank":5995,"meaning":"落下的方式；影响范围；入射","translation":"落下的方式；影响范围；入射","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067beda172044907c6346d","word":"negligible","pos":"adjective","rank":5996,"meaning":"可以忽略的；不予重视的","translation":"可以忽略的；不予重视的","flags":[],"action":"keep","score":0}
+{"id":"57067bfaa172044907c63814","word":"precede","pos":"verb","rank":5997,"meaning":"领先(于)；在...之前；先于","translation":"领先(于)；在...之前；先于","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067bf8a172044907c636ed","word":"ventilate","pos":"verb","rank":5998,"meaning":"使通风；给...装通风设备","translation":"使通风；给...装通风设备","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bfda172044907c639d8","word":"wayside","pos":"noun","rank":5999,"meaning":"路旁","translation":"路旁 路旁的","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c63529","word":"amplify","pos":"verb","rank":6000,"meaning":"放大；增强","translation":"放大；增强 扩大","flags":[],"action":"keep","score":0}

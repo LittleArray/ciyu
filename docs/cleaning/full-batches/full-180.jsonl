@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c60275","word":"God","pos":"noun","rank":3601,"meaning":"神；上帝；神像","translation":"神；上帝；神像","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b72a172044907c605df","word":"gold","pos":"noun","rank":3602,"meaning":"黄金；金币","translation":"黄金；金币 金的；金制的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601ee","word":"good","pos":"noun","rank":3603,"meaning":"好；好事；慷慨的行为","translation":"好；好事；慷慨的行为","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067c33a172044907c64cd1","word":"goodbye","pos":"interjection","rank":3604,"meaning":"再见","translation":"再见","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f74","word":"goose","pos":"noun","rank":3605,"meaning":"鹅；雌鹅；鹅肉","translation":"鹅；雌鹅；鹅肉","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605e9","word":"government","pos":"noun","rank":3606,"meaning":"政府；内阁；政治","translation":"政府；内阁；政治","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6077f","word":"grade","pos":"noun","rank":3607,"meaning":"等级；级别","translation":"等级；级别 评分；评级 分等级","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a08","word":"grandfather","pos":"noun","rank":3608,"meaning":"祖父；始祖","translation":"祖父；始祖","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608dc","word":"grandmother","pos":"noun","rank":3609,"meaning":"祖母","translation":"祖母","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ab1","word":"grass","pos":"noun","rank":3610,"meaning":"草","translation":"草","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ace","word":"gray","pos":"noun","rank":3611,"meaning":"灰色；暗淡；灰暗","translation":"灰色；暗淡；灰暗 灰色的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6024c","word":"great","pos":"adjective","rank":3612,"meaning":"伟大的；大的；强烈的","translation":"伟大的；大的；强烈的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6051d","word":"green","pos":"noun","rank":3613,"meaning":"绿色；绿色颜料；绿色物品","translation":"绿色；绿色颜料；绿色物品 绿色的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612ae","word":"greet","pos":"verb","rank":3614,"meaning":"问候；向...致意；获悉(消息)","translation":"问候；向...致意；获悉(消息)","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b9ca172044907c6165c","word":"greeting","pos":"noun","rank":3615,"meaning":"祝贺；问候","translation":"祝贺；问候","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cd2","word":"grey","pos":"adjective","rank":3616,"meaning":"灰色的；灰白的","translation":"灰色的；灰白的 灰色","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60492","word":"ground","pos":"noun","rank":3617,"meaning":"地面；土地；战场","translation":"地面；土地；战场","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604ca","word":"group","pos":"noun","rank":3618,"meaning":"团体；组；团","translation":"团体；组；团","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604d8","word":"grow","pos":"verb","rank":3619,"meaning":"生长；成长；渐渐变得","translation":"生长；成长；渐渐变得","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605c6","word":"guard","pos":"noun","rank":3620,"meaning":"守卫；警戒；护卫队","translation":"守卫；警戒；护卫队","flags":[],"action":"keep","score":0}

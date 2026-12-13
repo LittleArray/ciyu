@@ -1,0 +1,20 @@
+{"id":"57067b79a172044907c60969","word":"ability","pos":"noun","rank":21,"meaning":"能力；才干","translation":"能力；才干","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60729","word":"available","pos":"adjective","rank":22,"meaning":"可用到的；可利用的；有用的","translation":"可用到的；可利用的；有用的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60745","word":"likely","pos":"adjective","rank":23,"meaning":"很可能的；合适的；可靠的","translation":"很可能的；合适的；可靠的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6052b","word":"relationship","pos":"noun","rank":24,"meaning":"关系；关联","translation":"关系；关联","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e78","word":"speaker","pos":"noun","rank":25,"meaning":"说话者；演讲人；演说者","translation":"说话者；演讲人；演说者","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6049b","word":"system","pos":"noun","rank":26,"meaning":"系统；体系；制度","translation":"系统；体系；制度","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac4","word":"tend","pos":"verb","rank":27,"meaning":"趋向；往往是","translation":"趋向；往往是 照管；护理","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b7c","word":"individual","pos":"noun","rank":28,"meaning":"个人；个体","translation":"个人；个体 个别的；单独的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aed","word":"maintain","pos":"verb","rank":29,"meaning":"维持；维修；继续","translation":"维持；维修；继续","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619a6","word":"paragraph","pos":"noun","rank":30,"meaning":"(文章)段；节；段落","translation":"(文章)段；节；段落","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60659","word":"sometime","pos":"adverb","rank":31,"meaning":"在某一时候；曾经；有一天","translation":"在某一时候；曾经；有一天","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6128d","word":"topic","pos":"noun","rank":32,"meaning":"话题；主题","translation":"话题；主题","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b8a","word":"affect","pos":"verb","rank":33,"meaning":"影响；感动；侵袭","translation":"影响；感动；侵袭","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6137f","word":"contribute","pos":"verb","rank":34,"meaning":"捐助；捐献；贡献","translation":"捐助；捐献；贡献","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60baa","word":"culture","pos":"noun","rank":35,"meaning":"文化；文明","translation":"文化；文明","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6119a","word":"economic","pos":"adjective","rank":36,"meaning":"经济(上)的；产供销的；经济学的","translation":"经济(上)的；产供销的；经济学的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d30","word":"enable","pos":"verb","rank":37,"meaning":"使能够；授予权利或方法","translation":"使能够；授予权利或方法","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60be5","word":"environment","pos":"noun","rank":38,"meaning":"环境；外界","translation":"环境；外界","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60725","word":"focus","pos":"noun","rank":39,"meaning":"(兴趣活动等的)中心；焦点；焦距","translation":"(兴趣活动等的)中心；焦点；焦距","flags":["qualifier_paren:low","jargon:medium"],"action":"llm_rewrite","score":21}
+{"id":"57067b7da172044907c60a18","word":"influence","pos":"noun","rank":40,"meaning":"影响；感化；势力","translation":"影响；感化；势力","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067ba0a172044907c61753","word":"laptop","pos":"noun","rank":5301,"meaning":"膝上型电脑","translation":"膝上型电脑","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617ef","word":"unite","pos":"verb","rank":5302,"meaning":"联合；团结","translation":"联合；团结","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6171c","word":"belongings","pos":"noun","rank":5303,"meaning":"财产；所有物；相关事物","translation":"财产；所有物；相关事物","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6155f","word":"disappointing","pos":"adjective","rank":5304,"meaning":"使人失望的；令人失望的","translation":"使人失望的；令人失望的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617af","word":"epidemic","pos":"adjective","rank":5305,"meaning":"流行的；传染的；流行性","translation":"流行的；传染的；流行性 时疫","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616e2","word":"exceptional","pos":"adjective","rank":5306,"meaning":"例外的；异常的","translation":"例外的；异常的","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c629e5","word":"respectful","pos":"adjective","rank":5307,"meaning":"恭敬的；尊敬的；尊重人的","translation":"恭敬的；尊敬的；尊重人的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61657","word":"appealing","pos":"adjective","rank":5308,"meaning":"吸引人的；哀诉似的；恳求似的","translation":"吸引人的；哀诉似的；恳求似的","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c6272c","word":"meadow","pos":"noun","rank":5309,"meaning":"草地；牧场","translation":"草地；牧场","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618ca","word":"mourn","pos":"verb","rank":5310,"meaning":"哀悼；忧伤；服丧","translation":"哀悼；忧伤；服丧","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067ba7a172044907c61a9f","word":"tenant","pos":"noun","rank":5311,"meaning":"承租人；房客；租客","translation":"承租人；房客；租客 出租","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619aa","word":"refund","pos":"verb","rank":5312,"meaning":"退还；偿还","translation":"退还；偿还 归还；偿还额","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62380","word":"gloom","pos":"noun","rank":5313,"meaning":"阴暗；阴沉","translation":"阴暗；阴沉 (使)变阴暗；优伤地说","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618c5","word":"insignificant","pos":"adjective","rank":5314,"meaning":"无关紧要的；可忽略的；无意义的","translation":"无关紧要的；可忽略的；无意义的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6162d","word":"rebuild","pos":"verb","rank":5315,"meaning":"重建；改造；复原","translation":"重建；改造；复原","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b75","word":"slash","pos":"verb","rank":5316,"meaning":"猛砍；鞭打；砍伤","translation":"猛砍；鞭打；砍伤","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c629b0","word":"comprehend","pos":"verb","rank":5317,"meaning":"领会；理解；包括(包含)","translation":"领会；理解；包括(包含)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9da172044907c616b8","word":"essentially","pos":"adverb","rank":5318,"meaning":"本质上；本来","translation":"本质上；本来","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62984","word":"fellowship","pos":"noun","rank":5319,"meaning":"伙伴关系；交情；团体","translation":"伙伴关系；交情；团体","flags":[],"action":"keep","score":0}
+{"id":"57067c44a172044907c6526d","word":"junction","pos":"noun","rank":5320,"meaning":"连接；接合；交叉点","translation":"连接；接合；交叉点","flags":[],"action":"keep","score":0}

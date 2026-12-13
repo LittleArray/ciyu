@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60c00","word":"practical","pos":"adjective","rank":4001,"meaning":"实际的；实践的；实用的","translation":"实际的；实践的；实用的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6060f","word":"practice","pos":"noun","rank":4002,"meaning":"实行；实践；实际","translation":"实行；实践；实际","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61917","word":"practise","pos":"verb","rank":4003,"meaning":"练习；实习；实践","translation":"练习；实习；实践","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce8","word":"praise","pos":"verb","rank":4004,"meaning":"赞扬；歌颂；称赞","translation":"赞扬；歌颂；称赞 赞扬","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60660","word":"prefer","pos":"verb","rank":4005,"meaning":"更喜欢；宁愿","translation":"更喜欢；宁愿","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606b6","word":"prepare","pos":"verb","rank":4006,"meaning":"准备；预备；有能力而且愿意","translation":"准备；预备；有能力而且愿意","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6059c","word":"price","pos":"noun","rank":4007,"meaning":"价格；价钱；代价","translation":"价格；价钱；代价 给...定价","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609cd","word":"print","pos":"noun","rank":4008,"meaning":"版；印刷物；印迹","translation":"版；印刷物；印迹","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605e3","word":"prison","pos":"noun","rank":4009,"meaning":"监狱","translation":"监狱","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609d4","word":"prisoner","pos":"adjective","rank":4010,"meaning":"囚犯的","translation":"囚犯的 战俘","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602c5","word":"probably","pos":"adverb","rank":4011,"meaning":"大概；或许","translation":"大概；或许","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602bf","word":"problem","pos":"noun","rank":4012,"meaning":"问题；难题","translation":"问题；难题","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c4d","word":"produce","pos":"noun","rank":4013,"meaning":"产物；农产品","translation":"产物；农产品 提出；出示","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cdf","word":"production","pos":"noun","rank":4014,"meaning":"生产；产品；作品","translation":"生产；产品；作品","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cea","word":"professor","pos":"noun","rank":4015,"meaning":"教授；公开表示信仰的人","translation":"教授；公开表示信仰的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b78a172044907c6085f","word":"progress","pos":"noun","rank":4016,"meaning":"前进；进步；发展","translation":"前进；进步；发展 前进","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6037c","word":"promise","pos":"verb","rank":4017,"meaning":"允诺；答应","translation":"允诺；答应 允诺；答应","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630f8","word":"pronunciation","pos":"noun","rank":4018,"meaning":"发音；读法","translation":"发音；读法","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6079b","word":"proper","pos":"adjective","rank":4019,"meaning":"适当的；正确的；固有的","translation":"适当的；正确的；固有的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604ab","word":"protect","pos":"verb","rank":4020,"meaning":"保护","translation":"保护；解除","flags":[],"action":"keep","score":0}

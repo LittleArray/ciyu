@@ -1,0 +1,22 @@
+{"batch":"full-035","items":[
+{"id":"57067b8ca172044907c60d99","word":"civilization","before":"文明；文化；文明社会 文明","after":"文明；文明社会","confidence":0.9,"reason":"删除空格重复的残迹义项","flags_addressed":["dup_punct:high"],"decision":"rewrite"},
+{"id":"57067b73a172044907c6065f","word":"code","before":"代码；代号；密码","after":"代码；密码；准则","confidence":0.86,"reason":"代号与代码重复，补入常用准则","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6091b","word":"commit","before":"犯(错误)；干(坏事)；把...交托给","after":"犯；承诺；投入","confidence":0.88,"reason":"删除括号与省略号，改为常用三义","flags_addressed":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b98a172044907c61329","word":"comparison","before":"比较；对照；比喻","after":"比较；对比","confidence":0.88,"reason":"对照与比较重复，比喻偏误","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c6103a","word":"conflict","before":"斗争；冲突","after":"冲突；矛盾","confidence":0.87,"reason":"斗争偏政治，改为常用的矛盾","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b8fa172044907c610e3","word":"confusion","before":"混乱；混淆","after":"混乱；困惑；混淆","confidence":0.86,"reason":"补充常用的困惑义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b97a172044907c61266","word":"congress","before":"(代表)大会；(美国等国的)国会；议会","after":"国会；代表大会","confidence":0.89,"reason":"删除括号注释，精简为两个常用义","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b99a172044907c61513","word":"constitution","before":"宪法；构造；体质","after":"宪法；体质；构造","confidence":0.86,"reason":"仅调整义项顺序，宪法为最常用义","flags_addressed":["sense_order"],"decision":"rewrite"},
+{"id":"57067baca172044907c61c44","word":"consumption","before":"消费；消费量；肺病","after":"消费；消耗","confidence":0.9,"reason":"肺病为旧义，改为常用两义","flags_addressed":["archaic_gloss"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60b49","word":"contest","before":"论争；竞赛","after":"比赛；竞赛","confidence":0.88,"reason":"论争偏误，改为常用的比赛","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b78a172044907c60855","word":"contract","before":"合同；契约；婚约","after":"合同；契约","confidence":0.89,"reason":"婚约为旧义，精简为两义","flags_addressed":["archaic_gloss"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60996","word":"creature","before":"人；动物；傀儡","after":"生物；动物","confidence":0.89,"reason":"傀儡为误义，人义偏窄","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60fcd","word":"curiosity","before":"好奇心","after":"好奇心","confidence":0.92,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067b8ca172044907c60e05","word":"debate","before":"争论；辩论","after":"辩论；争论","confidence":0.88,"reason":"仅调整义项顺序，辩论为最常用义","flags_addressed":["sense_order"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c615de","word":"deceive","before":"欺骗；行骗","after":"欺骗；蒙骗","confidence":0.87,"reason":"行骗偏泛，改为常用的蒙骗","flags_addressed":["vague_gloss"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60e69","word":"definite","before":"明确的；一定的","after":"明确的；确定的","confidence":0.87,"reason":"一定的偏口语，改为确定的","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b83a172044907c60cbe","word":"delicate","before":"精巧的；精致的；病弱的","after":"精致的；微妙的；脆弱的","confidence":0.88,"reason":"精巧与精致重复，补入常用微妙脆弱","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067baba172044907c61b5b","word":"depart","before":"离开；起程；不按照","after":"离开；出发","confidence":0.9,"reason":"不按照为误义，起程改为出发","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b98a172044907c6135a","word":"departure","before":"启程；出发；离开","after":"出发；离开","confidence":0.88,"reason":"启程与出发重复，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60f8a","word":"deposit","before":"堆积物；沉淀物；存款","after":"存款；押金；沉积物","confidence":0.89,"reason":"原释偏本义，改为常用三义","flags_addressed":["core_sense_missing"],"decision":"rewrite"}
+]}

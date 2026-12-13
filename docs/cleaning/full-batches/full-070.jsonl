@@ -1,0 +1,20 @@
+{"id":"57067b9da172044907c61666","word":"rival","pos":"noun","rank":1401,"meaning":"竞争者；对手","translation":"竞争者；对手 竞争；对抗","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a74","word":"rob","pos":"verb","rank":1402,"meaning":"抢夺；抢掠；剥夺","translation":"抢夺；抢掠；剥夺","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60db7","word":"rocket","pos":"noun","rank":1403,"meaning":"火箭","translation":"火箭 飞速上升","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a35","word":"rub","pos":"verb","rank":1404,"meaning":"擦；摩擦 和谐相处；擦掉","translation":"擦；摩擦 和谐相处；擦掉","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6080f","word":"rude","pos":"adjective","rank":1405,"meaning":"粗鲁的；无礼的；猛烈的","translation":"粗鲁的；无礼的；猛烈的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bea","word":"rural","pos":"adjective","rank":1406,"meaning":"乡下的；田园的；乡村风味的","translation":"乡下的；田园的；乡村风味的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609ad","word":"sacrifice","pos":"noun","rank":1407,"meaning":"牺牲；献身；祭品","translation":"牺牲；献身；祭品","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604b8","word":"sake","pos":"noun","rank":1408,"meaning":"为了...之好处；出于对...的兴趣；缘故","translation":"为了...之好处；出于对...的兴趣；缘故","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bb0a172044907c61d53","word":"scarce","pos":"adjective","rank":1409,"meaning":"缺乏的；不足的；稀有的","translation":"缺乏的；不足的；稀有的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c40","word":"scarcely","pos":"adverb","rank":1410,"meaning":"几乎不；简直没有","translation":"几乎不；简直没有","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6143f","word":"scenery","pos":"noun","rank":1411,"meaning":"风景；景色","translation":"风景；景色","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f18","word":"scholarship","pos":"noun","rank":1412,"meaning":"奖学金；学问；学识","translation":"奖学金；学问；学识","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61194","word":"scope","pos":"noun","rank":1413,"meaning":"(活动)范围；机会；余地","translation":"(活动)范围；机会；余地","flags":["qualifier_paren:low","pos_shape_noun:medium"],"action":"llm_rewrite","score":27}
+{"id":"57067b78a172044907c60904","word":"scratch","pos":"noun","rank":1414,"meaning":"乱写；刮擦声；抓痕","translation":"乱写；刮擦声；抓痕","flags":[],"action":"keep","score":0}
+{"id":"5715f4fe84b77fda7e0a3c22","word":"sealed","pos":"adjective","rank":1415,"meaning":"未知的；密封的","translation":"未知的；密封的","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61775","word":"seminar","pos":"noun","rank":1416,"meaning":"研究会；讨论发表会","translation":"研究会；讨论发表会","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bec","word":"shortly","pos":"adverb","rank":1417,"meaning":"立刻；不久；简略地","translation":"立刻；不久；简略地","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bd8","word":"signature","pos":"noun","rank":1418,"meaning":"签名；署名；信号","translation":"签名；署名；信号","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c5f","word":"similarly","pos":"adverb","rank":1419,"meaning":"同样地；类似于","translation":"同样地；类似于","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f32","word":"sincere","pos":"adjective","rank":1420,"meaning":"诚挚的；真实的；真诚的","translation":"诚挚的；真实的；真诚的","flags":[],"action":"keep","score":0}

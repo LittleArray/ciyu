@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6028e","word":"hold","pos":"verb","rank":3661,"meaning":"把握；把持力；柄","translation":"把握；把持力；柄","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60567","word":"hole","pos":"noun","rank":3662,"meaning":"洞；孔；突破口","translation":"洞；孔；突破口 凿洞","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609ed","word":"holiday","pos":"noun","rank":3663,"meaning":"假日；节日；假期","translation":"假日；节日；假期","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6024d","word":"home","pos":"noun","rank":3664,"meaning":"家；住宅；家乡","translation":"家；住宅；家乡","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609cf","word":"homework","pos":"noun","rank":3665,"meaning":"家庭作业；副业","translation":"家庭作业；副业","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60489","word":"honest","pos":"adjective","rank":3666,"meaning":"诚实的；正直的","translation":"诚实的；正直的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bf7","word":"honour","pos":"noun","rank":3667,"meaning":"尊敬；敬意；荣誉","translation":"尊敬；敬意；荣誉","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ad","word":"hope","pos":"noun","rank":3668,"meaning":"希望；信心","translation":"希望；信心 希望；盼望","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605c1","word":"horse","pos":"noun","rank":3669,"meaning":"马；骑兵；脚架","translation":"马；骑兵；脚架","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60441","word":"hospital","pos":"noun","rank":3670,"meaning":"医院","translation":"医院","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e9","word":"hotel","pos":"noun","rank":3671,"meaning":"旅馆；客栈；监狱","translation":"旅馆；客栈；监狱","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6034e","word":"hour","pos":"noun","rank":3672,"meaning":"小时；钟头；...点钟","translation":"小时；钟头；...点钟","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bc5a172044907c624ee","word":"housework","pos":"noun","rank":3673,"meaning":"家务；劳动；家务事","translation":"家务；劳动；家务事","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e1","word":"how","pos":"adverb","rank":3674,"meaning":"(指方式；方法；健康状况等)怎样","translation":"(指方式；方法；健康状况等)怎样","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cd5","word":"however","pos":"conjunction","rank":3675,"meaning":"无论如何；可是；仍然","translation":"无论如何；可是；仍然","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605a5","word":"huge","pos":"adjective","rank":3676,"meaning":"巨大的；极大的；无限的","translation":"巨大的；极大的；无限的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c60400","word":"human","pos":"noun","rank":3677,"meaning":"人；人类","translation":"人；人类 人的；人类的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604b4","word":"hundred","pos":"numeral","rank":3678,"meaning":"一百个(人或物)一组；许多","translation":"一百个(人或物)一组；许多 百；百个 许多的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c61254","word":"hunger","pos":"noun","rank":3679,"meaning":"饥饿；欲望；渴望","translation":"饥饿；欲望；渴望 饥饿","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60466","word":"hungry","pos":"adjective","rank":3680,"meaning":"饥饿的；渴望的；荒年的","translation":"饥饿的；渴望的；荒年的","flags":[],"action":"keep","score":0}

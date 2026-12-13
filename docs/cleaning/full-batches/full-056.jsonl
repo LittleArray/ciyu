@@ -1,0 +1,20 @@
+{"id":"57067b99a172044907c6149b","word":"aircraft","pos":"noun","rank":1121,"meaning":"航行器","translation":"航行器","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca5","word":"ally","pos":"verb","rank":1122,"meaning":"结盟；与...(在血统；性质等上)有关联","translation":"结盟；与...(在血统；性质等上)有关联","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b8ca172044907c60e2c","word":"amateur","pos":"noun","rank":1123,"meaning":"业余爱好者；业余艺术家","translation":"业余爱好者；业余艺术家","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6129a","word":"ambition","pos":"noun","rank":1124,"meaning":"野心；雄心","translation":"野心；雄心","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61621","word":"analyze","pos":"verb","rank":1125,"meaning":"分析；分解","translation":"分析；分解","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e7a","word":"anxiety","pos":"noun","rank":1126,"meaning":"忧虑；焦急；渴望","translation":"忧虑；焦急；渴望","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609c9","word":"apology","pos":"noun","rank":1127,"meaning":"(为某种思想；宗教；哲学等)辩解","translation":"(为某种思想；宗教；哲学等)辩解","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c61512","word":"apparent","pos":"adjective","rank":1128,"meaning":"显然的；外观上的","translation":"显然的；外观上的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bba","word":"appliance","pos":"noun","rank":1129,"meaning":"用具；器具","translation":"用具；器具","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c8e","word":"appoint","pos":"verb","rank":1130,"meaning":"约定；指定(时间；地点)","translation":"约定；指定(时间；地点)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba2a172044907c61889","word":"architecture","pos":"noun","rank":1131,"meaning":"建筑；建筑学 体系机构","translation":"建筑；建筑学 体系机构","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611b4","word":"artistic","pos":"adjective","rank":1132,"meaning":"艺术的；有美感的；风雅的","translation":"艺术的；有美感的；风雅的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61623","word":"asset","pos":"noun","rank":1133,"meaning":"资产；有用的东西","translation":"资产；有用的东西","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baba172044907c61ba3","word":"authorize","pos":"verb","rank":1134,"meaning":"批准","translation":"批准","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a71","word":"awkward","pos":"adjective","rank":1135,"meaning":"难使用的；笨拙的","translation":"难使用的；笨拙的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617aa","word":"backward","pos":"adverb","rank":1136,"meaning":"向后地(的)；相反地(的)；追溯","translation":"向后地(的)；相反地(的)；追溯","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c6049c","word":"bar","pos":"noun","rank":1137,"meaning":"条；棒(常用作栅栏；扣栓物)","translation":"条；棒(常用作栅栏；扣栓物)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9ca172044907c6160d","word":"barber","pos":"noun","rank":1138,"meaning":"理发员；理发师","translation":"理发员；理发师 为...理发；刮脸等","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fed","word":"bare","pos":"adjective","rank":1139,"meaning":"赤裸的；无遮蔽的；空的","translation":"赤裸的；无遮蔽的；空的 使赤裸","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6096a","word":"basement","pos":"noun","rank":1140,"meaning":"地下室；墙脚","translation":"地下室；墙脚","flags":[],"action":"keep","score":0}

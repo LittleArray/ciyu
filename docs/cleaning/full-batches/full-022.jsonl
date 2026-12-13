@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61c9b","word":"exaggerate","pos":"verb","rank":441,"meaning":"夸大；夸张","translation":"夸大；夸张","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608db","word":"exchange","pos":"verb","rank":442,"meaning":"交换；调换；兑换","translation":"交换；调换；兑换","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c8c","word":"expectation","pos":"noun","rank":443,"meaning":"期待；预料；指望","translation":"期待；预料；指望","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610fd","word":"fatal","pos":"adjective","rank":444,"meaning":"致命的；重大的；命运注定的","translation":"致命的；重大的；命运注定的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604fd","word":"favorite","pos":"adjective","rank":445,"meaning":"特别喜欢的人(或物)；喜欢的事物；亲信","translation":"特别喜欢的人(或物)；喜欢的事物；亲信","flags":["definitional_calque:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}
+{"id":"57067b82a172044907c60bd2","word":"favourite","pos":"adjective","rank":446,"meaning":"特别喜爱的；中意的","translation":"特别喜爱的；中意的 特别喜爱的(或物)","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60748","word":"female","pos":"noun","rank":447,"meaning":"女性；女人；雌兽","translation":"女性；女人；雌兽 女性的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6119b","word":"fierce","pos":"adjective","rank":448,"meaning":"凶猛的；猛烈的；热烈的","translation":"凶猛的；猛烈的；热烈的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61470","word":"finance","pos":"noun","rank":449,"meaning":"财政；金融；财政学","translation":"财政；金融；财政学 供给...经费","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bce","word":"forecast","pos":"noun","rank":450,"meaning":"先见；预见；预测","translation":"先见；预见；预测","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60920","word":"former","pos":"adjective","rank":451,"meaning":"从前的；以前的","translation":"从前的；以前的 形成者；创造者","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61164","word":"global","pos":"adjective","rank":452,"meaning":"球形的；全球的；全世界的","translation":"球形的；全球的；全世界的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bad","word":"gram","pos":"noun","rank":453,"meaning":"克；鹰嘴豆(用作饲料)","translation":"克；鹰嘴豆(用作饲料)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baba172044907c61bd6","word":"gramme","pos":"noun","rank":454,"meaning":"克","translation":"克","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e9f","word":"guidance","pos":"noun","rank":455,"meaning":"指导；领导","translation":"指导；领导","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac1","word":"helpful","pos":"adjective","rank":456,"meaning":"有帮助的；有用的；有益的","translation":"有帮助的；有用的；有益的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60875","word":"image","pos":"noun","rank":457,"meaning":"图象；肖像；偶像","translation":"图象；肖像；偶像","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067b9da172044907c61694","word":"impose","pos":"verb","rank":458,"meaning":"征税；强加；以...欺骗","translation":"征税；强加；以...欺骗 利用","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b98a172044907c61389","word":"industrial","pos":"adjective","rank":459,"meaning":"工业的；产业的；实业的","translation":"工业的；产业的；实业的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61672","word":"infant","pos":"noun","rank":460,"meaning":"婴儿；幼儿","translation":"婴儿；幼儿 婴儿的；幼稚的","flags":[],"action":"keep","score":0}

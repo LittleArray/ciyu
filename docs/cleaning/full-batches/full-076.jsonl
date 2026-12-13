@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61ddf","word":"atom","pos":"noun","rank":1521,"meaning":"原子","translation":"原子","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6188a","word":"attendant","pos":"noun","rank":1522,"meaning":"服务员","translation":"服务员","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607d4","word":"attorney","pos":"noun","rank":1523,"meaning":"律师；(业务或法律事务上的)代理人","translation":"律师；(业务或法律事务上的)代理人","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c614ef","word":"auction","pos":"noun","rank":1524,"meaning":"拍卖","translation":"拍卖 拍卖","flags":[],"action":"keep","score":0}
+{"id":"57067bf8a172044907c636f3","word":"augment","pos":"verb","rank":1525,"meaning":"增加；增大","translation":"增加；增大 增加","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca1","word":"avenue","pos":"noun","rank":1526,"meaning":"林荫道；大街；方法","translation":"林荫道；大街；方法","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d8f","word":"aviation","pos":"noun","rank":1527,"meaning":"飞行；航空；航空学","translation":"飞行；航空；航空学","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61139","word":"bachelor","pos":"noun","rank":1528,"meaning":"单身汉；文理学士；幼雄兽","translation":"单身汉；文理学士；幼雄兽","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614b1","word":"bark","pos":"noun","rank":1529,"meaning":"树皮；吠声","translation":"树皮；吠声 吠；咆哮","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d0e","word":"barn","pos":"noun","rank":1530,"meaning":"谷仓；畜棚；畜舍","translation":"谷仓；畜棚；畜舍","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609bd","word":"baseball","pos":"noun","rank":1531,"meaning":"棒球；棒球运动","translation":"棒球；棒球运动","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607af","word":"basically","pos":"adverb","rank":1532,"meaning":"基本上；主要地","translation":"基本上；主要地","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aaa","word":"beast","pos":"noun","rank":1533,"meaning":"兽；畜牲；人面兽心的人","translation":"兽；畜牲；人面兽心的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b9da172044907c616a1","word":"bind","pos":"verb","rank":1534,"meaning":"绑；镶边；装订","translation":"绑；镶边；装订","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d27","word":"boast","pos":"noun","rank":1535,"meaning":"自夸；值得夸耀的事物","translation":"自夸；值得夸耀的事物 自夸；以有...而自豪","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8ea172044907c6109a","word":"bold","pos":"adjective","rank":1536,"meaning":"大胆的","translation":"大胆的 粗体","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612dc","word":"bolt","pos":"noun","rank":1537,"meaning":"门闩；螺钉；闪电","translation":"门闩；螺钉；闪电","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c05","word":"boundary","pos":"noun","rank":1538,"meaning":"边界；分界线","translation":"边界；分界线","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609fd","word":"bow","pos":"noun","rank":1539,"meaning":"弓；乐弓；弓形","translation":"弓；乐弓；弓形","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d50","word":"brass","pos":"noun","rank":1540,"meaning":"黄铜；黄铜制品；厚脸皮","translation":"黄铜；黄铜制品；厚脸皮","flags":[],"action":"keep","score":0}

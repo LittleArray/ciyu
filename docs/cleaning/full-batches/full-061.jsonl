@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c6103d","word":"drain","pos":"noun","rank":1221,"meaning":"排水沟；消耗；排水","translation":"排水沟；消耗；排水 排出沟外","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eda","word":"drift","pos":"noun","rank":1222,"meaning":"冲洗；漂流物；观望","translation":"冲洗；漂流物；观望","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c21","word":"editorial","pos":"noun","rank":1223,"meaning":"社论","translation":"社论 编辑上的；主笔的；社论的","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6188f","word":"efficiency","pos":"noun","rank":1224,"meaning":"效率；功效","translation":"效率；功效","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c4e","word":"elect","pos":"verb","rank":1225,"meaning":"选举；推选","translation":"选举；推选 选择；作出选择","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f3a","word":"electronic","pos":"adjective","rank":1226,"meaning":"电子的","translation":"电子的","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f8c","word":"elevate","pos":"verb","rank":1227,"meaning":"举起；提拔；振奋","translation":"举起；提拔；振奋","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6130e","word":"embarrassment","pos":"noun","rank":1228,"meaning":"困窘；阻碍","translation":"困窘；阻碍","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c610a3","word":"embrace","pos":"verb","rank":1229,"meaning":"拥抱；互相拥抱；包含","translation":"拥抱；互相拥抱；包含","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c37","word":"emerge","pos":"verb","rank":1230,"meaning":"显现；浮现；暴露","translation":"显现；浮现；暴露","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61201","word":"endure","pos":"verb","rank":1231,"meaning":"耐久；忍耐","translation":"耐久；忍耐","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60be0","word":"episode","pos":"noun","rank":1232,"meaning":"一段情节；插曲；插话","translation":"一段情节；插曲；插话","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c7d","word":"equality","pos":"noun","rank":1233,"meaning":"等同性；同等；平等","translation":"等同性；同等；平等","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61848","word":"equivalent","pos":"adjective","rank":1234,"meaning":"相等的；相当的；同意义的","translation":"相等的；相当的；同意义的 等价物","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d15","word":"erect","pos":"adjective","rank":1235,"meaning":"直立的；竖立的；笔直的","translation":"直立的；竖立的；笔直的 盖","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61da5","word":"erosion","pos":"noun","rank":1236,"meaning":"腐蚀；侵蚀","translation":"腐蚀；侵蚀","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61279","word":"establishment","pos":"noun","rank":1237,"meaning":"确立；制定；设施","translation":"确立；制定；设施","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616f9","word":"excess","pos":"noun","rank":1238,"meaning":"过度；剩于；无节制","translation":"过度；剩于；无节制","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d15","word":"executive","pos":"adjective","rank":1239,"meaning":"实行的；执行的；行政的","translation":"实行的；执行的；行政的 执行者","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c69","word":"exert","pos":"verb","rank":1240,"meaning":"尽(力)；施加(压力等)；努力","translation":"尽(力)；施加(压力等)；努力 发挥","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

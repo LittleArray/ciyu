@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c61383","word":"doom","pos":"noun","rank":2121,"meaning":"厄运；毁灭；死亡","translation":"厄运；毁灭；死亡","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611e7","word":"dorm","pos":"noun","rank":2122,"meaning":"宿舍","translation":"宿舍","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61873","word":"download","pos":"verb","rank":2123,"meaning":"下载；下传","translation":"下载；下传","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6079a","word":"drag","pos":"verb","rank":2124,"meaning":"拖；拖曳；缓慢而费力地行动","translation":"拖；拖曳；缓慢而费力地行动 拖拉","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62102","word":"earnings","pos":"noun","rank":2125,"meaning":"所得；收入","translation":"所得；收入","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6106f","word":"editor","pos":"noun","rank":2126,"meaning":"编辑；编辑器；编者","translation":"编辑；编辑器；编者","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ad5","word":"electric","pos":"adjective","rank":2127,"meaning":"电的；导电的；电动的","translation":"电的；导电的；电动的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f8c","word":"electricity","pos":"noun","rank":2128,"meaning":"电流；电；电学","translation":"电流；电；电学","flags":[],"action":"keep","score":0}
+{"id":"57067c10a172044907c64052","word":"emigrate","pos":"verb","rank":2129,"meaning":"永久(使)移居","translation":"永久(使)移居 (使)移民","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067beba172044907c63376","word":"emission","pos":"noun","rank":2130,"meaning":"(光；热等的)散发；发射","translation":"(光；热等的)散发；发射","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9ca172044907c615df","word":"employ","pos":"verb","rank":2131,"meaning":"雇用；用；使用","translation":"雇用；用；使用 使用 雇用","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e24","word":"encourage","pos":"verb","rank":2132,"meaning":"鼓励；怂恿","translation":"鼓励；怂恿 鼓励","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a26","word":"ending","pos":"noun","rank":2133,"meaning":"结尾；结局","translation":"结尾；结局","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d62","word":"enroll","pos":"verb","rank":2134,"meaning":"登记；招收；使入伍(或入会","translation":"登记；招收；使入伍(或入会","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b6ea172044907c60439","word":"entire","pos":"adjective","rank":2135,"meaning":"全部的；完整的；整个","translation":"全部的；完整的；整个","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c14","word":"entry","pos":"noun","rank":2136,"meaning":"登录；条目；进入","translation":"登录；条目；进入","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b71","word":"eve","pos":"noun","rank":2137,"meaning":"黄昏；前夕；前日 伊夫(女子名)","translation":"黄昏；前夕；前日 伊夫(女子名)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61caf","word":"evolve","pos":"verb","rank":2138,"meaning":"(使)发展；(使)进展；(使)进化","translation":"(使)发展；(使)进展；(使)进化","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb0a172044907c61d57","word":"exclude","pos":"verb","rank":2139,"meaning":"拒绝接纳；把...排除在外；排斥","translation":"拒绝接纳；把...排除在外；排斥","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b99a172044907c61452","word":"execute","pos":"verb","rank":2140,"meaning":"执行；实行；完成","translation":"执行；实行；完成","flags":[],"action":"keep","score":0}

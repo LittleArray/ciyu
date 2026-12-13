@@ -1,0 +1,20 @@
+{"id":"57067bd1a172044907c62968","word":"Australian","pos":"adjective","rank":5501,"meaning":"澳洲的；澳大利亚的；澳大利亚人的","translation":"澳洲的；澳大利亚的；澳大利亚人的 澳大利亚","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bd3a172044907c62a1f","word":"decoration","pos":"noun","rank":5502,"meaning":"装饰；装饰品","translation":"装饰；装饰品","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c629d1","word":"disarm","pos":"verb","rank":5503,"meaning":"解除武装；回复平常的编制；缓和","translation":"解除武装；回复平常的编制；缓和","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c628a4","word":"landlady","pos":"noun","rank":5504,"meaning":"女房东；女地主；(旅馆等的)老板娘","translation":"女房东；女地主；(旅馆等的)老板娘","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baba172044907c61b94","word":"participation","pos":"noun","rank":5505,"meaning":"分享；参与","translation":"分享；参与","flags":[],"action":"keep","score":0}
+{"id":"57067baaa172044907c61b25","word":"remarkably","pos":"adverb","rank":5506,"meaning":"非常地；显著地；引人注目地","translation":"非常地；显著地；引人注目地","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c6274c","word":"stutter","pos":"noun","rank":5507,"meaning":"口吃；结结巴巴","translation":"口吃；结结巴巴 口吃着说","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627dc","word":"glare","pos":"noun","rank":5508,"meaning":"眩目的光；显眼；怒目而视","translation":"眩目的光；显眼；怒目而视","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6220e","word":"prosper","pos":"verb","rank":5509,"meaning":"成功；兴隆；昌盛","translation":"成功；兴隆；昌盛","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62917","word":"disgraceful","pos":"adjective","rank":5510,"meaning":"可耻的；不名誉的","translation":"可耻的；不名誉的","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a43","word":"exclusively","pos":"adverb","rank":5511,"meaning":"排外地；专有地","translation":"排外地；专有地","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e32","word":"panda","pos":"noun","rank":5512,"meaning":"熊猫；黑白相间的熊类","translation":"熊猫；黑白相间的熊类","flags":[],"action":"keep","score":0}
+{"id":"57067bc3a172044907c624a3","word":"swarm","pos":"noun","rank":5513,"meaning":"蜂群；一大群","translation":"蜂群；一大群 涌往；挤满","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619ff","word":"accommodate","pos":"verb","rank":5514,"meaning":"供应；供给；使适应","translation":"供应；供给；使适应","flags":[],"action":"keep","score":0}
+{"id":"57067bc8a172044907c626d7","word":"watermelon","pos":"noun","rank":5515,"meaning":"西瓜","translation":"西瓜","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b5e","word":"enjoyable","pos":"adjective","rank":5516,"meaning":"令人愉快的；可享受的","translation":"令人愉快的；可享受的","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f7d","word":"habitual","pos":"adjective","rank":5517,"meaning":"习惯的；惯常的","translation":"习惯的；惯常的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d1b","word":"organism","pos":"noun","rank":5518,"meaning":"生物体；有机体","translation":"生物体；有机体","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c626f1","word":"outbreak","pos":"noun","rank":5519,"meaning":"(战争的)爆发；(疾病的)发作","translation":"(战争的)爆发；(疾病的)发作","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb6a172044907c61f98","word":"cordial","pos":"noun","rank":5520,"meaning":"兴奋剂；兴奋性饮料","translation":"兴奋剂；兴奋性饮料 热忱的；诚恳的","flags":[],"action":"keep","score":0}

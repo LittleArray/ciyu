@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60d38","word":"cigar","pos":"noun","rank":2521,"meaning":"雪茄","translation":"雪茄","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ac6","word":"clause","pos":"noun","rank":2522,"meaning":"子句；条款","translation":"子句；条款","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616f6","word":"claw","pos":"noun","rank":2523,"meaning":"爪；脚爪","translation":"爪；脚爪 抓","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6144f","word":"clay","pos":"noun","rank":2524,"meaning":"粘土；泥土；肉体","translation":"粘土；泥土；肉体","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617c6","word":"colony","pos":"noun","rank":2525,"meaning":"殖民地；侨民；(聚居的)一群同业","translation":"殖民地；侨民；(聚居的)一群同业","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d25","word":"comparative","pos":"adjective","rank":2526,"meaning":"比较的；相当的","translation":"比较的；相当的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61822","word":"compass","pos":"noun","rank":2527,"meaning":"罗盘；指南针；圆规","translation":"罗盘；指南针；圆规 包围","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61d03","word":"concession","pos":"noun","rank":2528,"meaning":"让步","translation":"让步","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c17","word":"condense","pos":"verb","rank":2529,"meaning":"(使)浓缩；精简","translation":"(使)浓缩；精简","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baca172044907c61cfb","word":"conquest","pos":"noun","rank":2530,"meaning":"征服","translation":"征服 战利品","flags":[],"action":"keep","score":0}
+{"id":"57067bc3a172044907c624cb","word":"conversion","pos":"noun","rank":2531,"meaning":"变换；转化","translation":"变换；转化","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6149d","word":"convict","pos":"verb","rank":2532,"meaning":"证明...有罪；宣告...有罪","translation":"证明...有罪；宣告...有罪 罪犯","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c60609","word":"cop","pos":"noun","rank":2533,"meaning":"警官；巡警；管纱","translation":"警官；巡警；管纱 抓住","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b57","word":"correspondence","pos":"noun","rank":2534,"meaning":"函授","translation":"函授；对；相应","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf7","word":"correspondent","pos":"noun","rank":2535,"meaning":"通讯记者；通信者","translation":"通讯记者；通信者","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca9","word":"crane","pos":"noun","rank":2536,"meaning":"起重机","translation":"起重机","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bbf","word":"crawl","pos":"verb","rank":2537,"meaning":"爬行；蠕动；徐徐行进","translation":"爬行；蠕动；徐徐行进 爬行","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c65","word":"creep","pos":"verb","rank":2538,"meaning":"爬；蹑手蹑脚；蔓延","translation":"爬；蹑手蹑脚；蔓延","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fb6","word":"crown","pos":"noun","rank":2539,"meaning":"王冠；花冠；顶","translation":"王冠；花冠；顶 加冕","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d10","word":"cruise","pos":"verb","rank":2540,"meaning":"巡游；巡航","translation":"巡游；巡航 巡游；巡航","flags":[],"action":"keep","score":0}

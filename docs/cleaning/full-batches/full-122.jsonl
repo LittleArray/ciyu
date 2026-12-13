@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c6088f","word":"trash","pos":"noun","rank":2441,"meaning":"无价值之物；无聊的作品；垃圾","translation":"无价值之物；无聊的作品；垃圾","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6185b","word":"treaty","pos":"noun","rank":2442,"meaning":"条约；谈判","translation":"条约；谈判","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61187","word":"triumph","pos":"noun","rank":2443,"meaning":"胜利；成功","translation":"胜利；成功 获得胜利","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616c5","word":"tuition","pos":"noun","rank":2444,"meaning":"学费","translation":"学费","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c2e","word":"tunnel","pos":"noun","rank":2445,"meaning":"隧道；地道","translation":"隧道；地道","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ca8","word":"typist","pos":"noun","rank":2446,"meaning":"打字员","translation":"打字员","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61951","word":"unaware","pos":"adjective","rank":2447,"meaning":"不知道的；没觉察到的","translation":"不知道的；没觉察到的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cbf","word":"undergraduate","pos":"noun","rank":2448,"meaning":"大学肄业生；(尚未取得学位的)大学生","translation":"大学肄业生；(尚未取得学位的)大学生 大学生的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61cc2","word":"underline","pos":"verb","rank":2449,"meaning":"在...下面划线；作...的衬里；加下划线","translation":"在...下面划线；作...的衬里；加下划线","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b79a172044907c6094b","word":"underneath","pos":"preposition","rank":2450,"meaning":"在下面","translation":"在下面 在...的下面","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6160c","word":"unemployed","pos":"adjective","rank":2451,"meaning":"失业的；未被利用的","translation":"失业的；未被利用的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60886","word":"uniform","pos":"adjective","rank":2452,"meaning":"统一的；相同的；一致的","translation":"统一的；相同的；一致的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e67","word":"unpleasant","pos":"adjective","rank":2453,"meaning":"使人不愉快的；讨厌的","translation":"使人不愉快的；讨厌的","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c6229f","word":"unrealistic","pos":"adjective","rank":2454,"meaning":"不切实际的；不实在的","translation":"不切实际的；不实在的","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f41","word":"vacancy","pos":"noun","rank":2455,"meaning":"空；空白；空缺","translation":"空；空白；空缺","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60793","word":"vacation","pos":"noun","rank":2456,"meaning":"假期；休假；(房屋等的)腾出","translation":"假期；休假；(房屋等的)腾出 度假","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60d4e","word":"various","pos":"adjective","rank":2457,"meaning":"不同的；各种各样的；多方面的","translation":"不同的；各种各样的；多方面的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d14","word":"viewpoint","pos":"noun","rank":2458,"meaning":"观点","translation":"观点","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61ddc","word":"vigor","pos":"noun","rank":2459,"meaning":"精力；活力","translation":"精力；活力","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619d4","word":"volcano","pos":"noun","rank":2460,"meaning":"火山","translation":"火山","flags":[],"action":"keep","score":0}

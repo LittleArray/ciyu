@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c6131d","word":"extension","pos":"noun","rank":1241,"meaning":"延长；扩充；范围","translation":"延长；扩充；范围 扩展名 外延的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a3d","word":"extraordinary","pos":"adjective","rank":1242,"meaning":"非常的；特别的；非凡的","translation":"非常的；特别的；非凡的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61548","word":"faculty","pos":"noun","rank":1243,"meaning":"才能；本领；能力","translation":"才能；本领；能力","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614d1","word":"fade","pos":"verb","rank":1244,"meaning":"(声音等)减弱下去；褪色；消失","translation":"(声音等)减弱下去；褪色；消失","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60651","word":"fantastic","pos":"adjective","rank":1245,"meaning":"幻想的；奇异的；稀奇古怪的","translation":"幻想的；奇异的；稀奇古怪的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61601","word":"fasten","pos":"verb","rank":1246,"meaning":"扎牢；扣住；闩住","translation":"扎牢；扣住；闩住","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c6227e","word":"favorable","pos":"adjective","rank":1247,"meaning":"赞成的；有利的；赞许的","translation":"赞成的；有利的；赞许的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cc8","word":"favourable","pos":"adjective","rank":1248,"meaning":"赞成的；称许的；有利的","translation":"赞成的；称许的；有利的","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e67","word":"feasible","pos":"adjective","rank":1249,"meaning":"可行的；切实可行的","translation":"可行的；切实可行的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612e6","word":"fiction","pos":"noun","rank":1250,"meaning":"虚构；编造；小说","translation":"虚构；编造；小说","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a57","word":"flash","pos":"noun","rank":1251,"meaning":"闪光；闪现；一瞬间","translation":"闪光；闪现；一瞬间","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6179e","word":"flaw","pos":"noun","rank":1252,"meaning":"缺点；裂纹；瑕疵","translation":"缺点；裂纹；瑕疵","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d84","word":"fluent","pos":"adjective","rank":1253,"meaning":"流利的；流畅的","translation":"流利的；流畅的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61454","word":"fog","pos":"noun","rank":1254,"meaning":"雾；烟雾；尘雾","translation":"雾；烟雾；尘雾","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a72","word":"foreigner","pos":"noun","rank":1255,"meaning":"外国人；外地人","translation":"外国人；外地人","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf6","word":"format","pos":"noun","rank":1256,"meaning":"开本；版式；形式","translation":"开本；版式；形式","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cb3","word":"foster","pos":"verb","rank":1257,"meaning":"养育；抚育；培养","translation":"养育；抚育；培养","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61428","word":"generator","pos":"noun","rank":1258,"meaning":"发电机；发生器","translation":"发电机；发生器","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61429","word":"glimpse","pos":"noun","rank":1259,"meaning":"一瞥；一看","translation":"一瞥；一看 瞥见","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d28","word":"govern","pos":"verb","rank":1260,"meaning":"统治；支配；管理","translation":"统治；支配；管理","flags":[],"action":"keep","score":0}

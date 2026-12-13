@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c606cc","word":"professional","pos":"noun","rank":41,"meaning":"自由职业者；专业人员；职业运动员","translation":"自由职业者；专业人员；职业运动员","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a5e","word":"replace","pos":"verb","rank":42,"meaning":"取代；替换；代替","translation":"取代；替换；代替","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6082c","word":"behavior","pos":"noun","rank":43,"meaning":"举止；行为","translation":"举止；行为","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61465","word":"behaviour","pos":"noun","rank":44,"meaning":"行为；举止；习性","translation":"行为；举止；习性","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d2b","word":"blank","pos":"adjective","rank":45,"meaning":"空白的；空着的；失色的","translation":"空白的；空着的；失色的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6084c","word":"expert","pos":"noun","rank":46,"meaning":"专家；行家；(特等)射手","translation":"专家；行家；(特等)射手 老练的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60fa6","word":"generally","pos":"adverb","rank":47,"meaning":"一般；通常；一般地","translation":"一般；通常；一般地","flags":["dup_sense:medium"],"action":"auto_fix","score":8}
+{"id":"57067b82a172044907c60c66","word":"item","pos":"noun","rank":48,"meaning":"(可分类或列举的)项目；条款；(消息","translation":"(可分类或列举的)项目；条款；(消息","flags":["trunc_paren:high","leading_paren_cut:high"],"action":"auto_fix","score":80}
+{"id":"57067b73a172044907c6075d","word":"physical","pos":"adjective","rank":49,"meaning":"身体的；物质的；自然的","translation":"身体的；物质的；自然的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606eb","word":"social","pos":"adjective","rank":50,"meaning":"社会的；爱交际的；社交的","translation":"社会的；爱交际的；社交的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a4f","word":"stress","pos":"noun","rank":51,"meaning":"重压；逼迫；压力","translation":"重压；逼迫；压力","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60534","word":"action","pos":"noun","rank":52,"meaning":"动作；作用；战斗","translation":"动作；作用；战斗","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6088e","word":"approach","pos":"noun","rank":53,"meaning":"接近；逼近；走进","translation":"接近；逼近；走进","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613af","word":"aspect","pos":"noun","rank":54,"meaning":"样子；外表；面貌","translation":"样子；外表；面貌","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b78a172044907c607e8","word":"community","pos":"noun","rank":55,"meaning":"公社；团体；社会","translation":"公社；团体；社会","flags":["rare_gloss:low","core_sense_missing:high"],"action":"llm_rewrite","score":42}
+{"id":"57067b83a172044907c60c82","word":"enormous","pos":"adjective","rank":56,"meaning":"巨大的；庞大的；极恶的","translation":"巨大的；庞大的；极恶的","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b72a172044907c605d7","word":"finding","pos":"noun","rank":57,"meaning":"发现；发现物；决定","translation":"发现；发现物；决定","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606ba","word":"issue","pos":"noun","rank":58,"meaning":"出版；发行；(报刊等)期","translation":"出版；发行；(报刊等)期","flags":["qualifier_paren:low","core_sense_missing:high"],"action":"llm_rewrite","score":43}
+{"id":"57067b73a172044907c6073c","word":"original","pos":"adjective","rank":59,"meaning":"最初的；原始的；独创的","translation":"最初的；原始的；独创的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606cf","word":"positive","pos":"adjective","rank":60,"meaning":"肯定的；实际的；积极的","translation":"肯定的；实际的；积极的","flags":[],"action":"keep","score":0}

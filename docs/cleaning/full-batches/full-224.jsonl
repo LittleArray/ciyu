@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c601d1","word":"can","pos":"auxiliary","rank":4481,"meaning":"装进罐中；把食品装罐","translation":"装进罐中；把食品装罐 罐头；铁罐 能","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cbc","word":"well","pos":"noun","rank":4482,"meaning":"井","translation":"井 涌出 健康的；良好的；适当的 好","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f2","word":"want","pos":"verb","rank":4483,"meaning":"想要；希望；需要","translation":"想要；希望；需要","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f6","word":"an","pos":"article","rank":4484,"meaning":"一个；任一","translation":"一个；任一","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601fa","word":"would","pos":"auxiliary","rank":4485,"meaning":"的过去式；将；愿意","translation":"的过去式；将；愿意","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60214","word":"tell","pos":"verb","rank":4486,"meaning":"告诉；说；吩咐","translation":"告诉；说；吩咐","flags":[],"action":"keep","score":0}
+{"id":"57067c38a172044907c64de6","word":"hey","pos":"interjection","rank":4487,"meaning":"嗨!","translation":"嗨!","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60220","word":"mean","pos":"adjective","rank":4488,"meaning":"低劣的；卑鄙的；普通的","translation":"低劣的；卑鄙的；普通的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60223","word":"am","pos":"auxiliary","rank":4489,"meaning":"是；在","translation":"是；在 上午；午前","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60233","word":"please","pos":"adjective","rank":4490,"meaning":"满足的","translation":"满足的 请 使喜欢；中...的意；使满足","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60226","word":"even","pos":"adjective","rank":4491,"meaning":"平的；平滑的；偶数的","translation":"平的；平滑的；偶数的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6023a","word":"last","pos":"adjective","rank":4492,"meaning":"最后的；临终的；末尾的","translation":"最后的；临终的；末尾的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60244","word":"long","pos":"adjective","rank":4493,"meaning":"长的；长期的；做多头的","translation":"长的；长期的；做多头的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60265","word":"fine","pos":"adjective","rank":4494,"meaning":"美好的；优良的；杰出的","translation":"美好的；优良的；杰出的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b5","word":"house","pos":"noun","rank":4495,"meaning":"房子；住宅；库房","translation":"房子；住宅；库房","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60258","word":"hear","pos":"verb","rank":4496,"meaning":"听到；听说；听取","translation":"听到；听说；听取","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60261","word":"lot","pos":"noun","rank":4497,"meaning":"签；抽签；一堆","translation":"签；抽签；一堆","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60266","word":"might","pos":"auxiliary","rank":4498,"meaning":"可能；也许；力量","translation":"可能；也许；力量","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6025c","word":"bad","pos":"adjective","rank":4499,"meaning":"劣质的；有害的；坏的","translation":"劣质的；有害的；坏的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60282","word":"went","pos":"verb","rank":4500,"meaning":"的过去式","translation":"的过去式","flags":["grammar_form_only:high"],"action":"llm_rewrite","score":45}

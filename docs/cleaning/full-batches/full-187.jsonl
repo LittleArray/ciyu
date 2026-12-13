@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c602d9","word":"late","pos":"adjective","rank":3741,"meaning":"迟的；晚(期)的；已故的","translation":"迟的；晚(期)的；已故的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c6054f","word":"lately","pos":"adverb","rank":3742,"meaning":"近来；最近","translation":"近来；最近","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b9","word":"later","pos":"adjective","rank":3743,"meaning":"更迟的；更后的","translation":"更迟的；更后的 稍后；随后","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60514","word":"laugh","pos":"verb","rank":3744,"meaning":"笑；讥笑","translation":"笑；讥笑 笑；笑声","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60585","word":"lawyer","pos":"noun","rank":3745,"meaning":"律师","translation":"律师","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6050b","word":"lay","pos":"verb","rank":3746,"meaning":"放置；铺设；产(卵)提出","translation":"放置；铺设；产(卵)提出","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60c2a","word":"lazy","pos":"adjective","rank":3747,"meaning":"懒惰的；懒散的","translation":"懒惰的；懒散的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61387","word":"leaf","pos":"noun","rank":3748,"meaning":"叶；树叶；(书的)一张(两叶)","translation":"叶；树叶；(书的)一张(两叶)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c60a04","word":"league","pos":"noun","rank":3749,"meaning":"同盟；联盟；盟约","translation":"同盟；联盟；盟约","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603ae","word":"learn","pos":"verb","rank":3750,"meaning":"学习；听到；获悉","translation":"学习；听到；获悉 学习","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ea","word":"least","pos":"adjective","rank":3751,"meaning":"最小的；最少的","translation":"最小的；最少的 最少；最小","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60260","word":"leave","pos":"noun","rank":3752,"meaning":"许可；同意；请假","translation":"许可；同意；请假","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cc5","word":"lecture","pos":"noun","rank":3753,"meaning":"演讲；讲稿；谴责","translation":"演讲；讲稿；谴责","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60271","word":"left","pos":"adjective","rank":3754,"meaning":"左边的；左倾的；左侧的","translation":"左边的；左倾的；左侧的","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605be","word":"leg","pos":"noun","rank":3755,"meaning":"腿；胫；旅程的一段","translation":"腿；胫；旅程的一段 走","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b83","word":"lend","pos":"verb","rank":3756,"meaning":"借给；贷(款)","translation":"借给；贷(款)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ca172044907c60e50","word":"length","pos":"noun","rank":3757,"meaning":"长度；长；时间的长短","translation":"长度；长；时间的长短","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603a2","word":"less","pos":"noun","rank":3758,"meaning":"较少；较小","translation":"较少；较小 少的；小的 较少地","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f3","word":"lesson","pos":"noun","rank":3759,"meaning":"功课；(一节)课；课程","translation":"功课；(一节)课；课程","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cd9","word":"let","pos":"verb","rank":3760,"meaning":"假设；出租；允许","translation":"假设；出租；允许","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}

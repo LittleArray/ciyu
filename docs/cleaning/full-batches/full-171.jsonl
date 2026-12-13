@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c602f3","word":"door","pos":"noun","rank":3421,"meaning":"门；通道；家","translation":"门；通道；家","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60501","word":"double","pos":"noun","rank":3422,"meaning":"两倍；双精度型","translation":"两倍；双精度型 两倍的；双重的 使加倍 加倍","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a7","word":"doubt","pos":"noun","rank":3423,"meaning":"怀疑；疑惑；疑问","translation":"怀疑；疑惑；疑问 怀疑","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6020f","word":"down","pos":"adjective","rank":3424,"meaning":"向下的","translation":"向下的 向下；在下面；下去","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60643","word":"downstairs","pos":"adverb","rank":3425,"meaning":"在楼下；往楼下；下楼","translation":"在楼下；往楼下；下楼","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60774","word":"dozen","pos":"numeral","rank":3426,"meaning":"一打；十二个","translation":"一打；十二个","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60644","word":"draw","pos":"verb","rank":3427,"meaning":"拉；曳；牵","translation":"拉；曳；牵","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a87","word":"drawing","pos":"noun","rank":3428,"meaning":"图画；制图；素描术","translation":"图画；制图；素描术","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60415","word":"dream","pos":"verb","rank":3429,"meaning":"做梦；梦见；梦想","translation":"做梦；梦见；梦想","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a0","word":"dress","pos":"noun","rank":3430,"meaning":"女服；童装；服装","translation":"女服；童装；服装","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60349","word":"drink","pos":"noun","rank":3431,"meaning":"饮料；酒；酗酒","translation":"饮料；酒；酗酒","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6038b","word":"drive","pos":"noun","rank":3432,"meaning":"驾车；驱动器；快车道","translation":"驾车；驱动器；快车道","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60628","word":"driver","pos":"noun","rank":3433,"meaning":"驾驶员","translation":"驾驶员 驱动器；驱动程序 起子；主动轮","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6039e","word":"drop","pos":"verb","rank":3434,"meaning":"滴下；落下；(使声音等)变弱","translation":"滴下；落下；(使声音等)变弱","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60c46","word":"drown","pos":"verb","rank":3435,"meaning":"溺死；淹死","translation":"溺死；淹死 淹没","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60715","word":"drug","pos":"noun","rank":3436,"meaning":"药；麻药；麻醉药","translation":"药；麻药；麻醉药","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605dc","word":"dry","pos":"adjective","rank":3437,"meaning":"干的；干燥的；口渴的","translation":"干的；干燥的；口渴的 (使)干燥","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60937","word":"duck","pos":"noun","rank":3438,"meaning":"鸭子；急忙蹲下；闪避","translation":"鸭子；急忙蹲下；闪避","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60452","word":"during","pos":"preposition","rank":3439,"meaning":"在...的期间；在...的时候","translation":"在...的期间；在...的时候","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b78a172044907c60882","word":"dust","pos":"noun","rank":3440,"meaning":"灰尘；尘土；尘埃","translation":"灰尘；尘土；尘埃 掸掉...上的灰尘","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067ba2a172044907c61895","word":"kettle","pos":"noun","rank":2621,"meaning":"壶；罐；釜","translation":"壶；罐；釜","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61224","word":"kneel","pos":"verb","rank":2622,"meaning":"跪下","translation":"跪下","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61604","word":"knot","pos":"noun","rank":2623,"meaning":"(绳等的)结；(树的)节；节(船速","translation":"(绳等的)结；(树的)节；节(船速","flags":["trunc_paren:high","leading_paren_cut:high"],"action":"auto_fix","score":80}
+{"id":"57067b8ea172044907c61030","word":"lad","pos":"noun","rank":2624,"meaning":"少年；青年男子；伙计","translation":"少年；青年男子；伙计","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611e9","word":"landlord","pos":"noun","rank":2625,"meaning":"房东；地主；(旅馆等的)老板","translation":"房东；地主；(旅馆等的)老板","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c46","word":"lavatory","pos":"noun","rank":2626,"meaning":"厕所；抽水马桶；洗脸盆","translation":"厕所；抽水马桶；洗脸盆","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604d9","word":"learned","pos":"adjective","rank":2627,"meaning":"有学问的；学术上的","translation":"有学问的；学术上的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6101a","word":"lemon","pos":"noun","rank":2628,"meaning":"柠檬","translation":"柠檬 柠檬色的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ad0","word":"liberty","pos":"noun","rank":2629,"meaning":"自由；特权；随意","translation":"自由；特权；随意","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d17","word":"lick","pos":"noun","rank":2630,"meaning":"舔；少许；打","translation":"舔；少许；打 舔","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61360","word":"lid","pos":"noun","rank":2631,"meaning":"盖子；限制；眼睑","translation":"盖子；限制；眼睑 给...盖盖子","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61176","word":"limb","pos":"noun","rank":2632,"meaning":"肢；翼；分支","translation":"肢；翼；分支","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a34","word":"liquor","pos":"noun","rank":2633,"meaning":"液体；汁；酒精饮料","translation":"液体；汁；酒精饮料","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d04","word":"log","pos":"noun","rank":2634,"meaning":"航行日志；原木；园形木材","translation":"航行日志；原木；园形木材","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60edc","word":"loop","pos":"noun","rank":2635,"meaning":"环；线(绳)圈；弯曲部分","translation":"环；线(绳)圈；弯曲部分","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c32a172044907c64c88","word":"lord","pos":"noun","rank":2636,"meaning":"封建领主；地主；统治者","translation":"封建领主；地主；统治者","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61563","word":"machinery","pos":"noun","rank":2637,"meaning":"机器；机械","translation":"机器；机械","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609f3","word":"maid","pos":"noun","rank":2638,"meaning":"少女；女仆","translation":"少女；女仆","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c68","word":"mainland","pos":"noun","rank":2639,"meaning":"大陆","translation":"大陆","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c30","word":"Marxist","pos":"adjective","rank":2640,"meaning":"马克思主义的","translation":"马克思主义的 马克思主义者","flags":["proper_noun:low"],"action":"review","score":3}

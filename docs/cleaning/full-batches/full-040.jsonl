@@ -1,0 +1,20 @@
+{"id":"57067b8fa172044907c610c7","word":"observation","pos":"noun","rank":801,"meaning":"观察；观测；观察资料(或报告)","translation":"观察；观测；观察资料(或报告)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c611e1","word":"occasional","pos":"adjective","rank":802,"meaning":"偶然的；非经常的；特殊场合的","translation":"偶然的；非经常的；特殊场合的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613bd","word":"occupation","pos":"noun","rank":803,"meaning":"职业；占有；占有(房屋等)期间","translation":"职业；占有；占有(房屋等)期间","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b98a172044907c613a4","word":"oral","pos":"adjective","rank":804,"meaning":"口头的","translation":"口头的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f28","word":"organ","pos":"noun","rank":805,"meaning":"元件；机构；机关","translation":"元件；机构；机关","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d32","word":"output","pos":"noun","rank":806,"meaning":"产量；输出；输出量","translation":"产量；输出；输出量","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61811","word":"overlook","pos":"verb","rank":807,"meaning":"俯瞰；耸出；远眺","translation":"俯瞰；耸出；远眺","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609bb","word":"painful","pos":"adjective","rank":808,"meaning":"疼痛的；使痛苦的","translation":"疼痛的；使痛苦的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61119","word":"penalty","pos":"noun","rank":809,"meaning":"处罚；罚款","translation":"处罚；罚款","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c3f","word":"perceive","pos":"verb","rank":810,"meaning":"察觉","translation":"察觉 感知；感到；认识到","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60adc","word":"personnel","pos":"noun","rank":811,"meaning":"人员；职员","translation":"人员；职员","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61090","word":"philosophy","pos":"noun","rank":812,"meaning":"哲学；哲学体系；达观","translation":"哲学；哲学体系；达观","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60847","word":"policy","pos":"noun","rank":813,"meaning":"政策；方针","translation":"政策；方针","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce7","word":"pop","pos":"noun","rank":814,"meaning":"取出；砰然声；枪击","translation":"取出；砰然声；枪击","flags":[],"action":"keep","score":0}
+{"id":"57067bd7a172044907c62bba","word":"portray","pos":"verb","rank":815,"meaning":"描绘","translation":"描绘","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612e0","word":"possess","pos":"verb","rank":816,"meaning":"占有；拥有；持有","translation":"占有；拥有；持有","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613f5","word":"postpone","pos":"verb","rank":817,"meaning":"推迟；使延期；延迟","translation":"推迟；使延期；延迟","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b98","word":"prevail","pos":"verb","rank":818,"meaning":"流行；盛行；获胜","translation":"流行；盛行；获胜","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c68","word":"previous","pos":"adjective","rank":819,"meaning":"在前的；早先的","translation":"在前的；早先的 在...以前 返回上一级菜单","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fad","word":"principal","pos":"noun","rank":820,"meaning":"负责人；首长；校长","translation":"负责人；首长；校长","flags":[],"action":"keep","score":0}

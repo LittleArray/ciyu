@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c60603","word":"usual","pos":"adjective","rank":4381,"meaning":"平常的；通常的；惯例的","translation":"平常的；通常的；惯例的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6048c","word":"usually","pos":"adverb","rank":4382,"meaning":"通常；大抵","translation":"通常；大抵","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cfd","word":"valley","pos":"noun","rank":4383,"meaning":"(山)谷；流域","translation":"(山)谷；流域","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b79a172044907c60988","word":"valuable","pos":"adjective","rank":4384,"meaning":"贵重的；有价值的；颇有价值的","translation":"贵重的；有价值的；颇有价值的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61244","word":"vegetable","pos":"noun","rank":4385,"meaning":"蔬菜；植物；生活呆板单调的人","translation":"蔬菜；植物；生活呆板单调的人 蔬菜的","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b69a172044907c6022d","word":"very","pos":"adverb","rank":4386,"meaning":"很；甚；及其","translation":"很；甚；及其","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609cc","word":"victory","pos":"noun","rank":4387,"meaning":"胜利；战胜；克服","translation":"胜利；战胜；克服","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608be","word":"village","pos":"noun","rank":4388,"meaning":"乡村；村庄","translation":"乡村；村庄 村庄的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604cd","word":"visit","pos":"noun","rank":4389,"meaning":"拜访；访问；游览","translation":"拜访；访问；游览","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f94","word":"visitor","pos":"noun","rank":4390,"meaning":"访问者；来宾；游客","translation":"访问者；来宾；游客","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60470","word":"voice","pos":"noun","rank":4391,"meaning":"声音；嗓音；发音能力","translation":"声音；嗓音；发音能力","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6023d","word":"wait","pos":"verb","rank":4392,"meaning":"等待；等候","translation":"等待；等候 等待；等待时间","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c62","word":"waiter","pos":"noun","rank":4393,"meaning":"侍者；服务员","translation":"侍者；服务员","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c60402","word":"wake","pos":"verb","rank":4394,"meaning":"叫醒；激发","translation":"叫醒；激发 醒来；醒着","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6031d","word":"walk","pos":"verb","rank":4395,"meaning":"步；行；走","translation":"步；行；走 步行","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c4","word":"wall","pos":"noun","rank":4396,"meaning":"墙壁；围墙；似墙之物","translation":"墙壁；围墙；似墙之物 墙壁的 围以墙","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6044b","word":"war","pos":"noun","rank":4397,"meaning":"战争","translation":"战争 作战；打仗","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60527","word":"warm","pos":"adjective","rank":4398,"meaning":"暖和的；暖的；温暖的","translation":"暖和的；暖的；温暖的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60758","word":"warn","pos":"verb","rank":4399,"meaning":"警告；注意；通知","translation":"警告；注意；通知 发出警告","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60646","word":"wash","pos":"noun","rank":4400,"meaning":"洗；洗涤；冲洗","translation":"洗；洗涤；冲洗","flags":[],"action":"keep","score":0}

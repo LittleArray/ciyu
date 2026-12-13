@@ -1,0 +1,20 @@
+{"id":"57067baba172044907c61c0f","word":"noticeable","pos":"adjective","rank":1781,"meaning":"显而易见的；值得注意的","translation":"显而易见的；值得注意的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db8","word":"notwithstanding","pos":"preposition","rank":1782,"meaning":"虽然；尽管","translation":"虽然；尽管 尽管；还是 虽然","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605f9","word":"nowhere","pos":"adverb","rank":1783,"meaning":"无处；到处都无","translation":"无处；到处都无","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d65","word":"nucleus","pos":"noun","rank":1784,"meaning":"核子","translation":"核子","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61697","word":"nuisance","pos":"noun","rank":1785,"meaning":"讨厌的人或东西；麻烦事；损害","translation":"讨厌的人或东西；麻烦事；损害","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616d7","word":"nursery","pos":"noun","rank":1786,"meaning":"托儿所","translation":"托儿所","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c2b","word":"nylon","pos":"noun","rank":1787,"meaning":"尼龙","translation":"尼龙","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c8b","word":"objection","pos":"noun","rank":1788,"meaning":"异议；缺陷；妨碍","translation":"异议；缺陷；妨碍","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60df2","word":"obligation","pos":"noun","rank":1789,"meaning":"义务；职责；债务","translation":"义务；职责；债务","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6094a","word":"offense","pos":"noun","rank":1790,"meaning":"进攻","translation":"进攻","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60ba7","word":"operator","pos":"noun","rank":1791,"meaning":"操作员；工作者；(电话)接线员","translation":"操作员；工作者；(电话)接线员","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d75","word":"optical","pos":"adjective","rank":1792,"meaning":"眼的；视力的；光学的","translation":"眼的；视力的；光学的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d64","word":"optional","pos":"adjective","rank":1793,"meaning":"可选择的；随意的","translation":"可选择的；随意的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613e4","word":"orderly","pos":"adjective","rank":1794,"meaning":"有秩序的；整齐的；整洁的","translation":"有秩序的；整齐的；整洁的 传令兵","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ab1","word":"orientation","pos":"noun","rank":1795,"meaning":"方向；方位；定位","translation":"方向；方位；定位","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62973","word":"outlet","pos":"noun","rank":1796,"meaning":"出口；出路","translation":"出口；出路","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6106b","word":"oven","pos":"noun","rank":1797,"meaning":"烤箱；烤炉；灶","translation":"烤箱；烤炉；灶","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62330","word":"overhear","pos":"verb","rank":1798,"meaning":"无意中听到；偷听","translation":"无意中听到；偷听","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c44","word":"overnight","pos":"noun","rank":1799,"meaning":"头天晚上","translation":"头天晚上 通宵的；晚上的；前夜的 在前一夜","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d88","word":"overtake","pos":"verb","rank":1800,"meaning":"赶上；追上；(暴风雨","translation":"赶上；追上；(暴风雨","flags":["trunc_paren:high"],"action":"auto_fix","score":40}

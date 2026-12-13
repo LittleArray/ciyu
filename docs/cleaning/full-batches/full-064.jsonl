@@ -1,0 +1,20 @@
+{"id":"57067b8fa172044907c61125","word":"illusion","pos":"noun","rank":1281,"meaning":"幻想","translation":"幻想","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a4","word":"imagination","pos":"noun","rank":1282,"meaning":"想象；空想；想象的事物","translation":"想象；空想；想象的事物","flags":["definitional_calque:medium","typo:high"],"action":"llm_rewrite","score":45}
+{"id":"57067bb0a172044907c61daa","word":"imaginative","pos":"adjective","rank":1283,"meaning":"想象的；虚构的","translation":"想象的；虚构的","flags":["typo:high"],"action":"llm_rewrite","score":30}
+{"id":"57067ba2a172044907c618f9","word":"imitation","pos":"noun","rank":1284,"meaning":"模仿；效法；冒充","translation":"模仿；效法；冒充","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60faf","word":"indicate","pos":"verb","rank":1285,"meaning":"指出；显示；象征","translation":"指出；显示；象征","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613e0","word":"indication","pos":"noun","rank":1286,"meaning":"指出；指示；迹象","translation":"指出；指示；迹象","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c53","word":"indirect","pos":"adjective","rank":1287,"meaning":"间接的；迂回的","translation":"间接的；迂回的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61695","word":"infinite","pos":"noun","rank":1288,"meaning":"无限的东西(如空间；时间)；无穷大","translation":"无限的东西(如空间；时间)；无穷大 无穷的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9ca172044907c615a5","word":"inherit","pos":"verb","rank":1289,"meaning":"继承；遗传而得","translation":"继承；遗传而得","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6184f","word":"initiative","pos":"noun","rank":1290,"meaning":"主动","translation":"主动","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf9","word":"injury","pos":"noun","rank":1291,"meaning":"伤害；侮辱","translation":"伤害；侮辱","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c62045","word":"innovative","pos":"adjective","rank":1292,"meaning":"创新的；革新(主义)的","translation":"创新的；革新(主义)的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba2a172044907c618aa","word":"insight","pos":"noun","rank":1293,"meaning":"洞察力；见识","translation":"洞察力；见识","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61401","word":"inspire","pos":"verb","rank":1294,"meaning":"吸(气)；鼓舞；感动","translation":"吸(气)；鼓舞；感动","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8fa172044907c610b6","word":"instinct","pos":"noun","rank":1295,"meaning":"本能","translation":"本能","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610ed","word":"instrument","pos":"noun","rank":1296,"meaning":"工具；手段；器械","translation":"工具；手段；器械","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60755","word":"insurance","pos":"noun","rank":1297,"meaning":"保险；保险单；保险业","translation":"保险；保险单；保险业","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb8","word":"intermediate","pos":"adjective","rank":1298,"meaning":"中间的","translation":"中间的 媒介","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61158","word":"intimate","pos":"adjective","rank":1299,"meaning":"亲密的；隐私的","translation":"亲密的；隐私的 宣布；明白表示 熟友","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6119f","word":"invest","pos":"verb","rank":1300,"meaning":"投(资)；购买(有用之物)；授予","translation":"投(资)；购买(有用之物)；授予","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

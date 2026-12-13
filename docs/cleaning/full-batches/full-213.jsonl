@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c6084a","word":"swim","pos":"noun","rank":4261,"meaning":"游泳；漂浮；潮流","translation":"游泳；漂浮；潮流","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6086f","word":"tail","pos":"noun","rank":4262,"meaning":"尾部；尾巴；尾状物","translation":"尾部；尾巴；尾状物","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f4","word":"take","pos":"verb","rank":4263,"meaning":"拿；拿走；取","translation":"拿；拿走；取","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c5b","word":"tale","pos":"noun","rank":4264,"meaning":"故事；坏话；流言蜚语","translation":"故事；坏话；流言蜚语","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60242","word":"talk","pos":"verb","rank":4265,"meaning":"谈话；讲；谈论","translation":"谈话；讲；谈论","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e6","word":"tall","pos":"adjective","rank":4266,"meaning":"高的；长的；夸大的","translation":"高的；长的；夸大的 夸大地","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605fe","word":"tape","pos":"noun","rank":4267,"meaning":"带子；带；录音带","translation":"带子；带；录音带","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b78","word":"task","pos":"noun","rank":4268,"meaning":"任务；作业","translation":"任务；作业 分派任务","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6053e","word":"taste","pos":"verb","rank":4269,"meaning":"品尝；辨味；有 ...味道","translation":"品尝；辨味；有 ...味道","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b79a172044907c6098b","word":"taxi","pos":"noun","rank":4270,"meaning":"出租汽车","translation":"出租汽车 乘坐出租汽车","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60620","word":"tea","pos":"noun","rank":4271,"meaning":"茶；茶树；茶叶","translation":"茶；茶树；茶叶","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604b0","word":"teach","pos":"verb","rank":4272,"meaning":"讲授；教授","translation":"讲授；教授","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60663","word":"teacher","pos":"noun","rank":4273,"meaning":"教师","translation":"教师","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6043c","word":"team","pos":"noun","rank":4274,"meaning":"队；组","translation":"队；组","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61095","word":"technical","pos":"adjective","rank":4275,"meaning":"技术的；技术上的；技巧方面的","translation":"技术的；技术上的；技巧方面的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6128c","word":"telegram","pos":"noun","rank":4276,"meaning":"电报","translation":"电报","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6078b","word":"telephone","pos":"noun","rank":4277,"meaning":"电话；电话机","translation":"电话；电话机 打电话","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607ce","word":"television","pos":"noun","rank":4278,"meaning":"电视；电视机；电机学","translation":"电视；电视机；电机学","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b5e","word":"temperature","pos":"noun","rank":4279,"meaning":"温度","translation":"温度","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603cb","word":"ten","pos":"numeral","rank":4280,"meaning":"十；十个","translation":"十；十个","flags":[],"action":"keep","score":0}

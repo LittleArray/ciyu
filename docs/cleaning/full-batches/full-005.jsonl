@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60c71","word":"employee","pos":"noun","rank":101,"meaning":"职工；雇员；店员","translation":"职工；雇员；店员","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fb8","word":"error","pos":"noun","rank":102,"meaning":"错误；过失；误差","translation":"错误；过失；误差","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608ef","word":"failure","pos":"noun","rank":103,"meaning":"失败；失败者；缺乏","translation":"失败；失败者；缺乏","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c28","word":"graduate","pos":"noun","rank":104,"meaning":"(大学)毕业生；研究生","translation":"(大学)毕业生；研究生 (使)(大学)毕业","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60f3c","word":"growth","pos":"noun","rank":105,"meaning":"生长；种植；栽培","translation":"生长；种植；栽培","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a6","word":"impression","pos":"noun","rank":106,"meaning":"印象；感想；盖印","translation":"印象；感想；盖印","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6127d","word":"improvement","pos":"noun","rank":107,"meaning":"改进；进步","translation":"改进；进步","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b28","word":"inform","pos":"verb","rank":108,"meaning":"通知；告诉；获悉","translation":"通知；告诉；获悉","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6087b","word":"interview","pos":"verb","rank":109,"meaning":"接见；会见","translation":"接见；会见 接见；会见","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c7","word":"movie","pos":"noun","rank":110,"meaning":"电影","translation":"电影","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c3b","word":"organization","pos":"noun","rank":111,"meaning":"组织；机构；团体","translation":"组织；机构；团体","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c6282e","word":"organisation","pos":"noun","rank":112,"meaning":"组织；机构；团体","translation":"组织；机构；团体","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c605a2","word":"responsible","pos":"adjective","rank":113,"meaning":"有责任的；可靠的；可依赖的","translation":"有责任的；可靠的；可依赖的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615d7","word":"survey","pos":"noun","rank":114,"meaning":"测量；调查；俯瞰","translation":"测量；调查；俯瞰","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60769","word":"amount","pos":"noun","rank":115,"meaning":"数量","translation":"数量 总计；等于","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60541","word":"apart","pos":"adverb","rank":116,"meaning":"分离；分成零件；分别地","translation":"分离；分成零件；分别地","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60791","word":"aside","pos":"adverb","rank":117,"meaning":"在旁边；到旁边","translation":"在旁边；到旁边","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf5","word":"attribute","pos":"noun","rank":118,"meaning":"属性；品质；特征","translation":"属性；品质；特征","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fbf","word":"budget","pos":"noun","rank":119,"meaning":"预算","translation":"预算 做预算；编入预算","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6080b","word":"claim","pos":"noun","rank":120,"meaning":"(根据权利提出)要求；要求权；主张","translation":"(根据权利提出)要求；要求权；主张","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

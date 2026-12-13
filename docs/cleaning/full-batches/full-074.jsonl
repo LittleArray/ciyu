@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60edf","word":"wander","pos":"verb","rank":1481,"meaning":"漫步；徘徊；迷路","translation":"漫步；徘徊；迷路","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f63","word":"wardrobe","pos":"noun","rank":1482,"meaning":"衣柜；衣厨；衣室","translation":"衣柜；衣厨；衣室","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dcb","word":"weed","pos":"noun","rank":1483,"meaning":"野草；杂草","translation":"野草；杂草 除草；铲除","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60591","word":"whoever","pos":"pronoun","rank":1484,"meaning":"任何人；无论谁","translation":"任何人；无论谁","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c1e","word":"wisdom","pos":"noun","rank":1485,"meaning":"智慧；明智的行为；学识","translation":"智慧；明智的行为；学识","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067ba6a172044907c61974","word":"workshop","pos":"noun","rank":1486,"meaning":"车间；工场","translation":"车间；工场","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d82","word":"worship","pos":"noun","rank":1487,"meaning":"崇拜；礼拜；尊敬","translation":"崇拜；礼拜；尊敬 敬神","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c9f","word":"worthy","pos":"noun","rank":1488,"meaning":"杰出人物；知名人士","translation":"杰出人物；知名人士 有价值的；应...的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fa1","word":"wrist","pos":"noun","rank":1489,"meaning":"手腕；腕关节","translation":"手腕；腕关节","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d89","word":"yawn","pos":"verb","rank":1490,"meaning":"打呵欠；张开；裂开","translation":"打呵欠；张开；裂开 呵欠","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d8c","word":"youngster","pos":"noun","rank":1491,"meaning":"年青人；少年","translation":"年青人；少年","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e5","word":"zone","pos":"noun","rank":1492,"meaning":"地域；地带；地区","translation":"地域；地带；地区","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61958","word":"absent","pos":"adjective","rank":1493,"meaning":"不在的；缺席的；缺少的","translation":"不在的；缺席的；缺少的","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c91","word":"academy","pos":"noun","rank":1494,"meaning":"(高等)专科院校；研究院；学会","translation":"(高等)专科院校；研究院；学会","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9da172044907c61733","word":"accidental","pos":"adjective","rank":1495,"meaning":"意外的；非主要的；附属的","translation":"意外的；非主要的；附属的 非本质属性","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d85","word":"accuracy","pos":"noun","rank":1496,"meaning":"精确性；正确度","translation":"精确性；正确度","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612bd","word":"acquaintance","pos":"noun","rank":1497,"meaning":"相识；熟人","translation":"相识；熟人","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c67","word":"acre","pos":"noun","rank":1498,"meaning":"英亩；地产；大片田地","translation":"英亩；地产；大片田地","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067bb6a172044907c61faa","word":"activist","pos":"noun","rank":1499,"meaning":"激进主义分子；行动主义分子","translation":"激进主义分子；行动主义分子","flags":[],"action":"keep","score":0}
+{"id":"57067bc8a172044907c626d4","word":"adversary","pos":"noun","rank":1500,"meaning":"敌手；对手","translation":"敌手；对手","flags":[],"action":"keep","score":0}

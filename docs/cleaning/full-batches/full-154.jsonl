@@ -1,0 +1,20 @@
+{"id":"57067bcca172044907c6282c","word":"premier","pos":"adjective","rank":3081,"meaning":"第一的；首要的","translation":"第一的；首要的 总理","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c625c3","word":"preview","pos":"noun","rank":3082,"meaning":"事先查看；预览","translation":"事先查看；预览 事先查看；预展","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c62875","word":"quota","pos":"noun","rank":3083,"meaning":"配额；限额","translation":"配额；限额","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067ba2a172044907c618e8","word":"relay","pos":"noun","rank":3084,"meaning":"驿马；接替；继电器","translation":"驿马；接替；继电器 (消息","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612cf","word":"repay","pos":"verb","rank":3085,"meaning":"偿还；报答；报复","translation":"偿还；报答；报复","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c43","word":"reunite","pos":"verb","rank":3086,"meaning":"(使)再结合","translation":"(使)再结合","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067ba5a172044907c61934","word":"riddle","pos":"noun","rank":3087,"meaning":"谜；谜语；神秘人物","translation":"谜；谜语；神秘人物 解谜","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6111b","word":"scar","pos":"noun","rank":3088,"meaning":"伤痕；疤痕","translation":"伤痕；疤痕 结疤；使留下伤痕","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61271","word":"scent","pos":"noun","rank":3089,"meaning":"气味；香味；香水","translation":"气味；香味；香水","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c6274f","word":"setback","pos":"noun","rank":3090,"meaning":"顿挫；挫折；退步","translation":"顿挫；挫折；退步","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61667","word":"skeleton","pos":"noun","rank":3091,"meaning":"(动物之)骨架；骨骼；基干","translation":"(动物之)骨架；骨骼；基干","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b79a172044907c60951","word":"skip","pos":"verb","rank":3092,"meaning":"跳；蹦；急速改变","translation":"跳；蹦；急速改变","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6216d","word":"smog","pos":"noun","rank":3093,"meaning":"烟雾","translation":"烟雾","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c6100a","word":"snack","pos":"noun","rank":3094,"meaning":"小吃；快餐；一份","translation":"小吃；快餐；一份 吃快餐(小吃)","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61598","word":"stool","pos":"noun","rank":3095,"meaning":"凳子；大便；厕所","translation":"凳子；大便；厕所 长新枝 诱捕","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f4b","word":"tablet","pos":"noun","rank":3096,"meaning":"写字板；书写板；碑","translation":"写字板；书写板；碑","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62321","word":"tangible","pos":"adjective","rank":3097,"meaning":"切实的","translation":"切实的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60da2","word":"theft","pos":"noun","rank":3098,"meaning":"偷；行窃；偷窃的事例","translation":"偷；行窃；偷窃的事例","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b7d","word":"thesis","pos":"noun","rank":3099,"meaning":"论题；论文","translation":"论题；论文","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61398","word":"token","pos":"noun","rank":3100,"meaning":"表示；向征；记号","translation":"表示；向征；记号","flags":[],"action":"keep","score":0}

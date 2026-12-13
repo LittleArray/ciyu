@@ -1,0 +1,20 @@
+{"id":"57067b7da172044907c60a5f","word":"similar","pos":"adjective","rank":2361,"meaning":"相似的；类似的","translation":"相似的；类似的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60478","word":"single","pos":"adjective","rank":2362,"meaning":"单一的；单身的；单纯的","translation":"单一的；单身的；单纯的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c0a","word":"singular","pos":"noun","rank":2363,"meaning":"单数","translation":"单数 单一的；非凡的；异常的","flags":[],"action":"keep","score":0}
+{"id":"57067c1ca172044907c64497","word":"situate","pos":"verb","rank":2364,"meaning":"使位于；使处于","translation":"使位于；使处于","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61314","word":"ski","pos":"noun","rank":2365,"meaning":"滑雪橇","translation":"滑雪橇 滑雪","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b89","word":"slap","pos":"verb","rank":2366,"meaning":"拍；掌击；拍击","translation":"拍；掌击；拍击 拍","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c6117a","word":"slippery","pos":"adjective","rank":2367,"meaning":"滑的；光滑的","translation":"滑的；光滑的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6099b","word":"snap","pos":"verb","rank":2368,"meaning":"猛地吸住；突然折断；使劈啪地晌","translation":"猛地吸住；突然折断；使劈啪地晌","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615af","word":"soak","pos":"verb","rank":2369,"meaning":"浸；泡；浸透","translation":"浸；泡；浸透 浸透","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60757","word":"society","pos":"noun","rank":2370,"meaning":"社会；...会；...社","translation":"社会；...会；...社","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067beba172044907c63316","word":"sociology","pos":"noun","rank":2371,"meaning":"社会学","translation":"社会学","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612e4","word":"sofa","pos":"noun","rank":2372,"meaning":"沙发","translation":"沙发","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ae7","word":"solemn","pos":"adjective","rank":2373,"meaning":"庄严的；隆重的；严肃的","translation":"庄严的；隆重的；严肃的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617d7","word":"southwest","pos":"noun","rank":2374,"meaning":"西南方","translation":"西南方 西南的；向西南方的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606bc","word":"spare","pos":"adjective","rank":2375,"meaning":"多余的；剩下的；高而瘦的人的","translation":"多余的；剩下的；高而瘦的人的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c36","word":"specifically","pos":"adverb","rank":2376,"meaning":"特定的；明确的","translation":"特定的；明确的","flags":["pos_shape_adv:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067c1ca172044907c644a1","word":"specification","pos":"noun","rank":2377,"meaning":"详述；规格；说明书","translation":"详述；规格；说明书","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c83","word":"specify","pos":"verb","rank":2378,"meaning":"指定；详细说明；列入清单","translation":"指定；详细说明；列入清单","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61368","word":"specimen","pos":"noun","rank":2379,"meaning":"范例；标本；样品","translation":"范例；标本；样品","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f56","word":"spectacular","pos":"adjective","rank":2380,"meaning":"引人入胜的；壮观的","translation":"引人入胜的；壮观的","flags":[],"action":"keep","score":0}

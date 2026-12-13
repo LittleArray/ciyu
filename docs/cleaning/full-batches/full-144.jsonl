@@ -1,0 +1,20 @@
+{"id":"57067bb1a172044907c61e55","word":"dropout","pos":"noun","rank":2881,"meaning":"退学学生；中途退学；辍学学生","translation":"退学学生；中途退学；辍学学生","flags":[],"action":"keep","score":0}
+{"id":"57067bf9a172044907c63722","word":"ecology","pos":"noun","rank":2882,"meaning":"生态学；环境适应学；均衡系统","translation":"生态学；环境适应学；均衡系统","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b88","word":"economics","pos":"noun","rank":2883,"meaning":"经济学","translation":"经济学","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62933","word":"endanger","pos":"verb","rank":2884,"meaning":"危及","translation":"危及","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a3d","word":"enlighten","pos":"verb","rank":2885,"meaning":"启发；启蒙；教导","translation":"启发；启蒙；教导","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c621e5","word":"entrepreneur","pos":"noun","rank":2886,"meaning":"企业家；主办人","translation":"企业家；主办人","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6107e","word":"envelope","pos":"noun","rank":2887,"meaning":"信封；封套；封袋","translation":"信封；封套；封袋","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cf7","word":"eternal","pos":"adjective","rank":2888,"meaning":"永恒的；永远的；不灭的","translation":"永恒的；永远的；不灭的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61da6","word":"ethnic","pos":"adjective","rank":2889,"meaning":"人种的；种族的；异教徒的","translation":"人种的；种族的；异教徒的","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c62693","word":"exile","pos":"noun","rank":2890,"meaning":"放逐；充军；流放","translation":"放逐；充军；流放","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61331","word":"expertise","pos":"noun","rank":2891,"meaning":"专家的意见；专门技术","translation":"专家的意见；专门技术","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c625a5","word":"explicit","pos":"adjective","rank":2892,"meaning":"外在的；清楚的；直率的","translation":"外在的；清楚的；直率的","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61fee","word":"expressway","pos":"noun","rank":2893,"meaning":"高速道路","translation":"高速道路","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f87","word":"extinguish","pos":"verb","rank":2894,"meaning":"熄灭；消灭；压制","translation":"熄灭；消灭；压制","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c63433","word":"fable","pos":"noun","rank":2895,"meaning":"寓言；神话；谎言","translation":"寓言；神话；谎言 讲故事","flags":[],"action":"keep","score":0}
+{"id":"57067c44a172044907c6521c","word":"federation","pos":"noun","rank":2896,"meaning":"同盟；联邦；联合","translation":"同盟；联邦；联合","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617cc","word":"ferry","pos":"noun","rank":2897,"meaning":"摆渡；渡船；渡口","translation":"摆渡；渡船；渡口 渡运","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067b83a172044907c60cdc","word":"fetch","pos":"verb","rank":2898,"meaning":"接来；取来；带来","translation":"接来；取来；带来","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611c9","word":"fireplace","pos":"noun","rank":2899,"meaning":"壁炉","translation":"壁炉","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6136f","word":"fireworks","pos":"noun","rank":2900,"meaning":"烟火；激烈争论","translation":"烟火；激烈争论","flags":[],"action":"keep","score":0}

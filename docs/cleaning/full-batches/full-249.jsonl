@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60fff","word":"thrill","pos":"verb","rank":4981,"meaning":"发抖","translation":"发抖","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6105e","word":"occasionally","pos":"adverb","rank":4982,"meaning":"有时候；偶而","translation":"有时候；偶而","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e10","word":"heavily","pos":"adverb","rank":4983,"meaning":"很重地；沉重地","translation":"很重地；沉重地","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60da1","word":"sunny","pos":"adjective","rank":4984,"meaning":"阳光充足的；照耀的；快乐的","translation":"阳光充足的；照耀的；快乐的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6149c","word":"Australia","pos":"noun","rank":4985,"meaning":"澳洲；澳大利亚","translation":"澳洲；澳大利亚","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b8da172044907c60f34","word":"courtroom","pos":"noun","rank":4986,"meaning":"法庭；审判室","translation":"法庭；审判室","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610b4","word":"haircut","pos":"noun","rank":4987,"meaning":"理发；剪发的方式","translation":"理发；剪发的方式","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8da172044907c60ea5","word":"tuck","pos":"noun","rank":4988,"meaning":"缝摺；活力；鼓声","translation":"缝摺；活力；鼓声","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d9d","word":"rash","pos":"adjective","rank":4989,"meaning":"轻率的；匆忙的；卤莽的","translation":"轻率的；匆忙的；卤莽的 皮疹","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615c0","word":"velvet","pos":"noun","rank":4990,"meaning":"天鹅绒；柔软；光滑","translation":"天鹅绒；柔软；光滑 天鹅绒的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61437","word":"weary","pos":"adjective","rank":4991,"meaning":"疲倦的；厌倦的；令人厌烦的","translation":"疲倦的；厌倦的；令人厌烦的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610ea","word":"refrigerator","pos":"noun","rank":4992,"meaning":"电冰箱；冷藏库","translation":"电冰箱；冷藏库","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e7d","word":"drunken","pos":"adjective","rank":4993,"meaning":"酒醉的","translation":"酒醉的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f59","word":"wealth","pos":"noun","rank":4994,"meaning":"财富；财产；大量","translation":"财富；财产；大量","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cb5","word":"olive","pos":"noun","rank":4995,"meaning":"橄榄树；橄榄叶；橄榄枝","translation":"橄榄树；橄榄叶；橄榄枝","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61450","word":"cocaine","pos":"noun","rank":4996,"meaning":"古柯碱；可卡因","translation":"古柯碱；可卡因","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6111e","word":"allergic","pos":"adjective","rank":4997,"meaning":"过敏的；患过敏症的","translation":"过敏的；患过敏症的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e7c","word":"compassion","pos":"noun","rank":4998,"meaning":"同情；怜悯","translation":"同情；怜悯","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614a7","word":"childish","pos":"adjective","rank":4999,"meaning":"孩子气的；幼稚的","translation":"孩子气的；幼稚的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61060","word":"refer","pos":"verb","rank":5000,"meaning":"提交；谈及；归诸于","translation":"提交；谈及；归诸于","flags":[],"action":"keep","score":0}

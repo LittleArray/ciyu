@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60bf8","word":"bitter","pos":"adjective","rank":3221,"meaning":"苦的；痛苦的；怀恨的","translation":"苦的；痛苦的；怀恨的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603d7","word":"black","pos":"noun","rank":3222,"meaning":"黑色；黑颜料；黑人","translation":"黑色；黑颜料；黑人 黑色的","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62151","word":"blackboard","pos":"noun","rank":3223,"meaning":"黑板","translation":"黑板","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c0","word":"blame","pos":"noun","rank":3224,"meaning":"过失；责备","translation":"过失；责备 责备；谴责","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60647","word":"blind","pos":"adjective","rank":3225,"meaning":"瞎的；盲目的","translation":"瞎的；盲目的 使失明；缺乏眼光或判断力","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603a3","word":"blood","pos":"noun","rank":3226,"meaning":"血；血液；血统","translation":"血；血液；血统 使(某人)先取得经验","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c6040f","word":"blow","pos":"noun","rank":3227,"meaning":"殴打；突然的打击","translation":"殴打；突然的打击 风吹；吹气于","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6060e","word":"boat","pos":"noun","rank":3228,"meaning":"小船；艇","translation":"小船；艇 划船","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ed6","word":"boil","pos":"noun","rank":3229,"meaning":"沸点；沸腾；疖子","translation":"沸点；沸腾；疖子 煮沸","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60838","word":"bone","pos":"noun","rank":3230,"meaning":"骨","translation":"骨 剔除","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6044a","word":"born","pos":"adjective","rank":3231,"meaning":"天生的；原本；天生就...的","translation":"天生的；原本；天生就...的 出生","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c606e3","word":"borrow","pos":"verb","rank":3232,"meaning":"借；借入；借用","translation":"借；借入；借用","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ae","word":"both","pos":"adjective","rank":3233,"meaning":"两者；双方的","translation":"两者；双方的 双方","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605cb","word":"bottle","pos":"noun","rank":3234,"meaning":"瓶子","translation":"瓶子 用瓶装","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60557","word":"bottom","pos":"noun","rank":3235,"meaning":"底；底部；尽头","translation":"底；底部；尽头","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60965","word":"bowl","pos":"noun","rank":3236,"meaning":"碗；碗状物；木球","translation":"碗；碗状物；木球 滚","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ab","word":"boy","pos":"noun","rank":3237,"meaning":"男孩；儿子；孩子气的人","translation":"男孩；儿子；孩子气的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b6ea172044907c604f5","word":"brain","pos":"noun","rank":3238,"meaning":"脑；头脑","translation":"脑；头脑","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607f6","word":"bread","pos":"noun","rank":3239,"meaning":"面包；生计","translation":"面包；生计","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6030c","word":"break","pos":"noun","rank":3240,"meaning":"休息；暂停；破裂","translation":"休息；暂停；破裂","flags":[],"action":"keep","score":0}

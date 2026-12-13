@@ -1,0 +1,23 @@
+{
+  "name": "cet4-vocab-apk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CET-4 vocabulary Android app: Capacitor + SQLite (sql.js) + MD3",
+  "scripts": {
+    "build:db": "node scripts/build-db.mjs",
+    "serve": "node scripts/serve.mjs",
+    "sync": "cap sync android",
+    "apk": "cd android && ./gradlew assembleDebug",
+    "frames": "node scripts/frames.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.11",
+    "playwright": "1.56.1",
+    "sql.js": "1.17.0"
+  }
+}

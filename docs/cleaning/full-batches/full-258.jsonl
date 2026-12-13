@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c61272","word":"broom","pos":"noun","rank":5161,"meaning":"扫帚；金雀花","translation":"扫帚；金雀花 扫除","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61556","word":"void","pos":"noun","rank":5162,"meaning":"空间；空旷；空虚","translation":"空间；空旷；空虚","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615b2","word":"corruption","pos":"noun","rank":5163,"meaning":"腐败；贪污；堕落","translation":"腐败；贪污；堕落","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61763","word":"crow","pos":"noun","rank":5164,"meaning":"乌鸦；似乌鸦的鸟；撬棍","translation":"乌鸦；似乌鸦的鸟；撬棍 啼叫","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c62823","word":"staircase","pos":"noun","rank":5165,"meaning":"楼梯","translation":"楼梯","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6155d","word":"cunning","pos":"adjective","rank":5166,"meaning":"狡猾的；巧妙的；漂亮的","translation":"狡猾的；巧妙的；漂亮的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61242","word":"toxic","pos":"adjective","rank":5167,"meaning":"有毒的；中毒的","translation":"有毒的；中毒的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61705","word":"programme","pos":"noun","rank":5168,"meaning":"编程","translation":"编程","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61260","word":"unlikely","pos":"adjective","rank":5169,"meaning":"未必的；不太可能的；靠不住的","translation":"未必的；不太可能的；靠不住的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a3c","word":"dread","pos":"noun","rank":5170,"meaning":"恐惧；恐怖；可怕的人(或物)","translation":"恐惧；恐怖；可怕的人(或物)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c36a172044907c64dd5","word":"affirmative","pos":"adjective","rank":5171,"meaning":"肯定的；(对正式辩论中的问题)表示赞成的；(态度","translation":"肯定的；(对正式辩论中的问题)表示赞成的；(态度","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067baba172044907c61b8d","word":"gradually","pos":"adverb","rank":5172,"meaning":"逐渐地","translation":"逐渐地","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615dc","word":"chronic","pos":"adjective","rank":5173,"meaning":"慢性的；延续很长的","translation":"慢性的；延续很长的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61207","word":"peep","pos":"noun","rank":5174,"meaning":"窥看；隐约看见","translation":"窥看；隐约看见 窥视；偷看","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617a0","word":"manifest","pos":"noun","rank":5175,"meaning":"载货单；旅客名单","translation":"载货单；旅客名单 显然的；明白的 出现 表明","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61530","word":"inconvenience","pos":"noun","rank":5176,"meaning":"麻烦；不方便之处","translation":"麻烦；不方便之处","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62134","word":"India","pos":"noun","rank":5177,"meaning":"印度(南亚国家)；南亚次大陆(即印巴次大陆；简称次大陆","translation":"印度(南亚国家)；南亚次大陆(即印巴次大陆；简称次大陆","flags":["trunc_paren:high","proper_noun:low"],"action":"auto_fix","score":43}
+{"id":"57067c46a172044907c65327","word":"metro","pos":"noun","rank":5178,"meaning":"伦敦地下铁道；地下铁道","translation":"伦敦地下铁道；地下铁道","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61388","word":"permanently","pos":"adverb","rank":5179,"meaning":"永存地；不变地","translation":"永存地；不变地","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613fb","word":"unlucky","pos":"adjective","rank":5180,"meaning":"不幸的；不吉的","translation":"不幸的；不吉的","flags":[],"action":"keep","score":0}

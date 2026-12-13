@@ -1,0 +1,20 @@
+{"id":"57067bd2a172044907c629bc","word":"seventy","pos":"numeral","rank":4121,"meaning":"七十","translation":"七十","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60606","word":"several","pos":"adjective","rank":4122,"meaning":"几个；个别的；单独的","translation":"几个；个别的；单独的 几个","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60459","word":"sex","pos":"noun","rank":4123,"meaning":"性别；男性或女性；性欲","translation":"性别；男性或女性；性欲","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ef4","word":"shade","pos":"noun","rank":4124,"meaning":"荫；阴暗；荫凉处","translation":"荫；阴暗；荫凉处","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609de","word":"shadow","pos":"noun","rank":4125,"meaning":"阴影；影子；影像","translation":"阴影；影子；影像","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60669","word":"shake","pos":"verb","rank":4126,"meaning":"摇动；摇；颤抖","translation":"摇动；摇；颤抖","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603eb","word":"shall","pos":"verb","rank":4127,"meaning":"将；会","translation":"将；会","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605ea","word":"shame","pos":"noun","rank":4128,"meaning":"羞耻；羞愧；可耻的人(或事物)","translation":"羞耻；羞愧；可耻的人(或事物)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606b9","word":"shape","pos":"noun","rank":4129,"meaning":"外形；形状；形态","translation":"外形；形状；形态","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60213","word":"she","pos":"pronoun","rank":4130,"meaning":"她","translation":"她","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d21","word":"sheep","pos":"noun","rank":4131,"meaning":"羊；绵羊；羞答答的人","translation":"羊；绵羊；羞答答的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b82a172044907c60bd7","word":"sheet","pos":"noun","rank":4132,"meaning":"(一)片；(一)张；薄片","translation":"(一)片；(一)张；薄片","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b8ca172044907c60e2a","word":"shelf","pos":"noun","rank":4133,"meaning":"架子；搁板","translation":"架子；搁板","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60989","word":"shine","pos":"verb","rank":4134,"meaning":"照耀；发光","translation":"照耀；发光 擦亮 光泽；光亮","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606d4","word":"ship","pos":"noun","rank":4135,"meaning":"船；海船；舰","translation":"船；海船；舰 装上船","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60627","word":"shirt","pos":"noun","rank":4136,"meaning":"衬衫；衬衣","translation":"衬衫；衬衣","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6071d","word":"shock","pos":"noun","rank":4137,"meaning":"打击；震动；冲突","translation":"打击；震动；冲突","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60806","word":"shoe","pos":"noun","rank":4138,"meaning":"鞋；鞋子","translation":"鞋；鞋子 穿...鞋","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605b0","word":"shop","pos":"noun","rank":4139,"meaning":"商店；店铺","translation":"商店；店铺 买东西；购货","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cef","word":"shore","pos":"noun","rank":4140,"meaning":"岸；海滨；支撑柱","translation":"岸；海滨；支撑柱 支撑","flags":[],"action":"keep","score":0}

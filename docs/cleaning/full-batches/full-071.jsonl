@@ -1,0 +1,20 @@
+{"id":"57067b9ba172044907c6156b","word":"sketch","pos":"noun","rank":1421,"meaning":"略图；草图；概略","translation":"略图；草图；概略","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb6","word":"skillful","pos":"adjective","rank":1422,"meaning":"灵巧的；熟练的；制作精巧的","translation":"灵巧的；熟练的；制作精巧的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cfa","word":"skim","pos":"verb","rank":1423,"meaning":"撇去","translation":"撇去","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61be4","word":"slender","pos":"adjective","rank":1424,"meaning":"苗条的；微薄的；微弱的","translation":"苗条的；微薄的；微弱的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fde","word":"slice","pos":"noun","rank":1425,"meaning":"薄片；切片；一份","translation":"薄片；切片；一份","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a77","word":"slide","pos":"verb","rank":1426,"meaning":"(使)滑动；(使)滑行","translation":"(使)滑动；(使)滑行 滑；滑动","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067c32a172044907c64c7a","word":"slim","pos":"adjective","rank":1427,"meaning":"苗条的；纤细的；不足取的","translation":"苗条的；纤细的；不足取的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dcd","word":"slogan","pos":"noun","rank":1428,"meaning":"口号；标语","translation":"口号；标语","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61883","word":"slope","pos":"noun","rank":1429,"meaning":"斜坡；斜面；倾斜","translation":"斜坡；斜面；倾斜 (使)顺斜","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eb0","word":"soccer","pos":"noun","rank":1430,"meaning":"英式足球","translation":"英式足球","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62122","word":"sociable","pos":"adjective","rank":1431,"meaning":"好交际的；友善的；增进友谊的","translation":"好交际的；友善的；增进友谊的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61706","word":"southeast","pos":"noun","rank":1432,"meaning":"东南","translation":"东南 东南的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61be2","word":"span","pos":"noun","rank":1433,"meaning":"跨度；跨距；范围","translation":"跨度；跨距；范围 横越","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61eee","word":"spectator","pos":"noun","rank":1434,"meaning":"观众(指比赛或表演)","translation":"观众(指比赛或表演)","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baca172044907c61cd1","word":"spokesman","pos":"noun","rank":1435,"meaning":"发言人；代表者","translation":"发言人；代表者","flags":[],"action":"keep","score":0}
+{"id":"57067bd9a172044907c62ca7","word":"sportsman","pos":"noun","rank":1436,"meaning":"运动家；冒险家","translation":"运动家；冒险家","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c2a","word":"spur","pos":"noun","rank":1437,"meaning":"踢马剌；剌激物；(鸟","translation":"踢马剌；剌激物；(鸟","flags":["trunc_paren:high","typo:high"],"action":"auto_fix","score":70}
+{"id":"57067b8da172044907c60f4a","word":"stain","pos":"noun","rank":1438,"meaning":"污点；瑕疵","translation":"污点；瑕疵 染污；沾污","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608f3","word":"steady","pos":"adjective","rank":1439,"meaning":"稳固的；稳定的；坚定的","translation":"稳固的；稳定的；坚定的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61081","word":"storage","pos":"noun","rank":1440,"meaning":"贮藏(量)；贮藏库；存储","translation":"贮藏(量)；贮藏库；存储","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

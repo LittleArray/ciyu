@@ -1,0 +1,20 @@
+{"id":"57067be7a172044907c63204","word":"displease","pos":"verb","rank":5881,"meaning":"使不快；使(人)生气；冒犯","translation":"使不快；使(人)生气；冒犯","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067be5a172044907c630c7","word":"guitarist","pos":"noun","rank":5882,"meaning":"吉他弹奏者","translation":"吉他弹奏者","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d6f","word":"insider","pos":"noun","rank":5883,"meaning":"内部的人；会员；知道内情的人","translation":"内部的人；会员；知道内情的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bdba172044907c62d76","word":"lessen","pos":"verb","rank":5884,"meaning":"减少；减轻","translation":"减少；减轻","flags":[],"action":"keep","score":0}
+{"id":"57067bf8a172044907c63674","word":"propriety","pos":"noun","rank":5885,"meaning":"适当","translation":"适当","flags":[],"action":"keep","score":0}
+{"id":"57067bdfa172044907c62ea6","word":"stagger","pos":"verb","rank":5886,"meaning":"摇晃；蹒跚；交错","translation":"摇晃；蹒跚；交错","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e29","word":"thriller","pos":"noun","rank":5887,"meaning":"使人毛骨悚然的东西；使人毛骨悚然的小说","translation":"使人毛骨悚然的东西；使人毛骨悚然的小说","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067be7a172044907c631c9","word":"violinist","pos":"noun","rank":5888,"meaning":"小提琴演奏者；小提琴家","translation":"小提琴演奏者；小提琴家","flags":[],"action":"keep","score":0}
+{"id":"57067c29a172044907c6493c","word":"woollen","pos":"noun","rank":5889,"meaning":"毛织品","translation":"毛织品 羊毛制的","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d07","word":"optics","pos":"noun","rank":5890,"meaning":"光学","translation":"光学","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dbb","word":"optimum","pos":"noun","rank":5891,"meaning":"最适宜","translation":"最适宜 最适宜的","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c40","word":"researcher","pos":"noun","rank":5892,"meaning":"研究员","translation":"研究员","flags":[],"action":"keep","score":0}
+{"id":"57067c4ca172044907c6557e","word":"tropic","pos":"noun","rank":5893,"meaning":"(天球的)回归线；热带","translation":"(天球的)回归线；热带 热带的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067be1a172044907c62fda","word":"vastly","pos":"adverb","rank":5894,"meaning":"广大地；许多；巨额地","translation":"广大地；许多；巨额地","flags":[],"action":"keep","score":0}
+{"id":"57067beba172044907c63338","word":"advantageous","pos":"adjective","rank":5895,"meaning":"有利的","translation":"有利的","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62cf0","word":"humankind","pos":"noun","rank":5896,"meaning":"人类","translation":"人类","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dab","word":"indicative","pos":"adjective","rank":5897,"meaning":"指示的；预示的；可表示的","translation":"指示的；预示的；可表示的","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62f92","word":"Medicare","pos":"noun","rank":5898,"meaning":"(美国政府办的)医疗保险制度","translation":"(美国政府办的)医疗保险制度","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}
+{"id":"57067bd7a172044907c62baf","word":"motorbike","pos":"noun","rank":5899,"meaning":"摩托车","translation":"摩托车","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d0e","word":"prevention","pos":"noun","rank":5900,"meaning":"预防；防止","translation":"预防；防止","flags":[],"action":"keep","score":0}

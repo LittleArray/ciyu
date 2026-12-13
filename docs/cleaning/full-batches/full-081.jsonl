@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61da0","word":"diligent","pos":"adjective","rank":1621,"meaning":"勤勉的；用功的；细心而继续不断的","translation":"勤勉的；用功的；细心而继续不断的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60857","word":"disappear","pos":"verb","rank":1622,"meaning":"消失；不见","translation":"消失；不见","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61da1","word":"disastrous","pos":"adjective","rank":1623,"meaning":"损失惨重的；悲伤的","translation":"损失惨重的；悲伤的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60acd","word":"division","pos":"noun","rank":1624,"meaning":"分开；分割；区分","translation":"分开；分割；区分","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609ab","word":"doll","pos":"noun","rank":1625,"meaning":"洋娃娃；玩偶；美丽但无头脑的女子","translation":"洋娃娃；玩偶；美丽但无头脑的女子","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6166f","word":"donate","pos":"verb","rank":1626,"meaning":"捐赠；赠予","translation":"捐赠；赠予","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616f8","word":"donation","pos":"noun","rank":1627,"meaning":"捐赠品；捐款；贡献","translation":"捐赠品；捐款；贡献","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614fc","word":"dose","pos":"noun","rank":1628,"meaning":"剂量；(一)剂；(一)服","translation":"剂量；(一)剂；(一)服 (给...)服药","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b97a172044907c61210","word":"dot","pos":"noun","rank":1629,"meaning":"点；圆点；园点","translation":"点；圆点；园点 在...上打点","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6113e","word":"draft","pos":"noun","rank":1630,"meaning":"草稿；草案；草图","translation":"草稿；草案；草图 起草","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bdf","word":"drawer","pos":"noun","rank":1631,"meaning":"抽屉；画家；制图员","translation":"抽屉；画家；制图员","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bce","word":"drill","pos":"noun","rank":1632,"meaning":"钻孔机；钻子；播种机","translation":"钻孔机；钻子；播种机","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c621e8","word":"drought","pos":"noun","rank":1633,"meaning":"干旱；缺乏","translation":"干旱；缺乏","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e4e","word":"drum","pos":"noun","rank":1634,"meaning":"鼓；鼓声；鼓形圆桶","translation":"鼓；鼓声；鼓形圆桶","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6073e","word":"dump","pos":"verb","rank":1635,"meaning":"倾倒(垃圾)；倾卸","translation":"倾倒(垃圾)；倾卸 堆存处","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c4a","word":"durable","pos":"adjective","rank":1636,"meaning":"持久的；耐用的","translation":"持久的；耐用的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c7a","word":"duration","pos":"noun","rank":1637,"meaning":"持续时间；为期","translation":"持续时间；为期","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b38","word":"dynamic","pos":"adjective","rank":1638,"meaning":"动力的；动力学的；动态的","translation":"动力的；动力学的；动态的","flags":[],"action":"keep","score":0}
+{"id":"57067c01a172044907c63b3b","word":"earnestly","pos":"adverb","rank":1639,"meaning":"认真地；诚挚地","translation":"认真地；诚挚地","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611aa","word":"echo","pos":"noun","rank":1640,"meaning":"回声；回音；回波","translation":"回声；回音；回波 发回声","flags":[],"action":"keep","score":0}

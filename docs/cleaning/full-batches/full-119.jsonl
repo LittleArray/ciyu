@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61d49","word":"speculate","pos":"verb","rank":2381,"meaning":"推测；思索；做投机买卖","translation":"推测；思索；做投机买卖","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d34","word":"sphere","pos":"noun","rank":2382,"meaning":"球；球体；范围","translation":"球；球体；范围","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612b1","word":"spider","pos":"noun","rank":2383,"meaning":"蜘蛛；设圈套者；三脚架","translation":"蜘蛛；设圈套者；三脚架","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe5","word":"spill","pos":"noun","rank":2384,"meaning":"溢出；溅出；摔下","translation":"溢出；溅出；摔下","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ca4","word":"splendid","pos":"adjective","rank":2385,"meaning":"壮丽的；辉煌的；极好的","translation":"壮丽的；辉煌的；极好的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61394","word":"sponsor","pos":"noun","rank":2386,"meaning":"发起人；主办者；保证人","translation":"发起人；主办者；保证人","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62907","word":"spouse","pos":"noun","rank":2387,"meaning":"配偶(指夫或妻)","translation":"配偶(指夫或妻)","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b8ca172044907c60e5c","word":"stack","pos":"noun","rank":2388,"meaning":"堆；一堆；堆栈","translation":"堆；一堆；堆栈 堆叠","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6121c","word":"stadium","pos":"noun","rank":2389,"meaning":"露天大型运动场","translation":"露天大型运动场","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617a6","word":"stale","pos":"noun","rank":2390,"meaning":"(牲畜等的)尿","translation":"(牲畜等的)尿 不新鲜的；陈腐的；疲倦的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d36","word":"standpoint","pos":"noun","rank":2391,"meaning":"立场；观点","translation":"立场；观点","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c55","word":"stare","pos":"verb","rank":2392,"meaning":"凝视；盯着看","translation":"凝视；盯着看","flags":[],"action":"keep","score":0}
+{"id":"57067bc3a172044907c624a6","word":"startle","pos":"verb","rank":2393,"meaning":"震惊","translation":"震惊","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62715","word":"starvation","pos":"noun","rank":2394,"meaning":"饥饿；饿死","translation":"饥饿；饿死","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e9b","word":"starve","pos":"verb","rank":2395,"meaning":"使饿死","translation":"使饿死 饿得要死","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610d2","word":"statue","pos":"verb","rank":2396,"meaning":"以雕像装饰","translation":"以雕像装饰 雕像","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b0f","word":"steak","pos":"noun","rank":2397,"meaning":"(供煎；烤等的)肉；鱼","translation":"(供煎；烤等的)肉；鱼","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c6125e","word":"sticky","pos":"adjective","rank":2398,"meaning":"粘的；粘性的","translation":"粘的；粘性的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619fc","word":"stocking","pos":"noun","rank":2399,"meaning":"长袜","translation":"长袜","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61936","word":"stoop","pos":"noun","rank":2400,"meaning":"弯腰；屈背；屈服","translation":"弯腰；屈背；屈服 弯下","flags":[],"action":"keep","score":0}

@@ -1,0 +1,22 @@
+{"batch":"full-108","items":[
+{"id":"57067b6ea172044907c604fb","word":"force","before":"力量；武力；精力","after":"力量；武力；迫使","confidence":0.87,"reason":"精力偏误，补入常用迫使","flags_addressed":["wrong_gloss","core_sense_missing"],"decision":"rewrite"},
+{"id":"57067bd8a172044907c62c80","word":"forgetful","before":"健忘的；易忘的","after":"健忘的；易忘的","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067baca172044907c61cac","word":"fraction","before":"小部分；片断；分数","after":"分数；小部分","confidence":0.87,"reason":"片断与部分重复，按常用度重排","flags_addressed":["sense_order"],"decision":"rewrite"},
+{"id":"57067b9da172044907c61671","word":"freight","before":"货物；船货；运费","after":"货物；运费","confidence":0.87,"reason":"船货偏具体，精简为两义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c61071","word":"fry","before":"油炸食物；油炸锅；鱼苗","after":"油炸；煎制","pos":"verb","confidence":0.9,"reason":"原词性取名词罕义，改回动词核心义","flags_addressed":["pos_shape"],"decision":"rewrite"},
+{"id":"57067b78a172044907c607a6","word":"funeral","before":"葬礼；出殡","after":"葬礼","confidence":0.88,"reason":"出殡与葬礼重复，只留常用义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067c32a172044907c64c8a","word":"furthermore","before":"此外；而且","after":"此外；而且","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b8ea172044907c6108f","word":"fuss","before":"忙乱；大惊小怪；大惊小怪的人","after":"大惊小怪；忙乱","confidence":0.89,"reason":"第三义冗长，精简为两义","flags_addressed":["definitional_calque:medium"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6083c","word":"garbage","before":"垃圾；废物","after":"垃圾；废物","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b8fa172044907c610dd","word":"gathering","before":"聚集；收款","after":"聚会；聚集","confidence":0.89,"reason":"收款为误义，改为常用聚会","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a98","word":"gear","before":"齿轮；传动装置","after":"齿轮；装备","confidence":0.87,"reason":"传动装置偏专业，改为常用装备","flags_addressed":["technical_sense"],"decision":"rewrite"},
+{"id":"57067b9ba172044907c61579","word":"glance","before":"扫视；匆匆一看","after":"扫视；瞥一眼","confidence":0.87,"reason":"匆匆一看偏口语，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60f70","word":"glorious","before":"光荣的；显赫的","after":"光荣的；辉煌的","confidence":0.87,"reason":"显赫的偏误，改为常用的辉煌的","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a0c","word":"golf","before":"高尔夫球","after":"高尔夫球","confidence":0.93,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067b6ea172044907c60472","word":"grab","before":"抢夺；攫取；夺取","after":"抓住；抢夺","confidence":0.87,"reason":"攫取夺取与抢夺重复，改为常用说法","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067c33a172044907c64ca0","word":"grace","before":"优美；雅致；优雅 格雷斯(女子名)","after":"优雅；恩惠","confidence":0.89,"reason":"删除混入人名与重复义项","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b78a172044907c60816","word":"grave","before":"墓穴；坟墓","after":"坟墓；严重的","confidence":0.88,"reason":"墓穴与坟墓重复，补入常用严重的","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067bb0a172044907c61d70","word":"greenhouse","before":"温室；花房","after":"温室","confidence":0.88,"reason":"花房偏窄，只留常用义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c61027","word":"guitar","before":"吉他；六弦琴","after":"吉他","confidence":0.89,"reason":"六弦琴为旧称，只留常用义","flags_addressed":["archaic_gloss"],"decision":"rewrite"},
+{"id":"57067b82a172044907c60c3a","word":"gum","before":"齿龈；树脂；橡胶","after":"口香糖；牙龈","confidence":0.88,"reason":"补入常用口香糖，树脂橡胶偏专业","flags_addressed":["core_sense_missing"],"decision":"rewrite"}
+]}

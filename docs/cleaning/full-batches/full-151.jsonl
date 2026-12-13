@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c6130c","word":"clip","pos":"noun","rank":3021,"meaning":"夹子；回形针；子弹夹","translation":"夹子；回形针；子弹夹 夹住","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c6244f","word":"clone","pos":"noun","rank":3022,"meaning":"无性系；无性繁殖；克隆","translation":"无性系；无性繁殖；克隆 无性繁殖","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c27","word":"clown","pos":"noun","rank":3023,"meaning":"小丑；粗鲁愚蠢的人","translation":"小丑；粗鲁愚蠢的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bb0a172044907c61d97","word":"commonplace","pos":"noun","rank":3024,"meaning":"平凡的事；平常话","translation":"平凡的事；平常话 平凡的","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62778","word":"compact","pos":"adjective","rank":3025,"meaning":"紧凑的；紧密的；简洁的","translation":"紧凑的；紧密的；简洁的 契约","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62ab7","word":"comply","pos":"verb","rank":3026,"meaning":"顺从；答应；遵守","translation":"顺从；答应；遵守","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611d9","word":"crab","pos":"noun","rank":3027,"meaning":"螃蟹；类似螃蟹的动物；脾气乖戾的人","translation":"螃蟹；类似螃蟹的动物；脾气乖戾的人","flags":["definitional_calque:medium","rare_gloss:medium"],"action":"llm_rewrite","score":32}
+{"id":"57067bcba172044907c62777","word":"crocodile","pos":"noun","rank":3028,"meaning":"鳄鱼；鳄鱼皮","translation":"鳄鱼；鳄鱼皮","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627e5","word":"cucumber","pos":"noun","rank":3029,"meaning":"黄瓜","translation":"黄瓜","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6045f","word":"cute","pos":"adjective","rank":3030,"meaning":"可爱的；聪明的；伶俐的","translation":"可爱的；聪明的；伶俐的","flags":[],"action":"keep","score":0}
+{"id":"57067beaa172044907c632a9","word":"cyberspace","pos":"noun","rank":3031,"meaning":"电脑空间","translation":"电脑空间","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612d2","word":"database","pos":"noun","rank":3032,"meaning":"数据库；资料库","translation":"数据库；资料库","flags":[],"action":"keep","score":0}
+{"id":"57067c38a172044907c64dec","word":"dean","pos":"noun","rank":3033,"meaning":"(大学)院长；主持牧师；(基督教)教长","translation":"(大学)院长；主持牧师；(基督教)教长 迪安 (男子名)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bcba172044907c62739","word":"dew","pos":"noun","rank":3034,"meaning":"露；露水般的东西；清新","translation":"露；露水般的东西；清新","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b82a172044907c60bae","word":"dime","pos":"noun","rank":3035,"meaning":"一角硬币","translation":"一角硬币","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613c4","word":"dine","pos":"verb","rank":3036,"meaning":"吃饭；进餐","translation":"吃饭；进餐","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c624fc","word":"disable","pos":"verb","rank":3037,"meaning":"使残废；使失去能力；丧失能力","translation":"使残废；使失去能力；丧失能力","flags":["taboo:high"],"action":"llm_rewrite","score":50}
+{"id":"57067bb2a172044907c61ec4","word":"discriminate","pos":"verb","rank":3038,"meaning":"歧视；区别；区别待遇","translation":"歧视；区别；区别待遇","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fda","word":"dizzy","pos":"adjective","rank":3039,"meaning":"(指人)晕眩的；昏乱的；(指地点","translation":"(指人)晕眩的；昏乱的；(指地点","flags":["trunc_paren:high","leading_paren_cut:high","grammar_note:high"],"action":"auto_fix","score":100}
+{"id":"57067bcca172044907c627e2","word":"dolphin","pos":"noun","rank":3040,"meaning":"海豚","translation":"海豚","flags":[],"action":"keep","score":0}

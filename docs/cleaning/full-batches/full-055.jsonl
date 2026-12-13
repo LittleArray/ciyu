@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f02","word":"vain","pos":"adjective","rank":1101,"meaning":"徒然的；无益的；虚荣的","translation":"徒然的；无益的；虚荣的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d2a","word":"variation","pos":"noun","rank":1102,"meaning":"变更；变化；变异","translation":"变更；变化；变异","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f1a","word":"vessel","pos":"noun","rank":1103,"meaning":"船；容器；器皿","translation":"船；容器；器皿","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608ca","word":"violence","pos":"noun","rank":1104,"meaning":"猛烈；强烈；暴力","translation":"猛烈；强烈；暴力","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6096c","word":"violent","pos":"adjective","rank":1105,"meaning":"猛烈的；激烈的；暴力引起的","translation":"猛烈的；激烈的；暴力引起的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a1a","word":"vocabulary","pos":"noun","rank":1106,"meaning":"词汇；词汇量；词表","translation":"词汇；词汇量；词表","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d39","word":"voluntary","pos":"adjective","rank":1107,"meaning":"自动的；自愿的；主动的","translation":"自动的；自愿的；主动的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60908","word":"vote","pos":"noun","rank":1108,"meaning":"投票；选举；选票","translation":"投票；选举；选票","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d4a","word":"weaken","pos":"verb","rank":1109,"meaning":"削弱；(使)变弱","translation":"削弱；(使)变弱","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b99a172044907c61529","word":"weekly","pos":"adjective","rank":1110,"meaning":"每星期的；一周的","translation":"每星期的；一周的 每周一次 周刊；周报","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e73","word":"welfare","pos":"noun","rank":1111,"meaning":"福利；安宁；幸福","translation":"福利；安宁；幸福","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca8","word":"whereas","pos":"conjunction","rank":1112,"meaning":"然而；反之；鉴于","translation":"然而；反之；鉴于","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615fa","word":"whichever","pos":"pronoun","rank":1113,"meaning":"无论那一个；任何一个","translation":"无论那一个；任何一个","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d7f","word":"withstand","pos":"verb","rank":1114,"meaning":"抵挡；经受住","translation":"抵挡；经受住","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6125f","word":"worthwhile","pos":"adjective","rank":1115,"meaning":"值得做的；值得出力的","translation":"值得做的；值得出力的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bcc","word":"accommodation","pos":"noun","rank":1116,"meaning":"住处；膳宿；(车","translation":"住处；膳宿；(车","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b99a172044907c61464","word":"accompany","pos":"verb","rank":1117,"meaning":"陪伴；伴奏","translation":"陪伴；伴奏","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c13","word":"advisable","pos":"adjective","rank":1118,"meaning":"可取的；明智的","translation":"可取的；明智的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a35","word":"afterward","pos":"adverb","rank":1119,"meaning":"然后；后来","translation":"然后；后来","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a01","word":"afterwards","pos":"adverb","rank":1120,"meaning":"然后；后来地","translation":"然后；后来地","flags":[],"action":"keep","score":0}

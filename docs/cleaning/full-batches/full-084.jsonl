@@ -1,0 +1,20 @@
+{"id":"57067ba1a172044907c6180e","word":"frontier","pos":"noun","rank":1681,"meaning":"国境；边疆；边境","translation":"国境；边疆；边境","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61466","word":"frustrated","pos":"adjective","rank":1682,"meaning":"失败的；落空的","translation":"失败的；落空的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dd0","word":"fur","pos":"noun","rank":1683,"meaning":"毛皮；毛；软毛","translation":"毛皮；毛；软毛","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61235","word":"fuse","pos":"noun","rank":1684,"meaning":"保险丝；熔丝","translation":"保险丝；熔丝 熔合","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61230","word":"gallery","pos":"noun","rank":1685,"meaning":"走廊；戏院；教堂等中最高的楼座","translation":"走廊；戏院；教堂等中最高的楼座","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616a5","word":"gardener","pos":"noun","rank":1686,"meaning":"园丁","translation":"园丁","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a59","word":"gaze","pos":"verb","rank":1687,"meaning":"盯；凝视","translation":"盯；凝视 凝视","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c85","word":"gene","pos":"noun","rank":1688,"meaning":"因子；基因 吉恩(男子名)","translation":"因子；基因 吉恩(男子名)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606ca","word":"genius","pos":"noun","rank":1689,"meaning":"天才；天赋；天才人物","translation":"天才；天赋；天才人物","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d71","word":"germ","pos":"noun","rank":1690,"meaning":"微生物；细菌","translation":"微生物；细菌","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6082d","word":"giant","pos":"noun","rank":1691,"meaning":"巨人；大力士；巨大的动物或植物","translation":"巨人；大力士；巨大的动物或植物","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61047","word":"glove","pos":"noun","rank":1692,"meaning":"手套","translation":"手套 戴手套","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605ae","word":"grand","pos":"adjective","rank":1693,"meaning":"盛大的；豪华的；重大的","translation":"盛大的；豪华的；重大的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60776","word":"grateful","pos":"adjective","rank":1694,"meaning":"感激的；感谢的","translation":"感激的；感谢的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61035","word":"gratitude","pos":"noun","rank":1695,"meaning":"感谢的心情","translation":"感谢的心情","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e7f","word":"gravity","pos":"noun","rank":1696,"meaning":"地心引力；重力","translation":"地心引力；重力","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60de5","word":"greedy","pos":"adjective","rank":1697,"meaning":"贪吃的；贪婪的；渴望的","translation":"贪吃的；贪婪的；渴望的","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c90","word":"gulf","pos":"noun","rank":1698,"meaning":"海湾；深渊；漩涡","translation":"海湾；深渊；漩涡","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ae9","word":"gym","pos":"noun","rank":1699,"meaning":"体育馆；体操","translation":"体育；体育馆；体操","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ec1","word":"handful","pos":"noun","rank":1700,"meaning":"一把；少数","translation":"一把；少数","flags":[],"action":"keep","score":0}

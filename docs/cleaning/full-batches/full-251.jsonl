@@ -1,0 +1,20 @@
+{"id":"57067ba6a172044907c619ee","word":"mini","pos":"noun","rank":5021,"meaning":"迷你型；袖珍型","translation":"迷你型；袖珍型","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611ec","word":"oak","pos":"noun","rank":5022,"meaning":"橡树；橡木","translation":"橡树；橡木 橡木制的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614fd","word":"flood","pos":"noun","rank":5023,"meaning":"洪水；水灾；(因雨)涨潮","translation":"洪水；水灾；(因雨)涨潮","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60ef2","word":"razor","pos":"noun","rank":5024,"meaning":"剃刀","translation":"剃刀 剃","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ad0","word":"gloomy","pos":"adjective","rank":5025,"meaning":"黑暗的；阴沉的；令人沮丧的","translation":"黑暗的；阴沉的；令人沮丧的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ea9","word":"genetic","pos":"adjective","rank":5026,"meaning":"遗传的；起源的","translation":"遗传的；起源的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e32","word":"prescription","pos":"noun","rank":5027,"meaning":"指示；规定；命令","translation":"指示；规定；命令","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f57","word":"spine","pos":"noun","rank":5028,"meaning":"脊骨；书脊；地面隆起地带","translation":"脊骨；书脊；地面隆起地带","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f21","word":"innocence","pos":"noun","rank":5029,"meaning":"清白","translation":"清白","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e82","word":"protocol","pos":"noun","rank":5030,"meaning":"草案；协议","translation":"草案；协议","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610a8","word":"approximately","pos":"adverb","rank":5031,"meaning":"近似地；大约","translation":"近似地；大约","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c6173b","word":"reign","pos":"verb","rank":5032,"meaning":"统治；支配；盛行","translation":"统治；支配；盛行","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613cb","word":"Scotland","pos":"noun","rank":5033,"meaning":"苏格兰(英国的一部分；在不列颠北部)","translation":"苏格兰(英国的一部分；在不列颠北部)","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}
+{"id":"57067b8ca172044907c60db0","word":"inspiration","pos":"noun","rank":5034,"meaning":"灵感","translation":"灵感","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61143","word":"racket","pos":"noun","rank":5035,"meaning":"球拍；喧闹纷乱","translation":"球拍；喧闹纷乱 过着花天酒地的生活","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616c4","word":"tomb","pos":"noun","rank":5036,"meaning":"坟墓","translation":"坟墓 埋葬","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e57","word":"deliberately","pos":"adverb","rank":5037,"meaning":"故意地","translation":"故意地","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612ac","word":"feather","pos":"noun","rank":5038,"meaning":"翎毛；轻的东西；羽毛","translation":"翎毛；轻的东西；羽毛 长羽毛 用羽毛装饰","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6159c","word":"abortion","pos":"noun","rank":5039,"meaning":"流产；堕胎；失败","translation":"流产；堕胎；失败","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610cb","word":"achieve","pos":"verb","rank":5040,"meaning":"完成；达到","translation":"完成；达到","flags":[],"action":"keep","score":0}

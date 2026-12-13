@@ -1,0 +1,22 @@
+{"batch":"full-077","items":[
+{"id":"57067b8ca172044907c60d8e","word":"bubble","before":"泡沫；幻想的计划","after":"气泡；泡沫","confidence":0.89,"reason":"幻想的计划为冗长引申，改为常用两义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067baca172044907c61c1e","word":"calculator","before":"计算机；计算器","after":"计算器","confidence":0.9,"reason":"计算机为误义，只留常用义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b83a172044907c60cc4","word":"capture","before":"捕获；战利品","after":"俘获；夺取；捕捉","confidence":0.87,"reason":"战利品为名词误义，改为常用三义","flags_addressed":["pos_shape"],"decision":"rewrite"},
+{"id":"57067c32a172044907c64c7c","word":"carpenter","before":"木匠","after":"木匠；木工","confidence":0.87,"reason":"补充常用的木工义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60f4d","word":"carriage","before":"马车；客车；运费","after":"马车；车厢","confidence":0.88,"reason":"运费为误义，客车改为车厢","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067ba0a172044907c61748","word":"cartoon","before":"(报刊上的)政治性漫画；讽刺画；卡通画","after":"卡通；动画片；漫画","confidence":0.9,"reason":"删除括号与冗长旧义，改为常用说法","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067ba2a172044907c618da","word":"catalog","before":"目录；目录册","after":"目录；产品目录","confidence":0.87,"reason":"目录册与目录重复，改为产品目录","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067bcca172044907c62846","word":"catalogue","before":"目录","after":"目录；产品目录","confidence":0.87,"reason":"补充更常用的产品目录","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b98a172044907c6136b","word":"cement","before":"水泥；接合剂","after":"水泥；黏合剂","confidence":0.87,"reason":"接合剂改为规范用字黏合剂","flags_addressed":["typo"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60b22","word":"ceremony","before":"典礼；仪式；礼节","after":"典礼；仪式","confidence":0.87,"reason":"礼节偏误，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b83a172044907c60c8f","word":"chapter","before":"(书籍)章","after":"章节；篇章","confidence":0.88,"reason":"删除括号限定，补全为常用说法","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60ad2","word":"charity","before":"慈善；施舍；慈善团体","after":"慈善；慈善机构","confidence":0.87,"reason":"施舍偏动作，改为常用慈善机构","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bdf","word":"chemist","before":"化学家；药剂师","after":"化学家；药剂师","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b83a172044907c60d2f","word":"chew","before":"咀爵(食物等)","after":"咀嚼；嚼碎","confidence":0.9,"reason":"修正爵字误写，删除括号说明","flags_addressed":["qualifier_paren:low","typo"],"decision":"rewrite"},
+{"id":"57067b82a172044907c60bd1","word":"chin","before":"下巴；下颚","after":"下巴；下颌","confidence":0.87,"reason":"下颚改为规范用字下颌","flags_addressed":["typo"],"decision":"rewrite"},
+{"id":"57067c33a172044907c64cb8","word":"china","before":"中国；瓷器","after":"瓷器","confidence":0.9,"reason":"小写 china 指瓷器，中国为专名误义","flags_addressed":["homograph"],"decision":"rewrite"},
+{"id":"57067b83a172044907c60cae","word":"Christian","before":"基督徒；信徒","after":"基督徒；基督教的","confidence":0.87,"reason":"信徒偏泛，补入常用基督教的","flags_addressed":["proper_noun:low"],"decision":"rewrite"},
+{"id":"57067baca172044907c61cb5","word":"cite","before":"引用；引证；提名表扬","after":"引用；引述；举例","confidence":0.87,"reason":"第三义冗长，改为常用举例","flags_addressed":["verbose_gloss"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c615dd","word":"clap","before":"拍手声；霹雳声","after":"拍手；鼓掌；掌声","confidence":0.88,"reason":"霹雳声为误义，改为常用说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067ba6a172044907c619db","word":"clarify","before":"澄清；阐明","after":"澄清；阐明","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"}
+]}

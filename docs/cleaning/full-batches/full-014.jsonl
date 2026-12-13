@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c6057b","word":"risk","pos":"verb","rank":281,"meaning":"冒...的危险","translation":"冒...的危险 冒险；风险","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b78a172044907c608ec","word":"routine","pos":"noun","rank":282,"meaning":"例行公事；常规；日常事务","translation":"例行公事；常规；日常事务","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b9c","word":"sample","pos":"noun","rank":283,"meaning":"标本；样品；例子","translation":"标本；样品；例子 取样","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60721","word":"schedule","pos":"noun","rank":284,"meaning":"时间表；进度表","translation":"时间表；进度表 确定时间","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60deb","word":"significant","pos":"adjective","rank":285,"meaning":"有意义的；重大的；重要的","translation":"有意义的；重大的；重要的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609cb","word":"solution","pos":"noun","rank":286,"meaning":"解答；解决办法；溶解","translation":"解答；解决办法；溶解","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6104c","word":"spite","pos":"noun","rank":287,"meaning":"不顾；不管；敌意","translation":"不顾；不管；敌意 困扰","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60afd","word":"status","pos":"noun","rank":288,"meaning":"身份；地位；情形","translation":"身份；地位；情形","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d3e","word":"structure","pos":"noun","rank":289,"meaning":"结构；构造；建筑物","translation":"结构；构造；建筑物 建筑","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614c1","word":"sufficient","pos":"adjective","rank":290,"meaning":"充分的；足够的","translation":"充分的；足够的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fd7","word":"sum","pos":"noun","rank":291,"meaning":"总数；和；金额","translation":"总数；和；金额","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b42","word":"superior","pos":"noun","rank":292,"meaning":"长者；高手；上级","translation":"长者；高手；上级 较高的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60813","word":"talent","pos":"noun","rank":293,"meaning":"天才；才干；才能","translation":"天才；才干；才能","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f93","word":"threaten","pos":"verb","rank":294,"meaning":"恐吓；威胁；预示(危险)","translation":"恐吓；威胁；预示(危险)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60422","word":"tough","pos":"adjective","rank":295,"meaning":"恶棍","translation":"恶棍 强硬的；艰苦的；坚强的","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067ba7a172044907c61a4d","word":"transmit","pos":"verb","rank":296,"meaning":"传输；转送；传达","translation":"传输；转送；传达","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b44","word":"typical","pos":"adjective","rank":297,"meaning":"典型的；象征性的","translation":"典型的；象征性的","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c9a","word":"unfortunately","pos":"adverb","rank":298,"meaning":"不幸地","translation":"不幸地","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cfc","word":"vary","pos":"verb","rank":299,"meaning":"改变；变更；使多样化","translation":"改变；变更；使多样化 变化","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616b3","word":"acceptance","pos":"noun","rank":300,"meaning":"接受；承诺；容忍","translation":"接受；承诺；容忍","flags":[],"action":"keep","score":0}

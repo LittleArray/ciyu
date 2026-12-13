@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c61055","word":"affection","pos":"noun","rank":401,"meaning":"友爱；爱情；影响","translation":"友爱；爱情；影响","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c89","word":"agent","pos":"noun","rank":402,"meaning":"代理(商)","translation":"代理(商)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b5f","word":"aid","pos":"noun","rank":403,"meaning":"帮助；援助；帮助者","translation":"帮助；援助；帮助者","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61520","word":"alter","pos":"verb","rank":404,"meaning":"改变","translation":"改变","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61364","word":"ambitious","pos":"adjective","rank":405,"meaning":"有雄心的；野心勃勃的","translation":"有雄心的；野心勃勃的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c64","word":"analysis","pos":"noun","rank":406,"meaning":"分析；分解","translation":"分析；分解","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6186f","word":"anticipate","pos":"verb","rank":407,"meaning":"预期；期望；过早使用","translation":"预期；期望；过早使用","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ed","word":"anyway","pos":"adverb","rank":408,"meaning":"无论如何；总之","translation":"无论如何；总之","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6123a","word":"appreciation","pos":"noun","rank":409,"meaning":"感谢；感激；正确评价","translation":"感谢；感激；正确评价","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60995","word":"arrange","pos":"verb","rank":410,"meaning":"安排；排列；协商","translation":"安排；排列；协商","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60daf","word":"auto","pos":"noun","rank":411,"meaning":"汽车","translation":"汽车","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cbd","word":"ban","pos":"noun","rank":412,"meaning":"禁令","translation":"禁令 禁止；取缔(书刊等)","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b3e","word":"basis","pos":"noun","rank":413,"meaning":"基础；基本；根据","translation":"基础；基本；根据","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a0","word":"behave","pos":"verb","rank":414,"meaning":"举动；举止；运转","translation":"举动；举止；运转 行为表现","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a45","word":"boom","pos":"noun","rank":415,"meaning":"繁荣；隆隆声","translation":"繁荣；隆隆声 发隆隆声；兴隆","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c42","word":"characteristic","pos":"adjective","rank":416,"meaning":"表示特","translation":"表示特 特有的；表示绦缘","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b7da172044907c609ee","word":"cheat","pos":"noun","rank":417,"meaning":"欺骗；骗子","translation":"欺骗；骗子 欺骗；骗取","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ae8","word":"commercial","pos":"adjective","rank":418,"meaning":"商业的；贸易的","translation":"商业的；贸易的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60af2","word":"committee","pos":"noun","rank":419,"meaning":"委员会","translation":"委员会","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6139c","word":"competitive","pos":"adjective","rank":420,"meaning":"竞争的","translation":"竞争的","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067bd8a172044907c62c74","word":"drawback","pos":"noun","rank":5861,"meaning":"缺点；障碍；退还的关税","translation":"缺点；障碍；退还的关税","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067c11a172044907c6408f","word":"idleness","pos":"noun","rank":5862,"meaning":"闲散；懒惰；赋闲无事","translation":"闲散；懒惰；赋闲无事","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62cfc","word":"limitless","pos":"adjective","rank":5863,"meaning":"无限的；无界限的","translation":"无限的；无界限的","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e35","word":"outnumber","pos":"verb","rank":5864,"meaning":"数目超过；比...多","translation":"数目超过；比...多","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bb1a172044907c61e19","word":"technological","pos":"adjective","rank":5865,"meaning":"科技的","translation":"科技的","flags":[],"action":"keep","score":0}
+{"id":"57067bd7a172044907c62b70","word":"amidst","pos":"preposition","rank":5866,"meaning":"在...当中","translation":"在...当中","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bdca172044907c62dbe","word":"astronomer","pos":"noun","rank":5867,"meaning":"天文学家","translation":"天文学家","flags":[],"action":"keep","score":0}
+{"id":"57067bfca172044907c63904","word":"dishonour","pos":"verb","rank":5868,"meaning":"使丢脸；(票据的)拒收","translation":"使丢脸；(票据的)拒收","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067beda172044907c6342c","word":"doze","pos":"verb","rank":5869,"meaning":"瞌睡；假寐","translation":"瞌睡；假寐 打瞌睡度过 瞌睡","flags":[],"action":"keep","score":0}
+{"id":"57067be6a172044907c63162","word":"Fahrenheit","pos":"adjective","rank":5870,"meaning":"华氏温度计的","translation":"华氏温度计的 华氏温度计；华氏温度计","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067be0a172044907c62eed","word":"finite","pos":"adjective","rank":5871,"meaning":"有限的；有穷的；限定的","translation":"有限的；有穷的；限定的","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62ae8","word":"retrospect","pos":"noun","rank":5872,"meaning":"回顾","translation":"回顾","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62cd9","word":"deport","pos":"verb","rank":5873,"meaning":"举止；驱逐","translation":"举止；驱逐","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62b1b","word":"evict","pos":"verb","rank":5874,"meaning":"驱逐；逐出(租户)；收回(租屋","translation":"驱逐；逐出(租户)；收回(租屋","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067be0a172044907c62f03","word":"instantaneous","pos":"adjective","rank":5875,"meaning":"瞬间的；即刻的；即时的","translation":"瞬间的；即刻的；即时的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db9","word":"nurture","pos":"noun","rank":5876,"meaning":"养育；教育；教养","translation":"养育；教育；教养","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e15","word":"refute","pos":"verb","rank":5877,"meaning":"驳倒；反驳","translation":"驳倒；反驳","flags":[],"action":"keep","score":0}
+{"id":"57067bd9a172044907c62caa","word":"stereotype","pos":"noun","rank":5878,"meaning":"铅版；陈腔滥调；老套","translation":"铅版；陈腔滥调；老套 使用铅版","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c6351f","word":"woolen","pos":"adjective","rank":5879,"meaning":"毛纺的","translation":"毛纺的","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62ed4","word":"compute","pos":"verb","rank":5880,"meaning":"计算；估计；用计算机计算(或确定)","translation":"计算；估计；用计算机计算(或确定)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

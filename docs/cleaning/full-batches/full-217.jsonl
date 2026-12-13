@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c60819","word":"toward","pos":"preposition","rank":4341,"meaning":"向；对于；为了","translation":"向；对于；为了 有希望的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60700","word":"towards","pos":"preposition","rank":4342,"meaning":"向；朝；对面","translation":"向；朝；对面","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60366","word":"town","pos":"noun","rank":4343,"meaning":"市镇；城镇","translation":"市镇；城镇","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6055c","word":"track","pos":"noun","rank":4344,"meaning":"轨迹；车辙；跟踪","translation":"轨迹；车辙；跟踪","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f0","word":"trade","pos":"noun","rank":4345,"meaning":"贸易；商业；交易","translation":"贸易；商业；交易","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60782","word":"traffic","pos":"noun","rank":4346,"meaning":"交通；通行；运输","translation":"交通；通行；运输","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60562","word":"train","pos":"noun","rank":4347,"meaning":"火车；列车；行列","translation":"火车；列车；行列","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6070f","word":"training","pos":"noun","rank":4348,"meaning":"训练；练习","translation":"训练；练习 训练的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611ef","word":"translate","pos":"verb","rank":4349,"meaning":"翻译；解释；转化","translation":"翻译；解释；转化","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606c9","word":"travel","pos":"verb","rank":4350,"meaning":"旅行；传播","translation":"旅行；传播 行进；传播 旅行","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605ab","word":"tree","pos":"noun","rank":4351,"meaning":"树；木料；树状物","translation":"树；木料；树状物 赶上树 显示驱动器的子目录结构 爬上树","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605e5","word":"trick","pos":"noun","rank":4352,"meaning":"诡计；骗局；恶作剧","translation":"诡计；骗局；恶作剧","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6047e","word":"trip","pos":"noun","rank":4353,"meaning":"(短途)旅行；绊倒；摔倒","translation":"(短途)旅行；绊倒；摔倒","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60323","word":"trouble","pos":"noun","rank":4354,"meaning":"烦恼；麻烦；动乱","translation":"烦恼；麻烦；动乱","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605d0","word":"truck","pos":"noun","rank":4355,"meaning":"卡车；敞棚货车；(车站)搬行李用的手推车","translation":"卡车；敞棚货车；(车站)搬行李用的手推车","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c602f1","word":"true","pos":"adjective","rank":4356,"meaning":"真实的；真正的；忠实的","translation":"真实的；真正的；忠实的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6035d","word":"trust","pos":"verb","rank":4357,"meaning":"信任；信赖；盼望","translation":"信任；信赖；盼望","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60360","word":"truth","pos":"noun","rank":4358,"meaning":"事实；确实；真理","translation":"事实；确实；真理","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608cc","word":"Tuesday","pos":"noun","rank":4359,"meaning":"星期二","translation":"星期二","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c602ba","word":"turn","pos":"noun","rank":4360,"meaning":"转动；旋转；转变方向","translation":"转动；旋转；转变方向","flags":[],"action":"keep","score":0}

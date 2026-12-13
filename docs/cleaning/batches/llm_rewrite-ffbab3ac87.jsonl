@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c607f0","word":"sharp","pos":"noun","rank":4715,"meaning":"高调；内行；利刃","translation":"高调；内行；利刃","flags":["core_sense_missing:high"]}
+{"id":"57067c44a172044907c65226","word":"transcript","pos":"noun","rank":4858,"meaning":"抄本","translation":"抄本","flags":["core_sense_missing:high"]}
+{"id":"57067baba172044907c61b93","word":"mute","pos":"noun","rank":5253,"meaning":"哑巴；哑音字母；拒不答辩的被告","translation":"哑巴；哑音字母；拒不答辩的被告","flags":["core_sense_missing:high"]}
+{"id":"57067be8a172044907c63245","word":"overestimate","pos":"verb","rank":5977,"meaning":"评价过高","translation":"评价过高 估计的过高；评价的过高","flags":["core_sense_missing:high"]}
+{"id":"57067c1ba172044907c6446d","word":"recoverable","pos":"adjective","rank":6115,"meaning":"可重获的","translation":"可重获的","flags":["core_sense_missing:high"]}
+{"id":"57067c29a172044907c6492b","word":"videophone","pos":"noun","rank":6136,"meaning":"电视电话","translation":"电视电话","flags":["core_sense_missing:high"]}
+{"id":"57067c7fa172044907c665ee","word":"pluralism","pos":"noun","rank":6155,"meaning":"复数；兼职","translation":"复数；兼职","flags":["core_sense_missing:high"]}
+{"id":"57067b97a172044907c611d9","word":"crab","pos":"noun","rank":3027,"meaning":"螃蟹；类似螃蟹的动物；脾气乖戾的人","translation":"螃蟹；类似螃蟹的动物；脾气乖戾的人","flags":["definitional_calque:medium","rare_gloss:medium"]}
+{"id":"57067bb0a172044907c61daa","word":"imaginative","pos":"adjective","rank":1283,"meaning":"想象的；虚构的","translation":"想象的；虚构的","flags":["typo:high"]}
+{"id":"57067b98a172044907c6142c","word":"imaginary","pos":"adjective","rank":2192,"meaning":"假想的；想象的；虚构的","translation":"假想的；想象的；虚构的","flags":["typo:high"]}
+{"id":"57067b6ea172044907c60427","word":"imagine","pos":"verb","rank":3688,"meaning":"想象；设想","translation":"想象；设想","flags":["typo:high"]}
+{"id":"57067b8da172044907c60e91","word":"virus","pos":"noun","rank":1478,"meaning":"病毒；滤过性微生物；毒害","translation":"病毒；滤过性微生物；毒害","flags":["rare_gloss:medium","jargon:medium"]}
+{"id":"57067bcca172044907c62837","word":"habitat","pos":"noun","rank":1266,"meaning":"(动植物的)生活环境；产地；栖息地","translation":"(动植物的)生活环境；产地；栖息地","flags":["qualifier_paren:low","pos_shape_noun:medium"]}
+{"id":"57067b97a172044907c61194","word":"scope","pos":"noun","rank":1413,"meaning":"(活动)范围；机会；余地","translation":"(活动)范围；机会；余地","flags":["qualifier_paren:low","pos_shape_noun:medium"]}
+{"id":"57067c36a172044907c64dd7","word":"marsh","pos":"noun","rank":2950,"meaning":"湿地；沼泽；沼泽地","translation":"湿地；沼泽；沼泽地","flags":["pos_shape_noun:medium","dup_sense:medium"]}
+{"id":"57067c29a172044907c6495d","word":"anticlockwise","pos":"adjective","rank":6138,"meaning":"逆时针的(地)","translation":"逆时针的(地)","flags":["qualifier_paren:low","pos_shape_adj:medium"]}
+{"id":"57067c32a172044907c64c98","word":"lane","pos":"noun","rank":1002,"meaning":"(乡间)小路；巷；里弄","translation":"(乡间)小路；巷；里弄","flags":["qualifier_paren:low","rare_gloss:medium"]}
+{"id":"57067ba5a172044907c61938","word":"violate","pos":"verb","rank":1988,"meaning":"违犯；亵渎(圣物)；冒犯","translation":"违犯；亵渎(圣物)；冒犯","flags":["qualifier_paren:low","rare_gloss:medium"]}
+{"id":"57067b8ea172044907c61074","word":"lion","pos":"noun","rank":3769,"meaning":"狮子；(剽悍的人)社交场合的名流","translation":"狮子；(剽悍的人)社交场合的名流","flags":["qualifier_paren:low","rare_gloss:medium"]}
+{"id":"57067b78a172044907c60931","word":"grant","pos":"verb","rank":70,"meaning":"同意；准予；承认(某事为真)","translation":"同意；准予；承认(某事为真)","flags":["someone_placeholder:medium","qualifier_paren:low"]}

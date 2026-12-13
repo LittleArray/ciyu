@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f67","word":"destination","pos":"noun","rank":721,"meaning":"目的地；目的文件；目的单元格","translation":"目的地；目的文件；目的单元格","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6095e","word":"disaster","pos":"noun","rank":722,"meaning":"灾难；天灾；灾祸","translation":"灾难；天灾；灾祸","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60da6","word":"disguise","pos":"verb","rank":723,"meaning":"假装；伪装；掩饰","translation":"假装；伪装；掩饰 伪装","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f84","word":"display","pos":"verb","rank":724,"meaning":"陈列；展览；显示","translation":"陈列；展览；显示 陈列","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615ff","word":"distinct","pos":"adjective","rank":725,"meaning":"清楚的；明显的；截然不同的","translation":"清楚的；明显的；截然不同的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b8f","word":"disturb","pos":"verb","rank":726,"meaning":"弄乱；打乱；打扰","translation":"弄乱；打乱；打扰","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6081f","word":"divorce","pos":"noun","rank":727,"meaning":"离婚；脱离","translation":"离婚；脱离 使离婚；与...脱离","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61152","word":"domestic","pos":"adjective","rank":728,"meaning":"家庭的；国内的；与人共处的","translation":"家庭的；国内的；与人共处的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c7e","word":"dominate","pos":"verb","rank":729,"meaning":"支配；占优势","translation":"支配；占优势","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ca9","word":"doubtful","pos":"adjective","rank":730,"meaning":"可疑的；不确的；疑心的","translation":"可疑的；不确的；疑心的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604ed","word":"drunk","pos":"adjective","rank":731,"meaning":"喝醉了的","translation":"喝醉了的 的过去分词","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61367","word":"elaborate","pos":"adjective","rank":732,"meaning":"精心制作的；详细阐述的；精细","translation":"精心制作的；详细阐述的；精细 精心制作","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610e6","word":"electrical","pos":"adjective","rank":733,"meaning":"电的；有关电的","translation":"电的；有关电的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c11","word":"emit","pos":"verb","rank":734,"meaning":"发出；放射；吐露","translation":"发出；放射；吐露","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64dd8","word":"enterprise","pos":"noun","rank":735,"meaning":"企业；事业；计划","translation":"企业；事业；计划","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617ae","word":"enthusiastic","pos":"adjective","rank":736,"meaning":"热心的；热情的","translation":"热心的；热情的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc6","word":"evaluate","pos":"verb","rank":737,"meaning":"评价；估计；求...的值","translation":"评价；估计；求...的值 评价","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b98a172044907c61313","word":"evolution","pos":"noun","rank":738,"meaning":"进展；发展；演变","translation":"进展；发展；演变","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cec","word":"exceed","pos":"verb","rank":739,"meaning":"超越；胜过","translation":"超越；胜过 超过其他","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b00","word":"excitement","pos":"noun","rank":740,"meaning":"刺激；兴奋；激动","translation":"刺激；兴奋；激动","flags":[],"action":"keep","score":0}

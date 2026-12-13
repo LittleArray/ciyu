@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c601cf","word":"me","pos":"pronoun","rank":3801,"meaning":"我","translation":"我","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6073b","word":"meal","pos":"noun","rank":3802,"meaning":"一餐；一顿饭；膳食","translation":"一餐；一顿饭；膳食","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60671","word":"meat","pos":"noun","rank":3803,"meaning":"(食用)肉；肉类","translation":"(食用)肉；肉类","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b72a172044907c605d9","word":"medical","pos":"noun","rank":3804,"meaning":"医生；体格检查","translation":"医生；体格检查 医学的；内科的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60777","word":"medicine","pos":"noun","rank":3805,"meaning":"药；医学；内科学","translation":"药；医学；内科学","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b7","word":"meet","pos":"noun","rank":3806,"meaning":"会；集会","translation":"会；集会 适宜的；合适的 遇见","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c0","word":"meeting","pos":"noun","rank":3807,"meaning":"会议；集会；会见","translation":"会议；集会；会见","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606fd","word":"member","pos":"noun","rank":3808,"meaning":"成员；会员；议员","translation":"成员；会员；议员","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605ec","word":"memory","pos":"noun","rank":3809,"meaning":"记忆；记忆力；回忆","translation":"记忆；记忆力；回忆","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60468","word":"message","pos":"noun","rank":3810,"meaning":"消息；通讯；讯息","translation":"消息；通讯；讯息","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60990","word":"metal","pos":"noun","rank":3811,"meaning":"金属","translation":"金属","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612ba","word":"meter","pos":"noun","rank":3812,"meaning":"米；公尺；计","translation":"米；公尺；计","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61140","word":"method","pos":"noun","rank":3813,"meaning":"方法","translation":"方法","flags":["thin_gloss:low"],"action":"review","score":4}
+{"id":"57067c06a172044907c63cb5","word":"metre","pos":"noun","rank":3814,"meaning":"米；公尺","translation":"米；公尺","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62acf","word":"midday","pos":"noun","rank":3815,"meaning":"正午","translation":"正午","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603fe","word":"middle","pos":"noun","rank":3816,"meaning":"中间；当中","translation":"中间；当中 中间的；中部的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6077c","word":"midnight","pos":"noun","rank":3817,"meaning":"午夜","translation":"午夜","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608b4","word":"mile","pos":"noun","rank":3818,"meaning":"英里；较大的距离","translation":"英里；较大的距离","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60681","word":"milk","pos":"noun","rank":3819,"meaning":"乳；牛奶","translation":"乳；牛奶 挤(奶)","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60450","word":"million","pos":"numeral","rank":3820,"meaning":"百万；百万个","translation":"百万；百万个 无数","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067bc6a172044907c62584","word":"seaweed","pos":"noun","rank":5581,"meaning":"海草；海藻","translation":"海草；海藻","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62316","word":"coalition","pos":"noun","rank":5582,"meaning":"合并；接合；联合","translation":"合并；接合；联合","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c6265c","word":"credible","pos":"adjective","rank":5583,"meaning":"可信的；可靠的","translation":"可信的；可靠的","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62769","word":"feat","pos":"noun","rank":5584,"meaning":"技艺；功绩；武艺","translation":"技艺；功绩；武艺","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c628e9","word":"outgoing","pos":"noun","rank":5585,"meaning":"外出；开支；流出","translation":"外出；开支；流出 即将离职的","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c625f8","word":"tumble","pos":"noun","rank":5586,"meaning":"跌倒；摔跤；翻斤斗","translation":"跌倒；摔跤；翻斤斗 翻倒","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067bbba172044907c62114","word":"turnip","pos":"noun","rank":5587,"meaning":"芜箐；芜箐甘蓝","translation":"芜箐；芜箐甘蓝","flags":[],"action":"keep","score":0}
+{"id":"57067bb8a172044907c620d2","word":"upwards","pos":"adverb","rank":5588,"meaning":"以上；向上","translation":"以上；向上","flags":[],"action":"keep","score":0}
+{"id":"57067bc3a172044907c624cc","word":"contradict","pos":"verb","rank":5589,"meaning":"同...矛盾；同...抵触","translation":"同...矛盾；同...抵触","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067bc5a172044907c6256b","word":"enlist","pos":"verb","rank":5590,"meaning":"征募；谋取(支持；赞助等)","translation":"征募；谋取(支持；赞助等)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd1a172044907c6297d","word":"intimidate","pos":"verb","rank":5591,"meaning":"胁迫","translation":"胁迫","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c62809","word":"lash","pos":"noun","rank":5592,"meaning":"鞭子；鞭打；睫毛","translation":"鞭子；鞭打；睫毛","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6220d","word":"quake","pos":"noun","rank":5593,"meaning":"地震","translation":"地震","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c62421","word":"stag","pos":"noun","rank":5594,"meaning":"牡鹿；阉割过的雄鹿；刚长大的雄家禽","translation":"牡鹿；阉割过的雄鹿；刚长大的雄家禽","flags":[],"action":"keep","score":0}
+{"id":"57067c66a172044907c65c87","word":"onward","pos":"adjective","rank":5595,"meaning":"向前的","translation":"向前的 向前；在前面","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c6232d","word":"plight","pos":"noun","rank":5596,"meaning":"情况；状态；困境","translation":"情况；状态；困境","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c62888","word":"disagreement","pos":"noun","rank":5597,"meaning":"意见不同；不调和；争执","translation":"意见不同；不调和；争执","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d68","word":"whilst","pos":"conjunction","rank":5598,"meaning":"时时；同时","translation":"时时；同时","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c626cb","word":"disposable","pos":"adjective","rank":5599,"meaning":"可任意使用的","translation":"可任意使用的","flags":[],"action":"keep","score":0}
+{"id":"57067be7a172044907c6322a","word":"indignant","pos":"adjective","rank":5600,"meaning":"愤怒的；愤慨的","translation":"愤怒的；愤慨的","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067beba172044907c63330","word":"vigorously","pos":"adverb","rank":5761,"meaning":"精神旺盛地","translation":"精神旺盛地","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c6340a","word":"cautiously","pos":"adverb","rank":5762,"meaning":"慎重地","translation":"慎重地","flags":[],"action":"keep","score":0}
+{"id":"57067be6a172044907c6315e","word":"endeavour","pos":"noun","rank":5763,"meaning":"尽力；竭力","translation":"尽力；竭力","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c621de","word":"flexibility","pos":"noun","rank":5764,"meaning":"弹性；适应性；机动性","translation":"弹性；适应性；机动性","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e8e","word":"originality","pos":"noun","rank":5765,"meaning":"创意；新奇","translation":"创意；新奇","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6211e","word":"stomachache","pos":"noun","rank":5766,"meaning":"胃痛；肚子痛","translation":"胃痛；肚子痛","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62af8","word":"undertaking","pos":"noun","rank":5767,"meaning":"事业；企业；承诺","translation":"事业；企业；承诺","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c67","word":"contradictory","pos":"adjective","rank":5768,"meaning":"反驳的；反对的；抗辩的","translation":"反驳的；反对的；抗辩的 矛盾因素","flags":["jargon:medium","core_sense_missing:high"],"action":"llm_rewrite","score":47}
+{"id":"57067bb1a172044907c61df6","word":"elective","pos":"adjective","rank":5769,"meaning":"选任的；有选举权的；随意选择的","translation":"选任的；有选举权的；随意选择的 选修课程","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6212b","word":"outing","pos":"noun","rank":5770,"meaning":"外出；旅行；散步","translation":"外出；旅行；散步","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62328","word":"recreate","pos":"verb","rank":5771,"meaning":"(使)得到休养；(使)得到娱乐","translation":"(使)得到休养；(使)得到娱乐","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb7a172044907c6206f","word":"willpower","pos":"noun","rank":5772,"meaning":"毅力；意志力","translation":"毅力；意志力","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c6231f","word":"aftermath","pos":"noun","rank":5773,"meaning":"结果；后果","translation":"结果；后果","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630b5","word":"estimation","pos":"noun","rank":5774,"meaning":"估计；预算；评价","translation":"估计；预算；评价","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61fef","word":"exploitation","pos":"noun","rank":5775,"meaning":"开发；开采；剥削","translation":"开发；开采；剥削","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c6203b","word":"newsstand","pos":"noun","rank":5776,"meaning":"报摊；杂志摊","translation":"报摊；杂志摊","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f65","word":"pail","pos":"noun","rank":5777,"meaning":"桶；提桶","translation":"桶；提桶","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630f9","word":"purify","pos":"verb","rank":5778,"meaning":"使纯净","translation":"使纯净 净化","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c621c3","word":"recreational","pos":"adjective","rank":5779,"meaning":"休养的；娱乐的","translation":"休养的；娱乐的","flags":[],"action":"keep","score":0}
+{"id":"57067c06a172044907c63d04","word":"skilful","pos":"adjective","rank":5780,"meaning":"巧妙的；技术好的","translation":"巧妙的；技术好的","flags":[],"action":"keep","score":0}

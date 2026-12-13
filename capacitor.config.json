@@ -1,0 +1,12 @@
+{
+  "appId": "com.cet4.vocab",
+  "appName": "词屿",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#f7fbf6"
+  }
+}

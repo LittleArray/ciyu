@@ -1,0 +1,20 @@
+{"id":"57067b9ca172044907c615f2","word":"rainy","pos":"adjective","rank":2701,"meaning":"下雨的；多雨的","translation":"下雨的；多雨的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614be","word":"rally","pos":"verb","rank":2702,"meaning":"重整旗鼓；给予新力量；(使)恢复健康","translation":"重整旗鼓；给予新力量；(使)恢复健康","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baba172044907c61b9a","word":"removal","pos":"noun","rank":2703,"meaning":"移动；免职；切除","translation":"移动；免职；切除","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca7","word":"republican","pos":"adjective","rank":2704,"meaning":"共和国的；共和政体的；共和主义的","translation":"共和国的；共和政体的；共和主义的","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61902","word":"resolution","pos":"noun","rank":2705,"meaning":"坚定；决心；决定","translation":"坚定；决心；决定","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61541","word":"restless","pos":"adjective","rank":2706,"meaning":"得不到休息的；不平静的；不安宁的","translation":"得不到休息的；不平静的；不安宁的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604f9","word":"ridiculous","pos":"adjective","rank":2707,"meaning":"荒谬的；可笑的","translation":"荒谬的；可笑的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d55","word":"rifle","pos":"noun","rank":2708,"meaning":"来复枪；步枪；来复线","translation":"来复枪；步枪；来复线","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6099d","word":"rope","pos":"noun","rank":2709,"meaning":"绳；索；绳索","translation":"绳；索；绳索 围起","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bfc","word":"rotate","pos":"verb","rank":2710,"meaning":"(使)旋转","translation":"(使)旋转；旋转；翻转","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067ba6a172044907c619cb","word":"rumour","pos":"noun","rank":2711,"meaning":"谣言；传闻","translation":"谣言；传闻 谣传","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dda","word":"sailor","pos":"noun","rank":2712,"meaning":"海员；水手；不大会晕船的人","translation":"海员；水手；不大会晕船的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baca172044907c61c24","word":"sanction","pos":"noun","rank":2713,"meaning":"批准；同意；支持","translation":"批准；同意；支持","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb5","word":"saucer","pos":"noun","rank":2714,"meaning":"茶托；碟子；茶碟","translation":"茶托；碟子；茶碟","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d2c","word":"scatter","pos":"verb","rank":2715,"meaning":"分散；散开；撒开","translation":"分散；散开；撒开","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cb7","word":"scout","pos":"noun","rank":2716,"meaning":"侦察；搜索；侦察员","translation":"侦察；搜索；侦察员","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60650","word":"screw","pos":"noun","rank":2717,"meaning":"螺丝钉；螺旋；螺杆","translation":"螺丝钉；螺旋；螺杆","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cd7","word":"script","pos":"noun","rank":2718,"meaning":"手稿；手迹；剧本","translation":"手稿；手迹；剧本","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce8","word":"semiconductor","pos":"noun","rank":2719,"meaning":"半导体","translation":"半导体","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607ee","word":"sexual","pos":"adjective","rank":2720,"meaning":"性的；性别的；有性的","translation":"性的；性别的；有性的","flags":[],"action":"keep","score":0}

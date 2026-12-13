@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f2d","word":"straw","pos":"noun","rank":1441,"meaning":"稻草；麦杆","translation":"稻草；麦杆","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61535","word":"striking","pos":"adjective","rank":1442,"meaning":"打击的；显著的；惊人的","translation":"打击的；显著的；惊人的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61be1","word":"subsequent","pos":"adjective","rank":1443,"meaning":"后来的；并发的","translation":"后来的；并发的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61542","word":"substitute","pos":"noun","rank":1444,"meaning":"代用品；代替者；替代品","translation":"代用品；代替者；替代品 代替","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf2","word":"suburb","pos":"noun","rank":1445,"meaning":"市郊；郊区","translation":"市郊；郊区","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6121e","word":"supermarket","pos":"noun","rank":1446,"meaning":"超级市场","translation":"超级市场","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d95","word":"supreme","pos":"adjective","rank":1447,"meaning":"极度的；极大的；至高的","translation":"极度的；极大的；至高的","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c6177a","word":"surround","pos":"verb","rank":1448,"meaning":"包围；环境","translation":"包围；环境 围绕","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a75","word":"swell","pos":"verb","rank":1449,"meaning":"(使)膨胀；增大","translation":"(使)膨胀；增大","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b78a172044907c60837","word":"swing","pos":"verb","rank":1450,"meaning":"摇摆；摆动；回转","translation":"摇摆；摆动；回转","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fe6","word":"sympathy","pos":"noun","rank":1451,"meaning":"同情；同情心","translation":"同情；同情心","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a9d","word":"synthetic","pos":"adjective","rank":1452,"meaning":"合成的；人造的；综合的","translation":"合成的；人造的；综合的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613ac","word":"tackle","pos":"noun","rank":1453,"meaning":"工具；复滑车；滑车","translation":"工具；复滑车；滑车","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619d0","word":"tame","pos":"adjective","rank":1454,"meaning":"(指动物)驯服的；柔顺的；(指人)没精打彩的","translation":"(指动物)驯服的；柔顺的；(指人)没精打彩的","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067ba7a172044907c61a9e","word":"technician","pos":"noun","rank":1455,"meaning":"技术员；技师","translation":"技术员；技师","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6172e","word":"tendency","pos":"noun","rank":1456,"meaning":"趋向；倾向","translation":"趋向；倾向","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f10","word":"terminal","pos":"noun","rank":1457,"meaning":"终点站；终端；接线端","translation":"终点站；终端；接线端 末期","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615f9","word":"thirst","pos":"noun","rank":1458,"meaning":"渴；口渴；渴望","translation":"渴；口渴；渴望","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60690","word":"throat","pos":"noun","rank":1459,"meaning":"咽喉；喉咙；嗓音","translation":"咽喉；喉咙；嗓音","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c61003","word":"thunder","pos":"noun","rank":1460,"meaning":"雷；雷声；轰隆声","translation":"雷；雷声；轰隆声 打雷","flags":[],"action":"keep","score":0}

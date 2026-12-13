@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60bc0","word":"eleven","pos":"noun","rank":3461,"meaning":"十一","translation":"十一","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6026e","word":"else","pos":"adjective","rank":3462,"meaning":"别的；其他的","translation":"别的；其他的 另外；其他","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60560","word":"empty","pos":"adjective","rank":3463,"meaning":"空的；空洞的；空虚的","translation":"空的；空洞的；空虚的 使成为空的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602cd","word":"end","pos":"noun","rank":3464,"meaning":"末端；尽头；结束","translation":"末端；尽头；结束","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60698","word":"enemy","pos":"noun","rank":3465,"meaning":"敌人；仇敌；敌军","translation":"敌人；仇敌；敌军","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6077b","word":"energy","pos":"noun","rank":3466,"meaning":"精力；精神；活力","translation":"精力；精神；活力","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6107d","word":"engineer","pos":"noun","rank":3467,"meaning":"工程师；技师；火车司机","translation":"工程师；技师；火车司机","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6041f","word":"enjoy","pos":"verb","rank":3468,"meaning":"享受...的乐趣；欣赏；喜爱","translation":"享受...的乐趣；欣赏；喜爱 满意","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c60263","word":"enough","pos":"adjective","rank":3469,"meaning":"足够的；充足的；只够做...的","translation":"足够的；充足的；只够做...的 充足","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c6072d","word":"enter","pos":"verb","rank":3470,"meaning":"进入；加入；参加","translation":"进入；加入；参加","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609ff","word":"entrance","pos":"noun","rank":3471,"meaning":"入口；门口；进入","translation":"入口；门口；进入","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ada","word":"equal","pos":"adjective","rank":3472,"meaning":"相等的；均等的；胜任的","translation":"相等的；均等的；胜任的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60842","word":"equipment","pos":"noun","rank":3473,"meaning":"装备；设备；器材","translation":"装备；设备；器材","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60632","word":"escape","pos":"noun","rank":3474,"meaning":"逃；逃亡；溢出设备","translation":"逃；逃亡；溢出设备","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60460","word":"especially","pos":"adverb","rank":3475,"meaning":"特别；尤其","translation":"特别；尤其","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60417","word":"evening","pos":"noun","rank":3476,"meaning":"傍晚；晚间；后期","translation":"傍晚；晚间；后期","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60780","word":"eventually","pos":"adverb","rank":3477,"meaning":"最后；终于","translation":"最后；终于","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6024a","word":"ever","pos":"adverb","rank":3478,"meaning":"曾经；永远；不断地","translation":"曾经；永远；不断地","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6025d","word":"every","pos":"adjective","rank":3479,"meaning":"每一的；每个的；全部的","translation":"每一的；每个的；全部的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602cb","word":"everybody","pos":"pronoun","rank":3480,"meaning":"每个人；人人","translation":"每个人；人人","flags":[],"action":"keep","score":0}

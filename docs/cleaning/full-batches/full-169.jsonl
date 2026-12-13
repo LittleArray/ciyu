@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60516","word":"decide","pos":"verb","rank":3381,"meaning":"决定；判决","translation":"决定；判决","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6054a","word":"decision","pos":"noun","rank":3382,"meaning":"决定；决心；决议","translation":"决定；决心；决议","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60461","word":"deep","pos":"adjective","rank":3383,"meaning":"深的；纵深的；远离中心的","translation":"深的；纵深的；远离中心的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614b4","word":"defence","pos":"noun","rank":3384,"meaning":"防卫；防卫设备","translation":"防卫；防卫设备 (被告的)答辩；辩护","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60963","word":"defend","pos":"verb","rank":3385,"meaning":"防护；辩护；防卫","translation":"防护；辩护；防卫","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bf6","word":"delay","pos":"verb","rank":3386,"meaning":"耽搁；延迟；延期","translation":"耽搁；延迟；延期","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6124e","word":"delight","pos":"noun","rank":3387,"meaning":"快乐；高兴；喜悦","translation":"快乐；高兴；喜悦 (使)高兴","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c40","word":"depend","pos":"verb","rank":3388,"meaning":"依靠；依赖","translation":"依靠；依赖","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ea7","word":"depth","pos":"noun","rank":3389,"meaning":"深；深度；深奥","translation":"深；深度；深奥","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60623","word":"desk","pos":"noun","rank":3390,"meaning":"书桌；办公桌","translation":"书桌；办公桌","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60619","word":"destroy","pos":"verb","rank":3391,"meaning":"破坏；毁坏；消灭","translation":"破坏；毁坏；消灭 消灭","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c90","word":"develop","pos":"verb","rank":3392,"meaning":"发展；发达；发扬","translation":"发展；发达；发扬","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bdb","word":"development","pos":"noun","rank":3393,"meaning":"发展","translation":"发展","flags":[],"action":"keep","score":0}
+{"id":"57067c13a172044907c641d6","word":"dialog","pos":"noun","rank":3394,"meaning":"会话；对话","translation":"会话；对话","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61280","word":"diary","pos":"noun","rank":3395,"meaning":"日记","translation":"日记","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61766","word":"dictionary","pos":"noun","rank":3396,"meaning":"字典；词典","translation":"字典；词典","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60333","word":"die","pos":"verb","rank":3397,"meaning":"死亡；消逝；平息","translation":"死亡；消逝；平息","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60446","word":"difference","pos":"noun","rank":3398,"meaning":"差异；差别；分歧","translation":"差异；差别；分歧","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6031c","word":"different","pos":"adjective","rank":3399,"meaning":"不同的","translation":"不同的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604bb","word":"difficult","pos":"adjective","rank":3400,"meaning":"困难的；艰难的；(人)难相处的","translation":"困难的；艰难的；(人)难相处的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

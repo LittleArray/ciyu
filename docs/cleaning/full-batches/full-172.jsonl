@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c602e3","word":"each","pos":"pronoun","rank":3441,"meaning":"各自的；每个的；每一","translation":"各自的；每个的；每一 各","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61117","word":"eager","pos":"adjective","rank":3442,"meaning":"热心于；渴望着","translation":"热心于；渴望着","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b73a172044907c60704","word":"ear","pos":"noun","rank":3443,"meaning":"耳朵；倾听；听觉","translation":"耳朵；倾听；听觉","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c7","word":"early","pos":"adjective","rank":3444,"meaning":"早的；早熟的；及早的","translation":"早的；早熟的；及早的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e0","word":"earn","pos":"verb","rank":3445,"meaning":"赚；挣得；获得","translation":"赚；挣得；获得 赚得","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60487","word":"earth","pos":"noun","rank":3446,"meaning":"地球；陆地；泥土","translation":"地球；陆地；泥土","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cc5","word":"east","pos":"noun","rank":3447,"meaning":"东方；东；东部地区","translation":"东方；东；东部地区 东方的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cc6","word":"eastern","pos":"adjective","rank":3448,"meaning":"东方的；东部的","translation":"东方的；东部的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602eb","word":"easy","pos":"adjective","rank":3449,"meaning":"容易的；安逸的；舒适的","translation":"容易的；安逸的；舒适的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6031f","word":"eat","pos":"verb","rank":3450,"meaning":"吃；腐蚀","translation":"吃；腐蚀","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60964","word":"education","pos":"noun","rank":3451,"meaning":"教育；训导；训练","translation":"教育；训导；训练","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607d5","word":"effect","pos":"noun","rank":3452,"meaning":"结果；效果；作用","translation":"结果；效果；作用","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60917","word":"egg","pos":"noun","rank":3453,"meaning":"蛋；鸡蛋；卵","translation":"蛋；鸡蛋；卵 怂恿","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6042d","word":"eight","pos":"adjective","rank":3454,"meaning":"八的","translation":"八的 八；八个；第八 八字形","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cc7","word":"eighteen","pos":"adjective","rank":3455,"meaning":"十八的；十八个的","translation":"十八的；十八个的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ecb","word":"eighth","pos":"numeral","rank":3456,"meaning":"第八","translation":"第八","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cc8","word":"eighty","pos":"numeral","rank":3457,"meaning":"八十；八十个","translation":"八十；八十个","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6030e","word":"either","pos":"adjective","rank":3458,"meaning":"任一的；(两方中的)每一方的","translation":"任一的；(两方中的)每一方的 任一；随便任一个 或者","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cc9","word":"elder","pos":"noun","rank":3459,"meaning":"年长者；老人；父辈","translation":"年长者；老人；父辈 年长的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610e7","word":"elephant","pos":"noun","rank":3460,"meaning":"象；一种纸张的尺寸","translation":"象；一种纸张的尺寸","flags":[],"action":"keep","score":0}

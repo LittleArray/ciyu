@@ -1,0 +1,20 @@
+{"id":"57067bcba172044907c6277f","word":"agreeable","pos":"adjective","rank":1501,"meaning":"使人愉快的；惬意的；适合的","translation":"使人愉快的；惬意的；适合的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611a7","word":"allowance","pos":"noun","rank":1502,"meaning":"津贴；补助；宽容","translation":"津贴；补助；宽容","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6164d","word":"altitude","pos":"noun","rank":1503,"meaning":"(尤指海拔)高度；高处(海拔甚高的地方)；(等级","translation":"(尤指海拔)高度；高处(海拔甚高的地方)；(等级","flags":["trunc_paren:high","leading_paren_cut:high","grammar_note:high"],"action":"auto_fix","score":100}
+{"id":"57067bb0a172044907c61d19","word":"aluminium","pos":"noun","rank":1504,"meaning":"铝","translation":"铝 铝的","flags":[],"action":"keep","score":0}
+{"id":"57067bada172044907c61d13","word":"amaze","pos":"verb","rank":1505,"meaning":"使吃惊","translation":"使吃惊","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618ed","word":"amuse","pos":"verb","rank":1506,"meaning":"使发笑；使愉快","translation":"使发笑；使愉快","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61995","word":"analyst","pos":"noun","rank":1507,"meaning":"分析家；分解者","translation":"分析家；分解者","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611d3","word":"anchor","pos":"noun","rank":1508,"meaning":"锚","translation":"锚 抛锚；锚定","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a9d","word":"angle","pos":"noun","rank":1509,"meaning":"角；角落","translation":"角；角落 钓鱼；追逐","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dc5","word":"ankle","pos":"noun","rank":1510,"meaning":"踝","translation":"踝","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c07","word":"anniversary","pos":"noun","rank":1511,"meaning":"周年纪念","translation":"周年纪念","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a9a","word":"anyhow","pos":"adverb","rank":1512,"meaning":"无论如何；总之","translation":"无论如何；总之","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d42","word":"applicable","pos":"adjective","rank":1513,"meaning":"可适用的；可应用的","translation":"可适用的；可应用的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d6f","word":"applicant","pos":"noun","rank":1514,"meaning":"申请者；请求者","translation":"申请者；请求者","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d8e","word":"appraisal","pos":"noun","rank":1515,"meaning":"评价；估价(尤指估价财产；以便征税)","translation":"评价；估价(尤指估价财产；以便征税)","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b8ea172044907c6105d","word":"approval","pos":"noun","rank":1516,"meaning":"赞成；承认；正式批准","translation":"赞成；承认；正式批准","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bd7","word":"arbitrary","pos":"adjective","rank":1517,"meaning":"任意的；武断的；独裁的","translation":"任意的；武断的；独裁的","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61538","word":"arrow","pos":"noun","rank":1518,"meaning":"箭；箭头记号","translation":"箭；箭头记号","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613cd","word":"ashore","pos":"adverb","rank":1519,"meaning":"向岸地；在岸上地","translation":"向岸地；在岸上地","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ac0","word":"astronaut","pos":"noun","rank":1520,"meaning":"太空人；宇航员","translation":"太空人；宇航员","flags":[],"action":"keep","score":0}

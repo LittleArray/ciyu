@@ -1,0 +1,20 @@
+{"id":"57067bada172044907c61d12","word":"harbour","pos":"noun","rank":2601,"meaning":"海港","translation":"海港","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c94","word":"harden","pos":"verb","rank":2602,"meaning":"使变硬；使坚强；使冷酷","translation":"使变硬；使坚强；使冷酷 变硬","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c6199e","word":"harness","pos":"noun","rank":2603,"meaning":"(全套)马具；系在身上的绳子；甲胄","translation":"(全套)马具；系在身上的绳子；甲胄 上马具","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61cda","word":"heave","pos":"verb","rank":2604,"meaning":"举起","translation":"举起 举起","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bd3","word":"hedge","pos":"noun","rank":2605,"meaning":"树篱；障碍物","translation":"树篱；障碍物 用树篱围住；避免作正面答复","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c11","word":"helicopter","pos":"noun","rank":2606,"meaning":"直升(飞)机；直升机","translation":"直升(飞)机；直升机","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b3a","word":"hip","pos":"noun","rank":2607,"meaning":"臀；蔷薇果；忧郁","translation":"臀；蔷薇果；忧郁 熟悉内情的 使忧郁","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ca3","word":"holy","pos":"adjective","rank":2608,"meaning":"神圣的；圣洁的","translation":"神圣的；圣洁的 神圣的东西","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a43","word":"horn","pos":"noun","rank":2609,"meaning":"(牛；羊等的)角；喇叭","translation":"(牛；羊等的)角；喇叭","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61c5b","word":"horsepower","pos":"noun","rank":2610,"meaning":"马力","translation":"马力","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616a7","word":"housewife","pos":"noun","rank":2611,"meaning":"主妇；家庭主妇；针线盒","translation":"主妇；家庭主妇；针线盒","flags":[],"action":"keep","score":0}
+{"id":"57067bada172044907c61d11","word":"infect","pos":"verb","rank":2612,"meaning":"传染；感染","translation":"传染；感染","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61337","word":"inn","pos":"noun","rank":2613,"meaning":"(尤指乡村或公路边的) 旅馆；客栈","translation":"(尤指乡村或公路边的) 旅馆；客栈 住旅馆","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067ba0a172044907c6176a","word":"input","pos":"noun","rank":2614,"meaning":"输入","translation":"输入 输入","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61336","word":"interior","pos":"adjective","rank":2615,"meaning":"内部的；内的","translation":"内部的；内的 内部","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61159","word":"jar","pos":"noun","rank":2616,"meaning":"震动；刺耳声；震惊","translation":"震动；刺耳声；震惊","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dd7","word":"jaw","pos":"noun","rank":2617,"meaning":"颚；颌；下巴(用复数)","translation":"颚；颌；下巴(用复数)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8fa172044907c61126","word":"jazz","pos":"noun","rank":2618,"meaning":"(20世纪产生于美国的一种舞曲性音乐)爵士乐；喧闹","translation":"(20世纪产生于美国的一种舞曲性音乐)爵士乐；喧闹 爵士乐的；喧吵的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60ca8","word":"jet","pos":"noun","rank":2619,"meaning":"喷射；黑玉","translation":"喷射；黑玉 喷射 黑玉色的；墨黑的 喷气机","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a49","word":"jury","pos":"noun","rank":2620,"meaning":"陪审团；评判委员会；陪审员","translation":"陪审团；评判委员会；陪审员 临时应急的","flags":[],"action":"keep","score":0}

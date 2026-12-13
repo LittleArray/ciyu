@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c606f6","word":"nor","pos":"conjunction","rank":3881,"meaning":"也不","translation":"也不","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce1","word":"north","pos":"noun","rank":3882,"meaning":"北；北方；北部","translation":"北；北方；北部 北","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce2","word":"northern","pos":"adjective","rank":3883,"meaning":"北方的；北部的","translation":"北方的；北部的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6143b","word":"northwest","pos":"noun","rank":3884,"meaning":"西北方","translation":"西北方 西北的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604ba","word":"nose","pos":"noun","rank":3885,"meaning":"鼻；(飞机；船等的)前端","translation":"鼻；(飞机；船等的)前端 侦察出","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c601d9","word":"not","pos":"adverb","rank":3886,"meaning":"不","translation":"不","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605aa","word":"note","pos":"noun","rank":3887,"meaning":"笔记；短信；(外交)照会","translation":"笔记；短信；(外交)照会","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60230","word":"nothing","pos":"pronoun","rank":3888,"meaning":"无；不关紧要之事；零","translation":"无；不关紧要之事；零 毫不","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a6","word":"notice","pos":"noun","rank":3889,"meaning":"通知；布告；注意","translation":"通知；布告；注意 注意到","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610d0","word":"November","pos":"noun","rank":3890,"meaning":"十一月","translation":"十一月","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c601d6","word":"now","pos":"adverb","rank":3891,"meaning":"现在；目前；此刻","translation":"现在；目前；此刻","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c6112d","word":"nowadays","pos":"adverb","rank":3892,"meaning":"现今；现在","translation":"现今；现在","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6033c","word":"number","pos":"noun","rank":3893,"meaning":"数；数字；数量","translation":"数；数字；数量","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aae","word":"nut","pos":"noun","rank":3894,"meaning":"坚果；螺母；螺帽","translation":"坚果；螺母；螺帽","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60829","word":"ocean","pos":"noun","rank":3895,"meaning":"大海；海洋；许多","translation":"大海；海洋；许多","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610a5","word":"October","pos":"noun","rank":3896,"meaning":"十月","translation":"十月","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c601c2","word":"of","pos":"preposition","rank":3897,"meaning":"的；由...制成的；离","translation":"的；由...制成的；离","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c6021c","word":"off","pos":"adjective","rank":3898,"meaning":"远的；空闲的；不工作的","translation":"远的；空闲的；不工作的 离开","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60371","word":"office","pos":"noun","rank":3899,"meaning":"办公室；办事处；事务所","translation":"办公室；办事处；事务所","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604e8","word":"officer","pos":"noun","rank":3900,"meaning":"政府官员；军官；警官","translation":"政府官员；军官；警官","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c6131a","word":"qualify","pos":"verb","rank":1841,"meaning":"(使)具有资格；证明合格；限制修饰","translation":"(使)具有资格；证明合格；限制修饰 限制","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067ba6a172044907c619c5","word":"racial","pos":"adjective","rank":1842,"meaning":"人种的；种族的；种族间的","translation":"人种的；种族的；种族间的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61259","word":"radical","pos":"adjective","rank":1843,"meaning":"根本的；基本的；激进的","translation":"根本的；基本的；激进的 激进分子","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ccd","word":"rage","pos":"noun","rank":1844,"meaning":"愤怒；情绪激动；狂暴","translation":"愤怒；情绪激动；狂暴","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d8a","word":"railroad","pos":"noun","rank":1845,"meaning":"铁路","translation":"铁路 由铁道运输","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612a5","word":"rainbow","pos":"noun","rank":1846,"meaning":"彩虹；五彩缤纷的排列；幻想","translation":"彩虹；五彩缤纷的排列；幻想","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c5a","word":"ratio","pos":"noun","rank":1847,"meaning":"比；比率；复本位制中金银的法定比价","translation":"比；比率；复本位制中金银的法定比价","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61540","word":"rational","pos":"adjective","rank":1848,"meaning":"理性的；合理的；推理的","translation":"理性的；合理的；推理的 有理数","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615ab","word":"realm","pos":"noun","rank":1849,"meaning":"领域","translation":"领域","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bf4","word":"rear","pos":"noun","rank":1850,"meaning":"后面；背后；后方","translation":"后面；背后；后方","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613f7","word":"rebel","pos":"noun","rank":1851,"meaning":"造反者；叛逆者；反抗者","translation":"造反者；叛逆者；反抗者","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a2d","word":"receiver","pos":"noun","rank":1852,"meaning":"接受者；接收器；收信机","translation":"接受者；接收器；收信机","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c62209","word":"recipient","pos":"adjective","rank":1853,"meaning":"容易接受的；感受性强的","translation":"容易接受的；感受性强的 容纳者；容器","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617a4","word":"recite","pos":"verb","rank":1854,"meaning":"背诵；朗读；叙述","translation":"背诵；朗读；叙述","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d80","word":"reckon","pos":"verb","rank":1855,"meaning":"计算；总计；估计","translation":"计算；总计；估计","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61457","word":"recommendation","pos":"noun","rank":1856,"meaning":"推荐；介绍(信)；劝告","translation":"推荐；介绍(信)；劝告","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61dc6","word":"reconcile","pos":"verb","rank":1857,"meaning":"使和解；使和谐；使顺从","translation":"使和解；使和谐；使顺从","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6131c","word":"recorder","pos":"noun","rank":1858,"meaning":"记录员；录音 机","translation":"记录员；录音 机 宏录制器；记录器","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dc7","word":"recycle","pos":"verb","rank":1859,"meaning":"使再循环；反复应用","translation":"使再循环；反复应用 再循环；再生","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61868","word":"refresh","pos":"verb","rank":1860,"meaning":"(使)精神振作；(使)精力恢复；更新","translation":"(使)精神振作；(使)精力恢复；更新","flags":["grammar_note:high"],"action":"auto_fix","score":25}

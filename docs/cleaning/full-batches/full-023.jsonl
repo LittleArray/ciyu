@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60de8","word":"initial","pos":"adjective","rank":461,"meaning":"最初的；词首的；初始的","translation":"最初的；词首的；初始的 词首大写字母","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067bb0a172044907c61d58","word":"inquire","pos":"verb","rank":462,"meaning":"询问；问明；查究","translation":"询问；问明；查究","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d1c","word":"interval","pos":"noun","rank":463,"meaning":"间隔；距离；幕间休息","translation":"间隔；距离；幕间休息 时间间隔","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce1","word":"largely","pos":"adverb","rank":464,"meaning":"主要地；大量地；很大程度上","translation":"主要地；大量地；很大程度上","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6087c","word":"learning","pos":"noun","rank":465,"meaning":"知识；学问；学习","translation":"知识；学问；学习","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615b9","word":"liberal","pos":"noun","rank":466,"meaning":"自由主义者；(尤指英国；加拿大等国的)","translation":"自由主义者；(尤指英国；加拿大等国的) 慷慨的","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067baca172044907c61cae","word":"manufacturer","pos":"noun","rank":467,"meaning":"制造业者；厂商","translation":"制造业者；厂商","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6106a","word":"mature","pos":"adjective","rank":468,"meaning":"成熟的；到期的；充分考虑的","translation":"成熟的；到期的；充分考虑的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c57","word":"minority","pos":"noun","rank":469,"meaning":"少数；少数民族","translation":"少数；少数民族","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c36","word":"motivate","pos":"verb","rank":470,"meaning":"激发","translation":"激发","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60858","word":"mystery","pos":"noun","rank":471,"meaning":"神秘；神秘的事物","translation":"神秘；神秘的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baca172044907c61ccf","word":"neglect","pos":"verb","rank":472,"meaning":"忽视；疏忽；漏做","translation":"忽视；疏忽；漏做 忽视","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61608","word":"obtain","pos":"verb","rank":473,"meaning":"获得；得到","translation":"获得；得到","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607e6","word":"odd","pos":"adjective","rank":474,"meaning":"奇数的；单数的；单只的","translation":"奇数的；单数的；单只的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b6c","word":"oppose","pos":"verb","rank":475,"meaning":"反对；使对立；使对抗","translation":"反对；使对立；使对抗","flags":[],"action":"keep","score":0}
+{"id":"57067c02a172044907c63b96","word":"oppress","pos":"verb","rank":476,"meaning":"压迫；压抑","translation":"压迫；压抑","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a84","word":"option","pos":"noun","rank":477,"meaning":"选项；选择权；买卖的特权","translation":"选项；选择权；买卖的特权","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61533","word":"organize","pos":"verb","rank":478,"meaning":"组织；使有机化；给予生机","translation":"组织；使有机化；给予生机 组织起来","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6138d","word":"overseas","pos":"adverb","rank":479,"meaning":"海外","translation":"海外 外国的；海外的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cb1","word":"payment","pos":"noun","rank":480,"meaning":"付款；支付；报酬","translation":"付款；支付；报酬","flags":[],"action":"keep","score":0}

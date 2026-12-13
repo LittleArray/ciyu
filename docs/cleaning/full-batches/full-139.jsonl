@@ -1,0 +1,20 @@
+{"id":"57067c23a172044907c6471a","word":"automate","pos":"verb","rank":2781,"meaning":"使自动化；自动操作","translation":"使自动化；自动操作","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a5a","word":"backup","pos":"noun","rank":2782,"meaning":"后援；支持；阻塞","translation":"后援；支持；阻塞","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bda","word":"badge","pos":"noun","rank":2783,"meaning":"徽章；证章","translation":"徽章；证章","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c63531","word":"badminton","pos":"noun","rank":2784,"meaning":"羽毛球","translation":"羽毛球","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b01","word":"bail","pos":"noun","rank":2785,"meaning":"保释；保证金；保证人","translation":"保释；保证金；保证人 保释","flags":["jargon:medium"],"action":"llm_rewrite","score":13}
+{"id":"57067b83a172044907c60d1c","word":"bait","pos":"noun","rank":2786,"meaning":"饵；诱惑物","translation":"饵；诱惑物 以饵引诱(动物)；把饵装上","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e0a","word":"ballot","pos":"noun","rank":2787,"meaning":"选举票；投票；票数","translation":"选举票；投票；票数 投票","flags":[],"action":"keep","score":0}
+{"id":"57067c18a172044907c64338","word":"banknote","pos":"noun","rank":2788,"meaning":"钞票","translation":"钞票","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61420","word":"banquet","pos":"noun","rank":2789,"meaning":"宴会","translation":"宴会","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611d6","word":"batch","pos":"noun","rank":2790,"meaning":"(面包等)一炉；一批；批处理","translation":"(面包等)一炉；一批；批处理","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9da172044907c616b6","word":"battalion","pos":"noun","rank":2791,"meaning":"军营；军队","translation":"军营；军队","flags":[],"action":"keep","score":0}
+{"id":"57067c67a172044907c65cdf","word":"berry","pos":"noun","rank":2792,"meaning":"浆果","translation":"浆果","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ac1","word":"beverage","pos":"noun","rank":2793,"meaning":"饮料","translation":"饮料","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62ec9","word":"biochemical","pos":"adjective","rank":2794,"meaning":"生物化学的","translation":"生物化学的","flags":[],"action":"keep","score":0}
+{"id":"57067bf8a172044907c636f8","word":"biochemist","pos":"noun","rank":2795,"meaning":"生物化学家","translation":"生物化学家","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62fe9","word":"biochemistry","pos":"noun","rank":2796,"meaning":"生物化学","translation":"生物化学","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c6253a","word":"biography","pos":"noun","rank":2797,"meaning":"传记","translation":"传记","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6130a","word":"biological","pos":"adjective","rank":2798,"meaning":"生物学的","translation":"生物学的","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c622e3","word":"biologist","pos":"noun","rank":2799,"meaning":"生物学家","translation":"生物学家","flags":[],"action":"keep","score":0}
+{"id":"57067c13a172044907c6419b","word":"biotechnology","pos":"noun","rank":2800,"meaning":"生物工艺学","translation":"生物工艺学","flags":[],"action":"keep","score":0}

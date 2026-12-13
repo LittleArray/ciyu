@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c61390","word":"retrieve","pos":"verb","rank":5241,"meaning":"重新得到","translation":"重新得到 找回","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619b0","word":"slavery","pos":"noun","rank":5242,"meaning":"奴隶身分；奴隶制度；苦役","translation":"奴隶身分；奴隶制度；苦役","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6190e","word":"formerly","pos":"adverb","rank":5243,"meaning":"从前；以前；原来","translation":"从前；以前；原来","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6192a","word":"fright","pos":"noun","rank":5244,"meaning":"惊骇；吃惊","translation":"惊骇；吃惊","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615d8","word":"survivor","pos":"noun","rank":5245,"meaning":"生还者；残存物","translation":"生还者；残存物","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615a0","word":"circulation","pos":"noun","rank":5246,"meaning":"循环；流通；发行额","translation":"循环；流通；发行额","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61782","word":"donor","pos":"noun","rank":5247,"meaning":"捐赠人","translation":"捐赠人 原料物质","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616bb","word":"massacre","pos":"noun","rank":5248,"meaning":"残杀；大屠杀","translation":"残杀；大屠杀 残杀；集体屠杀","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6182a","word":"moustache","pos":"noun","rank":5249,"meaning":"小胡子；(哺乳动物的)触须","translation":"小胡子；(哺乳动物的)触须","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9da172044907c61701","word":"napkin","pos":"noun","rank":5250,"meaning":"餐巾；餐巾纸；尿布","translation":"餐巾；餐巾纸；尿布","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b99","word":"radiant","pos":"adjective","rank":5251,"meaning":"发光的；辐射的；容光焕发的","translation":"发光的；辐射的；容光焕发的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61440","word":"smelly","pos":"adjective","rank":5252,"meaning":"发臭的；有臭味的","translation":"发臭的；有臭味的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b93","word":"mute","pos":"noun","rank":5253,"meaning":"哑巴；哑音字母；拒不答辩的被告","translation":"哑巴；哑音字母；拒不答辩的被告","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b9ca172044907c61644","word":"roughly","pos":"adverb","rank":5254,"meaning":"概略地；粗糙地","translation":"概略地；粗糙地","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615c4","word":"briefly","pos":"adverb","rank":5255,"meaning":"暂时地；简要地","translation":"暂时地；简要地","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61832","word":"carrot","pos":"noun","rank":5256,"meaning":"胡萝卜","translation":"胡萝卜","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61ac8","word":"courtyard","pos":"noun","rank":5257,"meaning":"庭院；院子","translation":"庭院；院子","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c6275f","word":"lantern","pos":"noun","rank":5258,"meaning":"灯笼；提灯；幻灯","translation":"灯笼；提灯；幻灯","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c6257c","word":"timid","pos":"adjective","rank":5259,"meaning":"胆小的；羞怯的","translation":"胆小的；羞怯的","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a7a","word":"conception","pos":"noun","rank":5260,"meaning":"观念；概念","translation":"观念；概念","flags":[],"action":"keep","score":0}

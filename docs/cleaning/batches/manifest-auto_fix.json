@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-03T16:17:23.313Z",
+  "kind": "auto_fix",
+  "size": 20,
+  "batches": [
+    {
+      "id": "1765e0f7b9",
+      "file": "docs/cleaning/batches/auto_fix-1765e0f7b9.jsonl",
+      "count": 20,
+      "sha1": "f9bb0e1d32c0d50929026f951e1c5bf6c9606c8d",
+      "firstRank": 1503,
+      "lastRank": 2090
+    },
+    {
+      "id": "3363f1dd86",
+      "file": "docs/cleaning/batches/auto_fix-3363f1dd86.jsonl",
+      "count": 20,
+      "sha1": "82fcf1371a76bff4764eadba9969800ef4db72de",
+      "firstRank": 2134,
+      "lastRank": 5922
+    },
+    {
+      "id": "9d2136a973",
+      "file": "docs/cleaning/batches/auto_fix-9d2136a973.jsonl",
+      "count": 20,
+      "sha1": "e5898c2b5b45f25a5cd480d883299935a0eaaf20",
+      "firstRank": 363,
+      "lastRank": 1663
+    },
+    {
+      "id": "f4d0fba5d1",
+      "file": "docs/cleaning/batches/auto_fix-f4d0fba5d1.jsonl",
+      "count": 20,
+      "sha1": "5797ef60e86109fa08d1babeb814975fe88ea6bc",
+      "firstRank": 1673,
+      "lastRank": 2702
+    },
+    {
+      "id": "e05d06b86b",
+      "file": "docs/cleaning/batches/auto_fix-e05d06b86b.jsonl",
+      "count": 20,
+      "sha1": "5f06b5faeb619037b073f7a25458b14717044299",
+      "firstRank": 2710,
+      "lastRank": 4622
+    },
+    {
+      "id": "8a12b7a8c3",
+      "file": "docs/cleaning/batches/auto_fix-8a12b7a8c3.jsonl",
+      "count": 16,
+      "sha1": "ab7e507518f0e2dd79e9c16d86aa13f920d1799b",
+      "firstRank": 5009,
+      "lastRank": 3648
+    }
+  ]
+}

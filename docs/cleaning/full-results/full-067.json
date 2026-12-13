@@ -1,0 +1,22 @@
+{"batch":"full-067","items":[
+{"id":"57067bb0a172044907c61d17","word":"outward","before":"外面的；外表的；公开的","after":"向外的；外表的","confidence":0.86,"reason":"公开的为误义，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60e5b","word":"overcome","before":"战胜；克服；胜过","after":"克服；战胜","confidence":0.87,"reason":"战胜与克服重复，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067baca172044907c61c8d","word":"owing","before":"由于；该付的；未付的","after":"未付的；欠着的","confidence":0.87,"reason":"由于偏词组义，改为常用说法","flags_addressed":["pos_shape"],"decision":"rewrite"},
+{"id":"57067baba172044907c61b6d","word":"ownership","before":"所有权；物主身份","after":"所有权；产权","confidence":0.87,"reason":"物主身份偏直译，改为常用的产权","flags_addressed":["definitional_calque"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6089f","word":"panic","before":"惊慌；恐慌；没有理由的","after":"恐慌；惊慌","confidence":0.9,"reason":"第三义残缺且为误义","flags_addressed":["pos_shape_noun:medium","trunc_sense"],"decision":"rewrite"},
+{"id":"57067b83a172044907c60c92","word":"parade","before":"游行；炫耀；阅兵","after":"游行；阅兵","confidence":0.87,"reason":"炫耀偏误，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bc8","word":"parliament","before":"国会；议会","after":"议会；国会","confidence":0.87,"reason":"仅调整义项顺序，按常用度排列","flags_addressed":["sense_order"],"decision":"rewrite"},
+{"id":"57067be5a172044907c630ed","word":"participant","before":"参与者；共享者","after":"参与者；参加者","confidence":0.87,"reason":"共享者为误义，改为参加者","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b99a172044907c6153d","word":"participate","before":"参与；参加；分享","after":"参加；参与","confidence":0.87,"reason":"分享偏误，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b6ea172044907c6055b","word":"partner","before":"合伙人；股东；舞伴","after":"伙伴；合伙人；搭档","confidence":0.87,"reason":"股东舞伴偏窄，改为常用三义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6091c","word":"passion","before":"激情；热情；耶稣的受难和死亡","after":"激情；热情；热爱","confidence":0.89,"reason":"删除宗教百科义，改为常用热爱","flags_addressed":["encyclopedic"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60b0a","word":"patch","before":"片；补缀；碎片","after":"补丁；小块；斑块","confidence":0.87,"reason":"原释偏词素义，改为常用名词义","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a68","word":"patience","before":"耐性；忍耐 佩兴斯(女子名)","after":"耐心；忍耐","confidence":0.9,"reason":"删除混入的人名，耐性改为耐心","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b99a172044907c61455","word":"peak","before":"山顶；顶点；帽舌","after":"顶点；高峰；山顶","confidence":0.87,"reason":"帽舌偏具体，按常用度重排","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067ba1a172044907c617e8","word":"penetrate","before":"穿透；渗透；看穿","after":"穿透；渗透；看穿","confidence":0.87,"reason":"三个义项均准确常用","flags_addressed":[],"decision":"keep"},
+{"id":"57067b96a172044907c61183","word":"pension","before":"养老金；退休金","after":"养老金；退休金","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b98a172044907c61413","word":"percentage","before":"百分数；百分率；百分比","after":"百分比；比例","confidence":0.87,"reason":"三义重复，改为常用两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a88","word":"personality","before":"个性；人格；人物","after":"个性；性格；名人","confidence":0.87,"reason":"人物偏泛，补入常用性格与名人","flags_addressed":["vague_gloss"],"decision":"rewrite"},
+{"id":"57067baca172044907c61cc7","word":"petroleum","before":"石油","after":"石油","confidence":0.93,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067b83a172044907c60cc2","word":"phase","before":"阶段；状态；相","after":"阶段；时期","confidence":0.88,"reason":"相为物理专业义，状态改为时期","flags_addressed":["technical_sense"],"decision":"rewrite"}
+]}

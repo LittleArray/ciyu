@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60ebf","word":"difficulty","pos":"noun","rank":3401,"meaning":"困难；难点","translation":"困难；难点","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6068a","word":"dig","pos":"verb","rank":3402,"meaning":"掘；挖；钻研","translation":"掘；挖；钻研","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60373","word":"dinner","pos":"noun","rank":3403,"meaning":"正餐；宴会","translation":"正餐；宴会","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607d1","word":"direct","pos":"adjective","rank":3404,"meaning":"径直的；直接的；直系的","translation":"径直的；直接的；直系的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60792","word":"direction","pos":"noun","rank":3405,"meaning":"方向；指导；趋势","translation":"方向；指导；趋势","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60885","word":"director","pos":"noun","rank":3406,"meaning":"主任；主管；导演","translation":"主任；主管；导演","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604da","word":"dirty","pos":"adjective","rank":3407,"meaning":"肮脏的；卑鄙的；下流的","translation":"肮脏的；卑鄙的；下流的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d30","word":"disappoint","pos":"verb","rank":3408,"meaning":"使失望","translation":"使失望","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ae3","word":"discover","pos":"verb","rank":3409,"meaning":"发现；发觉","translation":"发现；发觉 发现","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6103c","word":"discovery","pos":"noun","rank":3410,"meaning":"发现；发明的东西","translation":"发现；发明的东西","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b6ea172044907c6058d","word":"discuss","pos":"verb","rank":3411,"meaning":"讨论；论述","translation":"讨论；论述","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac0","word":"discussion","pos":"noun","rank":3412,"meaning":"讨论","translation":"讨论","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c33","word":"dish","pos":"noun","rank":3413,"meaning":"盘；碟；盘装菜","translation":"盘；碟；盘装菜 提出 碟形卫星天线","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607b1","word":"distance","pos":"noun","rank":3414,"meaning":"距离；远离；一长段时间","translation":"距离；远离；一长段时间","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c61004","word":"distant","pos":"adjective","rank":3415,"meaning":"远的；关系远的(亲戚)；疏远的","translation":"远的；关系远的(亲戚)；疏远的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c60a02","word":"district","pos":"noun","rank":3416,"meaning":"区域；地方；管区","translation":"区域；地方；管区","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601da","word":"do","pos":"auxiliary","rank":3417,"meaning":"做；实行；尽力","translation":"做；实行；尽力","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6038d","word":"doctor","pos":"noun","rank":3418,"meaning":"医生；博士；学者","translation":"医生；博士；学者","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603ed","word":"dog","pos":"noun","rank":3419,"meaning":"狗；犬；类似犬的动物","translation":"狗；犬；类似犬的动物","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6081e","word":"dollar","pos":"noun","rank":3420,"meaning":"元；美元","translation":"元；美元","flags":[],"action":"keep","score":0}

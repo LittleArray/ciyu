@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60f27","word":"literature","pos":"noun","rank":781,"meaning":"文学(作品)；文艺；著作","translation":"文学(作品)；文艺；著作","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c6037b","word":"lucky","pos":"adjective","rank":782,"meaning":"幸运的；吉祥的；侥幸的","translation":"幸运的；吉祥的；侥幸的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ea2","word":"maintenance","pos":"noun","rank":783,"meaning":"维护；保持；生活费用","translation":"维护；保持；生活费用","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60374","word":"married","pos":"adjective","rank":784,"meaning":"已婚的；婚姻的","translation":"已婚的；婚姻的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b95","word":"mask","pos":"noun","rank":785,"meaning":"面具；掩饰；石膏面像","translation":"面具；掩饰；石膏面像 戴面具","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61107","word":"maximum","pos":"noun","rank":786,"meaning":"最大量；最大限度；极大","translation":"最大量；最大限度；极大 最高的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60821","word":"mirror","pos":"noun","rank":787,"meaning":"镜子；真实反映情况的东西；典范","translation":"镜子；真实反映情况的东西；典范 反映","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b73a172044907c606ea","word":"mission","pos":"noun","rank":788,"meaning":"使命；任务；使团","translation":"使命；任务；使团","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e3f","word":"modest","pos":"adjective","rank":789,"meaning":"谦虚的；谦让的；适度的","translation":"谦虚的；谦让的；适度的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d3b","word":"motive","pos":"noun","rank":790,"meaning":"动机；目的","translation":"动机；目的 发动的；运动的","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b7ea172044907c60af3","word":"muscle","pos":"noun","rank":791,"meaning":"肌肉；臂力；(可供食用的)瘦肉","translation":"肌肉；臂力；(可供食用的)瘦肉","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b99a172044907c614ad","word":"musician","pos":"noun","rank":792,"meaning":"音乐家","translation":"音乐家","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609f8","word":"mysterious","pos":"adjective","rank":793,"meaning":"神秘的","translation":"神秘的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60834","word":"naturally","pos":"adverb","rank":794,"meaning":"自然地","translation":"自然地","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f75","word":"nearby","pos":"adjective","rank":795,"meaning":"附近的；邻近的","translation":"附近的；邻近的 在附近","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61810","word":"necessity","pos":"noun","rank":796,"meaning":"必要性；需要；必需品","translation":"必要性；需要；必需品","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60711","word":"neighborhood","pos":"noun","rank":797,"meaning":"附近；邻近","translation":"附近；邻近","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614d6","word":"neighbourhood","pos":"noun","rank":798,"meaning":"邻居关系","translation":"邻居关系","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60934","word":"normally","pos":"adverb","rank":799,"meaning":"正常地；通常地","translation":"正常地；通常地","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61aaf","word":"oblige","pos":"verb","rank":800,"meaning":"迫使；责成","translation":"迫使；责成","flags":[],"action":"keep","score":0}

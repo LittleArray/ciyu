@@ -1,0 +1,20 @@
+{"id":"57067ba6a172044907c61a28","word":"intentionally","pos":"adverb","rank":5441,"meaning":"有意地；故意地","translation":"有意地；故意地","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f2b","word":"sharply","pos":"adverb","rank":5442,"meaning":"锐利地；急剧地","translation":"锐利地；急剧地","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62720","word":"Portuguese","pos":"adjective","rank":5443,"meaning":"葡萄牙的；葡萄牙人的；葡萄牙语的","translation":"葡萄牙的；葡萄牙人的；葡萄牙语的 葡萄牙人","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067ba7a172044907c61acd","word":"excite","pos":"verb","rank":5444,"meaning":"刺激；使兴奋；使激动","translation":"刺激；使兴奋；使激动 兴奋","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61adb","word":"obstruction","pos":"noun","rank":5445,"meaning":"阻塞；妨碍；障碍物","translation":"阻塞；妨碍；障碍物","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61ba2","word":"applaud","pos":"verb","rank":5446,"meaning":"拍手喝彩；称赞；赞同","translation":"拍手喝彩；称赞；赞同","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b7b","word":"stumble","pos":"verb","rank":5447,"meaning":"绊倒；使困惑；蹒跚","translation":"绊倒；使困惑；蹒跚","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b4b","word":"uncommon","pos":"adjective","rank":5448,"meaning":"不凡的；罕有的；难得的","translation":"不凡的；罕有的；难得的","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a9a","word":"compensation","pos":"noun","rank":5449,"meaning":"补偿；赔偿","translation":"补偿；赔偿","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c62766","word":"frail","pos":"adjective","rank":5450,"meaning":"虚弱的；脆弱的；(意志)薄弱的","translation":"虚弱的；脆弱的；(意志)薄弱的 少女","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd3a172044907c62a10","word":"inhale","pos":"verb","rank":5451,"meaning":"吸入","translation":"吸入 吸气","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a42","word":"inject","pos":"verb","rank":5452,"meaning":"注射；注入","translation":"注射；注入","flags":[],"action":"keep","score":0}
+{"id":"57067bcaa172044907c626ec","word":"regime","pos":"noun","rank":5453,"meaning":"政体；政权；政权制度","translation":"政体；政权；政权制度","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c62085","word":"scorn","pos":"noun","rank":5454,"meaning":"轻蔑；嘲笑；被叱责的人","translation":"轻蔑；嘲笑；被叱责的人 轻蔑","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bc1a172044907c623d7","word":"unjust","pos":"adjective","rank":5455,"meaning":"不公平的","translation":"不公平的","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c625eb","word":"civilisation","pos":"noun","rank":5456,"meaning":"文明","translation":"文明","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c6283d","word":"dome","pos":"noun","rank":5457,"meaning":"圆屋顶","translation":"圆屋顶","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c62690","word":"glide","pos":"verb","rank":5458,"meaning":"滑行；悄悄地走；(时间)消逝","translation":"滑行；悄悄地走；(时间)消逝","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bd6a172044907c62ac0","word":"takeoff","pos":"noun","rank":5459,"meaning":"起飞；开始；移去","translation":"起飞；开始；移去 起飞的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bef","word":"devote","pos":"verb","rank":5460,"meaning":"投入于；献身","translation":"投入于；献身","flags":[],"action":"keep","score":0}

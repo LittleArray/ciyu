@@ -1,0 +1,20 @@
+{"id":"57067baba172044907c61b51","word":"awe","pos":"noun","rank":3001,"meaning":"敬畏","translation":"敬畏 敬畏","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c6253d","word":"bamboo","pos":"noun","rank":3002,"meaning":"竹子","translation":"竹子","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61808","word":"bandage","pos":"noun","rank":3003,"meaning":"绷带","translation":"绷带","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e36","word":"barbecue","pos":"noun","rank":3004,"meaning":"吃烤烧肉的野餐","translation":"吃烤烧肉的野餐","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a50","word":"belly","pos":"noun","rank":3005,"meaning":"腹部；胃","translation":"腹部；胃 涨满","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c625b6","word":"bias","pos":"noun","rank":3006,"meaning":"偏见；偏爱；斜线","translation":"偏见；偏爱；斜线 使存偏见","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613da","word":"bin","pos":"noun","rank":3007,"meaning":"箱柜 二进制文件的扩展名","translation":"箱柜 二进制文件的扩展名","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f5","word":"bless","pos":"verb","rank":3008,"meaning":"祝福；保佑；哎呀!我的天哪!","translation":"祝福；保佑；哎呀!我的天哪!","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c63405","word":"bracket","pos":"noun","rank":3009,"meaning":"墙上凸出的托架；括弧；支架","translation":"墙上凸出的托架；括弧；支架 括在一起","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dbc","word":"brandy","pos":"noun","rank":3010,"meaning":"白兰地酒；(夹心)糖果","translation":"白兰地酒；(夹心)糖果","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ca172044907c60da4","word":"breakdown","pos":"noun","rank":3011,"meaning":"崩溃；衰弱；细目分类","translation":"崩溃；衰弱；细目分类","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f1","word":"brutal","pos":"adjective","rank":3012,"meaning":"残忍的；兽性的","translation":"残忍的；兽性的","flags":[],"action":"keep","score":0}
+{"id":"57067c36a172044907c64dd6","word":"bud","pos":"noun","rank":3013,"meaning":"芽；蓓蕾","translation":"芽；蓓蕾 发芽；萌芽","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e87","word":"bully","pos":"noun","rank":3014,"meaning":"欺凌弱小者","translation":"欺凌弱小者 威吓；威逼","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61421","word":"cane","pos":"noun","rank":3015,"meaning":"细长的茎；藤条","translation":"细长的茎；藤条 以杖击；以藤编制","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c62538","word":"cater","pos":"verb","rank":3016,"meaning":"备办食物；满足(需要)；投合","translation":"备办食物；满足(需要)；投合","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c6127c","word":"cellar","pos":"noun","rank":3017,"meaning":"地窖；地下室；酒窖","translation":"地窖；地下室；酒窖","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617f6","word":"certainty","pos":"noun","rank":3018,"meaning":"确定；确实的事情","translation":"确定；确实的事情","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8ea172044907c610a1","word":"chef","pos":"noun","rank":3019,"meaning":"厨师","translation":"厨师","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61422","word":"cherish","pos":"verb","rank":3020,"meaning":"珍爱；怀抱(希望等)","translation":"珍爱；怀抱(希望等)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

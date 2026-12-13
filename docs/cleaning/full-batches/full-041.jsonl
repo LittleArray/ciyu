@@ -1,0 +1,20 @@
+{"id":"57067b82a172044907c60c3c","word":"privilege","pos":"noun","rank":821,"meaning":"特权；特别待遇；基本公民权力","translation":"特权；特别待遇；基本公民权力","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f9","word":"proof","pos":"noun","rank":822,"meaning":"证据；试验；考验","translation":"证据；试验；考验","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60de9","word":"psychological","pos":"adjective","rank":823,"meaning":"心理(上)的","translation":"心理(上)的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60f17","word":"puzzle","pos":"noun","rank":824,"meaning":"难题；谜","translation":"难题；谜 (使)迷惑；(使)为难","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d0b","word":"quote","pos":"verb","rank":825,"meaning":"引用；引证；提供","translation":"引用；引证；提供","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c0b","word":"recreation","pos":"noun","rank":826,"meaning":"消遣；娱乐","translation":"消遣；娱乐","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6104b","word":"reference","pos":"noun","rank":827,"meaning":"提及；涉及；参考","translation":"提及；涉及；参考","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c6194b","word":"reform","pos":"noun","rank":828,"meaning":"改革；改善；改良运动","translation":"改革；改善；改良运动","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d70","word":"regarding","pos":"preposition","rank":829,"meaning":"关于","translation":"关于","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bbe","word":"render","pos":"verb","rank":830,"meaning":"呈递；归还；着色","translation":"呈递；归还；着色","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b73a172044907c6072c","word":"rent","pos":"verb","rank":831,"meaning":"租；租借；出租","translation":"租；租借；出租 租金","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61494","word":"restore","pos":"verb","rank":832,"meaning":"恢复；使回复；归还","translation":"恢复；使回复；归还","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d7d","word":"retreat","pos":"verb","rank":833,"meaning":"撤退；退却","translation":"撤退；退却 撤退；退却","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d82","word":"revise","pos":"verb","rank":834,"meaning":"修订；校订；修正","translation":"修订；校订；修正","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6139d","word":"robot","pos":"noun","rank":835,"meaning":"机器人；遥控设备；自动机械","translation":"机器人；遥控设备；自动机械","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b37","word":"royal","pos":"adjective","rank":836,"meaning":"王室的；皇家的；第一流的","translation":"王室的；皇家的；第一流的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d36","word":"satellite","pos":"noun","rank":837,"meaning":"人造卫星","translation":"人造卫星","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61122","word":"scan","pos":"verb","rank":838,"meaning":"细看；审视；浏览","translation":"细看；审视；浏览","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d79","word":"scheme","pos":"noun","rank":839,"meaning":"安排；配置；计划","translation":"安排；配置；计划","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608bd","word":"senior","pos":"adjective","rank":840,"meaning":"年长的；资格较老的；地位较高的","translation":"年长的；资格较老的；地位较高的","flags":[],"action":"keep","score":0}

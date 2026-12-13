@@ -1,0 +1,20 @@
+{"id":"57067bd6a172044907c62ace","word":"manoeuvre","pos":"noun","rank":5781,"meaning":"策略；调动","translation":"策略；调动 用策略；调动","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62b4c","word":"responsive","pos":"adjective","rank":5782,"meaning":"响应的；作出响应的","translation":"响应的；作出响应的","flags":[],"action":"keep","score":0}
+{"id":"57067be8a172044907c63274","word":"sulphur","pos":"noun","rank":5783,"meaning":"硫磺","translation":"硫磺","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61fa6","word":"atmospheric","pos":"adjective","rank":5784,"meaning":"大气的","translation":"大气的","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6214f","word":"broaden","pos":"verb","rank":5785,"meaning":"放宽；变宽；扩大","translation":"放宽；变宽；扩大","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c62149","word":"continuously","pos":"adverb","rank":5786,"meaning":"不断地；连续地","translation":"不断地；连续地","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61db1","word":"irrigation","pos":"noun","rank":5787,"meaning":"灌溉；冲洗","translation":"灌溉；冲洗","flags":[],"action":"keep","score":0}
+{"id":"57067c75a172044907c66255","word":"stony","pos":"adjective","rank":5788,"meaning":"多石的；无情的","translation":"多石的；无情的","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e2e","word":"unforeseen","pos":"adjective","rank":5789,"meaning":"无法预料的","translation":"无法预料的","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61ed2","word":"coastal","pos":"adjective","rank":5790,"meaning":"海岸的；沿海的","translation":"海岸的；沿海的","flags":[],"action":"keep","score":0}
+{"id":"57067bfca172044907c63908","word":"dissatisfaction","pos":"noun","rank":5791,"meaning":"不满；不平；令人不满的事物","translation":"不满；不平；令人不满的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bd6a172044907c62ad1","word":"modification","pos":"noun","rank":5792,"meaning":"更改；修改；修正","translation":"更改；修改；修正","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62add","word":"persistence","pos":"noun","rank":5793,"meaning":"坚持；持续","translation":"坚持；持续","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f59","word":"quarterly","pos":"noun","rank":5794,"meaning":"季刊","translation":"季刊 一年四次的；每季的 每季地","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61fbb","word":"scratchy","pos":"adjective","rank":5795,"meaning":"潦草的；凌乱的；刺痛的","translation":"潦草的；凌乱的；刺痛的","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c63060","word":"standstill","pos":"noun","rank":5796,"meaning":"停止；停顿","translation":"停止；停顿","flags":[],"action":"keep","score":0}
+{"id":"57067bb8a172044907c620ca","word":"advisory","pos":"adjective","rank":5797,"meaning":"顾问的；咨询的；劝告的","translation":"顾问的；咨询的；劝告的","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e0e","word":"amend","pos":"verb","rank":5798,"meaning":"修正；改进；改正","translation":"修正；改进；改正","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c1f","word":"analyse","pos":"verb","rank":5799,"meaning":"分析；分解","translation":"分析；分解 分析","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62cdd","word":"dumpling","pos":"noun","rank":5800,"meaning":"面团布丁；团子","translation":"面团布丁；团子","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067bd1a172044907c6297e","word":"inventor","pos":"noun","rank":5461,"meaning":"发明家","translation":"发明家","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c622f3","word":"slipper","pos":"noun","rank":5462,"meaning":"拖鞋；制轮器","translation":"拖鞋；制轮器 用拖鞋打(孩子等)","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c628b6","word":"blaze","pos":"noun","rank":5463,"meaning":"火焰；光辉；情感爆发","translation":"火焰；光辉；情感爆发 燃烧","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d92","word":"blockade","pos":"noun","rank":5464,"meaning":"阻塞","translation":"阻塞 封锁","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62953","word":"Mediterranean","pos":"noun","rank":5465,"meaning":"地中海；地中海沿岸的居民","translation":"地中海；地中海沿岸的居民 地中海的；地中海民族的","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067ba5a172044907c61949","word":"questionable","pos":"adjective","rank":5466,"meaning":"可疑的","translation":"可疑的","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c628b8","word":"astonishing","pos":"adjective","rank":5467,"meaning":"可惊异的","translation":"可惊异的","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c629b3","word":"casually","pos":"adverb","rank":5468,"meaning":"偶然地；随便地；临时地","translation":"偶然地；随便地；临时地","flags":[],"action":"keep","score":0}
+{"id":"57067bd1a172044907c62986","word":"discrimination","pos":"noun","rank":5469,"meaning":"辨别；区别；识别力","translation":"辨别；区别；识别力","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627f9","word":"printer","pos":"noun","rank":5470,"meaning":"印刷工；打印机","translation":"印刷工；打印机","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c6241d","word":"superiority","pos":"noun","rank":5471,"meaning":"优越；高傲","translation":"优越；高傲","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c62894","word":"thermal","pos":"adjective","rank":5472,"meaning":"热的；热量的","translation":"热的；热量的","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62abd","word":"unauthorized","pos":"adjective","rank":5473,"meaning":"未被授权的；未经认可的","translation":"未被授权的；未经认可的","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61acf","word":"formally","pos":"adverb","rank":5474,"meaning":"正式地；形式上","translation":"正式地；形式上","flags":[],"action":"keep","score":0}
+{"id":"57067ba7a172044907c61a92","word":"persuasive","pos":"noun","rank":5475,"meaning":"说服者；劝诱","translation":"说服者；劝诱 善说服的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619e1","word":"effectively","pos":"adverb","rank":5476,"meaning":"有效地；有力地","translation":"有效地；有力地","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c6244b","word":"elegance","pos":"noun","rank":5477,"meaning":"高雅；典雅；优雅","translation":"高雅；典雅；优雅","flags":[],"action":"keep","score":0}
+{"id":"57067bd2a172044907c62a0a","word":"liberation","pos":"noun","rank":5478,"meaning":"释放；解放","translation":"释放；解放","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c627fb","word":"plow","pos":"noun","rank":5479,"meaning":"犁；耕地","translation":"犁；耕地","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067bc7a172044907c6266f","word":"softball","pos":"noun","rank":5480,"meaning":"垒球运动；垒球","translation":"垒球运动；垒球","flags":[],"action":"keep","score":0}

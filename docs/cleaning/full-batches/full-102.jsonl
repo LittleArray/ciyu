@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c60895","word":"cast","pos":"noun","rank":2041,"meaning":"投掷；铸件；脱落物","translation":"投掷；铸件；脱落物","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c6f","word":"centigrade","pos":"adjective","rank":2042,"meaning":"分为百度的；百分度的；摄氏温度的","translation":"分为百度的；百分度的；摄氏温度的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cfd","word":"chamber","pos":"noun","rank":2043,"meaning":"室；房间；议院","translation":"室；房间；议院","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6100b","word":"chaos","pos":"noun","rank":2044,"meaning":"混乱；混沌(宇宙未形成前的情形)","translation":"混乱；混沌(宇宙未形成前的情形)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba6a172044907c619b6","word":"charter","pos":"verb","rank":2045,"meaning":"租；包(船；车等)","translation":"租；包(船；车等) 宪章","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c611c7","word":"chess","pos":"noun","rank":2046,"meaning":"国际象棋","translation":"国际象棋","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e42","word":"circuit","pos":"noun","rank":2047,"meaning":"电路；一圈；周游","translation":"电路；一圈；周游","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cc0","word":"circular","pos":"adjective","rank":2048,"meaning":"圆形的；循环的","translation":"圆形的；循环的 函件 通知","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d83","word":"circulate","pos":"verb","rank":2049,"meaning":"(使)流通；(使)运行；(使)循环","translation":"(使)流通；(使)运行；(使)循环","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b8da172044907c60ebd","word":"civilized","pos":"adjective","rank":2050,"meaning":"文明的；有礼的","translation":"文明的；有礼的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb7","word":"clash","pos":"noun","rank":2051,"meaning":"冲突；撞击声；抵触","translation":"冲突；撞击声；抵触 (使)发出撞击声","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6132e","word":"click","pos":"verb","rank":2052,"meaning":"发出滴答声","translation":"发出滴答声 滴答声","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c97","word":"coil","pos":"verb","rank":2053,"meaning":"盘绕；卷","translation":"盘绕；卷","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c610a2","word":"comedy","pos":"noun","rank":2054,"meaning":"喜剧；喜剧性的事情","translation":"喜剧；喜剧性的事情","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067ba7a172044907c61ac7","word":"condemn","pos":"verb","rank":2055,"meaning":"判刑；处刑；声讨","translation":"判刑；处刑；声讨","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c50","word":"conjunction","pos":"noun","rank":2056,"meaning":"联合；关联；连接词","translation":"联合；关联；连接词","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b15","word":"conscience","pos":"noun","rank":2057,"meaning":"良心；道德心","translation":"良心；道德心","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c2f","word":"constitute","pos":"verb","rank":2058,"meaning":"制定(法律)；建立(政府)；组成","translation":"制定(法律)；建立(政府)；组成","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b9da172044907c6168c","word":"consultant","pos":"noun","rank":2059,"meaning":"顾问；商议者；咨询者","translation":"顾问；商议者；咨询者","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ca6","word":"corresponding","pos":"adjective","rank":2060,"meaning":"相应的；通讯的","translation":"相应的；通讯的","flags":[],"action":"keep","score":0}

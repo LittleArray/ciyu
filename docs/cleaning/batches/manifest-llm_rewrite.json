@@ -1,0 +1,119 @@
+{
+  "generatedAt": "2026-12-03T16:17:23.252Z",
+  "kind": "llm_rewrite",
+  "size": 20,
+  "batches": [
+    {
+      "id": "5846798a9f",
+      "file": "docs/cleaning/batches/llm_rewrite-5846798a9f.jsonl",
+      "count": 20,
+      "sha1": "bc2cd642ebd2cc15273a563aba991bbaf9532b4d",
+      "firstRank": 3259,
+      "lastRank": 213
+    },
+    {
+      "id": "2be8f28159",
+      "file": "docs/cleaning/batches/llm_rewrite-2be8f28159.jsonl",
+      "count": 20,
+      "sha1": "c86c51847f95962ac414c4d4cf82adc22817c3c3",
+      "firstRank": 246,
+      "lastRank": 2139
+    },
+    {
+      "id": "b3198eed2b",
+      "file": "docs/cleaning/batches/llm_rewrite-b3198eed2b.jsonl",
+      "count": 20,
+      "sha1": "2d87a5dfa93ca09585fd6e390899c2a1ccd4fc8a",
+      "firstRank": 2233,
+      "lastRank": 3700
+    },
+    {
+      "id": "c2c133e6b8",
+      "file": "docs/cleaning/batches/llm_rewrite-c2c133e6b8.jsonl",
+      "count": 20,
+      "sha1": "d0383fd32ab5da9e527563fdd9c17a1350bcbbb1",
+      "firstRank": 3897,
+      "lastRank": 4704
+    },
+    {
+      "id": "a66afada9e",
+      "file": "docs/cleaning/batches/llm_rewrite-a66afada9e.jsonl",
+      "count": 20,
+      "sha1": "042ab7fe75a469e109eb597022438d61faeff02e",
+      "firstRank": 5044,
+      "lastRank": 58
+    },
+    {
+      "id": "53cebb46f4",
+      "file": "docs/cleaning/batches/llm_rewrite-53cebb46f4.jsonl",
+      "count": 20,
+      "sha1": "f9e8f3a9dfe34225dfa6929740f45f06bf28c548",
+      "firstRank": 4074,
+      "lastRank": 3760
+    },
+    {
+      "id": "ffbab3ac87",
+      "file": "docs/cleaning/batches/llm_rewrite-ffbab3ac87.jsonl",
+      "count": 20,
+      "sha1": "9037217f56ccb7cb4d22d2210b684d9561b37b16",
+      "firstRank": 4715,
+      "lastRank": 70
+    },
+    {
+      "id": "1aa2aee887",
+      "file": "docs/cleaning/batches/llm_rewrite-1aa2aee887.jsonl",
+      "count": 20,
+      "sha1": "9e83a7a9bc73d32619a6e61d0a9f045db3893ce0",
+      "firstRank": 445,
+      "lastRank": 3126
+    },
+    {
+      "id": "27e62e795a",
+      "file": "docs/cleaning/batches/llm_rewrite-27e62e795a.jsonl",
+      "count": 20,
+      "sha1": "4c9748262b29fa7a850b158c917591000b039efe",
+      "firstRank": 3131,
+      "lastRank": 13
+    },
+    {
+      "id": "e126a87048",
+      "file": "docs/cleaning/batches/llm_rewrite-e126a87048.jsonl",
+      "count": 20,
+      "sha1": "d83246f4039bc94cb3747e9acd026579cb88400f",
+      "firstRank": 56,
+      "lastRank": 1303
+    },
+    {
+      "id": "14dd546f52",
+      "file": "docs/cleaning/batches/llm_rewrite-14dd546f52.jsonl",
+      "count": 20,
+      "sha1": "85278381f75c42db6cc7d3c1c432fd32c203711e",
+      "firstRank": 1312,
+      "lastRank": 3049
+    },
+    {
+      "id": "a51082f726",
+      "file": "docs/cleaning/batches/llm_rewrite-a51082f726.jsonl",
+      "count": 20,
+      "sha1": "0e6543788bdc7a69ba32de999590ff0f5c258c99",
+      "firstRank": 3127,
+      "lastRank": 4665
+    },
+    {
+      "id": "e4893e0639",
+      "file": "docs/cleaning/batches/llm_rewrite-e4893e0639.jsonl",
+      "count": 20,
+      "sha1": "6967cd18fb44694ce08ae0670ae4c3d3d2d8b2e3",
+      "firstRank": 4712,
+      "lastRank": 5984
+    },
+    {
+      "id": "1c9f2c1804",
+      "file": "docs/cleaning/batches/llm_rewrite-1c9f2c1804.jsonl",
+      "count": 15,
+      "sha1": "c989c6eb45f19a3cd652b418367c710b4426ede2",
+      "firstRank": 5995,
+      "lastRank": 6151
+    }
+  ]
+}

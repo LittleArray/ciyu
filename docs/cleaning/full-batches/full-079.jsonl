@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60def","word":"consent","pos":"verb","rank":1581,"meaning":"同意；赞成；答应","translation":"同意；赞成；答应 同意","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61423","word":"conservative","pos":"adjective","rank":1582,"meaning":"保守的；守旧的","translation":"保守的；守旧的 保守派","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bcb","word":"consist","pos":"verb","rank":1583,"meaning":"由...组成；在于；一致","translation":"由...组成；在于；一致","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b9da172044907c6168d","word":"context","pos":"noun","rank":1584,"meaning":"上下文；文章的前后关系","translation":"上下文；文章的前后关系","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d9b","word":"continuity","pos":"noun","rank":1585,"meaning":"连续性；连贯性","translation":"连续性；连贯性","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ce5","word":"contradiction","pos":"noun","rank":1586,"meaning":"反驳；矛盾","translation":"反驳；矛盾","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61521","word":"convenience","pos":"noun","rank":1587,"meaning":"便利；方便；有益","translation":"便利；方便；有益","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d7e","word":"conversely","pos":"adverb","rank":1588,"meaning":"倒地；逆地","translation":"倒地；逆地","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6124a","word":"conviction","pos":"noun","rank":1589,"meaning":"深信；确信；定罪","translation":"深信；确信；定罪","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b37","word":"cooperative","pos":"adjective","rank":1590,"meaning":"合作的；协力的","translation":"合作的；协力的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61221","word":"copper","pos":"noun","rank":1591,"meaning":"铜；警察","translation":"铜；警察","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c73","word":"copyright","pos":"noun","rank":1592,"meaning":"版权；著作权","translation":"版权；著作权","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e8a","word":"cord","pos":"noun","rank":1593,"meaning":"绳索；束缚","translation":"绳索；束缚","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cf7","word":"correspond","pos":"verb","rank":1594,"meaning":"符合；协调；通信","translation":"符合；协调；通信","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c62fff","word":"counterpart","pos":"noun","rank":1595,"meaning":"副本；极相似的人或物；配对物","translation":"副本；极相似的人或物；配对物","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614c5","word":"craft","pos":"noun","rank":1596,"meaning":"工艺；手艺","translation":"工艺；手艺","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614b3","word":"crucial","pos":"adjective","rank":1597,"meaning":"至关紧要的","translation":"至关紧要的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc9","word":"cube","pos":"noun","rank":1598,"meaning":"立方体；立方","translation":"立方体；立方","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d86","word":"cue","pos":"noun","rank":1599,"meaning":"暗示；提示；球杆","translation":"暗示；提示；球杆","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c6195e","word":"curl","pos":"verb","rank":1600,"meaning":"(使)卷曲","translation":"(使)卷曲","flags":["grammar_note:high"],"action":"auto_fix","score":25}

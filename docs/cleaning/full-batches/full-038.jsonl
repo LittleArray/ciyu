@@ -1,0 +1,20 @@
+{"id":"57067ba2a172044907c6187a","word":"inferior","pos":"adjective","rank":761,"meaning":"下等的；下级的；差的","translation":"下等的；下级的；差的","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c5d","word":"influential","pos":"adjective","rank":762,"meaning":"有影响的；有势力的","translation":"有影响的；有势力的","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c619a2","word":"insect","pos":"noun","rank":763,"meaning":"昆虫；卑鄙的人","translation":"昆虫；卑鄙的人 .虫的；虫子一样的","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c12","word":"instant","pos":"adjective","rank":764,"meaning":"立即的；直接的；紧迫的","translation":"立即的；直接的；紧迫的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61be3","word":"instruct","pos":"verb","rank":765,"meaning":"教；教导；命令","translation":"教；教导；命令","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cba","word":"insure","pos":"verb","rank":766,"meaning":"给...保险","translation":"给...保险 确保","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b97a172044907c611de","word":"intellectual","pos":"adjective","rank":767,"meaning":"智力的；有智力的；显示智力的","translation":"智力的；有智力的；显示智力的 知识分子","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bf9","word":"intention","pos":"noun","rank":768,"meaning":"意图；目的","translation":"意图；目的","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067baba172044907c61be5","word":"interaction","pos":"noun","rank":769,"meaning":"交互作用；交感","translation":"交互作用；交感","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618ab","word":"intrude","pos":"verb","rank":770,"meaning":"闯入；侵入","translation":"闯入；侵入 强挤入；把(自己的思想)强加于人","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d3a","word":"investigate","pos":"verb","rank":771,"meaning":"调查；研究","translation":"调查；研究","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607fe","word":"joint","pos":"noun","rank":772,"meaning":"接缝；接合处；接合点","translation":"接缝；接合处；接合点","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614a9","word":"keen","pos":"adjective","rank":773,"meaning":"锋利的；敏锐的；敏捷的","translation":"锋利的；敏锐的；敏捷的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ece","word":"label","pos":"noun","rank":774,"meaning":"标签；签条；商标","translation":"标签；签条；商标","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6153b","word":"leadership","pos":"noun","rank":775,"meaning":"领导能力；领导阶层","translation":"领导能力；领导阶层","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d77","word":"liable","pos":"adjective","rank":776,"meaning":"有责任的；有义务的；易...的","translation":"有责任的；有义务的；易...的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067baca172044907c61c22","word":"librarian","pos":"noun","rank":777,"meaning":"图书馆员；图书管理员","translation":"图书馆员；图书管理员","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613a1","word":"likewise","pos":"adverb","rank":778,"meaning":"同样地；照样地；又","translation":"同样地；照样地；又","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cff","word":"limitation","pos":"noun","rank":779,"meaning":"限制；局限性","translation":"限制；局限性","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60de1","word":"liquid","pos":"noun","rank":780,"meaning":"液体；流体；流音","translation":"液体；流体；流音 液体的","flags":[],"action":"keep","score":0}

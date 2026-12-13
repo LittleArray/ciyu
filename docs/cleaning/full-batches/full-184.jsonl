@@ -1,0 +1,20 @@
+{"id":"57067c33a172044907c64cd6","word":"hurry","pos":"verb","rank":3681,"meaning":"(使)赶紧；(使)匆忙；加速","translation":"(使)赶紧；(使)匆忙；加速 匆忙","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b69a172044907c60304","word":"hurt","pos":"verb","rank":3682,"meaning":"刺痛；伤害；(使)痛心","translation":"刺痛；伤害；(使)痛心","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b6da172044907c603b3","word":"husband","pos":"noun","rank":3683,"meaning":"丈夫","translation":"丈夫","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6029a","word":"idea","pos":"noun","rank":3684,"meaning":"想法；念头；意见","translation":"想法；念头；意见","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e3","word":"if","pos":"conjunction","rank":3685,"meaning":"(表条件)如果；(表假设)要是；是否","translation":"(表条件)如果；(表假设)要是；是否","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c6093f","word":"ill","pos":"adjective","rank":3686,"meaning":"有病的；坏的；恶意的","translation":"有病的；坏的；恶意的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60de7","word":"illness","pos":"noun","rank":3687,"meaning":"疾病；生病","translation":"疾病；生病","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60427","word":"imagine","pos":"verb","rank":3688,"meaning":"想象；设想","translation":"想象；设想","flags":["typo:high"],"action":"llm_rewrite","score":30}
+{"id":"57067b8ea172044907c61059","word":"importance","pos":"noun","rank":3689,"meaning":"重要(性)；重大；价值","translation":"重要(性)；重大；价值","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c6031a","word":"important","pos":"adjective","rank":3690,"meaning":"重要的；重大的；有权力的","translation":"重要的；重大的；有权力的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604db","word":"impossible","pos":"adjective","rank":3691,"meaning":"不可能的；不会发生的；难以忍受的","translation":"不可能的；不会发生的；难以忍受的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601c5","word":"in","pos":"preposition","rank":3692,"meaning":"在...之内(上)；在...期间；从事于","translation":"在...之内(上)；在...期间；从事于","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b7ea172044907c60b53","word":"inch","pos":"noun","rank":3693,"meaning":"英寸(=1；12英尺)","translation":"英寸(=1；12英尺)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ca172044907c60e08","word":"income","pos":"noun","rank":3694,"meaning":"收入；收益；进款","translation":"收入；收益；进款","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f96","word":"increase","pos":"noun","rank":3695,"meaning":"增加；增大；增长","translation":"增加；增大；增长 增加","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60479","word":"information","pos":"noun","rank":3696,"meaning":"通知；报告；消息","translation":"通知；报告；消息","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60321","word":"inside","pos":"preposition","rank":3697,"meaning":"里面；内部；内脏","translation":"里面；内部；内脏","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60421","word":"interesting","pos":"adjective","rank":3698,"meaning":"有趣味的；引起好奇(或注意)的","translation":"有趣味的；引起好奇(或注意)的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60b72","word":"international","pos":"adjective","rank":3699,"meaning":"国际的；世界的","translation":"国际的；世界的 国际性组织；国际比赛","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6022c","word":"into","pos":"preposition","rank":3700,"meaning":"到...里；进入到...之内；成为...状况","translation":"到...里；进入到...之内；成为...状况","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}

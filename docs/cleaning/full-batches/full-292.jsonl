@@ -1,0 +1,20 @@
+{"id":"57067bd6a172044907c62b32","word":"lengthy","pos":"adjective","rank":5841,"meaning":"(演说；文章等)冗长的；过分的","translation":"(演说；文章等)冗长的；过分的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb2a172044907c61ef4","word":"recapture","pos":"noun","rank":5842,"meaning":"取回；夺回；政府对公司超额收益或利润的征收","translation":"取回；夺回；政府对公司超额收益或利润的征收 拿回","flags":[],"action":"keep","score":0}
+{"id":"57067bd9a172044907c62ca9","word":"stainless","pos":"adjective","rank":5843,"meaning":"纯洁的；无瑕疵的；不锈的","translation":"纯洁的；无瑕疵的；不锈的","flags":[],"action":"keep","score":0}
+{"id":"57067bd6a172044907c62b2b","word":"inexpensive","pos":"adjective","rank":5844,"meaning":"便宜的；不贵重的","translation":"便宜的；不贵重的","flags":[],"action":"keep","score":0}
+{"id":"57067c1ba172044907c64443","word":"peculiarly","pos":"adverb","rank":5845,"meaning":"特有地；特别地","translation":"特有地；特别地","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e09","word":"piracy","pos":"noun","rank":5846,"meaning":"海盗行为；侵犯版权；非法翻印 盗版","translation":"海盗行为；侵犯版权；非法翻印 盗版","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e12","word":"radioactivity","pos":"noun","rank":5847,"meaning":"放射能","translation":"放射能","flags":[],"action":"keep","score":0}
+{"id":"57067beba172044907c63302","word":"refinement","pos":"noun","rank":5848,"meaning":"精致；(言谈；举止等的)文雅","translation":"精致；(言谈；举止等的)文雅","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61dca","word":"revolve","pos":"verb","rank":5849,"meaning":"(使)旋转；考虑；循环出现","translation":"(使)旋转；考虑；循环出现","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb6a172044907c61f2b","word":"complement","pos":"noun","rank":5850,"meaning":"补足物；补语；余角","translation":"补足物；补语；余角 补助","flags":[],"action":"keep","score":0}
+{"id":"57067bfca172044907c638fb","word":"criticise","pos":"verb","rank":5851,"meaning":"批评；吹毛求疵；非难","translation":"批评；吹毛求疵；非难","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61de1","word":"knowledgeable","pos":"adjective","rank":5852,"meaning":"知识渊博的；有见识的","translation":"知识渊博的；有见识的","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e99","word":"questionnaire","pos":"noun","rank":5853,"meaning":"调查表；问卷","translation":"调查表；问卷","flags":[],"action":"keep","score":0}
+{"id":"57067bdca172044907c62d97","word":"seam","pos":"noun","rank":5854,"meaning":"接缝；线缝；缝合线","translation":"接缝；线缝；缝合线","flags":[],"action":"keep","score":0}
+{"id":"57067bd7a172044907c62bcc","word":"similarity","pos":"noun","rank":5855,"meaning":"类似；类似处","translation":"类似；类似处","flags":[],"action":"keep","score":0}
+{"id":"57067be6a172044907c63139","word":"appease","pos":"verb","rank":5856,"meaning":"平息；安抚；缓和","translation":"平息；安抚；缓和","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d45","word":"artificially","pos":"adverb","rank":5857,"meaning":"人工","translation":"人工","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62ec4","word":"aspiration","pos":"noun","rank":5858,"meaning":"热望；渴望","translation":"热望；渴望","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e5e","word":"convene","pos":"verb","rank":5859,"meaning":"召集；集合","translation":"召集；集合","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62d60","word":"discontinue","pos":"verb","rank":5860,"meaning":"停止；废止；放弃","translation":"停止；废止；放弃","flags":[],"action":"keep","score":0}

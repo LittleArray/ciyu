@@ -1,0 +1,22 @@
+{"batch":"full-070","items":[
+{"id":"57067b9da172044907c61666","word":"rival","before":"竞争者；对手","after":"对手；竞争者","confidence":0.87,"reason":"仅调整义项顺序，按常用度排列","flags_addressed":["sense_order"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a74","word":"rob","before":"抢夺；抢掠；剥夺","after":"抢劫；掠夺","confidence":0.88,"reason":"抢夺抢掠偏口语，改为常用两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60db7","word":"rocket","before":"火箭","after":"火箭；迅速上升","confidence":0.85,"reason":"补充常用的迅速上升","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a35","word":"rub","before":"擦；摩擦 和谐相处；擦掉","after":"擦；摩擦；擦拭","confidence":0.88,"reason":"删除混入的残迹义项","flags_addressed":["dup_punct:high"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6080f","word":"rude","before":"粗鲁的；无礼的；猛烈的","after":"粗鲁的；无礼的","confidence":0.88,"reason":"猛烈的为误义，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bea","word":"rural","before":"乡下的；田园的；乡村风味的","after":"农村的；乡村的","confidence":0.88,"reason":"三义重复，收紧为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b7da172044907c609ad","word":"sacrifice","before":"牺牲；献身；祭品","after":"牺牲；祭品","confidence":0.88,"reason":"献身与牺牲重复，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b6ea172044907c604b8","word":"sake","before":"为了...之好处；出于对...的兴趣；缘故","after":"缘故；利益","confidence":0.9,"reason":"删除省略号占位与冗长解释","flags_addressed":["dup_punct:high","ellipsis_placeholder:medium"],"decision":"rewrite"},
+{"id":"57067bb0a172044907c61d53","word":"scarce","before":"缺乏的；不足的；稀有的","after":"稀少的；缺乏的","confidence":0.87,"reason":"三义重复，收紧为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067baca172044907c61c40","word":"scarcely","before":"几乎不；简直没有","after":"几乎不；仅仅","confidence":0.87,"reason":"简直没有偏口语，改为常用的仅仅","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b98a172044907c6143f","word":"scenery","before":"风景；景色","after":"风景；景色","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067b8da172044907c60f18","word":"scholarship","before":"奖学金；学问；学识","after":"奖学金；学术","confidence":0.87,"reason":"学问学识重复，改为常用学术","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b97a172044907c61194","word":"scope","before":"(活动)范围；机会；余地","after":"范围；余地；机会","confidence":0.88,"reason":"删除括号注释，按常用度重排","flags_addressed":["qualifier_paren:low","pos_shape_noun:medium"],"decision":"rewrite"},
+{"id":"57067b78a172044907c60904","word":"scratch","before":"乱写；刮擦声；抓痕","after":"抓痕；刮擦；划伤","confidence":0.87,"reason":"乱写为误义，改为常用说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"5715f4fe84b77fda7e0a3c22","word":"sealed","before":"未知的；密封的","after":"密封的；封闭的","confidence":0.87,"reason":"未知的为误义，改为常用两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067ba0a172044907c61775","word":"seminar","before":"研究会；讨论发表会","after":"研讨会；讲座","confidence":0.89,"reason":"讨论发表会为直译，改为常用说法","flags_addressed":["definitional_calque"],"decision":"rewrite"},
+{"id":"57067b82a172044907c60bec","word":"shortly","before":"立刻；不久；简略地","after":"不久；很快","confidence":0.87,"reason":"立刻与不久重复，简略地偏误","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b82a172044907c60bd8","word":"signature","before":"签名；署名；信号","after":"签名；署名","confidence":0.89,"reason":"信号为误义，保留两个常用义","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067baca172044907c61c5f","word":"similarly","before":"同样地；类似于","after":"同样地；类似地","confidence":0.87,"reason":"类似于为介词用法，改为类似地","flags_addressed":["pos_shape"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60f32","word":"sincere","before":"诚挚的；真实的；真诚的","after":"真诚的；诚挚的","confidence":0.87,"reason":"真实的为误义，精简为两义","flags_addressed":["wrong_gloss"],"decision":"rewrite"}
+]}

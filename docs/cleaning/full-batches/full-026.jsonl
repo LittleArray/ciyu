@@ -1,0 +1,20 @@
+{"id":"57067b8da172044907c60ff2","word":"vital","pos":"adjective","rank":521,"meaning":"生死攸关的；重大的；生命的","translation":"生死攸关的；重大的；生命的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60695","word":"weapon","pos":"noun","rank":522,"meaning":"武器","translation":"武器","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cbc","word":"abuse","pos":"noun","rank":523,"meaning":"滥用；虐待；辱骂","translation":"滥用；虐待；辱骂","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bc0","word":"accelerate","pos":"verb","rank":524,"meaning":"加速；促进","translation":"加速；促进","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b10","word":"activity","pos":"noun","rank":525,"meaning":"活跃；活动性；行动","translation":"活跃；活动性；行动","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61097","word":"aggressive","pos":"adjective","rank":526,"meaning":"好斗的；敢作敢为的；有闯劲的","translation":"好斗的；敢作敢为的；有闯劲的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611c5","word":"airline","pos":"noun","rank":527,"meaning":"定期航线","translation":"定期航线","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60994","word":"alert","pos":"adjective","rank":528,"meaning":"提防的；警惕的","translation":"提防的；警惕的 警惕；警报","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615fb","word":"assumption","pos":"noun","rank":529,"meaning":"假定；设想；担任","translation":"假定；设想；担任","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608a0","word":"authority","pos":"noun","rank":530,"meaning":"权威；威信；权威人士","translation":"权威；威信；权威人士","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e22","word":"automatic","pos":"noun","rank":531,"meaning":"自动机械","translation":"自动机械 自动的；无意识的；机械的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6118a","word":"automobile","pos":"noun","rank":532,"meaning":"汽车","translation":"汽车","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606a3","word":"barely","pos":"adverb","rank":533,"meaning":"仅仅；刚刚；几乎不能","translation":"仅仅；刚刚；几乎不能","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618bd","word":"barrier","pos":"noun","rank":534,"meaning":"(阻碍通道的)障碍物；栅栏；屏障","translation":"(阻碍通道的)障碍物；栅栏；屏障","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8da172044907c60f14","word":"breed","pos":"verb","rank":535,"meaning":"(使)繁殖；教养；抚养","translation":"(使)繁殖；教养；抚养 品种","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b7da172044907c60a1b","word":"brief","pos":"noun","rank":536,"meaning":"摘要；大纲","translation":"摘要；大纲 简短的；短暂的 摘要","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e0d","word":"candidate","pos":"noun","rank":537,"meaning":"候选人；投考者","translation":"候选人；投考者","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a97","word":"childhood","pos":"noun","rank":538,"meaning":"孩童时期","translation":"孩童时期","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60982","word":"collection","pos":"noun","rank":539,"meaning":"收藏；征收；搜集品","translation":"收藏；征收；搜集品","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60762","word":"command","pos":"noun","rank":540,"meaning":"命令；掌握；司令部","translation":"命令；掌握；司令部 命令","flags":[],"action":"keep","score":0}

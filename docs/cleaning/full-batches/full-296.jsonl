@@ -1,0 +1,20 @@
+{"id":"57067bf8a172044907c636df","word":"affirm","pos":"verb","rank":5921,"meaning":"断言；确认；肯定","translation":"断言；确认；肯定","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c80","word":"connexion","pos":"noun","rank":5922,"meaning":"联系；连结","translation":"联系；连结","flags":["typo:high"],"action":"auto_fix","score":30}
+{"id":"57067bd9a172044907c62c9c","word":"radically","pos":"adverb","rank":5923,"meaning":"根本上；以激进的方式","translation":"根本上；以激进的方式","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bdfa172044907c62eab","word":"taxpayer","pos":"noun","rank":5924,"meaning":"纳税人；所收租金只够支付地产税的建筑物","translation":"纳税人；所收租金只够支付地产税的建筑物","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62fe0","word":"adoptive","pos":"adjective","rank":5925,"meaning":"收养关系的；采用的","translation":"收养关系的；采用的","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f4d","word":"ancestral","pos":"adjective","rank":5926,"meaning":"祖先的；祖传的","translation":"祖先的；祖传的","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c86","word":"congratulation","pos":"noun","rank":5927,"meaning":"祝词；贺辞","translation":"祝词；贺辞","flags":[],"action":"keep","score":0}
+{"id":"57067be7a172044907c63201","word":"diction","pos":"noun","rank":5928,"meaning":"措辞；用语；言语","translation":"措辞；用语；言语","flags":[],"action":"keep","score":0}
+{"id":"57067beaa172044907c632b3","word":"ejection","pos":"noun","rank":5929,"meaning":"喷出；排出物","translation":"喷出；排出物","flags":[],"action":"keep","score":0}
+{"id":"57067bfaa172044907c637e6","word":"mutter","pos":"noun","rank":5930,"meaning":"咕哝；嘀咕","translation":"咕哝；嘀咕 咕哝；嘀咕","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dc3","word":"productivity","pos":"noun","rank":5931,"meaning":"生产力","translation":"生产力","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630fc","word":"radiate","pos":"verb","rank":5932,"meaning":"放射；辐射；传播","translation":"放射；辐射；传播","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c63078","word":"unqualified","pos":"adjective","rank":5933,"meaning":"不合格的；无资格的；没限制的","translation":"不合格的；无资格的；没限制的","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62fde","word":"absolve","pos":"verb","rank":5934,"meaning":"宣布免除","translation":"宣布免除","flags":[],"action":"keep","score":0}
+{"id":"57067beba172044907c63336","word":"acknowledgement","pos":"noun","rank":5935,"meaning":"承认；确认；竧","translation":"承认；确认；竧","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f49","word":"adequately","pos":"adverb","rank":5936,"meaning":"充分地","translation":"充分地","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f6a","word":"deduce","pos":"verb","rank":5937,"meaning":"推论；演绎出","translation":"推论；演绎出","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c6302e","word":"laughable","pos":"adjective","rank":5938,"meaning":"可笑的；有趣的","translation":"可笑的；有趣的","flags":[],"action":"keep","score":0}
+{"id":"57067bdda172044907c62e83","word":"marginal","pos":"adjective","rank":5939,"meaning":"记在页边的；边缘的；边际的","translation":"记在页边的；边缘的；边际的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dc4","word":"profess","pos":"verb","rank":5940,"meaning":"表示","translation":"表示","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c60354","word":"buy","pos":"verb","rank":3261,"meaning":"买","translation":"买 购买；买卖","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60208","word":"by","pos":"preposition","rank":3262,"meaning":"在附近；在旁边；经","translation":"在附近；在旁边；经","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613cf","word":"cafe","pos":"noun","rank":3263,"meaning":"咖啡馆；小餐馆","translation":"咖啡馆；小餐馆","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a86","word":"cage","pos":"noun","rank":3264,"meaning":"笼；槛；(矿井)贯笼","translation":"笼；槛；(矿井)贯笼","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606b1","word":"cake","pos":"noun","rank":3265,"meaning":"蛋糕；饼；块","translation":"蛋糕；饼；块","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60248","word":"call","pos":"noun","rank":3266,"meaning":"喊声；叫声；命令","translation":"喊声；叫声；命令","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6062f","word":"camera","pos":"noun","rank":3267,"meaning":"照相机","translation":"照相机","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60714","word":"camp","pos":"noun","rank":3268,"meaning":"露营地；阵营","translation":"露营地；阵营 露营；扎营","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d98","word":"candle","pos":"noun","rank":3269,"meaning":"蜡烛","translation":"蜡烛 对着光检查","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e8","word":"cap","pos":"noun","rank":3270,"meaning":"帽子；军帽；(瓶)帽","translation":"帽子；军帽；(瓶)帽","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cc2","word":"captain","pos":"noun","rank":3271,"meaning":"队长；首领；船长","translation":"队长；首领；船长","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ff","word":"car","pos":"noun","rank":3272,"meaning":"汽车；小汽车；车辆","translation":"汽车；小汽车；车辆","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604be","word":"card","pos":"noun","rank":3273,"meaning":"纸牌；卡片","translation":"纸牌；卡片","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60274","word":"care","pos":"noun","rank":3274,"meaning":"注意；照料；烦恼","translation":"注意；照料；烦恼","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603cf","word":"careful","pos":"adjective","rank":3275,"meaning":"小心的；仔细的","translation":"小心的；仔细的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61350","word":"careless","pos":"adjective","rank":3276,"meaning":"粗心的；疏忽的","translation":"粗心的；疏忽的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a2","word":"carry","pos":"noun","rank":3277,"meaning":"进位；射程；运载","translation":"进位；射程；运载 携带","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60319","word":"case","pos":"noun","rank":3278,"meaning":"事；病例；案例","translation":"事；病例；案例","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d62","word":"castle","pos":"noun","rank":3279,"meaning":"城堡","translation":"城堡","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60313","word":"cause","pos":"noun","rank":3280,"meaning":"原因；导致某事发生的人或事；动机","translation":"原因；导致某事发生的人或事；动机","flags":["someone_placeholder:medium"],"action":"llm_rewrite","score":15}

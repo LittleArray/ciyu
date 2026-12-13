@@ -1,0 +1,20 @@
+{"id":"57067b8ea172044907c610a0","word":"amongst","pos":"preposition","rank":5044,"meaning":"在...中间；在...之中","translation":"在...中间；在...之中","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067bc3a172044907c624cc","word":"contradict","pos":"verb","rank":5589,"meaning":"同...矛盾；同...抵触","translation":"同...矛盾；同...抵触","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067bb1a172044907c61e63","word":"clothe","pos":"verb","rank":5694,"meaning":"给...穿衣；覆盖","translation":"给...穿衣；覆盖","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067bb1a172044907c61e35","word":"outnumber","pos":"verb","rank":5864,"meaning":"数目超过；比...多","translation":"数目超过；比...多","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067bd7a172044907c62b70","word":"amidst","pos":"preposition","rank":5866,"meaning":"在...当中","translation":"在...当中","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067bf8a172044907c636ed","word":"ventilate","pos":"verb","rank":5998,"meaning":"使通风；给...装通风设备","translation":"使通风；给...装通风设备","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067c24a172044907c647a8","word":"exemplify","pos":"verb","rank":6128,"meaning":"例证；例示；作为...例子","translation":"例证；例示；作为...例子","flags":["dup_punct:high","ellipsis_placeholder:medium"]}
+{"id":"57067b9da172044907c616ec","word":"Negro","pos":"noun","rank":2665,"meaning":"黑人","translation":"黑人","flags":["taboo:high","proper_noun:low"]}
+{"id":"57067ba1a172044907c61825","word":"Indian","pos":"adjective","rank":5274,"meaning":"印度的；印度人的；印第安人的","translation":"印度的；印度人的；印第安人的 印度人","flags":["taboo:high","proper_noun:low"]}
+{"id":"57067bc7a172044907c62689","word":"invalid","pos":"noun","rank":2210,"meaning":"病人；残废者","translation":"病人；残废者 有病的；残废的","flags":["taboo:high"]}
+{"id":"57067bc5a172044907c624fc","word":"disable","pos":"verb","rank":3037,"meaning":"使残废；使失去能力；丧失能力","translation":"使残废；使失去能力；丧失能力","flags":["taboo:high"]}
+{"id":"57067b6ea172044907c6047c","word":"fool","pos":"noun","rank":3549,"meaning":"愚人；白痴；莽汉","translation":"愚人；白痴；莽汉","flags":["taboo:high"]}
+{"id":"57067b8fa172044907c61121","word":"native","pos":"noun","rank":3850,"meaning":"本地人；土产；土人","translation":"本地人；土产；土人 本国的","flags":["taboo:high"]}
+{"id":"57067be0a172044907c62f10","word":"mutton","pos":"noun","rank":5632,"meaning":"羊肉；绵羊；女性生殖器","translation":"羊肉；绵羊；女性生殖器","flags":["taboo:high"]}
+{"id":"57067bd8a172044907c62c67","word":"contradictory","pos":"adjective","rank":5768,"meaning":"反驳的；反对的；抗辩的","translation":"反驳的；反对的；抗辩的 矛盾因素","flags":["jargon:medium","core_sense_missing:high"]}
+{"id":"57067b7da172044907c609a4","word":"imagination","pos":"noun","rank":1282,"meaning":"想象；空想；想象的事物","translation":"想象；空想；想象的事物","flags":["definitional_calque:medium","typo:high"]}
+{"id":"57067b69a172044907c60202","word":"could","pos":"verb","rank":3351,"meaning":"的过去式","translation":"的过去式","flags":["grammar_form_only:high"]}
+{"id":"57067b69a172044907c60282","word":"went","pos":"verb","rank":4500,"meaning":"的过去式","translation":"的过去式","flags":["grammar_form_only:high"]}
+{"id":"57067b6ea172044907c60469","word":"fell","pos":"verb","rank":4576,"meaning":"的过去式","translation":"的过去式 击倒；打倒(疾病等)；致于...死地","flags":["grammar_form_only:high"]}
+{"id":"57067b73a172044907c606ba","word":"issue","pos":"noun","rank":58,"meaning":"出版；发行；(报刊等)期","translation":"出版；发行；(报刊等)期","flags":["qualifier_paren:low","core_sense_missing:high"]}

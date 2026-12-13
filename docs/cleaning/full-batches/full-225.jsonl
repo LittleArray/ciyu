@@ -1,0 +1,20 @@
+{"id":"57067c34a172044907c64d09","word":"dad","pos":"noun","rank":4501,"meaning":"爸爸；爹爹","translation":"爸爸；爹爹","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64d05","word":"OK","pos":"interjection","rank":4502,"meaning":"好；对；行","translation":"好；对；行 好","flags":["pos_shape_adj:medium","proper_noun:low"],"action":"llm_rewrite","score":21}
+{"id":"57067b69a172044907c60285","word":"course","pos":"noun","rank":4503,"meaning":"过程；经过；进程","translation":"过程；经过；进程","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a3","word":"room","pos":"noun","rank":4504,"meaning":"房间；屋子；寓所","translation":"房间；屋子；寓所","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6026a","word":"try","pos":"noun","rank":4505,"meaning":"尝试","translation":"尝试 试；试图；努力","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6044d","word":"shit","pos":"verb","rank":4506,"meaning":"拉屎；对...胡扯；企图欺骗","translation":"拉屎；对...胡扯；企图欺骗","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c602a5","word":"world","pos":"noun","rank":4507,"meaning":"世界；...界；世事","translation":"世界；...界；世事","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c60272","word":"next","pos":"noun","rank":4508,"meaning":"下次的；其次的；与...连接","translation":"下次的；其次的；与...连接","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c602ca","word":"kill","pos":"verb","rank":4509,"meaning":"杀死；毁掉；杀伤","translation":"杀死；毁掉；杀伤","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a1","word":"head","pos":"noun","rank":4510,"meaning":"头；头脑；领袖","translation":"头；头脑；领袖","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6029c","word":"pretty","pos":"adjective","rank":4511,"meaning":"漂亮的；可爱的；优美的","translation":"漂亮的；可爱的；优美的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b0","word":"minute","pos":"noun","rank":4512,"meaning":"分；分钟；片刻","translation":"分；分钟；片刻","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6056b","word":"fuck","pos":"verb","rank":4513,"meaning":"性交","translation":"性交 欺骗；利用；诅咒","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602dd","word":"hand","pos":"noun","rank":4514,"meaning":"手；掌管；协助","translation":"手；掌管；协助","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ef","word":"play","pos":"noun","rank":4515,"meaning":"游戏；比赛；运动","translation":"游戏；比赛；运动","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b3","word":"live","pos":"adjective","rank":4516,"meaning":"活的；生动的；精力充沛的","translation":"活的；生动的；精力充沛的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6033e","word":"school","pos":"noun","rank":4517,"meaning":"学校；学院；学习","translation":"学校；学院；学习","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602c3","word":"saying","pos":"noun","rank":4518,"meaning":"话；谚语","translation":"话；谚语","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602e1","word":"actually","pos":"adverb","rank":4519,"meaning":"实际上；事实上；竟然","translation":"实际上；事实上；竟然","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602c9","word":"thinking","pos":"noun","rank":4520,"meaning":"思想","translation":"思想","flags":[],"action":"keep","score":0}

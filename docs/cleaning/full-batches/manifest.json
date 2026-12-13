@@ -1,0 +1,2474 @@
+[
+  {
+    "name": "full-000",
+    "path": "docs/cleaning/full-batches/full-000.jsonl",
+    "out": "docs/cleaning/full-results/full-000.json",
+    "count": 20,
+    "rankStart": 1,
+    "rankEnd": 20
+  },
+  {
+    "name": "full-001",
+    "path": "docs/cleaning/full-batches/full-001.jsonl",
+    "out": "docs/cleaning/full-results/full-001.json",
+    "count": 20,
+    "rankStart": 21,
+    "rankEnd": 40
+  },
+  {
+    "name": "full-002",
+    "path": "docs/cleaning/full-batches/full-002.jsonl",
+    "out": "docs/cleaning/full-results/full-002.json",
+    "count": 20,
+    "rankStart": 41,
+    "rankEnd": 60
+  },
+  {
+    "name": "full-003",
+    "path": "docs/cleaning/full-batches/full-003.jsonl",
+    "out": "docs/cleaning/full-results/full-003.json",
+    "count": 20,
+    "rankStart": 61,
+    "rankEnd": 80
+  },
+  {
+    "name": "full-004",
+    "path": "docs/cleaning/full-batches/full-004.jsonl",
+    "out": "docs/cleaning/full-results/full-004.json",
+    "count": 20,
+    "rankStart": 81,
+    "rankEnd": 100
+  },
+  {
+    "name": "full-005",
+    "path": "docs/cleaning/full-batches/full-005.jsonl",
+    "out": "docs/cleaning/full-results/full-005.json",
+    "count": 20,
+    "rankStart": 101,
+    "rankEnd": 120
+  },
+  {
+    "name": "full-006",
+    "path": "docs/cleaning/full-batches/full-006.jsonl",
+    "out": "docs/cleaning/full-results/full-006.json",
+    "count": 20,
+    "rankStart": 121,
+    "rankEnd": 140
+  },
+  {
+    "name": "full-007",
+    "path": "docs/cleaning/full-batches/full-007.jsonl",
+    "out": "docs/cleaning/full-results/full-007.json",
+    "count": 20,
+    "rankStart": 141,
+    "rankEnd": 160
+  },
+  {
+    "name": "full-008",
+    "path": "docs/cleaning/full-batches/full-008.jsonl",
+    "out": "docs/cleaning/full-results/full-008.json",
+    "count": 20,
+    "rankStart": 161,
+    "rankEnd": 180
+  },
+  {
+    "name": "full-009",
+    "path": "docs/cleaning/full-batches/full-009.jsonl",
+    "out": "docs/cleaning/full-results/full-009.json",
+    "count": 20,
+    "rankStart": 181,
+    "rankEnd": 200
+  },
+  {
+    "name": "full-010",
+    "path": "docs/cleaning/full-batches/full-010.jsonl",
+    "out": "docs/cleaning/full-results/full-010.json",
+    "count": 20,
+    "rankStart": 201,
+    "rankEnd": 220
+  },
+  {
+    "name": "full-011",
+    "path": "docs/cleaning/full-batches/full-011.jsonl",
+    "out": "docs/cleaning/full-results/full-011.json",
+    "count": 20,
+    "rankStart": 221,
+    "rankEnd": 240
+  },
+  {
+    "name": "full-012",
+    "path": "docs/cleaning/full-batches/full-012.jsonl",
+    "out": "docs/cleaning/full-results/full-012.json",
+    "count": 20,
+    "rankStart": 241,
+    "rankEnd": 260
+  },
+  {
+    "name": "full-013",
+    "path": "docs/cleaning/full-batches/full-013.jsonl",
+    "out": "docs/cleaning/full-results/full-013.json",
+    "count": 20,
+    "rankStart": 261,
+    "rankEnd": 280
+  },
+  {
+    "name": "full-014",
+    "path": "docs/cleaning/full-batches/full-014.jsonl",
+    "out": "docs/cleaning/full-results/full-014.json",
+    "count": 20,
+    "rankStart": 281,
+    "rankEnd": 300
+  },
+  {
+    "name": "full-015",
+    "path": "docs/cleaning/full-batches/full-015.jsonl",
+    "out": "docs/cleaning/full-results/full-015.json",
+    "count": 20,
+    "rankStart": 301,
+    "rankEnd": 320
+  },
+  {
+    "name": "full-016",
+    "path": "docs/cleaning/full-batches/full-016.jsonl",
+    "out": "docs/cleaning/full-results/full-016.json",
+    "count": 20,
+    "rankStart": 321,
+    "rankEnd": 340
+  },
+  {
+    "name": "full-017",
+    "path": "docs/cleaning/full-batches/full-017.jsonl",
+    "out": "docs/cleaning/full-results/full-017.json",
+    "count": 20,
+    "rankStart": 341,
+    "rankEnd": 360
+  },
+  {
+    "name": "full-018",
+    "path": "docs/cleaning/full-batches/full-018.jsonl",
+    "out": "docs/cleaning/full-results/full-018.json",
+    "count": 20,
+    "rankStart": 361,
+    "rankEnd": 380
+  },
+  {
+    "name": "full-019",
+    "path": "docs/cleaning/full-batches/full-019.jsonl",
+    "out": "docs/cleaning/full-results/full-019.json",
+    "count": 20,
+    "rankStart": 381,
+    "rankEnd": 400
+  },
+  {
+    "name": "full-020",
+    "path": "docs/cleaning/full-batches/full-020.jsonl",
+    "out": "docs/cleaning/full-results/full-020.json",
+    "count": 20,
+    "rankStart": 401,
+    "rankEnd": 420
+  },
+  {
+    "name": "full-021",
+    "path": "docs/cleaning/full-batches/full-021.jsonl",
+    "out": "docs/cleaning/full-results/full-021.json",
+    "count": 20,
+    "rankStart": 421,
+    "rankEnd": 440
+  },
+  {
+    "name": "full-022",
+    "path": "docs/cleaning/full-batches/full-022.jsonl",
+    "out": "docs/cleaning/full-results/full-022.json",
+    "count": 20,
+    "rankStart": 441,
+    "rankEnd": 460
+  },
+  {
+    "name": "full-023",
+    "path": "docs/cleaning/full-batches/full-023.jsonl",
+    "out": "docs/cleaning/full-results/full-023.json",
+    "count": 20,
+    "rankStart": 461,
+    "rankEnd": 480
+  },
+  {
+    "name": "full-024",
+    "path": "docs/cleaning/full-batches/full-024.jsonl",
+    "out": "docs/cleaning/full-results/full-024.json",
+    "count": 20,
+    "rankStart": 481,
+    "rankEnd": 500
+  },
+  {
+    "name": "full-025",
+    "path": "docs/cleaning/full-batches/full-025.jsonl",
+    "out": "docs/cleaning/full-results/full-025.json",
+    "count": 20,
+    "rankStart": 501,
+    "rankEnd": 520
+  },
+  {
+    "name": "full-026",
+    "path": "docs/cleaning/full-batches/full-026.jsonl",
+    "out": "docs/cleaning/full-results/full-026.json",
+    "count": 20,
+    "rankStart": 521,
+    "rankEnd": 540
+  },
+  {
+    "name": "full-027",
+    "path": "docs/cleaning/full-batches/full-027.jsonl",
+    "out": "docs/cleaning/full-results/full-027.json",
+    "count": 20,
+    "rankStart": 541,
+    "rankEnd": 560
+  },
+  {
+    "name": "full-028",
+    "path": "docs/cleaning/full-batches/full-028.jsonl",
+    "out": "docs/cleaning/full-results/full-028.json",
+    "count": 20,
+    "rankStart": 561,
+    "rankEnd": 580
+  },
+  {
+    "name": "full-029",
+    "path": "docs/cleaning/full-batches/full-029.jsonl",
+    "out": "docs/cleaning/full-results/full-029.json",
+    "count": 20,
+    "rankStart": 581,
+    "rankEnd": 600
+  },
+  {
+    "name": "full-030",
+    "path": "docs/cleaning/full-batches/full-030.jsonl",
+    "out": "docs/cleaning/full-results/full-030.json",
+    "count": 20,
+    "rankStart": 601,
+    "rankEnd": 620
+  },
+  {
+    "name": "full-031",
+    "path": "docs/cleaning/full-batches/full-031.jsonl",
+    "out": "docs/cleaning/full-results/full-031.json",
+    "count": 20,
+    "rankStart": 621,
+    "rankEnd": 640
+  },
+  {
+    "name": "full-032",
+    "path": "docs/cleaning/full-batches/full-032.jsonl",
+    "out": "docs/cleaning/full-results/full-032.json",
+    "count": 20,
+    "rankStart": 641,
+    "rankEnd": 660
+  },
+  {
+    "name": "full-033",
+    "path": "docs/cleaning/full-batches/full-033.jsonl",
+    "out": "docs/cleaning/full-results/full-033.json",
+    "count": 20,
+    "rankStart": 661,
+    "rankEnd": 680
+  },
+  {
+    "name": "full-034",
+    "path": "docs/cleaning/full-batches/full-034.jsonl",
+    "out": "docs/cleaning/full-results/full-034.json",
+    "count": 20,
+    "rankStart": 681,
+    "rankEnd": 700
+  },
+  {
+    "name": "full-035",
+    "path": "docs/cleaning/full-batches/full-035.jsonl",
+    "out": "docs/cleaning/full-results/full-035.json",
+    "count": 20,
+    "rankStart": 701,
+    "rankEnd": 720
+  },
+  {
+    "name": "full-036",
+    "path": "docs/cleaning/full-batches/full-036.jsonl",
+    "out": "docs/cleaning/full-results/full-036.json",
+    "count": 20,
+    "rankStart": 721,
+    "rankEnd": 740
+  },
+  {
+    "name": "full-037",
+    "path": "docs/cleaning/full-batches/full-037.jsonl",
+    "out": "docs/cleaning/full-results/full-037.json",
+    "count": 20,
+    "rankStart": 741,
+    "rankEnd": 760
+  },
+  {
+    "name": "full-038",
+    "path": "docs/cleaning/full-batches/full-038.jsonl",
+    "out": "docs/cleaning/full-results/full-038.json",
+    "count": 20,
+    "rankStart": 761,
+    "rankEnd": 780
+  },
+  {
+    "name": "full-039",
+    "path": "docs/cleaning/full-batches/full-039.jsonl",
+    "out": "docs/cleaning/full-results/full-039.json",
+    "count": 20,
+    "rankStart": 781,
+    "rankEnd": 800
+  },
+  {
+    "name": "full-040",
+    "path": "docs/cleaning/full-batches/full-040.jsonl",
+    "out": "docs/cleaning/full-results/full-040.json",
+    "count": 20,
+    "rankStart": 801,
+    "rankEnd": 820
+  },
+  {
+    "name": "full-041",
+    "path": "docs/cleaning/full-batches/full-041.jsonl",
+    "out": "docs/cleaning/full-results/full-041.json",
+    "count": 20,
+    "rankStart": 821,
+    "rankEnd": 840
+  },
+  {
+    "name": "full-042",
+    "path": "docs/cleaning/full-batches/full-042.jsonl",
+    "out": "docs/cleaning/full-results/full-042.json",
+    "count": 20,
+    "rankStart": 841,
+    "rankEnd": 860
+  },
+  {
+    "name": "full-043",
+    "path": "docs/cleaning/full-batches/full-043.jsonl",
+    "out": "docs/cleaning/full-results/full-043.json",
+    "count": 20,
+    "rankStart": 861,
+    "rankEnd": 880
+  },
+  {
+    "name": "full-044",
+    "path": "docs/cleaning/full-batches/full-044.jsonl",
+    "out": "docs/cleaning/full-results/full-044.json",
+    "count": 20,
+    "rankStart": 881,
+    "rankEnd": 900
+  },
+  {
+    "name": "full-045",
+    "path": "docs/cleaning/full-batches/full-045.jsonl",
+    "out": "docs/cleaning/full-results/full-045.json",
+    "count": 20,
+    "rankStart": 901,
+    "rankEnd": 920
+  },
+  {
+    "name": "full-046",
+    "path": "docs/cleaning/full-batches/full-046.jsonl",
+    "out": "docs/cleaning/full-results/full-046.json",
+    "count": 20,
+    "rankStart": 921,
+    "rankEnd": 940
+  },
+  {
+    "name": "full-047",
+    "path": "docs/cleaning/full-batches/full-047.jsonl",
+    "out": "docs/cleaning/full-results/full-047.json",
+    "count": 20,
+    "rankStart": 941,
+    "rankEnd": 960
+  },
+  {
+    "name": "full-048",
+    "path": "docs/cleaning/full-batches/full-048.jsonl",
+    "out": "docs/cleaning/full-results/full-048.json",
+    "count": 20,
+    "rankStart": 961,
+    "rankEnd": 980
+  },
+  {
+    "name": "full-049",
+    "path": "docs/cleaning/full-batches/full-049.jsonl",
+    "out": "docs/cleaning/full-results/full-049.json",
+    "count": 20,
+    "rankStart": 981,
+    "rankEnd": 1000
+  },
+  {
+    "name": "full-050",
+    "path": "docs/cleaning/full-batches/full-050.jsonl",
+    "out": "docs/cleaning/full-results/full-050.json",
+    "count": 20,
+    "rankStart": 1001,
+    "rankEnd": 1020
+  },
+  {
+    "name": "full-051",
+    "path": "docs/cleaning/full-batches/full-051.jsonl",
+    "out": "docs/cleaning/full-results/full-051.json",
+    "count": 20,
+    "rankStart": 1021,
+    "rankEnd": 1040
+  },
+  {
+    "name": "full-052",
+    "path": "docs/cleaning/full-batches/full-052.jsonl",
+    "out": "docs/cleaning/full-results/full-052.json",
+    "count": 20,
+    "rankStart": 1041,
+    "rankEnd": 1060
+  },
+  {
+    "name": "full-053",
+    "path": "docs/cleaning/full-batches/full-053.jsonl",
+    "out": "docs/cleaning/full-results/full-053.json",
+    "count": 20,
+    "rankStart": 1061,
+    "rankEnd": 1080
+  },
+  {
+    "name": "full-054",
+    "path": "docs/cleaning/full-batches/full-054.jsonl",
+    "out": "docs/cleaning/full-results/full-054.json",
+    "count": 20,
+    "rankStart": 1081,
+    "rankEnd": 1100
+  },
+  {
+    "name": "full-055",
+    "path": "docs/cleaning/full-batches/full-055.jsonl",
+    "out": "docs/cleaning/full-results/full-055.json",
+    "count": 20,
+    "rankStart": 1101,
+    "rankEnd": 1120
+  },
+  {
+    "name": "full-056",
+    "path": "docs/cleaning/full-batches/full-056.jsonl",
+    "out": "docs/cleaning/full-results/full-056.json",
+    "count": 20,
+    "rankStart": 1121,
+    "rankEnd": 1140
+  },
+  {
+    "name": "full-057",
+    "path": "docs/cleaning/full-batches/full-057.jsonl",
+    "out": "docs/cleaning/full-results/full-057.json",
+    "count": 20,
+    "rankStart": 1141,
+    "rankEnd": 1160
+  },
+  {
+    "name": "full-058",
+    "path": "docs/cleaning/full-batches/full-058.jsonl",
+    "out": "docs/cleaning/full-results/full-058.json",
+    "count": 20,
+    "rankStart": 1161,
+    "rankEnd": 1180
+  },
+  {
+    "name": "full-059",
+    "path": "docs/cleaning/full-batches/full-059.jsonl",
+    "out": "docs/cleaning/full-results/full-059.json",
+    "count": 20,
+    "rankStart": 1181,
+    "rankEnd": 1200
+  },
+  {
+    "name": "full-060",
+    "path": "docs/cleaning/full-batches/full-060.jsonl",
+    "out": "docs/cleaning/full-results/full-060.json",
+    "count": 20,
+    "rankStart": 1201,
+    "rankEnd": 1220
+  },
+  {
+    "name": "full-061",
+    "path": "docs/cleaning/full-batches/full-061.jsonl",
+    "out": "docs/cleaning/full-results/full-061.json",
+    "count": 20,
+    "rankStart": 1221,
+    "rankEnd": 1240
+  },
+  {
+    "name": "full-062",
+    "path": "docs/cleaning/full-batches/full-062.jsonl",
+    "out": "docs/cleaning/full-results/full-062.json",
+    "count": 20,
+    "rankStart": 1241,
+    "rankEnd": 1260
+  },
+  {
+    "name": "full-063",
+    "path": "docs/cleaning/full-batches/full-063.jsonl",
+    "out": "docs/cleaning/full-results/full-063.json",
+    "count": 20,
+    "rankStart": 1261,
+    "rankEnd": 1280
+  },
+  {
+    "name": "full-064",
+    "path": "docs/cleaning/full-batches/full-064.jsonl",
+    "out": "docs/cleaning/full-results/full-064.json",
+    "count": 20,
+    "rankStart": 1281,
+    "rankEnd": 1300
+  },
+  {
+    "name": "full-065",
+    "path": "docs/cleaning/full-batches/full-065.jsonl",
+    "out": "docs/cleaning/full-results/full-065.json",
+    "count": 20,
+    "rankStart": 1301,
+    "rankEnd": 1320
+  },
+  {
+    "name": "full-066",
+    "path": "docs/cleaning/full-batches/full-066.jsonl",
+    "out": "docs/cleaning/full-results/full-066.json",
+    "count": 20,
+    "rankStart": 1321,
+    "rankEnd": 1340
+  },
+  {
+    "name": "full-067",
+    "path": "docs/cleaning/full-batches/full-067.jsonl",
+    "out": "docs/cleaning/full-results/full-067.json",
+    "count": 20,
+    "rankStart": 1341,
+    "rankEnd": 1360
+  },
+  {
+    "name": "full-068",
+    "path": "docs/cleaning/full-batches/full-068.jsonl",
+    "out": "docs/cleaning/full-results/full-068.json",
+    "count": 20,
+    "rankStart": 1361,
+    "rankEnd": 1380
+  },
+  {
+    "name": "full-069",
+    "path": "docs/cleaning/full-batches/full-069.jsonl",
+    "out": "docs/cleaning/full-results/full-069.json",
+    "count": 20,
+    "rankStart": 1381,
+    "rankEnd": 1400
+  },
+  {
+    "name": "full-070",
+    "path": "docs/cleaning/full-batches/full-070.jsonl",
+    "out": "docs/cleaning/full-results/full-070.json",
+    "count": 20,
+    "rankStart": 1401,
+    "rankEnd": 1420
+  },
+  {
+    "name": "full-071",
+    "path": "docs/cleaning/full-batches/full-071.jsonl",
+    "out": "docs/cleaning/full-results/full-071.json",
+    "count": 20,
+    "rankStart": 1421,
+    "rankEnd": 1440
+  },
+  {
+    "name": "full-072",
+    "path": "docs/cleaning/full-batches/full-072.jsonl",
+    "out": "docs/cleaning/full-results/full-072.json",
+    "count": 20,
+    "rankStart": 1441,
+    "rankEnd": 1460
+  },
+  {
+    "name": "full-073",
+    "path": "docs/cleaning/full-batches/full-073.jsonl",
+    "out": "docs/cleaning/full-results/full-073.json",
+    "count": 20,
+    "rankStart": 1461,
+    "rankEnd": 1480
+  },
+  {
+    "name": "full-074",
+    "path": "docs/cleaning/full-batches/full-074.jsonl",
+    "out": "docs/cleaning/full-results/full-074.json",
+    "count": 20,
+    "rankStart": 1481,
+    "rankEnd": 1500
+  },
+  {
+    "name": "full-075",
+    "path": "docs/cleaning/full-batches/full-075.jsonl",
+    "out": "docs/cleaning/full-results/full-075.json",
+    "count": 20,
+    "rankStart": 1501,
+    "rankEnd": 1520
+  },
+  {
+    "name": "full-076",
+    "path": "docs/cleaning/full-batches/full-076.jsonl",
+    "out": "docs/cleaning/full-results/full-076.json",
+    "count": 20,
+    "rankStart": 1521,
+    "rankEnd": 1540
+  },
+  {
+    "name": "full-077",
+    "path": "docs/cleaning/full-batches/full-077.jsonl",
+    "out": "docs/cleaning/full-results/full-077.json",
+    "count": 20,
+    "rankStart": 1541,
+    "rankEnd": 1560
+  },
+  {
+    "name": "full-078",
+    "path": "docs/cleaning/full-batches/full-078.jsonl",
+    "out": "docs/cleaning/full-results/full-078.json",
+    "count": 20,
+    "rankStart": 1561,
+    "rankEnd": 1580
+  },
+  {
+    "name": "full-079",
+    "path": "docs/cleaning/full-batches/full-079.jsonl",
+    "out": "docs/cleaning/full-results/full-079.json",
+    "count": 20,
+    "rankStart": 1581,
+    "rankEnd": 1600
+  },
+  {
+    "name": "full-080",
+    "path": "docs/cleaning/full-batches/full-080.jsonl",
+    "out": "docs/cleaning/full-results/full-080.json",
+    "count": 20,
+    "rankStart": 1601,
+    "rankEnd": 1620
+  },
+  {
+    "name": "full-081",
+    "path": "docs/cleaning/full-batches/full-081.jsonl",
+    "out": "docs/cleaning/full-results/full-081.json",
+    "count": 20,
+    "rankStart": 1621,
+    "rankEnd": 1640
+  },
+  {
+    "name": "full-082",
+    "path": "docs/cleaning/full-batches/full-082.jsonl",
+    "out": "docs/cleaning/full-results/full-082.json",
+    "count": 20,
+    "rankStart": 1641,
+    "rankEnd": 1660
+  },
+  {
+    "name": "full-083",
+    "path": "docs/cleaning/full-batches/full-083.jsonl",
+    "out": "docs/cleaning/full-results/full-083.json",
+    "count": 20,
+    "rankStart": 1661,
+    "rankEnd": 1680
+  },
+  {
+    "name": "full-084",
+    "path": "docs/cleaning/full-batches/full-084.jsonl",
+    "out": "docs/cleaning/full-results/full-084.json",
+    "count": 20,
+    "rankStart": 1681,
+    "rankEnd": 1700
+  },
+  {
+    "name": "full-085",
+    "path": "docs/cleaning/full-batches/full-085.jsonl",
+    "out": "docs/cleaning/full-results/full-085.json",
+    "count": 20,
+    "rankStart": 1701,
+    "rankEnd": 1720
+  },
+  {
+    "name": "full-086",
+    "path": "docs/cleaning/full-batches/full-086.jsonl",
+    "out": "docs/cleaning/full-results/full-086.json",
+    "count": 20,
+    "rankStart": 1721,
+    "rankEnd": 1740
+  },
+  {
+    "name": "full-087",
+    "path": "docs/cleaning/full-batches/full-087.jsonl",
+    "out": "docs/cleaning/full-results/full-087.json",
+    "count": 20,
+    "rankStart": 1741,
+    "rankEnd": 1760
+  },
+  {
+    "name": "full-088",
+    "path": "docs/cleaning/full-batches/full-088.jsonl",
+    "out": "docs/cleaning/full-results/full-088.json",
+    "count": 20,
+    "rankStart": 1761,
+    "rankEnd": 1780
+  },
+  {
+    "name": "full-089",
+    "path": "docs/cleaning/full-batches/full-089.jsonl",
+    "out": "docs/cleaning/full-results/full-089.json",
+    "count": 20,
+    "rankStart": 1781,
+    "rankEnd": 1800
+  },
+  {
+    "name": "full-090",
+    "path": "docs/cleaning/full-batches/full-090.jsonl",
+    "out": "docs/cleaning/full-results/full-090.json",
+    "count": 20,
+    "rankStart": 1801,
+    "rankEnd": 1820
+  },
+  {
+    "name": "full-091",
+    "path": "docs/cleaning/full-batches/full-091.jsonl",
+    "out": "docs/cleaning/full-results/full-091.json",
+    "count": 20,
+    "rankStart": 1821,
+    "rankEnd": 1840
+  },
+  {
+    "name": "full-092",
+    "path": "docs/cleaning/full-batches/full-092.jsonl",
+    "out": "docs/cleaning/full-results/full-092.json",
+    "count": 20,
+    "rankStart": 1841,
+    "rankEnd": 1860
+  },
+  {
+    "name": "full-093",
+    "path": "docs/cleaning/full-batches/full-093.jsonl",
+    "out": "docs/cleaning/full-results/full-093.json",
+    "count": 20,
+    "rankStart": 1861,
+    "rankEnd": 1880
+  },
+  {
+    "name": "full-094",
+    "path": "docs/cleaning/full-batches/full-094.jsonl",
+    "out": "docs/cleaning/full-results/full-094.json",
+    "count": 20,
+    "rankStart": 1881,
+    "rankEnd": 1900
+  },
+  {
+    "name": "full-095",
+    "path": "docs/cleaning/full-batches/full-095.jsonl",
+    "out": "docs/cleaning/full-results/full-095.json",
+    "count": 20,
+    "rankStart": 1901,
+    "rankEnd": 1920
+  },
+  {
+    "name": "full-096",
+    "path": "docs/cleaning/full-batches/full-096.jsonl",
+    "out": "docs/cleaning/full-results/full-096.json",
+    "count": 20,
+    "rankStart": 1921,
+    "rankEnd": 1940
+  },
+  {
+    "name": "full-097",
+    "path": "docs/cleaning/full-batches/full-097.jsonl",
+    "out": "docs/cleaning/full-results/full-097.json",
+    "count": 20,
+    "rankStart": 1941,
+    "rankEnd": 1960
+  },
+  {
+    "name": "full-098",
+    "path": "docs/cleaning/full-batches/full-098.jsonl",
+    "out": "docs/cleaning/full-results/full-098.json",
+    "count": 20,
+    "rankStart": 1961,
+    "rankEnd": 1980
+  },
+  {
+    "name": "full-099",
+    "path": "docs/cleaning/full-batches/full-099.jsonl",
+    "out": "docs/cleaning/full-results/full-099.json",
+    "count": 20,
+    "rankStart": 1981,
+    "rankEnd": 2000
+  },
+  {
+    "name": "full-100",
+    "path": "docs/cleaning/full-batches/full-100.jsonl",
+    "out": "docs/cleaning/full-results/full-100.json",
+    "count": 20,
+    "rankStart": 2001,
+    "rankEnd": 2020
+  },
+  {
+    "name": "full-101",
+    "path": "docs/cleaning/full-batches/full-101.jsonl",
+    "out": "docs/cleaning/full-results/full-101.json",
+    "count": 20,
+    "rankStart": 2021,
+    "rankEnd": 2040
+  },
+  {
+    "name": "full-102",
+    "path": "docs/cleaning/full-batches/full-102.jsonl",
+    "out": "docs/cleaning/full-results/full-102.json",
+    "count": 20,
+    "rankStart": 2041,
+    "rankEnd": 2060
+  },
+  {
+    "name": "full-103",
+    "path": "docs/cleaning/full-batches/full-103.jsonl",
+    "out": "docs/cleaning/full-results/full-103.json",
+    "count": 20,
+    "rankStart": 2061,
+    "rankEnd": 2080
+  },
+  {
+    "name": "full-104",
+    "path": "docs/cleaning/full-batches/full-104.jsonl",
+    "out": "docs/cleaning/full-results/full-104.json",
+    "count": 20,
+    "rankStart": 2081,
+    "rankEnd": 2100
+  },
+  {
+    "name": "full-105",
+    "path": "docs/cleaning/full-batches/full-105.jsonl",
+    "out": "docs/cleaning/full-results/full-105.json",
+    "count": 20,
+    "rankStart": 2101,
+    "rankEnd": 2120
+  },
+  {
+    "name": "full-106",
+    "path": "docs/cleaning/full-batches/full-106.jsonl",
+    "out": "docs/cleaning/full-results/full-106.json",
+    "count": 20,
+    "rankStart": 2121,
+    "rankEnd": 2140
+  },
+  {
+    "name": "full-107",
+    "path": "docs/cleaning/full-batches/full-107.jsonl",
+    "out": "docs/cleaning/full-results/full-107.json",
+    "count": 20,
+    "rankStart": 2141,
+    "rankEnd": 2160
+  },
+  {
+    "name": "full-108",
+    "path": "docs/cleaning/full-batches/full-108.jsonl",
+    "out": "docs/cleaning/full-results/full-108.json",
+    "count": 20,
+    "rankStart": 2161,
+    "rankEnd": 2180
+  },
+  {
+    "name": "full-109",
+    "path": "docs/cleaning/full-batches/full-109.jsonl",
+    "out": "docs/cleaning/full-results/full-109.json",
+    "count": 20,
+    "rankStart": 2181,
+    "rankEnd": 2200
+  },
+  {
+    "name": "full-110",
+    "path": "docs/cleaning/full-batches/full-110.jsonl",
+    "out": "docs/cleaning/full-results/full-110.json",
+    "count": 20,
+    "rankStart": 2201,
+    "rankEnd": 2220
+  },
+  {
+    "name": "full-111",
+    "path": "docs/cleaning/full-batches/full-111.jsonl",
+    "out": "docs/cleaning/full-results/full-111.json",
+    "count": 20,
+    "rankStart": 2221,
+    "rankEnd": 2240
+  },
+  {
+    "name": "full-112",
+    "path": "docs/cleaning/full-batches/full-112.jsonl",
+    "out": "docs/cleaning/full-results/full-112.json",
+    "count": 20,
+    "rankStart": 2241,
+    "rankEnd": 2260
+  },
+  {
+    "name": "full-113",
+    "path": "docs/cleaning/full-batches/full-113.jsonl",
+    "out": "docs/cleaning/full-results/full-113.json",
+    "count": 20,
+    "rankStart": 2261,
+    "rankEnd": 2280
+  },
+  {
+    "name": "full-114",
+    "path": "docs/cleaning/full-batches/full-114.jsonl",
+    "out": "docs/cleaning/full-results/full-114.json",
+    "count": 20,
+    "rankStart": 2281,
+    "rankEnd": 2300
+  },
+  {
+    "name": "full-115",
+    "path": "docs/cleaning/full-batches/full-115.jsonl",
+    "out": "docs/cleaning/full-results/full-115.json",
+    "count": 20,
+    "rankStart": 2301,
+    "rankEnd": 2320
+  },
+  {
+    "name": "full-116",
+    "path": "docs/cleaning/full-batches/full-116.jsonl",
+    "out": "docs/cleaning/full-results/full-116.json",
+    "count": 20,
+    "rankStart": 2321,
+    "rankEnd": 2340
+  },
+  {
+    "name": "full-117",
+    "path": "docs/cleaning/full-batches/full-117.jsonl",
+    "out": "docs/cleaning/full-results/full-117.json",
+    "count": 20,
+    "rankStart": 2341,
+    "rankEnd": 2360
+  },
+  {
+    "name": "full-118",
+    "path": "docs/cleaning/full-batches/full-118.jsonl",
+    "out": "docs/cleaning/full-results/full-118.json",
+    "count": 20,
+    "rankStart": 2361,
+    "rankEnd": 2380
+  },
+  {
+    "name": "full-119",
+    "path": "docs/cleaning/full-batches/full-119.jsonl",
+    "out": "docs/cleaning/full-results/full-119.json",
+    "count": 20,
+    "rankStart": 2381,
+    "rankEnd": 2400
+  },
+  {
+    "name": "full-120",
+    "path": "docs/cleaning/full-batches/full-120.jsonl",
+    "out": "docs/cleaning/full-results/full-120.json",
+    "count": 20,
+    "rankStart": 2401,
+    "rankEnd": 2420
+  },
+  {
+    "name": "full-121",
+    "path": "docs/cleaning/full-batches/full-121.jsonl",
+    "out": "docs/cleaning/full-results/full-121.json",
+    "count": 20,
+    "rankStart": 2421,
+    "rankEnd": 2440
+  },
+  {
+    "name": "full-122",
+    "path": "docs/cleaning/full-batches/full-122.jsonl",
+    "out": "docs/cleaning/full-results/full-122.json",
+    "count": 20,
+    "rankStart": 2441,
+    "rankEnd": 2460
+  },
+  {
+    "name": "full-123",
+    "path": "docs/cleaning/full-batches/full-123.jsonl",
+    "out": "docs/cleaning/full-results/full-123.json",
+    "count": 20,
+    "rankStart": 2461,
+    "rankEnd": 2480
+  },
+  {
+    "name": "full-124",
+    "path": "docs/cleaning/full-batches/full-124.jsonl",
+    "out": "docs/cleaning/full-results/full-124.json",
+    "count": 20,
+    "rankStart": 2481,
+    "rankEnd": 2500
+  },
+  {
+    "name": "full-125",
+    "path": "docs/cleaning/full-batches/full-125.jsonl",
+    "out": "docs/cleaning/full-results/full-125.json",
+    "count": 20,
+    "rankStart": 2501,
+    "rankEnd": 2520
+  },
+  {
+    "name": "full-126",
+    "path": "docs/cleaning/full-batches/full-126.jsonl",
+    "out": "docs/cleaning/full-results/full-126.json",
+    "count": 20,
+    "rankStart": 2521,
+    "rankEnd": 2540
+  },
+  {
+    "name": "full-127",
+    "path": "docs/cleaning/full-batches/full-127.jsonl",
+    "out": "docs/cleaning/full-results/full-127.json",
+    "count": 20,
+    "rankStart": 2541,
+    "rankEnd": 2560
+  },
+  {
+    "name": "full-128",
+    "path": "docs/cleaning/full-batches/full-128.jsonl",
+    "out": "docs/cleaning/full-results/full-128.json",
+    "count": 20,
+    "rankStart": 2561,
+    "rankEnd": 2580
+  },
+  {
+    "name": "full-129",
+    "path": "docs/cleaning/full-batches/full-129.jsonl",
+    "out": "docs/cleaning/full-results/full-129.json",
+    "count": 20,
+    "rankStart": 2581,
+    "rankEnd": 2600
+  },
+  {
+    "name": "full-130",
+    "path": "docs/cleaning/full-batches/full-130.jsonl",
+    "out": "docs/cleaning/full-results/full-130.json",
+    "count": 20,
+    "rankStart": 2601,
+    "rankEnd": 2620
+  },
+  {
+    "name": "full-131",
+    "path": "docs/cleaning/full-batches/full-131.jsonl",
+    "out": "docs/cleaning/full-results/full-131.json",
+    "count": 20,
+    "rankStart": 2621,
+    "rankEnd": 2640
+  },
+  {
+    "name": "full-132",
+    "path": "docs/cleaning/full-batches/full-132.jsonl",
+    "out": "docs/cleaning/full-results/full-132.json",
+    "count": 20,
+    "rankStart": 2641,
+    "rankEnd": 2660
+  },
+  {
+    "name": "full-133",
+    "path": "docs/cleaning/full-batches/full-133.jsonl",
+    "out": "docs/cleaning/full-results/full-133.json",
+    "count": 20,
+    "rankStart": 2661,
+    "rankEnd": 2680
+  },
+  {
+    "name": "full-134",
+    "path": "docs/cleaning/full-batches/full-134.jsonl",
+    "out": "docs/cleaning/full-results/full-134.json",
+    "count": 20,
+    "rankStart": 2681,
+    "rankEnd": 2700
+  },
+  {
+    "name": "full-135",
+    "path": "docs/cleaning/full-batches/full-135.jsonl",
+    "out": "docs/cleaning/full-results/full-135.json",
+    "count": 20,
+    "rankStart": 2701,
+    "rankEnd": 2720
+  },
+  {
+    "name": "full-136",
+    "path": "docs/cleaning/full-batches/full-136.jsonl",
+    "out": "docs/cleaning/full-results/full-136.json",
+    "count": 20,
+    "rankStart": 2721,
+    "rankEnd": 2740
+  },
+  {
+    "name": "full-137",
+    "path": "docs/cleaning/full-batches/full-137.jsonl",
+    "out": "docs/cleaning/full-results/full-137.json",
+    "count": 20,
+    "rankStart": 2741,
+    "rankEnd": 2760
+  },
+  {
+    "name": "full-138",
+    "path": "docs/cleaning/full-batches/full-138.jsonl",
+    "out": "docs/cleaning/full-results/full-138.json",
+    "count": 20,
+    "rankStart": 2761,
+    "rankEnd": 2780
+  },
+  {
+    "name": "full-139",
+    "path": "docs/cleaning/full-batches/full-139.jsonl",
+    "out": "docs/cleaning/full-results/full-139.json",
+    "count": 20,
+    "rankStart": 2781,
+    "rankEnd": 2800
+  },
+  {
+    "name": "full-140",
+    "path": "docs/cleaning/full-batches/full-140.jsonl",
+    "out": "docs/cleaning/full-results/full-140.json",
+    "count": 20,
+    "rankStart": 2801,
+    "rankEnd": 2820
+  },
+  {
+    "name": "full-141",
+    "path": "docs/cleaning/full-batches/full-141.jsonl",
+    "out": "docs/cleaning/full-results/full-141.json",
+    "count": 20,
+    "rankStart": 2821,
+    "rankEnd": 2840
+  },
+  {
+    "name": "full-142",
+    "path": "docs/cleaning/full-batches/full-142.jsonl",
+    "out": "docs/cleaning/full-results/full-142.json",
+    "count": 20,
+    "rankStart": 2841,
+    "rankEnd": 2860
+  },
+  {
+    "name": "full-143",
+    "path": "docs/cleaning/full-batches/full-143.jsonl",
+    "out": "docs/cleaning/full-results/full-143.json",
+    "count": 20,
+    "rankStart": 2861,
+    "rankEnd": 2880
+  },
+  {
+    "name": "full-144",
+    "path": "docs/cleaning/full-batches/full-144.jsonl",
+    "out": "docs/cleaning/full-results/full-144.json",
+    "count": 20,
+    "rankStart": 2881,
+    "rankEnd": 2900
+  },
+  {
+    "name": "full-145",
+    "path": "docs/cleaning/full-batches/full-145.jsonl",
+    "out": "docs/cleaning/full-results/full-145.json",
+    "count": 20,
+    "rankStart": 2901,
+    "rankEnd": 2920
+  },
+  {
+    "name": "full-146",
+    "path": "docs/cleaning/full-batches/full-146.jsonl",
+    "out": "docs/cleaning/full-results/full-146.json",
+    "count": 20,
+    "rankStart": 2921,
+    "rankEnd": 2940
+  },
+  {
+    "name": "full-147",
+    "path": "docs/cleaning/full-batches/full-147.jsonl",
+    "out": "docs/cleaning/full-results/full-147.json",
+    "count": 20,
+    "rankStart": 2941,
+    "rankEnd": 2960
+  },
+  {
+    "name": "full-148",
+    "path": "docs/cleaning/full-batches/full-148.jsonl",
+    "out": "docs/cleaning/full-results/full-148.json",
+    "count": 20,
+    "rankStart": 2961,
+    "rankEnd": 2980
+  },
+  {
+    "name": "full-149",
+    "path": "docs/cleaning/full-batches/full-149.jsonl",
+    "out": "docs/cleaning/full-results/full-149.json",
+    "count": 20,
+    "rankStart": 2981,
+    "rankEnd": 3000
+  },
+  {
+    "name": "full-150",
+    "path": "docs/cleaning/full-batches/full-150.jsonl",
+    "out": "docs/cleaning/full-results/full-150.json",
+    "count": 20,
+    "rankStart": 3001,
+    "rankEnd": 3020
+  },
+  {
+    "name": "full-151",
+    "path": "docs/cleaning/full-batches/full-151.jsonl",
+    "out": "docs/cleaning/full-results/full-151.json",
+    "count": 20,
+    "rankStart": 3021,
+    "rankEnd": 3040
+  },
+  {
+    "name": "full-152",
+    "path": "docs/cleaning/full-batches/full-152.jsonl",
+    "out": "docs/cleaning/full-results/full-152.json",
+    "count": 20,
+    "rankStart": 3041,
+    "rankEnd": 3060
+  },
+  {
+    "name": "full-153",
+    "path": "docs/cleaning/full-batches/full-153.jsonl",
+    "out": "docs/cleaning/full-results/full-153.json",
+    "count": 20,
+    "rankStart": 3061,
+    "rankEnd": 3080
+  },
+  {
+    "name": "full-154",
+    "path": "docs/cleaning/full-batches/full-154.jsonl",
+    "out": "docs/cleaning/full-results/full-154.json",
+    "count": 20,
+    "rankStart": 3081,
+    "rankEnd": 3100
+  },
+  {
+    "name": "full-155",
+    "path": "docs/cleaning/full-batches/full-155.jsonl",
+    "out": "docs/cleaning/full-results/full-155.json",
+    "count": 20,
+    "rankStart": 3101,
+    "rankEnd": 3120
+  },
+  {
+    "name": "full-156",
+    "path": "docs/cleaning/full-batches/full-156.jsonl",
+    "out": "docs/cleaning/full-results/full-156.json",
+    "count": 20,
+    "rankStart": 3121,
+    "rankEnd": 3140
+  },
+  {
+    "name": "full-157",
+    "path": "docs/cleaning/full-batches/full-157.jsonl",
+    "out": "docs/cleaning/full-results/full-157.json",
+    "count": 20,
+    "rankStart": 3141,
+    "rankEnd": 3160
+  },
+  {
+    "name": "full-158",
+    "path": "docs/cleaning/full-batches/full-158.jsonl",
+    "out": "docs/cleaning/full-results/full-158.json",
+    "count": 20,
+    "rankStart": 3161,
+    "rankEnd": 3180
+  },
+  {
+    "name": "full-159",
+    "path": "docs/cleaning/full-batches/full-159.jsonl",
+    "out": "docs/cleaning/full-results/full-159.json",
+    "count": 20,
+    "rankStart": 3181,
+    "rankEnd": 3200
+  },
+  {
+    "name": "full-160",
+    "path": "docs/cleaning/full-batches/full-160.jsonl",
+    "out": "docs/cleaning/full-results/full-160.json",
+    "count": 20,
+    "rankStart": 3201,
+    "rankEnd": 3220
+  },
+  {
+    "name": "full-161",
+    "path": "docs/cleaning/full-batches/full-161.jsonl",
+    "out": "docs/cleaning/full-results/full-161.json",
+    "count": 20,
+    "rankStart": 3221,
+    "rankEnd": 3240
+  },
+  {
+    "name": "full-162",
+    "path": "docs/cleaning/full-batches/full-162.jsonl",
+    "out": "docs/cleaning/full-results/full-162.json",
+    "count": 20,
+    "rankStart": 3241,
+    "rankEnd": 3260
+  },
+  {
+    "name": "full-163",
+    "path": "docs/cleaning/full-batches/full-163.jsonl",
+    "out": "docs/cleaning/full-results/full-163.json",
+    "count": 20,
+    "rankStart": 3261,
+    "rankEnd": 3280
+  },
+  {
+    "name": "full-164",
+    "path": "docs/cleaning/full-batches/full-164.jsonl",
+    "out": "docs/cleaning/full-results/full-164.json",
+    "count": 20,
+    "rankStart": 3281,
+    "rankEnd": 3300
+  },
+  {
+    "name": "full-165",
+    "path": "docs/cleaning/full-batches/full-165.jsonl",
+    "out": "docs/cleaning/full-results/full-165.json",
+    "count": 20,
+    "rankStart": 3301,
+    "rankEnd": 3320
+  },
+  {
+    "name": "full-166",
+    "path": "docs/cleaning/full-batches/full-166.jsonl",
+    "out": "docs/cleaning/full-results/full-166.json",
+    "count": 20,
+    "rankStart": 3321,
+    "rankEnd": 3340
+  },
+  {
+    "name": "full-167",
+    "path": "docs/cleaning/full-batches/full-167.jsonl",
+    "out": "docs/cleaning/full-results/full-167.json",
+    "count": 20,
+    "rankStart": 3341,
+    "rankEnd": 3360
+  },
+  {
+    "name": "full-168",
+    "path": "docs/cleaning/full-batches/full-168.jsonl",
+    "out": "docs/cleaning/full-results/full-168.json",
+    "count": 20,
+    "rankStart": 3361,
+    "rankEnd": 3380
+  },
+  {
+    "name": "full-169",
+    "path": "docs/cleaning/full-batches/full-169.jsonl",
+    "out": "docs/cleaning/full-results/full-169.json",
+    "count": 20,
+    "rankStart": 3381,
+    "rankEnd": 3400
+  },
+  {
+    "name": "full-170",
+    "path": "docs/cleaning/full-batches/full-170.jsonl",
+    "out": "docs/cleaning/full-results/full-170.json",
+    "count": 20,
+    "rankStart": 3401,
+    "rankEnd": 3420
+  },
+  {
+    "name": "full-171",
+    "path": "docs/cleaning/full-batches/full-171.jsonl",
+    "out": "docs/cleaning/full-results/full-171.json",
+    "count": 20,
+    "rankStart": 3421,
+    "rankEnd": 3440
+  },
+  {
+    "name": "full-172",
+    "path": "docs/cleaning/full-batches/full-172.jsonl",
+    "out": "docs/cleaning/full-results/full-172.json",
+    "count": 20,
+    "rankStart": 3441,
+    "rankEnd": 3460
+  },
+  {
+    "name": "full-173",
+    "path": "docs/cleaning/full-batches/full-173.jsonl",
+    "out": "docs/cleaning/full-results/full-173.json",
+    "count": 20,
+    "rankStart": 3461,
+    "rankEnd": 3480
+  },
+  {
+    "name": "full-174",
+    "path": "docs/cleaning/full-batches/full-174.jsonl",
+    "out": "docs/cleaning/full-results/full-174.json",
+    "count": 20,
+    "rankStart": 3481,
+    "rankEnd": 3500
+  },
+  {
+    "name": "full-175",
+    "path": "docs/cleaning/full-batches/full-175.jsonl",
+    "out": "docs/cleaning/full-results/full-175.json",
+    "count": 20,
+    "rankStart": 3501,
+    "rankEnd": 3520
+  },
+  {
+    "name": "full-176",
+    "path": "docs/cleaning/full-batches/full-176.jsonl",
+    "out": "docs/cleaning/full-results/full-176.json",
+    "count": 20,
+    "rankStart": 3521,
+    "rankEnd": 3540
+  },
+  {
+    "name": "full-177",
+    "path": "docs/cleaning/full-batches/full-177.jsonl",
+    "out": "docs/cleaning/full-results/full-177.json",
+    "count": 20,
+    "rankStart": 3541,
+    "rankEnd": 3560
+  },
+  {
+    "name": "full-178",
+    "path": "docs/cleaning/full-batches/full-178.jsonl",
+    "out": "docs/cleaning/full-results/full-178.json",
+    "count": 20,
+    "rankStart": 3561,
+    "rankEnd": 3580
+  },
+  {
+    "name": "full-179",
+    "path": "docs/cleaning/full-batches/full-179.jsonl",
+    "out": "docs/cleaning/full-results/full-179.json",
+    "count": 20,
+    "rankStart": 3581,
+    "rankEnd": 3600
+  },
+  {
+    "name": "full-180",
+    "path": "docs/cleaning/full-batches/full-180.jsonl",
+    "out": "docs/cleaning/full-results/full-180.json",
+    "count": 20,
+    "rankStart": 3601,
+    "rankEnd": 3620
+  },
+  {
+    "name": "full-181",
+    "path": "docs/cleaning/full-batches/full-181.jsonl",
+    "out": "docs/cleaning/full-results/full-181.json",
+    "count": 20,
+    "rankStart": 3621,
+    "rankEnd": 3640
+  },
+  {
+    "name": "full-182",
+    "path": "docs/cleaning/full-batches/full-182.jsonl",
+    "out": "docs/cleaning/full-results/full-182.json",
+    "count": 20,
+    "rankStart": 3641,
+    "rankEnd": 3660
+  },
+  {
+    "name": "full-183",
+    "path": "docs/cleaning/full-batches/full-183.jsonl",
+    "out": "docs/cleaning/full-results/full-183.json",
+    "count": 20,
+    "rankStart": 3661,
+    "rankEnd": 3680
+  },
+  {
+    "name": "full-184",
+    "path": "docs/cleaning/full-batches/full-184.jsonl",
+    "out": "docs/cleaning/full-results/full-184.json",
+    "count": 20,
+    "rankStart": 3681,
+    "rankEnd": 3700
+  },
+  {
+    "name": "full-185",
+    "path": "docs/cleaning/full-batches/full-185.jsonl",
+    "out": "docs/cleaning/full-results/full-185.json",
+    "count": 20,
+    "rankStart": 3701,
+    "rankEnd": 3720
+  },
+  {
+    "name": "full-186",
+    "path": "docs/cleaning/full-batches/full-186.jsonl",
+    "out": "docs/cleaning/full-results/full-186.json",
+    "count": 20,
+    "rankStart": 3721,
+    "rankEnd": 3740
+  },
+  {
+    "name": "full-187",
+    "path": "docs/cleaning/full-batches/full-187.jsonl",
+    "out": "docs/cleaning/full-results/full-187.json",
+    "count": 20,
+    "rankStart": 3741,
+    "rankEnd": 3760
+  },
+  {
+    "name": "full-188",
+    "path": "docs/cleaning/full-batches/full-188.jsonl",
+    "out": "docs/cleaning/full-results/full-188.json",
+    "count": 20,
+    "rankStart": 3761,
+    "rankEnd": 3780
+  },
+  {
+    "name": "full-189",
+    "path": "docs/cleaning/full-batches/full-189.jsonl",
+    "out": "docs/cleaning/full-results/full-189.json",
+    "count": 20,
+    "rankStart": 3781,
+    "rankEnd": 3800
+  },
+  {
+    "name": "full-190",
+    "path": "docs/cleaning/full-batches/full-190.jsonl",
+    "out": "docs/cleaning/full-results/full-190.json",
+    "count": 20,
+    "rankStart": 3801,
+    "rankEnd": 3820
+  },
+  {
+    "name": "full-191",
+    "path": "docs/cleaning/full-batches/full-191.jsonl",
+    "out": "docs/cleaning/full-results/full-191.json",
+    "count": 20,
+    "rankStart": 3821,
+    "rankEnd": 3840
+  },
+  {
+    "name": "full-192",
+    "path": "docs/cleaning/full-batches/full-192.jsonl",
+    "out": "docs/cleaning/full-results/full-192.json",
+    "count": 20,
+    "rankStart": 3841,
+    "rankEnd": 3860
+  },
+  {
+    "name": "full-193",
+    "path": "docs/cleaning/full-batches/full-193.jsonl",
+    "out": "docs/cleaning/full-results/full-193.json",
+    "count": 20,
+    "rankStart": 3861,
+    "rankEnd": 3880
+  },
+  {
+    "name": "full-194",
+    "path": "docs/cleaning/full-batches/full-194.jsonl",
+    "out": "docs/cleaning/full-results/full-194.json",
+    "count": 20,
+    "rankStart": 3881,
+    "rankEnd": 3900
+  },
+  {
+    "name": "full-195",
+    "path": "docs/cleaning/full-batches/full-195.jsonl",
+    "out": "docs/cleaning/full-results/full-195.json",
+    "count": 20,
+    "rankStart": 3901,
+    "rankEnd": 3920
+  },
+  {
+    "name": "full-196",
+    "path": "docs/cleaning/full-batches/full-196.jsonl",
+    "out": "docs/cleaning/full-results/full-196.json",
+    "count": 20,
+    "rankStart": 3921,
+    "rankEnd": 3940
+  },
+  {
+    "name": "full-197",
+    "path": "docs/cleaning/full-batches/full-197.jsonl",
+    "out": "docs/cleaning/full-results/full-197.json",
+    "count": 20,
+    "rankStart": 3941,
+    "rankEnd": 3960
+  },
+  {
+    "name": "full-198",
+    "path": "docs/cleaning/full-batches/full-198.jsonl",
+    "out": "docs/cleaning/full-results/full-198.json",
+    "count": 20,
+    "rankStart": 3961,
+    "rankEnd": 3980
+  },
+  {
+    "name": "full-199",
+    "path": "docs/cleaning/full-batches/full-199.jsonl",
+    "out": "docs/cleaning/full-results/full-199.json",
+    "count": 20,
+    "rankStart": 3981,
+    "rankEnd": 4000
+  },
+  {
+    "name": "full-200",
+    "path": "docs/cleaning/full-batches/full-200.jsonl",
+    "out": "docs/cleaning/full-results/full-200.json",
+    "count": 20,
+    "rankStart": 4001,
+    "rankEnd": 4020
+  },
+  {
+    "name": "full-201",
+    "path": "docs/cleaning/full-batches/full-201.jsonl",
+    "out": "docs/cleaning/full-results/full-201.json",
+    "count": 20,
+    "rankStart": 4021,
+    "rankEnd": 4040
+  },
+  {
+    "name": "full-202",
+    "path": "docs/cleaning/full-batches/full-202.jsonl",
+    "out": "docs/cleaning/full-results/full-202.json",
+    "count": 20,
+    "rankStart": 4041,
+    "rankEnd": 4060
+  },
+  {
+    "name": "full-203",
+    "path": "docs/cleaning/full-batches/full-203.jsonl",
+    "out": "docs/cleaning/full-results/full-203.json",
+    "count": 20,
+    "rankStart": 4061,
+    "rankEnd": 4080
+  },
+  {
+    "name": "full-204",
+    "path": "docs/cleaning/full-batches/full-204.jsonl",
+    "out": "docs/cleaning/full-results/full-204.json",
+    "count": 20,
+    "rankStart": 4081,
+    "rankEnd": 4100
+  },
+  {
+    "name": "full-205",
+    "path": "docs/cleaning/full-batches/full-205.jsonl",
+    "out": "docs/cleaning/full-results/full-205.json",
+    "count": 20,
+    "rankStart": 4101,
+    "rankEnd": 4120
+  },
+  {
+    "name": "full-206",
+    "path": "docs/cleaning/full-batches/full-206.jsonl",
+    "out": "docs/cleaning/full-results/full-206.json",
+    "count": 20,
+    "rankStart": 4121,
+    "rankEnd": 4140
+  },
+  {
+    "name": "full-207",
+    "path": "docs/cleaning/full-batches/full-207.jsonl",
+    "out": "docs/cleaning/full-results/full-207.json",
+    "count": 20,
+    "rankStart": 4141,
+    "rankEnd": 4160
+  },
+  {
+    "name": "full-208",
+    "path": "docs/cleaning/full-batches/full-208.jsonl",
+    "out": "docs/cleaning/full-results/full-208.json",
+    "count": 20,
+    "rankStart": 4161,
+    "rankEnd": 4180
+  },
+  {
+    "name": "full-209",
+    "path": "docs/cleaning/full-batches/full-209.jsonl",
+    "out": "docs/cleaning/full-results/full-209.json",
+    "count": 20,
+    "rankStart": 4181,
+    "rankEnd": 4200
+  },
+  {
+    "name": "full-210",
+    "path": "docs/cleaning/full-batches/full-210.jsonl",
+    "out": "docs/cleaning/full-results/full-210.json",
+    "count": 20,
+    "rankStart": 4201,
+    "rankEnd": 4220
+  },
+  {
+    "name": "full-211",
+    "path": "docs/cleaning/full-batches/full-211.jsonl",
+    "out": "docs/cleaning/full-results/full-211.json",
+    "count": 20,
+    "rankStart": 4221,
+    "rankEnd": 4240
+  },
+  {
+    "name": "full-212",
+    "path": "docs/cleaning/full-batches/full-212.jsonl",
+    "out": "docs/cleaning/full-results/full-212.json",
+    "count": 20,
+    "rankStart": 4241,
+    "rankEnd": 4260
+  },
+  {
+    "name": "full-213",
+    "path": "docs/cleaning/full-batches/full-213.jsonl",
+    "out": "docs/cleaning/full-results/full-213.json",
+    "count": 20,
+    "rankStart": 4261,
+    "rankEnd": 4280
+  },
+  {
+    "name": "full-214",
+    "path": "docs/cleaning/full-batches/full-214.jsonl",
+    "out": "docs/cleaning/full-results/full-214.json",
+    "count": 20,
+    "rankStart": 4281,
+    "rankEnd": 4300
+  },
+  {
+    "name": "full-215",
+    "path": "docs/cleaning/full-batches/full-215.jsonl",
+    "out": "docs/cleaning/full-results/full-215.json",
+    "count": 20,
+    "rankStart": 4301,
+    "rankEnd": 4320
+  },
+  {
+    "name": "full-216",
+    "path": "docs/cleaning/full-batches/full-216.jsonl",
+    "out": "docs/cleaning/full-results/full-216.json",
+    "count": 20,
+    "rankStart": 4321,
+    "rankEnd": 4340
+  },
+  {
+    "name": "full-217",
+    "path": "docs/cleaning/full-batches/full-217.jsonl",
+    "out": "docs/cleaning/full-results/full-217.json",
+    "count": 20,
+    "rankStart": 4341,
+    "rankEnd": 4360
+  },
+  {
+    "name": "full-218",
+    "path": "docs/cleaning/full-batches/full-218.jsonl",
+    "out": "docs/cleaning/full-results/full-218.json",
+    "count": 20,
+    "rankStart": 4361,
+    "rankEnd": 4380
+  },
+  {
+    "name": "full-219",
+    "path": "docs/cleaning/full-batches/full-219.jsonl",
+    "out": "docs/cleaning/full-results/full-219.json",
+    "count": 20,
+    "rankStart": 4381,
+    "rankEnd": 4400
+  },
+  {
+    "name": "full-220",
+    "path": "docs/cleaning/full-batches/full-220.jsonl",
+    "out": "docs/cleaning/full-results/full-220.json",
+    "count": 20,
+    "rankStart": 4401,
+    "rankEnd": 4420
+  },
+  {
+    "name": "full-221",
+    "path": "docs/cleaning/full-batches/full-221.jsonl",
+    "out": "docs/cleaning/full-results/full-221.json",
+    "count": 20,
+    "rankStart": 4421,
+    "rankEnd": 4440
+  },
+  {
+    "name": "full-222",
+    "path": "docs/cleaning/full-batches/full-222.jsonl",
+    "out": "docs/cleaning/full-results/full-222.json",
+    "count": 20,
+    "rankStart": 4441,
+    "rankEnd": 4460
+  },
+  {
+    "name": "full-223",
+    "path": "docs/cleaning/full-batches/full-223.jsonl",
+    "out": "docs/cleaning/full-results/full-223.json",
+    "count": 20,
+    "rankStart": 4461,
+    "rankEnd": 4480
+  },
+  {
+    "name": "full-224",
+    "path": "docs/cleaning/full-batches/full-224.jsonl",
+    "out": "docs/cleaning/full-results/full-224.json",
+    "count": 20,
+    "rankStart": 4481,
+    "rankEnd": 4500
+  },
+  {
+    "name": "full-225",
+    "path": "docs/cleaning/full-batches/full-225.jsonl",
+    "out": "docs/cleaning/full-results/full-225.json",
+    "count": 20,
+    "rankStart": 4501,
+    "rankEnd": 4520
+  },
+  {
+    "name": "full-226",
+    "path": "docs/cleaning/full-batches/full-226.jsonl",
+    "out": "docs/cleaning/full-results/full-226.json",
+    "count": 20,
+    "rankStart": 4521,
+    "rankEnd": 4540
+  },
+  {
+    "name": "full-227",
+    "path": "docs/cleaning/full-batches/full-227.jsonl",
+    "out": "docs/cleaning/full-results/full-227.json",
+    "count": 20,
+    "rankStart": 4541,
+    "rankEnd": 4560
+  },
+  {
+    "name": "full-228",
+    "path": "docs/cleaning/full-batches/full-228.jsonl",
+    "out": "docs/cleaning/full-results/full-228.json",
+    "count": 20,
+    "rankStart": 4561,
+    "rankEnd": 4580
+  },
+  {
+    "name": "full-229",
+    "path": "docs/cleaning/full-batches/full-229.jsonl",
+    "out": "docs/cleaning/full-results/full-229.json",
+    "count": 20,
+    "rankStart": 4581,
+    "rankEnd": 4600
+  },
+  {
+    "name": "full-230",
+    "path": "docs/cleaning/full-batches/full-230.jsonl",
+    "out": "docs/cleaning/full-results/full-230.json",
+    "count": 20,
+    "rankStart": 4601,
+    "rankEnd": 4620
+  },
+  {
+    "name": "full-231",
+    "path": "docs/cleaning/full-batches/full-231.jsonl",
+    "out": "docs/cleaning/full-results/full-231.json",
+    "count": 20,
+    "rankStart": 4621,
+    "rankEnd": 4640
+  },
+  {
+    "name": "full-232",
+    "path": "docs/cleaning/full-batches/full-232.jsonl",
+    "out": "docs/cleaning/full-results/full-232.json",
+    "count": 20,
+    "rankStart": 4641,
+    "rankEnd": 4660
+  },
+  {
+    "name": "full-233",
+    "path": "docs/cleaning/full-batches/full-233.jsonl",
+    "out": "docs/cleaning/full-results/full-233.json",
+    "count": 20,
+    "rankStart": 4661,
+    "rankEnd": 4680
+  },
+  {
+    "name": "full-234",
+    "path": "docs/cleaning/full-batches/full-234.jsonl",
+    "out": "docs/cleaning/full-results/full-234.json",
+    "count": 20,
+    "rankStart": 4681,
+    "rankEnd": 4700
+  },
+  {
+    "name": "full-235",
+    "path": "docs/cleaning/full-batches/full-235.jsonl",
+    "out": "docs/cleaning/full-results/full-235.json",
+    "count": 20,
+    "rankStart": 4701,
+    "rankEnd": 4720
+  },
+  {
+    "name": "full-236",
+    "path": "docs/cleaning/full-batches/full-236.jsonl",
+    "out": "docs/cleaning/full-results/full-236.json",
+    "count": 20,
+    "rankStart": 4721,
+    "rankEnd": 4740
+  },
+  {
+    "name": "full-237",
+    "path": "docs/cleaning/full-batches/full-237.jsonl",
+    "out": "docs/cleaning/full-results/full-237.json",
+    "count": 20,
+    "rankStart": 4741,
+    "rankEnd": 4760
+  },
+  {
+    "name": "full-238",
+    "path": "docs/cleaning/full-batches/full-238.jsonl",
+    "out": "docs/cleaning/full-results/full-238.json",
+    "count": 20,
+    "rankStart": 4761,
+    "rankEnd": 4780
+  },
+  {
+    "name": "full-239",
+    "path": "docs/cleaning/full-batches/full-239.jsonl",
+    "out": "docs/cleaning/full-results/full-239.json",
+    "count": 20,
+    "rankStart": 4781,
+    "rankEnd": 4800
+  },
+  {
+    "name": "full-240",
+    "path": "docs/cleaning/full-batches/full-240.jsonl",
+    "out": "docs/cleaning/full-results/full-240.json",
+    "count": 20,
+    "rankStart": 4801,
+    "rankEnd": 4820
+  },
+  {
+    "name": "full-241",
+    "path": "docs/cleaning/full-batches/full-241.jsonl",
+    "out": "docs/cleaning/full-results/full-241.json",
+    "count": 20,
+    "rankStart": 4821,
+    "rankEnd": 4840
+  },
+  {
+    "name": "full-242",
+    "path": "docs/cleaning/full-batches/full-242.jsonl",
+    "out": "docs/cleaning/full-results/full-242.json",
+    "count": 20,
+    "rankStart": 4841,
+    "rankEnd": 4860
+  },
+  {
+    "name": "full-243",
+    "path": "docs/cleaning/full-batches/full-243.jsonl",
+    "out": "docs/cleaning/full-results/full-243.json",
+    "count": 20,
+    "rankStart": 4861,
+    "rankEnd": 4880
+  },
+  {
+    "name": "full-244",
+    "path": "docs/cleaning/full-batches/full-244.jsonl",
+    "out": "docs/cleaning/full-results/full-244.json",
+    "count": 20,
+    "rankStart": 4881,
+    "rankEnd": 4900
+  },
+  {
+    "name": "full-245",
+    "path": "docs/cleaning/full-batches/full-245.jsonl",
+    "out": "docs/cleaning/full-results/full-245.json",
+    "count": 20,
+    "rankStart": 4901,
+    "rankEnd": 4920
+  },
+  {
+    "name": "full-246",
+    "path": "docs/cleaning/full-batches/full-246.jsonl",
+    "out": "docs/cleaning/full-results/full-246.json",
+    "count": 20,
+    "rankStart": 4921,
+    "rankEnd": 4940
+  },
+  {
+    "name": "full-247",
+    "path": "docs/cleaning/full-batches/full-247.jsonl",
+    "out": "docs/cleaning/full-results/full-247.json",
+    "count": 20,
+    "rankStart": 4941,
+    "rankEnd": 4960
+  },
+  {
+    "name": "full-248",
+    "path": "docs/cleaning/full-batches/full-248.jsonl",
+    "out": "docs/cleaning/full-results/full-248.json",
+    "count": 20,
+    "rankStart": 4961,
+    "rankEnd": 4980
+  },
+  {
+    "name": "full-249",
+    "path": "docs/cleaning/full-batches/full-249.jsonl",
+    "out": "docs/cleaning/full-results/full-249.json",
+    "count": 20,
+    "rankStart": 4981,
+    "rankEnd": 5000
+  },
+  {
+    "name": "full-250",
+    "path": "docs/cleaning/full-batches/full-250.jsonl",
+    "out": "docs/cleaning/full-results/full-250.json",
+    "count": 20,
+    "rankStart": 5001,
+    "rankEnd": 5020
+  },
+  {
+    "name": "full-251",
+    "path": "docs/cleaning/full-batches/full-251.jsonl",
+    "out": "docs/cleaning/full-results/full-251.json",
+    "count": 20,
+    "rankStart": 5021,
+    "rankEnd": 5040
+  },
+  {
+    "name": "full-252",
+    "path": "docs/cleaning/full-batches/full-252.jsonl",
+    "out": "docs/cleaning/full-results/full-252.json",
+    "count": 20,
+    "rankStart": 5041,
+    "rankEnd": 5060
+  },
+  {
+    "name": "full-253",
+    "path": "docs/cleaning/full-batches/full-253.jsonl",
+    "out": "docs/cleaning/full-results/full-253.json",
+    "count": 20,
+    "rankStart": 5061,
+    "rankEnd": 5080
+  },
+  {
+    "name": "full-254",
+    "path": "docs/cleaning/full-batches/full-254.jsonl",
+    "out": "docs/cleaning/full-results/full-254.json",
+    "count": 20,
+    "rankStart": 5081,
+    "rankEnd": 5100
+  },
+  {
+    "name": "full-255",
+    "path": "docs/cleaning/full-batches/full-255.jsonl",
+    "out": "docs/cleaning/full-results/full-255.json",
+    "count": 20,
+    "rankStart": 5101,
+    "rankEnd": 5120
+  },
+  {
+    "name": "full-256",
+    "path": "docs/cleaning/full-batches/full-256.jsonl",
+    "out": "docs/cleaning/full-results/full-256.json",
+    "count": 20,
+    "rankStart": 5121,
+    "rankEnd": 5140
+  },
+  {
+    "name": "full-257",
+    "path": "docs/cleaning/full-batches/full-257.jsonl",
+    "out": "docs/cleaning/full-results/full-257.json",
+    "count": 20,
+    "rankStart": 5141,
+    "rankEnd": 5160
+  },
+  {
+    "name": "full-258",
+    "path": "docs/cleaning/full-batches/full-258.jsonl",
+    "out": "docs/cleaning/full-results/full-258.json",
+    "count": 20,
+    "rankStart": 5161,
+    "rankEnd": 5180
+  },
+  {
+    "name": "full-259",
+    "path": "docs/cleaning/full-batches/full-259.jsonl",
+    "out": "docs/cleaning/full-results/full-259.json",
+    "count": 20,
+    "rankStart": 5181,
+    "rankEnd": 5200
+  },
+  {
+    "name": "full-260",
+    "path": "docs/cleaning/full-batches/full-260.jsonl",
+    "out": "docs/cleaning/full-results/full-260.json",
+    "count": 20,
+    "rankStart": 5201,
+    "rankEnd": 5220
+  },
+  {
+    "name": "full-261",
+    "path": "docs/cleaning/full-batches/full-261.jsonl",
+    "out": "docs/cleaning/full-results/full-261.json",
+    "count": 20,
+    "rankStart": 5221,
+    "rankEnd": 5240
+  },
+  {
+    "name": "full-262",
+    "path": "docs/cleaning/full-batches/full-262.jsonl",
+    "out": "docs/cleaning/full-results/full-262.json",
+    "count": 20,
+    "rankStart": 5241,
+    "rankEnd": 5260
+  },
+  {
+    "name": "full-263",
+    "path": "docs/cleaning/full-batches/full-263.jsonl",
+    "out": "docs/cleaning/full-results/full-263.json",
+    "count": 20,
+    "rankStart": 5261,
+    "rankEnd": 5280
+  },
+  {
+    "name": "full-264",
+    "path": "docs/cleaning/full-batches/full-264.jsonl",
+    "out": "docs/cleaning/full-results/full-264.json",
+    "count": 20,
+    "rankStart": 5281,
+    "rankEnd": 5300
+  },
+  {
+    "name": "full-265",
+    "path": "docs/cleaning/full-batches/full-265.jsonl",
+    "out": "docs/cleaning/full-results/full-265.json",
+    "count": 20,
+    "rankStart": 5301,
+    "rankEnd": 5320
+  },
+  {
+    "name": "full-266",
+    "path": "docs/cleaning/full-batches/full-266.jsonl",
+    "out": "docs/cleaning/full-results/full-266.json",
+    "count": 20,
+    "rankStart": 5321,
+    "rankEnd": 5340
+  },
+  {
+    "name": "full-267",
+    "path": "docs/cleaning/full-batches/full-267.jsonl",
+    "out": "docs/cleaning/full-results/full-267.json",
+    "count": 20,
+    "rankStart": 5341,
+    "rankEnd": 5360
+  },
+  {
+    "name": "full-268",
+    "path": "docs/cleaning/full-batches/full-268.jsonl",
+    "out": "docs/cleaning/full-results/full-268.json",
+    "count": 20,
+    "rankStart": 5361,
+    "rankEnd": 5380
+  },
+  {
+    "name": "full-269",
+    "path": "docs/cleaning/full-batches/full-269.jsonl",
+    "out": "docs/cleaning/full-results/full-269.json",
+    "count": 20,
+    "rankStart": 5381,
+    "rankEnd": 5400
+  },
+  {
+    "name": "full-270",
+    "path": "docs/cleaning/full-batches/full-270.jsonl",
+    "out": "docs/cleaning/full-results/full-270.json",
+    "count": 20,
+    "rankStart": 5401,
+    "rankEnd": 5420
+  },
+  {
+    "name": "full-271",
+    "path": "docs/cleaning/full-batches/full-271.jsonl",
+    "out": "docs/cleaning/full-results/full-271.json",
+    "count": 20,
+    "rankStart": 5421,
+    "rankEnd": 5440
+  },
+  {
+    "name": "full-272",
+    "path": "docs/cleaning/full-batches/full-272.jsonl",
+    "out": "docs/cleaning/full-results/full-272.json",
+    "count": 20,
+    "rankStart": 5441,
+    "rankEnd": 5460
+  },
+  {
+    "name": "full-273",
+    "path": "docs/cleaning/full-batches/full-273.jsonl",
+    "out": "docs/cleaning/full-results/full-273.json",
+    "count": 20,
+    "rankStart": 5461,
+    "rankEnd": 5480
+  },
+  {
+    "name": "full-274",
+    "path": "docs/cleaning/full-batches/full-274.jsonl",
+    "out": "docs/cleaning/full-results/full-274.json",
+    "count": 20,
+    "rankStart": 5481,
+    "rankEnd": 5500
+  },
+  {
+    "name": "full-275",
+    "path": "docs/cleaning/full-batches/full-275.jsonl",
+    "out": "docs/cleaning/full-results/full-275.json",
+    "count": 20,
+    "rankStart": 5501,
+    "rankEnd": 5520
+  },
+  {
+    "name": "full-276",
+    "path": "docs/cleaning/full-batches/full-276.jsonl",
+    "out": "docs/cleaning/full-results/full-276.json",
+    "count": 20,
+    "rankStart": 5521,
+    "rankEnd": 5540
+  },
+  {
+    "name": "full-277",
+    "path": "docs/cleaning/full-batches/full-277.jsonl",
+    "out": "docs/cleaning/full-results/full-277.json",
+    "count": 20,
+    "rankStart": 5541,
+    "rankEnd": 5560
+  },
+  {
+    "name": "full-278",
+    "path": "docs/cleaning/full-batches/full-278.jsonl",
+    "out": "docs/cleaning/full-results/full-278.json",
+    "count": 20,
+    "rankStart": 5561,
+    "rankEnd": 5580
+  },
+  {
+    "name": "full-279",
+    "path": "docs/cleaning/full-batches/full-279.jsonl",
+    "out": "docs/cleaning/full-results/full-279.json",
+    "count": 20,
+    "rankStart": 5581,
+    "rankEnd": 5600
+  },
+  {
+    "name": "full-280",
+    "path": "docs/cleaning/full-batches/full-280.jsonl",
+    "out": "docs/cleaning/full-results/full-280.json",
+    "count": 20,
+    "rankStart": 5601,
+    "rankEnd": 5620
+  },
+  {
+    "name": "full-281",
+    "path": "docs/cleaning/full-batches/full-281.jsonl",
+    "out": "docs/cleaning/full-results/full-281.json",
+    "count": 20,
+    "rankStart": 5621,
+    "rankEnd": 5640
+  },
+  {
+    "name": "full-282",
+    "path": "docs/cleaning/full-batches/full-282.jsonl",
+    "out": "docs/cleaning/full-results/full-282.json",
+    "count": 20,
+    "rankStart": 5641,
+    "rankEnd": 5660
+  },
+  {
+    "name": "full-283",
+    "path": "docs/cleaning/full-batches/full-283.jsonl",
+    "out": "docs/cleaning/full-results/full-283.json",
+    "count": 20,
+    "rankStart": 5661,
+    "rankEnd": 5680
+  },
+  {
+    "name": "full-284",
+    "path": "docs/cleaning/full-batches/full-284.jsonl",
+    "out": "docs/cleaning/full-results/full-284.json",
+    "count": 20,
+    "rankStart": 5681,
+    "rankEnd": 5700
+  },
+  {
+    "name": "full-285",
+    "path": "docs/cleaning/full-batches/full-285.jsonl",
+    "out": "docs/cleaning/full-results/full-285.json",
+    "count": 20,
+    "rankStart": 5701,
+    "rankEnd": 5720
+  },
+  {
+    "name": "full-286",
+    "path": "docs/cleaning/full-batches/full-286.jsonl",
+    "out": "docs/cleaning/full-results/full-286.json",
+    "count": 20,
+    "rankStart": 5721,
+    "rankEnd": 5740
+  },
+  {
+    "name": "full-287",
+    "path": "docs/cleaning/full-batches/full-287.jsonl",
+    "out": "docs/cleaning/full-results/full-287.json",
+    "count": 20,
+    "rankStart": 5741,
+    "rankEnd": 5760
+  },
+  {
+    "name": "full-288",
+    "path": "docs/cleaning/full-batches/full-288.jsonl",
+    "out": "docs/cleaning/full-results/full-288.json",
+    "count": 20,
+    "rankStart": 5761,
+    "rankEnd": 5780
+  },
+  {
+    "name": "full-289",
+    "path": "docs/cleaning/full-batches/full-289.jsonl",
+    "out": "docs/cleaning/full-results/full-289.json",
+    "count": 20,
+    "rankStart": 5781,
+    "rankEnd": 5800
+  },
+  {
+    "name": "full-290",
+    "path": "docs/cleaning/full-batches/full-290.jsonl",
+    "out": "docs/cleaning/full-results/full-290.json",
+    "count": 20,
+    "rankStart": 5801,
+    "rankEnd": 5820
+  },
+  {
+    "name": "full-291",
+    "path": "docs/cleaning/full-batches/full-291.jsonl",
+    "out": "docs/cleaning/full-results/full-291.json",
+    "count": 20,
+    "rankStart": 5821,
+    "rankEnd": 5840
+  },
+  {
+    "name": "full-292",
+    "path": "docs/cleaning/full-batches/full-292.jsonl",
+    "out": "docs/cleaning/full-results/full-292.json",
+    "count": 20,
+    "rankStart": 5841,
+    "rankEnd": 5860
+  },
+  {
+    "name": "full-293",
+    "path": "docs/cleaning/full-batches/full-293.jsonl",
+    "out": "docs/cleaning/full-results/full-293.json",
+    "count": 20,
+    "rankStart": 5861,
+    "rankEnd": 5880
+  },
+  {
+    "name": "full-294",
+    "path": "docs/cleaning/full-batches/full-294.jsonl",
+    "out": "docs/cleaning/full-results/full-294.json",
+    "count": 20,
+    "rankStart": 5881,
+    "rankEnd": 5900
+  },
+  {
+    "name": "full-295",
+    "path": "docs/cleaning/full-batches/full-295.jsonl",
+    "out": "docs/cleaning/full-results/full-295.json",
+    "count": 20,
+    "rankStart": 5901,
+    "rankEnd": 5920
+  },
+  {
+    "name": "full-296",
+    "path": "docs/cleaning/full-batches/full-296.jsonl",
+    "out": "docs/cleaning/full-results/full-296.json",
+    "count": 20,
+    "rankStart": 5921,
+    "rankEnd": 5940
+  },
+  {
+    "name": "full-297",
+    "path": "docs/cleaning/full-batches/full-297.jsonl",
+    "out": "docs/cleaning/full-results/full-297.json",
+    "count": 20,
+    "rankStart": 5941,
+    "rankEnd": 5960
+  },
+  {
+    "name": "full-298",
+    "path": "docs/cleaning/full-batches/full-298.jsonl",
+    "out": "docs/cleaning/full-results/full-298.json",
+    "count": 20,
+    "rankStart": 5961,
+    "rankEnd": 5980
+  },
+  {
+    "name": "full-299",
+    "path": "docs/cleaning/full-batches/full-299.jsonl",
+    "out": "docs/cleaning/full-results/full-299.json",
+    "count": 20,
+    "rankStart": 5981,
+    "rankEnd": 6000
+  },
+  {
+    "name": "full-300",
+    "path": "docs/cleaning/full-batches/full-300.jsonl",
+    "out": "docs/cleaning/full-results/full-300.json",
+    "count": 20,
+    "rankStart": 6001,
+    "rankEnd": 6020
+  },
+  {
+    "name": "full-301",
+    "path": "docs/cleaning/full-batches/full-301.jsonl",
+    "out": "docs/cleaning/full-results/full-301.json",
+    "count": 20,
+    "rankStart": 6021,
+    "rankEnd": 6040
+  },
+  {
+    "name": "full-302",
+    "path": "docs/cleaning/full-batches/full-302.jsonl",
+    "out": "docs/cleaning/full-results/full-302.json",
+    "count": 20,
+    "rankStart": 6041,
+    "rankEnd": 6060
+  },
+  {
+    "name": "full-303",
+    "path": "docs/cleaning/full-batches/full-303.jsonl",
+    "out": "docs/cleaning/full-results/full-303.json",
+    "count": 20,
+    "rankStart": 6061,
+    "rankEnd": 6080
+  },
+  {
+    "name": "full-304",
+    "path": "docs/cleaning/full-batches/full-304.jsonl",
+    "out": "docs/cleaning/full-results/full-304.json",
+    "count": 20,
+    "rankStart": 6081,
+    "rankEnd": 6100
+  },
+  {
+    "name": "full-305",
+    "path": "docs/cleaning/full-batches/full-305.jsonl",
+    "out": "docs/cleaning/full-results/full-305.json",
+    "count": 20,
+    "rankStart": 6101,
+    "rankEnd": 6120
+  },
+  {
+    "name": "full-306",
+    "path": "docs/cleaning/full-batches/full-306.jsonl",
+    "out": "docs/cleaning/full-results/full-306.json",
+    "count": 20,
+    "rankStart": 6121,
+    "rankEnd": 6140
+  },
+  {
+    "name": "full-307",
+    "path": "docs/cleaning/full-batches/full-307.jsonl",
+    "out": "docs/cleaning/full-results/full-307.json",
+    "count": 20,
+    "rankStart": 6141,
+    "rankEnd": 6160
+  },
+  {
+    "name": "full-308",
+    "path": "docs/cleaning/full-batches/full-308.jsonl",
+    "out": "docs/cleaning/full-results/full-308.json",
+    "count": 20,
+    "rankStart": 6161,
+    "rankEnd": 6180
+  }
+]

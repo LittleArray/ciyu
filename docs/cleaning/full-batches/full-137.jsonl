@@ -1,0 +1,20 @@
+{"id":"57067b7ea172044907c60afe","word":"towel","pos":"noun","rank":2741,"meaning":"手巾；毛巾","translation":"手巾；毛巾 用毛巾擦","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a18","word":"tractor","pos":"noun","rank":2742,"meaning":"拖拉机","translation":"拖拉机","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c85","word":"transparent","pos":"adjective","rank":2743,"meaning":"透明的；显然的；明晰的","translation":"透明的；显然的；明晰的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60dec","word":"tray","pos":"noun","rank":2744,"meaning":"盘；碟；盘子","translation":"盘；碟；盘子","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c6181c","word":"triangle","pos":"noun","rank":2745,"meaning":"三角形；三人一组；三角关系","translation":"三角形；三人一组；三角关系","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61ca1","word":"turbine","pos":"noun","rank":2746,"meaning":"涡轮","translation":"涡轮","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614a6","word":"umbrella","pos":"noun","rank":2747,"meaning":"伞；雨伞；庇护","translation":"伞；雨伞；庇护","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611f1","word":"undo","pos":"verb","rank":2748,"meaning":"解开；松开","translation":"解开；松开 取消 撤消","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611b3","word":"unload","pos":"verb","rank":2749,"meaning":"卸货；退子弹","translation":"卸货；退子弹 摆脱...之负担；倾销","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c6175a","word":"upright","pos":"adjective","rank":2750,"meaning":"垂直的；竖式的；正直的","translation":"垂直的；竖式的；正直的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61709","word":"vanish","pos":"verb","rank":2751,"meaning":"消失；突然不见；成为零","translation":"消失；突然不见；成为零 弱化音","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6151e","word":"venture","pos":"noun","rank":2752,"meaning":"冒险；投机；风险","translation":"冒险；投机；风险 冒险","flags":[],"action":"keep","score":0}
+{"id":"57067bb1a172044907c61e11","word":"verb","pos":"noun","rank":2753,"meaning":"动词","translation":"动词","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61937","word":"vertical","pos":"adjective","rank":2754,"meaning":"垂直的；直立的；顶点的","translation":"垂直的；直立的；顶点的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6157d","word":"veteran","pos":"noun","rank":2755,"meaning":"老兵；老手；富有经验的人","translation":"老兵；老手；富有经验的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bada172044907c61d0e","word":"vibrate","pos":"verb","rank":2756,"meaning":"(使)振动；(使)摇摆","translation":"(使)振动；(使)摇摆","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb0a172044907c61d1d","word":"violet","pos":"noun","rank":2757,"meaning":"紫罗兰","translation":"紫罗兰 紫罗兰色的 维奥莱特(女子名)","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d37","word":"volt","pos":"noun","rank":2758,"meaning":"(马术中的)环骑；闪避；伏特","translation":"(马术中的)环骑；闪避；伏特","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b82a172044907c60bc7","word":"wagon","pos":"noun","rank":2759,"meaning":"四轮马车；货车","translation":"四轮马车；货车 用运货马车运输货物","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d5e","word":"weld","pos":"verb","rank":2760,"meaning":"焊接","translation":"焊接 焊接；焊缝","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6034d","word":"feeling","pos":"noun","rank":3521,"meaning":"触觉；知觉；感觉","translation":"触觉；知觉；感觉","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c605e6","word":"fellow","pos":"noun","rank":3522,"meaning":"人；家伙；伙伴","translation":"人；家伙；伙伴","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aab","word":"fence","pos":"noun","rank":3523,"meaning":"栅栏；围墙；剑术","translation":"栅栏；围墙；剑术 用篱笆围住","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a72","word":"fever","pos":"noun","rank":3524,"meaning":"发烧；发热；热病","translation":"发烧；发热；热病","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602b6","word":"few","pos":"adjective","rank":3525,"meaning":"很少的；不多的；少数的","translation":"很少的；不多的；少数的 很少数","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60519","word":"field","pos":"noun","rank":3526,"meaning":"原野；旷野；领域","translation":"原野；旷野；领域","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ccc","word":"fifteen","pos":"adjective","rank":3527,"meaning":"十五","translation":"十五","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b78a172044907c608e9","word":"fifth","pos":"adjective","rank":3528,"meaning":"第五的","translation":"第五的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609c0","word":"fifty","pos":"adjective","rank":3529,"meaning":"五十","translation":"五十","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c6038e","word":"fight","pos":"noun","rank":3530,"meaning":"打架；战斗；斗志","translation":"打架；战斗；斗志 打仗","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6057c","word":"fill","pos":"verb","rank":3531,"meaning":"装满；注满；充满","translation":"装满；注满；充满","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60572","word":"final","pos":"noun","rank":3532,"meaning":"结局；决赛；期末考试","translation":"结局；决赛；期末考试","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6023e","word":"find","pos":"verb","rank":3533,"meaning":"找到；发现；感到","translation":"找到；发现；感到","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60670","word":"finger","pos":"noun","rank":3534,"meaning":"手指(尤指大拇指以外的手指)；指状物；指针","translation":"手指(尤指大拇指以外的手指)；指状物；指针","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b6da172044907c603e1","word":"finish","pos":"noun","rank":3535,"meaning":"完成；结束；磨光","translation":"完成；结束；磨光","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6022e","word":"first","pos":"numeral","rank":3536,"meaning":"首先；最初；第一(列举条目等用)","translation":"首先；最初；第一(列举条目等用)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60574","word":"fish","pos":"noun","rank":3537,"meaning":"鱼；鱼肉；鱼类","translation":"鱼；鱼肉；鱼类","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60d87","word":"fist","pos":"noun","rank":3538,"meaning":"拳头；手；抓住","translation":"拳头；手；抓住","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604cf","word":"fit","pos":"noun","rank":3539,"meaning":"突然发作；适合；痉挛","translation":"突然发作；适合；痉挛","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602f8","word":"five","pos":"numeral","rank":3540,"meaning":"五；五个(人或物)","translation":"五；五个(人或物) 五个一组；五厘息金的证券","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

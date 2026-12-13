@@ -1,0 +1,20 @@
+{"id":"57067b72a172044907c605bd","word":"level","pos":"noun","rank":3761,"meaning":"水平；水平面；水准","translation":"水平；水平面；水准","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603b8","word":"lie","pos":"verb","rank":3762,"meaning":"躺；平放；展现","translation":"躺；平放；展现","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60243","word":"life","pos":"noun","rank":3763,"meaning":"生命；生活；一生","translation":"生命；生活；一生","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608ba","word":"lifetime","pos":"noun","rank":3764,"meaning":"一生；终生；寿命","translation":"一生；终生；寿命","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60376","word":"light","pos":"noun","rank":3765,"meaning":"光；日光；发光体","translation":"光；日光；发光体","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e2","word":"like","pos":"preposition","rank":3766,"meaning":"爱好；同样的人(或物)","translation":"爱好；同样的人(或物) 相似的；同样的 喜欢","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7da172044907c60a92","word":"limit","pos":"noun","rank":3767,"meaning":"界限；限度；限制","translation":"界限；限度；限制 限制","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6033d","word":"line","pos":"noun","rank":3768,"meaning":"绳；索；线路","translation":"绳；索；线路","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61074","word":"lion","pos":"noun","rank":3769,"meaning":"狮子；(剽悍的人)社交场合的名流","translation":"狮子；(剽悍的人)社交场合的名流","flags":["qualifier_paren:low","rare_gloss:medium"],"action":"llm_rewrite","score":26}
+{"id":"57067b82a172044907c60c5f","word":"lip","pos":"noun","rank":3770,"meaning":"嘴唇；唇缘","translation":"嘴唇；唇缘","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a5","word":"list","pos":"noun","rank":3771,"meaning":"目录；名单；列表","translation":"目录；名单；列表","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cda","word":"listen","pos":"verb","rank":3772,"meaning":"听；听从","translation":"听；听从 听；收听","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6021b","word":"little","pos":"noun","rank":3773,"meaning":"少许；一会儿；短时间","translation":"少许；一会儿；短时间 很少的","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61418","word":"lively","pos":"adjective","rank":3774,"meaning":"活泼的；活跃的；栩栩如生的","translation":"活泼的；活跃的；栩栩如生的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60368","word":"living","pos":"noun","rank":3775,"meaning":"生活；生计；生存空间","translation":"生活；生计；生存空间","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60710","word":"load","pos":"noun","rank":3776,"meaning":"负荷；重担；装载量","translation":"负荷；重担；装载量","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6052f","word":"lock","pos":"noun","rank":3777,"meaning":"锁","translation":"锁 锁；锁上；锁住","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f5","word":"look","pos":"noun","rank":3778,"meaning":"看；注视；脸色","translation":"看；注视；脸色","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6035b","word":"lose","pos":"verb","rank":3779,"meaning":"遗失；浪费；错过","translation":"遗失；浪费；错过","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e5","word":"loss","pos":"noun","rank":3780,"meaning":"损失；遗失；失败","translation":"损失；遗失；失败","flags":[],"action":"keep","score":0}

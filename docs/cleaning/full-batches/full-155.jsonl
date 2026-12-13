@@ -1,0 +1,20 @@
+{"id":"57067b7ea172044907c60b18","word":"toss","pos":"verb","rank":3101,"meaning":"投；掷","translation":"投；掷","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f48","word":"tram","pos":"noun","rank":3102,"meaning":"有轨电车；电车轨道；煤车","translation":"有轨电车；电车轨道；煤车","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609d0","word":"trigger","pos":"verb","rank":3103,"meaning":"引发；引起；触发","translation":"引发；引起；触发 板机","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61077","word":"triple","pos":"noun","rank":3104,"meaning":"三倍数；三个一组","translation":"三倍数；三个一组 三倍的 三倍与 增至三倍","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c61379","word":"update","pos":"verb","rank":3105,"meaning":"使现代化；修正；校正","translation":"使现代化；修正；校正","flags":[],"action":"keep","score":0}
+{"id":"57067bd3a172044907c62a2c","word":"upgrade","pos":"noun","rank":3106,"meaning":"升级；上升；上坡","translation":"升级；上升；上坡 往上 使升级","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6170a","word":"visa","pos":"noun","rank":3107,"meaning":"签证","translation":"签证 签准 维萨信用卡","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60952","word":"wallet","pos":"noun","rank":3108,"meaning":"皮夹；钱夹；钓鱼带","translation":"皮夹；钱夹；钓鱼带","flags":[],"action":"keep","score":0}
+{"id":"57067c4ca172044907c65562","word":"ware","pos":"noun","rank":3109,"meaning":"陶器；器皿","translation":"陶器；器皿","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61906","word":"warfare","pos":"noun","rank":3110,"meaning":"战争；作战；冲突","translation":"战争；作战；冲突","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60445","word":"weird","pos":"adjective","rank":3111,"meaning":"怪异的；超自然的；神秘的","translation":"怪异的；超自然的；神秘的","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61924","word":"whisky","pos":"noun","rank":3112,"meaning":"威士忌酒","translation":"威士忌酒 威士忌酒的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601be","word":"a","pos":"article","rank":3113,"meaning":"一个；任一","translation":"一个；任一","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60355","word":"able","pos":"adjective","rank":3114,"meaning":"能...的；有才能的；能干的","translation":"能...的；有才能的；能干的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c601eb","word":"about","pos":"preposition","rank":3115,"meaning":"附近；大约；转向","translation":"附近；大约；转向","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60556","word":"above","pos":"adjective","rank":3116,"meaning":"上面的；上述的；上文的","translation":"上面的；上述的；上文的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60532","word":"accept","pos":"verb","rank":3117,"meaning":"接受；认可；承担","translation":"接受；认可；承担","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c60406","word":"across","pos":"preposition","rank":3118,"meaning":"横过；交叉地；在对面","translation":"横过；交叉地；在对面 越过","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a60","word":"actor","pos":"noun","rank":3119,"meaning":"男演员；行动者；参与者","translation":"男演员；行动者；参与者","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f6b","word":"actress","pos":"noun","rank":3120,"meaning":"女演员","translation":"女演员","flags":[],"action":"keep","score":0}

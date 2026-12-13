@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6034f","word":"full","pos":"noun","rank":3581,"meaning":"全部；完整","translation":"全部；完整 充满的；完全的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60335","word":"fun","pos":"noun","rank":3582,"meaning":"娱乐；玩笑；嬉笑","translation":"娱乐；玩笑；嬉笑","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60332","word":"funny","pos":"adjective","rank":3583,"meaning":"有趣的；好笑的；滑稽的","translation":"有趣的；好笑的；滑稽的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60548","word":"further","pos":"adjective","rank":3584,"meaning":"更远的；更多的；深一层的","translation":"更远的；更多的；深一层的 促进","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60437","word":"future","pos":"noun","rank":3585,"meaning":"未来；将来；前途","translation":"未来；将来；前途","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a3e","word":"gain","pos":"noun","rank":3586,"meaning":"财物的增加；财富的获取；利润","translation":"财物的增加；财富的获取；利润","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60384","word":"game","pos":"noun","rank":3587,"meaning":"比赛；游戏；竞赛","translation":"比赛；游戏；竞赛","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60850","word":"garden","pos":"noun","rank":3588,"meaning":"(菜；花)园；花园","translation":"(菜；花)园；花园","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b78a172044907c607f8","word":"gate","pos":"noun","rank":3589,"meaning":"大门","translation":"大门","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60978","word":"gather","pos":"noun","rank":3590,"meaning":"集合；聚集","translation":"集合；聚集 集合；聚集","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609d5","word":"gentle","pos":"adjective","rank":3591,"meaning":"温和的；文雅的","translation":"温和的；文雅的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60687","word":"gentleman","pos":"noun","rank":3592,"meaning":"阁下；先生；有身分的人","translation":"阁下；先生；有身分的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067baba172044907c61b3a","word":"geography","pos":"noun","rank":3593,"meaning":"地理学；地理","translation":"地理学；地理","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e6","word":"get","pos":"verb","rank":3594,"meaning":"获得；变成；收获","translation":"获得；变成；收获","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602a8","word":"girl","pos":"noun","rank":3595,"meaning":"女孩；少女；女仆","translation":"女孩；少女；女仆","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60217","word":"give","pos":"noun","rank":3596,"meaning":"弹性；可弯性","translation":"弹性；可弯性 给；授予","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60351","word":"glad","pos":"adjective","rank":3597,"meaning":"高兴的；乐意的；感到高兴的","translation":"高兴的；乐意的；感到高兴的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60536","word":"glass","pos":"noun","rank":3598,"meaning":"玻璃；玻璃制品；玻璃杯","translation":"玻璃；玻璃制品；玻璃杯","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601df","word":"go","pos":"verb","rank":3599,"meaning":"离去；走；进行","translation":"离去；走；进行","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61034","word":"goat","pos":"noun","rank":3600,"meaning":"山羊；色鬼；替罪羊","translation":"山羊；色鬼；替罪羊","flags":[],"action":"keep","score":0}

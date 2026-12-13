@@ -1,0 +1,20 @@
+{"id":"57067b6ea172044907c60507","word":"waste","pos":"noun","rank":4401,"meaning":"废物；浪费；损耗","translation":"废物；浪费；损耗","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602be","word":"watch","pos":"noun","rank":4402,"meaning":"注视；注意；手表","translation":"注视；注意；手表","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60968","word":"wave","pos":"noun","rank":4403,"meaning":"波；波浪；(挥手)示意","translation":"波；波浪；(挥手)示意","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60206","word":"way","pos":"noun","rank":4404,"meaning":"路；路线；路途","translation":"路；路线；路途","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601ce","word":"we","pos":"pronoun","rank":4405,"meaning":"我们","translation":"我们","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606c2","word":"weak","pos":"adjective","rank":4406,"meaning":"不牢固的；弱的；虚弱的","translation":"不牢固的；弱的；虚弱的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d59","word":"weakness","pos":"noun","rank":4407,"meaning":"虚弱；软弱；弱点","translation":"虚弱；软弱；弱点","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603e0","word":"wear","pos":"verb","rank":4408,"meaning":"穿；戴","translation":"穿；戴 磨损；用旧","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60751","word":"weather","pos":"noun","rank":4409,"meaning":"天气；气候；气象","translation":"天气；气候；气象","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60597","word":"wedding","pos":"noun","rank":4410,"meaning":"婚礼；婚宴；结合","translation":"婚礼；婚宴；结合","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a00","word":"Wednesday","pos":"noun","rank":4411,"meaning":"星期三","translation":"星期三","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c6030b","word":"week","pos":"noun","rank":4412,"meaning":"星期；周","translation":"星期；周","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605af","word":"weekend","pos":"noun","rank":4413,"meaning":"周末；周末休假","translation":"周末；周末休假 周末的 度周末的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60ddb","word":"weigh","pos":"verb","rank":4414,"meaning":"称...重量；称","translation":"称...重量；称 重(若干)","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b73a172044907c6066a","word":"weight","pos":"noun","rank":4415,"meaning":"重力；重量；分量","translation":"重力；重量；分量","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60342","word":"welcome","pos":"noun","rank":4416,"meaning":"欢迎","translation":"欢迎 欢迎 欢迎 受欢迎的","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cfe","word":"west","pos":"noun","rank":4417,"meaning":"西方；西部","translation":"西方；西部 西的；西方的 向西方","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cff","word":"western","pos":"adjective","rank":4418,"meaning":"西的；西方的；来自西方的人","translation":"西的；西方的；来自西方的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b73a172044907c60622","word":"wet","pos":"adjective","rank":4419,"meaning":"湿的；潮湿的；有雨的","translation":"湿的；潮湿的；有雨的","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64d00","word":"what","pos":"pronoun","rank":4420,"meaning":"什么","translation":"什么 怎么；多么 什么 到什么程度；在哪一方面 本质","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b7ea172044907c60acb","word":"struggle","pos":"noun","rank":4241,"meaning":"竞争；努力；奋斗","translation":"竞争；努力；奋斗 努力","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6061c","word":"study","pos":"noun","rank":4242,"meaning":"学习；研究；学科","translation":"学习；研究；学科","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60358","word":"stupid","pos":"adjective","rank":4243,"meaning":"愚蠢的；麻木的；乏味的","translation":"愚蠢的；麻木的；乏味的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60775","word":"success","pos":"noun","rank":4244,"meaning":"成功；成就；胜利","translation":"成功；成就；胜利","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60848","word":"successful","pos":"adjective","rank":4245,"meaning":"成功的","translation":"成功的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602d3","word":"such","pos":"pronoun","rank":4246,"meaning":"这样的；这种；某一","translation":"这样的；这种；某一 这样的人(们)或物","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60661","word":"sudden","pos":"adjective","rank":4247,"meaning":"突然的；意外的","translation":"突然的；意外的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606e2","word":"sugar","pos":"noun","rank":4248,"meaning":"糖；食糖","translation":"糖；食糖","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61478","word":"suitable","pos":"adjective","rank":4249,"meaning":"适当的；相配的","translation":"适当的；相配的","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f9a","word":"suitcase","pos":"noun","rank":4250,"meaning":"手提箱；衣箱","translation":"手提箱；衣箱","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605a6","word":"summer","pos":"noun","rank":4251,"meaning":"夏季","translation":"夏季 避暑；过夏天 夏季的；在夏季的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60509","word":"sun","pos":"noun","rank":4252,"meaning":"太阳；阳光；恒星","translation":"太阳；阳光；恒星 晒 星期天 美国 公司","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6069b","word":"Sunday","pos":"noun","rank":4253,"meaning":"星期日","translation":"星期日","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b78a172044907c60894","word":"super","pos":"noun","rank":4254,"meaning":"不重要的角色；冗员","translation":"不重要的角色；冗员 用冷纱布贴(书背) 充当跑龙套的角色 上等的；特大的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a32","word":"supper","pos":"noun","rank":4255,"meaning":"晚餐","translation":"晚餐","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60222","word":"sure","pos":"adjective","rank":4256,"meaning":"对....有把握；确信某事；稳当的","translation":"对....有把握；确信某事；稳当的","flags":["dup_punct:high","ellipsis_placeholder:medium","someone_placeholder:medium"],"action":"llm_rewrite","score":71}
+{"id":"57067b7ea172044907c60ac3","word":"surface","pos":"noun","rank":4257,"meaning":"表面；外表；水面","translation":"表面；外表；水面 表面的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60424","word":"surprise","pos":"noun","rank":4258,"meaning":"惊奇；诧异；惊人之事","translation":"惊奇；诧异；惊人之事","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d71","word":"sweep","pos":"verb","rank":4259,"meaning":"扫；打扫；清扫","translation":"扫；打扫；清扫","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6039c","word":"sweet","pos":"adjective","rank":4260,"meaning":"甜的；可受的；美好的","translation":"甜的；可受的；美好的","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b6da172044907c603ce","word":"control","pos":"noun","rank":3341,"meaning":"控制；支配；管理","translation":"控制；支配；管理","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6063a","word":"cook","pos":"noun","rank":3342,"meaning":"厨师","translation":"厨师 烹调；煮；伪造","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60392","word":"cool","pos":"noun","rank":3343,"meaning":"凉爽；凉爽的空气","translation":"凉爽；凉爽的空气 凉爽；冷静的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60613","word":"copy","pos":"noun","rank":3344,"meaning":"副本；拷贝；摹仿","translation":"副本；拷贝；摹仿","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cda","word":"corn","pos":"noun","rank":3345,"meaning":"玉米；谷物；五谷","translation":"玉米；谷物；五谷","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6054b","word":"corner","pos":"noun","rank":3346,"meaning":"角落；(街道)拐角处；(遥远的)地区","translation":"角落；(街道)拐角处；(遥远的)地区","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c604f4","word":"cost","pos":"noun","rank":3347,"meaning":"成本；价钱；代价","translation":"成本；价钱；代价 价值为","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6140f","word":"cottage","pos":"noun","rank":3348,"meaning":"村舍；小别墅","translation":"村舍；小别墅","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61012","word":"cotton","pos":"noun","rank":3349,"meaning":"棉花；棉线","translation":"棉花；棉线","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61057","word":"cough","pos":"noun","rank":3350,"meaning":"咳嗽","translation":"咳嗽 咳嗽","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60202","word":"could","pos":"auxiliary","rank":3351,"meaning":"的过去式","translation":"的过去式","flags":["grammar_form_only:high"],"action":"llm_rewrite","score":45}
+{"id":"57067b6ea172044907c60432","word":"count","pos":"verb","rank":3352,"meaning":"数；计算；计算在内","translation":"数；计算；计算在内","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c4","word":"country","pos":"noun","rank":3353,"meaning":"国家；国土；国民","translation":"国家；国土；国民","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61610","word":"countryside","pos":"noun","rank":3354,"meaning":"乡下地方；乡下居民","translation":"乡下地方；乡下居民","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6030d","word":"couple","pos":"noun","rank":3355,"meaning":"(一)对；(一)双；夫妇","translation":"(一)对；(一)双；夫妇 连合","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b78a172044907c60859","word":"courage","pos":"noun","rank":3356,"meaning":"勇气；精神","translation":"勇气；精神","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60744","word":"cousin","pos":"noun","rank":3357,"meaning":"堂兄弟姊妹；表兄弟姊妹","translation":"堂兄弟姊妹；表兄弟姊妹","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6041c","word":"cover","pos":"noun","rank":3358,"meaning":"盖子；封面；藉口","translation":"盖子；封面；藉口 覆盖","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60911","word":"cow","pos":"noun","rank":3359,"meaning":"母牛；大型母兽","translation":"母牛；大型母兽 威吓","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6030a","word":"crazy","pos":"adjective","rank":3360,"meaning":"疯狂的；狂热的；(指建筑等)不安全的","translation":"疯狂的；狂热的；(指建筑等)不安全的","flags":["grammar_note:high"],"action":"auto_fix","score":25}

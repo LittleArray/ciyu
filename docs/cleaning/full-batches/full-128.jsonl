@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c61231","word":"embassy","pos":"noun","rank":2561,"meaning":"大使及其随员；大使的派遣；大使馆","translation":"大使及其随员；大使的派遣；大使馆","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cb1","word":"enquiry","pos":"noun","rank":2562,"meaning":"询问","translation":"询问","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e8b","word":"evidently","pos":"adverb","rank":2563,"meaning":"明显地；显然","translation":"明显地；显然","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cbf","word":"explode","pos":"verb","rank":2564,"meaning":"使爆炸","translation":"使爆炸 爆炸；爆发；破除","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c6152e","word":"explosive","pos":"adjective","rank":2565,"meaning":"爆炸(性)的；爆发(性)的；暴露","translation":"爆炸(性)的；爆发(性)的；暴露 爆炸物","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba7a172044907c61a3e","word":"exterior","pos":"adjective","rank":2566,"meaning":"外部的；外在的；表面的","translation":"外部的；外在的；表面的","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c61785","word":"filter","pos":"noun","rank":2567,"meaning":"滤波器；过滤器；滤光器","translation":"滤波器；过滤器；滤光器","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61a23","word":"fireman","pos":"noun","rank":2568,"meaning":"救火队员；消防队员","translation":"救火队员；消防队员","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6165b","word":"fisherman","pos":"noun","rank":2569,"meaning":"渔民；渔夫","translation":"渔民；渔夫","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613dd","word":"flee","pos":"verb","rank":2570,"meaning":"逃避；逃跑；逃走","translation":"逃避；逃跑；逃走 消散","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6089e","word":"flesh","pos":"noun","rank":2571,"meaning":"肉；(供食用的)兽肉；肉体","translation":"肉；(供食用的)兽肉；肉体","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b98a172044907c61427","word":"flock","pos":"noun","rank":2572,"meaning":"羊群；(禽；畜等的)群","translation":"羊群；(禽；畜等的)群","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bb0a172044907c61d6a","word":"footstep","pos":"noun","rank":2573,"meaning":"脚步；脚步声；一步跨出去的距离","translation":"脚步；脚步声；一步跨出去的距离","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61046","word":"forehead","pos":"noun","rank":2574,"meaning":"前额；(任何事物的)前部","translation":"前额；(任何事物的)前部","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cae","word":"forge","pos":"verb","rank":2575,"meaning":"稳步前进；铸造；伪造","translation":"稳步前进；铸造；伪造","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c78","word":"fragment","pos":"noun","rank":2576,"meaning":"碎片；断片；片段","translation":"碎片；断片；片段","flags":["rare_gloss:medium"],"action":"llm_rewrite","score":17}
+{"id":"57067baca172044907c61d01","word":"framework","pos":"noun","rank":2577,"meaning":"构架；框架；结构","translation":"构架；框架；结构","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e45","word":"frog","pos":"noun","rank":2578,"meaning":"青蛙","translation":"青蛙 捕蛙","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d56","word":"frost","pos":"noun","rank":2579,"meaning":"霜；霜冻；严寒","translation":"霜；霜冻；严寒 结霜","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bb2","word":"frown","pos":"verb","rank":2580,"meaning":"皱眉；蹙额；不赞成","translation":"皱眉；蹙额；不赞成","flags":[],"action":"keep","score":0}

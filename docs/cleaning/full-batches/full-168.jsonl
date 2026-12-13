@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c6064b","word":"cream","pos":"noun","rank":3361,"meaning":"乳酪；奶油；(护肤)面霜","translation":"乳酪；奶油；(护肤)面霜","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c6057a","word":"cross","pos":"noun","rank":3362,"meaning":"十字；交叉；十字架","translation":"十字；交叉；十字架","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6094e","word":"cruel","pos":"adjective","rank":3363,"meaning":"残酷的；悲惨的；使痛苦的","translation":"残酷的；悲惨的；使痛苦的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60520","word":"cry","pos":"verb","rank":3364,"meaning":"哭；流泪","translation":"哭；流泪 叫；喊 哭泣","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605c8","word":"cup","pos":"noun","rank":3365,"meaning":"杯子；酒杯；奖杯","translation":"杯子；酒杯；奖杯 使成杯状","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60315","word":"cut","pos":"verb","rank":3366,"meaning":"切(割；削)；(直线等)相交","translation":"切(割；削)；(直线等)相交","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606c6","word":"damage","pos":"noun","rank":3367,"meaning":"损害；伤害","translation":"损害；伤害 招致损害 (用复数)赔偿金","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6045e","word":"dance","pos":"noun","rank":3368,"meaning":"跳舞；舞蹈；舞会","translation":"跳舞；舞蹈；舞会","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6061d","word":"danger","pos":"noun","rank":3369,"meaning":"危险；危险物；威胁","translation":"危险；危险物；威胁","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60475","word":"dangerous","pos":"adjective","rank":3370,"meaning":"危险的","translation":"危险的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60584","word":"dare","pos":"noun","rank":3371,"meaning":"挑战","translation":"挑战 敢；胆敢 敢冒；不惧","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60438","word":"dark","pos":"noun","rank":3372,"meaning":"黑暗；夜；黄昏","translation":"黑暗；夜；黄昏","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603f9","word":"date","pos":"noun","rank":3373,"meaning":"日期；日子；(历史上某一)年代","translation":"日期；日子；(历史上某一)年代","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6da172044907c603f8","word":"daughter","pos":"noun","rank":3374,"meaning":"女儿","translation":"女儿 女儿的；如女儿的；关系如女儿的","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60947","word":"dawn","pos":"noun","rank":3375,"meaning":"黎明；拂晓；破晓","translation":"黎明；拂晓；破晓 破晓","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6023b","word":"day","pos":"noun","rank":3376,"meaning":"天；白天；日子","translation":"天；白天；日子","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602bb","word":"dead","pos":"adjective","rank":3377,"meaning":"死的；无感觉的；呆板的","translation":"死的；无感觉的；呆板的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603aa","word":"dear","pos":"adjective","rank":3378,"meaning":"昂贵的；亲爱的","translation":"昂贵的；亲爱的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60356","word":"death","pos":"noun","rank":3379,"meaning":"死；死亡；致死的原因","translation":"死；死亡；致死的原因","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60ebe","word":"December","pos":"noun","rank":3380,"meaning":"十二月","translation":"十二月","flags":["proper_noun:low"],"action":"review","score":3}

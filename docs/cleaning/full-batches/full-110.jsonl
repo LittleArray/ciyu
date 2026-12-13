@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60d64","word":"inner","pos":"adjective","rank":2201,"meaning":"内部的；里面的；内心的","translation":"内部的；里面的；内心的 内部","flags":[],"action":"keep","score":0}
+{"id":"57067bdba172044907c62cf5","word":"innovation","pos":"noun","rank":2202,"meaning":"改革；创新","translation":"改革；创新","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608e5","word":"insist","pos":"verb","rank":2203,"meaning":"坚持；强调","translation":"坚持；强调","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c62044","word":"insistent","pos":"adjective","rank":2204,"meaning":"坚持不懈的","translation":"坚持不懈的","flags":[],"action":"keep","score":0}
+{"id":"57067ba5a172044907c61966","word":"inspect","pos":"verb","rank":2205,"meaning":"检查；视察","translation":"检查；视察 检查","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d3e","word":"instruction","pos":"noun","rank":2206,"meaning":"指示；用法说明(书)；教育","translation":"指示；用法说明(书)；教育","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b8ca172044907c60dff","word":"intact","pos":"adjective","rank":2207,"meaning":"完整无缺的；尚未被人碰过的；(女子)保持童贞的","translation":"完整无缺的；尚未被人碰过的；(女子)保持童贞的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c33a172044907c64cd8","word":"Internet","pos":"noun","rank":2208,"meaning":"因特网；国际互联网络；网际网","translation":"因特网；国际互联网络；网际网","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067bc5a172044907c62563","word":"intervene","pos":"verb","rank":2209,"meaning":"干涉；干预；插入","translation":"干涉；干预；插入","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c62689","word":"invalid","pos":"noun","rank":2210,"meaning":"病人；残废者","translation":"病人；残废者 有病的；残废的","flags":["taboo:high"],"action":"llm_rewrite","score":50}
+{"id":"57067bc6a172044907c6259c","word":"invaluable","pos":"adjective","rank":2211,"meaning":"无价的；价值无法衡量的","translation":"无价的；价值无法衡量的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61257","word":"invasion","pos":"noun","rank":2212,"meaning":"入侵","translation":"入侵","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a9","word":"involved","pos":"adjective","rank":2213,"meaning":"棘手的；有关的","translation":"棘手的；有关的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612c3","word":"jealousy","pos":"noun","rank":2214,"meaning":"嫉妒","translation":"嫉妒","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f3e","word":"jeans","pos":"noun","rank":2215,"meaning":"斜纹布裤；牛仔裤","translation":"斜纹布裤；牛仔裤","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d31","word":"keyboard","pos":"noun","rank":2216,"meaning":"键盘","translation":"键盘","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c610a4","word":"lamb","pos":"noun","rank":2217,"meaning":"小羊；羔羊","translation":"小羊；羔羊 生小羊","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b3f","word":"landscape","pos":"noun","rank":2218,"meaning":"风景；山水画；地形","translation":"风景；山水画；地形","flags":[],"action":"keep","score":0}
+{"id":"57067c16a172044907c64252","word":"legislator","pos":"noun","rank":2219,"meaning":"立法者","translation":"立法者","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61700","word":"liability","pos":"noun","rank":2220,"meaning":"责任；义务；倾向","translation":"责任；义务；倾向","flags":[],"action":"keep","score":0}

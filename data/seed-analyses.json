@@ -1,0 +1,1157 @@
+{
+  "contribute": {
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "meaning": "贡献；促成；投稿",
+    "morphology": {
+      "parts": [
+        {
+          "text": "con-",
+          "type": "prefix",
+          "meaning": "共同、一起"
+        },
+        {
+          "text": "tribut",
+          "type": "root",
+          "meaning": "给予、分配"
+        },
+        {
+          "text": "-e",
+          "type": "suffix",
+          "meaning": "动词词尾"
+        }
+      ],
+      "summary": "con（共同）+ tribut（给予）→ 共同给予 → 贡献、促成"
+    },
+    "root": {
+      "root": "tribut",
+      "origin": "拉丁语 tribuere",
+      "meaning": "给予、分配",
+      "related": [
+        {
+          "word": "tribute",
+          "meaning": "致敬；贡品"
+        },
+        {
+          "word": "distribute",
+          "meaning": "分配；分发"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Regular exercise can contribute to better sleep.",
+        "zh": "规律运动有助于改善睡眠。"
+      },
+      {
+        "en": "She contributed several articles to the magazine.",
+        "zh": "她给这本杂志投了几篇文章。"
+      }
+    ],
+    "memoryTip": "「con（一起）+ tribute（给予）」——大家一起给，就是贡献。"
+  },
+  "available": {
+    "word": "available",
+    "phonetic": "/əˈveɪləbl/",
+    "meaning": "可获得的；有空的",
+    "morphology": {
+      "parts": [
+        {
+          "text": "a-",
+          "type": "prefix",
+          "meaning": "朝向、加于（ad-）"
+        },
+        {
+          "text": "vail",
+          "type": "root",
+          "meaning": "价值、有用"
+        },
+        {
+          "text": "-able",
+          "type": "suffix",
+          "meaning": "可……的"
+        }
+      ],
+      "summary": "a（使）+ vail（有价值）+ -able（可……的）→ 可用的、可获得的"
+    },
+    "root": {
+      "root": "vail / val",
+      "origin": "拉丁语 valere",
+      "meaning": "有价值、强健",
+      "related": [
+        {
+          "word": "value",
+          "meaning": "价值"
+        },
+        {
+          "word": "valid",
+          "meaning": "有效的"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Tickets are still available for tonight's concert.",
+        "zh": "今晚音乐会的票仍然有售。"
+      },
+      {
+        "en": "The doctor is not available until Friday.",
+        "zh": "医生要到周五才有空。"
+      }
+    ],
+    "memoryTip": "和 value（价值）同源：有价值、能拿到手，就是 available。"
+  },
+  "however": {
+    "word": "however",
+    "phonetic": "/haʊˈevər/",
+    "meaning": "然而；无论多么",
+    "morphology": {
+      "parts": [
+        {
+          "text": "how",
+          "type": "word",
+          "meaning": "怎样、如何"
+        },
+        {
+          "text": "ever",
+          "type": "suffix",
+          "meaning": "无论、任何时候"
+        }
+      ],
+      "summary": "how（怎样）+ ever（无论）→ 无论怎样 → 然而、不过"
+    },
+    "root": {
+      "root": "how",
+      "origin": "古英语 hū",
+      "meaning": "怎样、如何",
+      "related": [
+        {
+          "word": "whatever",
+          "meaning": "无论什么"
+        },
+        {
+          "word": "whenever",
+          "meaning": "无论何时"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The plan is simple; however, it takes time.",
+        "zh": "这个计划很简单，不过需要时间。"
+      },
+      {
+        "en": "However hard he tried, he could not open the door.",
+        "zh": "无论他怎么努力，都打不开那扇门。"
+      }
+    ],
+    "memoryTip": "作“然而”时后面通常加逗号；作“无论多么”时要接形容词或副词。"
+  },
+  "opportunity": {
+    "word": "opportunity",
+    "phonetic": "/ˌɑːpərˈtuːnəti/",
+    "meaning": "机会；时机",
+    "morphology": {
+      "parts": [
+        {
+          "text": "op-",
+          "type": "prefix",
+          "meaning": "朝向、向着（ob-）"
+        },
+        {
+          "text": "port",
+          "type": "root",
+          "meaning": "港口、搬运"
+        },
+        {
+          "text": "-unity",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "summary": "op（朝向）+ port（港口）→ 顺风入港 → 良机、机会"
+    },
+    "root": {
+      "root": "port",
+      "origin": "拉丁语 portus",
+      "meaning": "港口、搬运",
+      "related": [
+        {
+          "word": "import",
+          "meaning": "进口"
+        },
+        {
+          "word": "portable",
+          "meaning": "便携的"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The internship gave her an opportunity to learn on the job.",
+        "zh": "这份实习给了她边做边学的机会。"
+      },
+      {
+        "en": "Don't miss the opportunity to study abroad.",
+        "zh": "不要错过出国学习的机会。"
+      }
+    ],
+    "memoryTip": "把机会想成“船正好顺风进港（port）”，时机难得。"
+  },
+  "achieve": {
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "meaning": "实现；达到；取得",
+    "morphology": {
+      "parts": [
+        {
+          "text": "a-",
+          "type": "prefix",
+          "meaning": "朝向、去往（ad-）"
+        },
+        {
+          "text": "chieve",
+          "type": "root",
+          "meaning": "头、顶端（chief）"
+        }
+      ],
+      "summary": "a（去往）+ chieve（顶端）→ 到达顶点 → 实现、达到"
+    },
+    "root": {
+      "root": "chieve / chief",
+      "origin": "拉丁语 caput（头）",
+      "meaning": "头、顶端",
+      "related": [
+        {
+          "word": "chief",
+          "meaning": "首领"
+        },
+        {
+          "word": "achievement",
+          "meaning": "成就"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "She achieved her goal of running a marathon.",
+        "zh": "她实现了跑马拉松的目标。"
+      },
+      {
+        "en": "We need better planning to achieve these results.",
+        "zh": "要取得这些成果，我们需要更好的规划。"
+      }
+    ],
+    "memoryTip": "和 chief（首领、头）同源：走到“头”，就是达成目标。"
+  },
+  "significant": {
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪfɪkənt/",
+    "meaning": "重要的；显著的",
+    "morphology": {
+      "parts": [
+        {
+          "text": "sign",
+          "type": "root",
+          "meaning": "标记、记号"
+        },
+        {
+          "text": "-ific",
+          "type": "suffix",
+          "meaning": "使……的"
+        },
+        {
+          "text": "-ant",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "summary": "sign（标记）+ -ific（使……）+ -ant（……的）→ 有标志性意义的 → 重要的、显著的"
+    },
+    "root": {
+      "root": "sign",
+      "origin": "拉丁语 signum",
+      "meaning": "记号、标志",
+      "related": [
+        {
+          "word": "signal",
+          "meaning": "信号"
+        },
+        {
+          "word": "signify",
+          "meaning": "表示；意味着"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The study found a significant difference between the two groups.",
+        "zh": "研究发现两组之间存在显著差异。"
+      },
+      {
+        "en": "This is a significant step toward cleaner energy.",
+        "zh": "这是迈向清洁能源的重要一步。"
+      }
+    ],
+    "memoryTip": "能留下“记号（sign）”的变化，才叫显著的。"
+  },
+  "gradually": {
+    "word": "gradually",
+    "phonetic": "/ˈɡrædʒuəli/",
+    "meaning": "逐渐地；渐渐地",
+    "morphology": {
+      "parts": [
+        {
+          "text": "grad",
+          "type": "root",
+          "meaning": "步、台阶"
+        },
+        {
+          "text": "-ual",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        },
+        {
+          "text": "-ly",
+          "type": "suffix",
+          "meaning": "副词后缀"
+        }
+      ],
+      "summary": "grad（步）+ -ual + -ly → 一步一步地 → 逐渐地"
+    },
+    "root": {
+      "root": "grad",
+      "origin": "拉丁语 gradus",
+      "meaning": "步、等级",
+      "related": [
+        {
+          "word": "grade",
+          "meaning": "等级；年级"
+        },
+        {
+          "word": "graduate",
+          "meaning": "毕业"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The weather gradually became warmer.",
+        "zh": "天气渐渐变暖了。"
+      },
+      {
+        "en": "She gradually got used to working night shifts.",
+        "zh": "她逐渐习惯了上夜班。"
+      }
+    ],
+    "memoryTip": "和 grade（等级、台阶）同源：一级一级往上，就是“逐渐”。"
+  },
+  "consequence": {
+    "word": "consequence",
+    "phonetic": "/ˈkɑːnsɪkwens/",
+    "meaning": "后果；结果",
+    "morphology": {
+      "parts": [
+        {
+          "text": "con-",
+          "type": "prefix",
+          "meaning": "共同、一起"
+        },
+        {
+          "text": "sequ",
+          "type": "root",
+          "meaning": "跟随"
+        },
+        {
+          "text": "-ence",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "summary": "con（一起）+ sequ（跟随）+ -ence → 随之而来的事 → 后果、结果"
+    },
+    "root": {
+      "root": "sequ",
+      "origin": "拉丁语 sequi",
+      "meaning": "跟随",
+      "related": [
+        {
+          "word": "sequence",
+          "meaning": "顺序；序列"
+        },
+        {
+          "word": "subsequent",
+          "meaning": "随后的"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "He had to face the consequences of his decision.",
+        "zh": "他不得不面对自己决定的后果。"
+      },
+      {
+        "en": "As a consequence of the storm, flights were canceled.",
+        "zh": "由于暴风雨，航班被取消了。"
+      }
+    ],
+    "memoryTip": "后果就是“跟着（sequ）决定一起来（con）”的东西。"
+  },
+  "assume": {
+    "word": "assume",
+    "phonetic": "/əˈsuːm/",
+    "meaning": "假定；承担；呈现",
+    "morphology": {
+      "parts": [
+        {
+          "text": "as-",
+          "type": "prefix",
+          "meaning": "朝向、加于（ad-）"
+        },
+        {
+          "text": "sume",
+          "type": "root",
+          "meaning": "拿、取"
+        }
+      ],
+      "summary": "as（拿来）+ sume（取）→ 把……拿来当作自己的 → 假定；承担"
+    },
+    "root": {
+      "root": "sume / sumpt",
+      "origin": "拉丁语 sumere",
+      "meaning": "拿、取",
+      "related": [
+        {
+          "word": "consume",
+          "meaning": "消耗"
+        },
+        {
+          "word": "resume",
+          "meaning": "恢复；重新开始"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "I assume you have read the instructions.",
+        "zh": "我猜你已经读过说明了。"
+      },
+      {
+        "en": "She will assume the role of manager next month.",
+        "zh": "她下个月将担任经理一职。"
+      }
+    ],
+    "memoryTip": "未经证实就“拿来”当真的，是假定；把责任“拿”过来，是承担。"
+  },
+  "efficient": {
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃnt/",
+    "meaning": "高效的；有效率的",
+    "morphology": {
+      "parts": [
+        {
+          "text": "ef-",
+          "type": "prefix",
+          "meaning": "向外、出（ex-）"
+        },
+        {
+          "text": "fic",
+          "type": "root",
+          "meaning": "做、制造"
+        },
+        {
+          "text": "-ient",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "summary": "ef（做出）+ fic（做）+ -ient → 做出成效的 → 高效的"
+    },
+    "root": {
+      "root": "fic / fac",
+      "origin": "拉丁语 facere",
+      "meaning": "做、制造",
+      "related": [
+        {
+          "word": "effect",
+          "meaning": "效果"
+        },
+        {
+          "word": "factory",
+          "meaning": "工厂"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The new system is more efficient at handling data.",
+        "zh": "新系统处理数据的效率更高。"
+      },
+      {
+        "en": "Cycling is an efficient way to get around the city.",
+        "zh": "骑自行车是在城市里出行的高效方式。"
+      }
+    ],
+    "memoryTip": "和 effect（效果）同源：能做出效果，就是高效。"
+  },
+  "eventually": {
+    "word": "eventually",
+    "phonetic": "/ɪˈventʃuəli/",
+    "meaning": "最终；终于",
+    "morphology": {
+      "parts": [
+        {
+          "text": "e-",
+          "type": "prefix",
+          "meaning": "向外、出（ex-）"
+        },
+        {
+          "text": "vent",
+          "type": "root",
+          "meaning": "来、行走"
+        },
+        {
+          "text": "-ual",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        },
+        {
+          "text": "-ly",
+          "type": "suffix",
+          "meaning": "副词后缀"
+        }
+      ],
+      "summary": "e（出）+ vent（来）+ -ual + -ly → 最终出来的 → 终于、最终"
+    },
+    "root": {
+      "root": "vent / ven",
+      "origin": "拉丁语 venire",
+      "meaning": "来",
+      "related": [
+        {
+          "word": "event",
+          "meaning": "事件"
+        },
+        {
+          "word": "prevent",
+          "meaning": "阻止"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Eventually, they found a way to solve the problem.",
+        "zh": "最终，他们找到了解决问题的办法。"
+      },
+      {
+        "en": "The pain will eventually go away.",
+        "zh": "疼痛最终会消失。"
+      }
+    ],
+    "memoryTip": "和 event（事件）同源：事情“走出来”的那一刻，就是最终。"
+  },
+  "resource": {
+    "word": "resource",
+    "phonetic": "/ˈriːsɔːrs/",
+    "meaning": "资源；财力",
+    "morphology": {
+      "parts": [
+        {
+          "text": "re-",
+          "type": "prefix",
+          "meaning": "再、反复"
+        },
+        {
+          "text": "source",
+          "type": "root",
+          "meaning": "源头、涌出"
+        }
+      ],
+      "summary": "re（反复）+ source（源头）→ 可反复取用的来源 → 资源"
+    },
+    "root": {
+      "root": "source / surg",
+      "origin": "拉丁语 surgere",
+      "meaning": "涌起、源头",
+      "related": [
+        {
+          "word": "source",
+          "meaning": "来源"
+        },
+        {
+          "word": "surge",
+          "meaning": "激增；涌动"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Water is a precious resource in this region.",
+        "zh": "在这个地区，水是宝贵的资源。"
+      },
+      {
+        "en": "We should make full use of online learning resources.",
+        "zh": "我们应该充分利用在线学习资源。"
+      }
+    ],
+    "memoryTip": "能反复（re）从源头（source）取用的东西，才是资源。"
+  },
+  "maintain": {
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "meaning": "维持；保养；主张",
+    "morphology": {
+      "parts": [
+        {
+          "text": "main",
+          "type": "root",
+          "meaning": "手（拉丁语 manus）"
+        },
+        {
+          "text": "tain",
+          "type": "root",
+          "meaning": "握住、保持"
+        }
+      ],
+      "summary": "main（手）+ tain（握住）→ 用手一直握住 → 维持、保养"
+    },
+    "root": {
+      "root": "tain / ten",
+      "origin": "拉丁语 tenere",
+      "meaning": "握住、保持",
+      "related": [
+        {
+          "word": "contain",
+          "meaning": "包含"
+        },
+        {
+          "word": "retain",
+          "meaning": "保留"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "It is important to maintain a healthy work-life balance.",
+        "zh": "保持健康的工作与生活平衡很重要。"
+      },
+      {
+        "en": "The workers maintain the machines every month.",
+        "zh": "工人们每个月保养这些机器。"
+      }
+    ],
+    "memoryTip": "和 manual（手工的）同源：用手“握住”不放，就是维持。"
+  },
+  "familiar": {
+    "word": "familiar",
+    "phonetic": "/fəˈmɪliər/",
+    "meaning": "熟悉的；常见的",
+    "morphology": {
+      "parts": [
+        {
+          "text": "famili",
+          "type": "root",
+          "meaning": "家庭、家人"
+        },
+        {
+          "text": "-ar",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "summary": "famili（家人）+ -ar（……的）→ 像家人一样的 → 熟悉的"
+    },
+    "root": {
+      "root": "famili",
+      "origin": "拉丁语 familia",
+      "meaning": "家庭、家人",
+      "related": [
+        {
+          "word": "family",
+          "meaning": "家庭"
+        },
+        {
+          "word": "familiarize",
+          "meaning": "使熟悉"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Her voice sounded familiar to me.",
+        "zh": "她的声音听起来很耳熟。"
+      },
+      {
+        "en": "Are you familiar with the software?",
+        "zh": "你熟悉这个软件吗？"
+      }
+    ],
+    "memoryTip": "熟到“像家人（family）”一样，就是 familiar。"
+  },
+  "frequently": {
+    "word": "frequently",
+    "phonetic": "/ˈfriːkwəntli/",
+    "meaning": "频繁地；经常",
+    "morphology": {
+      "parts": [
+        {
+          "text": "frequ",
+          "type": "root",
+          "meaning": "拥挤、反复"
+        },
+        {
+          "text": "-ent",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        },
+        {
+          "text": "-ly",
+          "type": "suffix",
+          "meaning": "副词后缀"
+        }
+      ],
+      "summary": "frequ（反复）+ -ent + -ly → 反复地 → 频繁地"
+    },
+    "root": {
+      "root": "frequ",
+      "origin": "拉丁语 frequens",
+      "meaning": "拥挤、反复",
+      "related": [
+        {
+          "word": "frequency",
+          "meaning": "频率"
+        },
+        {
+          "word": "frequent",
+          "meaning": "频繁的"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "He frequently travels for work.",
+        "zh": "他经常因工作出差。"
+      },
+      {
+        "en": "This mistake occurs frequently among beginners.",
+        "zh": "这个错误在初学者中经常出现。"
+      }
+    ],
+    "memoryTip": "和 frequency（频率）同源：频率高，就是频繁地。"
+  },
+  "phenomenon": {
+    "word": "phenomenon",
+    "phonetic": "/fəˈnɑːmɪnən/",
+    "meaning": "现象；奇观",
+    "morphology": {
+      "parts": [
+        {
+          "text": "phen",
+          "type": "root",
+          "meaning": "显现、发光"
+        },
+        {
+          "text": "-omenon",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "summary": "phen（显现）+ -omenon → 显现出来的东西 → 现象"
+    },
+    "root": {
+      "root": "phen",
+      "origin": "希腊语 phainein",
+      "meaning": "显现、发光",
+      "related": [
+        {
+          "word": "phenomenal",
+          "meaning": "非凡的"
+        },
+        {
+          "word": "phantom",
+          "meaning": "幻影"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Global warming is a complex phenomenon.",
+        "zh": "全球变暖是一个复杂的现象。"
+      },
+      {
+        "en": "The northern lights are a natural phenomenon.",
+        "zh": "北极光是一种自然现象。"
+      }
+    ],
+    "memoryTip": "注意复数形式是 phenomena，不是 phenomenons。"
+  },
+  "overcome": {
+    "word": "overcome",
+    "phonetic": "/ˌoʊvərˈkʌm/",
+    "meaning": "克服；战胜",
+    "morphology": {
+      "parts": [
+        {
+          "text": "over-",
+          "type": "prefix",
+          "meaning": "越过、在上"
+        },
+        {
+          "text": "come",
+          "type": "root",
+          "meaning": "来、到来"
+        }
+      ],
+      "summary": "over（越过）+ come（来）→ 越过来 → 克服、战胜"
+    },
+    "root": {
+      "root": "come",
+      "origin": "古英语 cuman",
+      "meaning": "来、到达",
+      "related": [
+        {
+          "word": "outcome",
+          "meaning": "结果"
+        },
+        {
+          "word": "income",
+          "meaning": "收入"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "She overcame her fear of public speaking.",
+        "zh": "她克服了当众演讲的恐惧。"
+      },
+      {
+        "en": "The team overcame many difficulties to finish the project.",
+        "zh": "团队克服了许多困难才完成项目。"
+      }
+    ],
+    "memoryTip": "over（越过）+ come（来）——跨过障碍走过来，就是克服。"
+  },
+  "reluctant": {
+    "word": "reluctant",
+    "phonetic": "/rɪˈlʌktənt/",
+    "meaning": "不情愿的；勉强的",
+    "morphology": {
+      "parts": [
+        {
+          "text": "re-",
+          "type": "prefix",
+          "meaning": "反、回"
+        },
+        {
+          "text": "luct",
+          "type": "root",
+          "meaning": "挣扎、搏斗"
+        },
+        {
+          "text": "-ant",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "summary": "re（反）+ luct（挣扎）+ -ant → 反复挣扎的 → 不情愿的"
+    },
+    "root": {
+      "root": "luct",
+      "origin": "拉丁语 luctari",
+      "meaning": "挣扎、搏斗",
+      "related": [
+        {
+          "word": "reluctance",
+          "meaning": "不情愿"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "He was reluctant to admit his mistake.",
+        "zh": "他不愿意承认自己的错误。"
+      },
+      {
+        "en": "She gave a reluctant nod.",
+        "zh": "她勉强点了点头。"
+      }
+    ],
+    "memoryTip": "心里“挣扎（luct）”着不想做，就是 reluctant。"
+  },
+  "therefore": {
+    "word": "therefore",
+    "phonetic": "/ˈðerfɔːr/",
+    "meaning": "因此；所以",
+    "morphology": {
+      "parts": [
+        {
+          "text": "there",
+          "type": "word",
+          "meaning": "那里、那个"
+        },
+        {
+          "text": "fore",
+          "type": "word",
+          "meaning": "为了、因为（for）"
+        }
+      ],
+      "summary": "there（那）+ fore（为了）→ 为了那个 → 因此、所以"
+    },
+    "root": {
+      "root": "fore",
+      "origin": "古英语 for",
+      "meaning": "为了、在前",
+      "related": [
+        {
+          "word": "before",
+          "meaning": "在……之前"
+        },
+        {
+          "word": "forecast",
+          "meaning": "预测"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The road was closed; therefore, we took a detour.",
+        "zh": "道路封闭了，因此我们绕道而行。"
+      },
+      {
+        "en": "He was ill and therefore unable to attend.",
+        "zh": "他病了，因此无法出席。"
+      }
+    ],
+    "memoryTip": "正式写作中 therefore 比 so 更书面；前面常用分号。"
+  },
+  "strategy": {
+    "word": "strategy",
+    "phonetic": "/ˈstrætədʒi/",
+    "meaning": "策略；战略",
+    "morphology": {
+      "parts": [
+        {
+          "text": "strateg",
+          "type": "root",
+          "meaning": "将军、统帅"
+        },
+        {
+          "text": "-y",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "summary": "strateg（将军）+ -y → 将军的用兵之道 → 策略"
+    },
+    "root": {
+      "root": "strateg",
+      "origin": "希腊语 strategos",
+      "meaning": "将军、统帅",
+      "related": [
+        {
+          "word": "strategic",
+          "meaning": "战略的"
+        },
+        {
+          "word": "strategist",
+          "meaning": "战略家"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The company needs a new marketing strategy.",
+        "zh": "公司需要新的营销策略。"
+      },
+      {
+        "en": "Learning a language requires a consistent strategy.",
+        "zh": "学一门语言需要一以贯之的策略。"
+      }
+    ],
+    "memoryTip": "原意是“将军之术”，所以 strategy 偏全局谋划，tactic 偏具体战术。"
+  },
+  "adapt": {
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "meaning": "适应；改编",
+    "morphology": {
+      "parts": [
+        {
+          "text": "ad-",
+          "type": "prefix",
+          "meaning": "朝向、使"
+        },
+        {
+          "text": "apt",
+          "type": "root",
+          "meaning": "适合、适配"
+        }
+      ],
+      "summary": "ad（使）+ apt（适合）→ 使适合 → 适应、改编"
+    },
+    "root": {
+      "root": "apt",
+      "origin": "拉丁语 aptus",
+      "meaning": "适合、恰当",
+      "related": [
+        {
+          "word": "apt",
+          "meaning": "恰当的"
+        },
+        {
+          "word": "aptitude",
+          "meaning": "天资"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Children adapt quickly to new environments.",
+        "zh": "孩子们能很快适应新环境。"
+      },
+      {
+        "en": "The novel was adapted into a film.",
+        "zh": "这部小说被改编成了电影。"
+      }
+    ],
+    "memoryTip": "和 apt（恰当的）同源：调到“合适”的状态，就是适应。"
+  },
+  "happy": {
+    "word": "happy",
+    "phonetic": "/ˈhæpi/",
+    "meaning": "快乐的；满意的",
+    "morphology": {
+      "parts": [
+        {
+          "text": "happ",
+          "type": "root",
+          "meaning": "运气、机缘"
+        },
+        {
+          "text": "-y",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "summary": "happ（好运）+ -y（……的）→ 走运的 → 快乐的"
+    },
+    "root": {
+      "root": "happ",
+      "origin": "古诺斯语 happ",
+      "meaning": "运气、机缘",
+      "related": [
+        {
+          "word": "happen",
+          "meaning": "发生"
+        },
+        {
+          "word": "happiness",
+          "meaning": "幸福"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "She was happy to hear the good news.",
+        "zh": "听到这个好消息，她很高兴。"
+      },
+      {
+        "en": "I'm happy with the way things turned out.",
+        "zh": "我对事情的结果很满意。"
+      }
+    ],
+    "memoryTip": "原义是“走运的”，后来才引申为“快乐的”；和 happen（发生）同源。"
+  },
+  "hardly": {
+    "word": "hardly",
+    "phonetic": "/ˈhɑːrdli/",
+    "meaning": "几乎不；简直不",
+    "morphology": {
+      "parts": [
+        {
+          "text": "hard",
+          "type": "root",
+          "meaning": "努力、坚硬"
+        },
+        {
+          "text": "-ly",
+          "type": "suffix",
+          "meaning": "副词后缀"
+        }
+      ],
+      "summary": "hard（努力）+ -ly → 字面“努力地”，实际表示“几乎不”"
+    },
+    "root": {
+      "root": "hard",
+      "origin": "古英语 heard",
+      "meaning": "坚硬、艰难",
+      "related": [
+        {
+          "word": "hard",
+          "meaning": "困难的；努力地"
+        },
+        {
+          "word": "hardship",
+          "meaning": "艰难"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "I can hardly hear you.",
+        "zh": "我几乎听不见你说话。"
+      },
+      {
+        "en": "She hardly ever eats out.",
+        "zh": "她几乎从不在外面吃饭。"
+      }
+    ],
+    "memoryTip": "陷阱词：hardly 不是“努力地”，而是“几乎不”；“努力地”是 hard。"
+  },
+  "abandon": {
+    "word": "abandon",
+    "phonetic": "/əˈbændən/",
+    "meaning": "放弃；抛弃",
+    "morphology": {
+      "parts": [
+        {
+          "text": "a-",
+          "type": "prefix",
+          "meaning": "朝向、置于（ad-）"
+        },
+        {
+          "text": "bandon",
+          "type": "root",
+          "meaning": "控制、管辖"
+        }
+      ],
+      "summary": "a（置于）+ bandon（控制）→ 交出控制权 → 放弃、抛弃"
+    },
+    "root": {
+      "root": "bandon",
+      "origin": "古法语 bandon",
+      "meaning": "控制、管辖",
+      "related": [
+        {
+          "word": "abandonment",
+          "meaning": "抛弃；放弃"
+        },
+        {
+          "word": "abandoned",
+          "meaning": "被遗弃的"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "They had to abandon the car in the snow.",
+        "zh": "他们不得不把车丢在雪里。"
+      },
+      {
+        "en": "Never abandon your dreams.",
+        "zh": "永远不要放弃你的梦想。"
+      }
+    ],
+    "memoryTip": "把控制权（bandon）交出去（a-），就是放弃。"
+  }
+}

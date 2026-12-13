@@ -1,0 +1,20 @@
+{"id":"57067b98a172044907c61371","word":"poster","pos":"noun","rank":1821,"meaning":"海报；招贴；(布告","translation":"海报；招贴；(布告","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b7ea172044907c60b05","word":"powder","pos":"noun","rank":1822,"meaning":"粉；粉末；火药","translation":"粉；粉末；火药","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dc0","word":"preach","pos":"verb","rank":1823,"meaning":"鼓吹","translation":"鼓吹","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6217d","word":"prediction","pos":"noun","rank":1824,"meaning":"预言；预报","translation":"预言；预报","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61c06","word":"prescribe","pos":"verb","rank":1825,"meaning":"指示；规定；处(方)","translation":"指示；规定；处(方)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067ba7a172044907c61adf","word":"presently","pos":"adverb","rank":1826,"meaning":"目前；不久","translation":"目前；不久","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dc1","word":"prestige","pos":"noun","rank":1827,"meaning":"声望；威望；威信","translation":"声望；威望；威信","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dc2","word":"prevalent","pos":"adjective","rank":1828,"meaning":"普遍的；流行的","translation":"普遍的；流行的","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ce9","word":"prince","pos":"noun","rank":1829,"meaning":"王子","translation":"王子","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60972","word":"princess","pos":"noun","rank":1830,"meaning":"公主","translation":"公主","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bdc","word":"profile","pos":"noun","rank":1831,"meaning":"剖面；侧面；外形","translation":"剖面；侧面；外形","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611c2","word":"profound","pos":"adjective","rank":1832,"meaning":"深刻的；意义深远的；渊博的","translation":"深刻的；意义深远的；渊博的","flags":[],"action":"keep","score":0}
+{"id":"57067bf8a172044907c63673","word":"prophetic","pos":"adjective","rank":1833,"meaning":"预言的","translation":"预言的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c6157b","word":"protein","pos":"noun","rank":1834,"meaning":"蛋白质","translation":"蛋白质 蛋白质的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c61127","word":"protest","pos":"noun","rank":1835,"meaning":"主张；断言；抗议","translation":"主张；断言；抗议 主张","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f77","word":"psychiatrist","pos":"noun","rank":1836,"meaning":"精神病医师；精神病学家","translation":"精神病医师；精神病学家","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fca","word":"publicity","pos":"noun","rank":1837,"meaning":"公开","translation":"公开","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60aeb","word":"pulse","pos":"noun","rank":1838,"meaning":"脉搏；脉冲","translation":"脉搏；脉冲","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c8d","word":"purple","pos":"adjective","rank":1839,"meaning":"紫色的","translation":"紫色的 紫色","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60de2","word":"pursuit","pos":"noun","rank":1840,"meaning":"追击","translation":"追击","flags":[],"action":"keep","score":0}

@@ -1,0 +1,20 @@
+{"id":"57067b73a172044907c60652","word":"introduce","pos":"verb","rank":3701,"meaning":"介绍；传入；引进","translation":"介绍；传入；引进","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f8","word":"invite","pos":"verb","rank":3702,"meaning":"邀请；引起","translation":"邀请；引起 邀请","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6095f","word":"island","pos":"noun","rank":3703,"meaning":"岛；岛屿；岛状物(孤立状态的物)","translation":"岛；岛屿；岛状物(孤立状态的物)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c601c1","word":"it","pos":"pronoun","rank":3704,"meaning":"它；意大利；信息技术","translation":"它；意大利；信息技术","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60381","word":"its","pos":"pronoun","rank":3705,"meaning":"它的","translation":"它的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6061b","word":"itself","pos":"pronoun","rank":3706,"meaning":"它本身；它自己","translation":"它本身；它自己","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6079c","word":"jacket","pos":"noun","rank":3707,"meaning":"短上衣；夹克；(锅炉","translation":"短上衣；夹克；(锅炉","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b8da172044907c60ee4","word":"January","pos":"noun","rank":3708,"meaning":"一月","translation":"一月","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c602b8","word":"job","pos":"noun","rank":3709,"meaning":"工作；零活；职位","translation":"工作；零活；职位","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60428","word":"join","pos":"verb","rank":3710,"meaning":"参加；结合；加入","translation":"参加；结合；加入 连接","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604ad","word":"joke","pos":"noun","rank":3711,"meaning":"笑话；玩笑","translation":"笑话；玩笑 (和...)开玩笑","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607e0","word":"joy","pos":"noun","rank":3712,"meaning":"欢乐；喜悦；快乐","translation":"欢乐；喜悦；快乐","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60863","word":"juice","pos":"noun","rank":3713,"meaning":"(水果)汁；液","translation":"(水果)汁；液","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b83a172044907c60ca9","word":"July","pos":"noun","rank":3714,"meaning":"七月","translation":"七月","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b6ea172044907c604ff","word":"jump","pos":"noun","rank":3715,"meaning":"跳跃；上涨；惊跳","translation":"跳跃；上涨；惊跳 跳跃","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bba","word":"June","pos":"noun","rank":3716,"meaning":"六月","translation":"六月","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b69a172044907c601e5","word":"just","pos":"adjective","rank":3717,"meaning":"正义的；公正的；正确的","translation":"正义的；公正的；正确的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60246","word":"keep","pos":"noun","rank":3718,"meaning":"保持；保养；生计","translation":"保持；保养；生计","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604a8","word":"key","pos":"noun","rank":3719,"meaning":"钥匙；关键；解答","translation":"钥匙；关键；解答","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604aa","word":"kick","pos":"verb","rank":3720,"meaning":"踢","translation":"踢 踢","flags":[],"action":"keep","score":0}

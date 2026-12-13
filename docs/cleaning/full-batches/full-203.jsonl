@@ -1,0 +1,20 @@
+{"id":"57067b97a172044907c61227","word":"reply","pos":"noun","rank":4061,"meaning":"答复；报复；答辩","translation":"答复；报复；答辩 答复","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6043f","word":"report","pos":"noun","rank":4062,"meaning":"报告；传说；谣言","translation":"报告；传说；谣言","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cec","word":"republic","pos":"noun","rank":4063,"meaning":"共和国；共和政体","translation":"共和国；共和政体 共和的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6068d","word":"restaurant","pos":"noun","rank":4064,"meaning":"餐馆；饭店","translation":"餐馆；饭店","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60442","word":"return","pos":"noun","rank":4065,"meaning":"回来；返回；来回票","translation":"回来；返回；来回票","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c25","word":"rice","pos":"noun","rank":4066,"meaning":"稻；米","translation":"稻；米","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604c5","word":"rich","pos":"adjective","rank":4067,"meaning":"富的；有钱的；富有的","translation":"富的；有钱的；富有的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603e3","word":"ride","pos":"verb","rank":4068,"meaning":"骑；乘","translation":"骑；乘 骑；乘","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601ec","word":"right","pos":"noun","rank":4069,"meaning":"正义；公正；正确","translation":"正义；公正；正确","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604d4","word":"ring","pos":"noun","rank":4070,"meaning":"环；环形物；环状","translation":"环；环形物；环状","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6076e","word":"rise","pos":"noun","rank":4071,"meaning":"上升；增加；上涨","translation":"上升；增加；上涨","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606a6","word":"river","pos":"noun","rank":4072,"meaning":"河；江","translation":"河；江","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60420","word":"road","pos":"noun","rank":4073,"meaning":"路；道路；公路","translation":"路；道路；公路","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6051b","word":"roll","pos":"adjective","rank":4074,"meaning":"滚动；滚转；(使)摇摆","translation":"滚动；滚转；(使)摇摆","flags":["grammar_note:high","pos_shape_adj:medium"],"action":"llm_rewrite","score":43}
+{"id":"57067b73a172044907c606de","word":"roof","pos":"noun","rank":4075,"meaning":"屋顶；房顶；顶","translation":"屋顶；房顶；顶","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d69","word":"root","pos":"noun","rank":4076,"meaning":"根；根部；根本","translation":"根；根部；根本","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64ced","word":"rose","pos":"noun","rank":4077,"meaning":"蔷薇属；玫瑰；玫瑰红","translation":"蔷薇属；玫瑰；玫瑰红","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60521","word":"round","pos":"noun","rank":4078,"meaning":"圆；圆形物；巡回","translation":"圆；圆形物；巡回","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bc5","word":"rubber","pos":"noun","rank":4079,"meaning":"橡皮；橡胶","translation":"橡皮；橡胶","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61193","word":"rubbish","pos":"noun","rank":4080,"meaning":"垃圾；废物；废话","translation":"垃圾；废物；废话","flags":[],"action":"keep","score":0}

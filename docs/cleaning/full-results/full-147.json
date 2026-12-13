@@ -1,0 +1,22 @@
+{"batch":"full-147","items":[
+{"id":"57067bcca172044907c627d6","word":"lass","before":"少女；爱人；情妇","after":"少女；姑娘","confidence":0.89,"reason":"爱人情妇偏不当，改为常用说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067c3ea172044907c65073","word":"lily","before":"百合；百合花；洁白的东西","after":"百合花","confidence":0.9,"reason":"删除重复与引申义，只留常用义","flags_addressed":["definitional_calque:medium"],"decision":"rewrite"},
+{"id":"57067bcba172044907c6272d","word":"logo","before":"标识语 教学语言","after":"标识；标志","confidence":0.9,"reason":"原释含残迹与误义，改为常用说法","flags_addressed":["dup_punct:high","wrong_gloss"],"decision":"rewrite"},
+{"id":"57067bb7a172044907c6203f","word":"loophole","before":"枪眼；望孔；射弹孔","after":"漏洞；空子","confidence":0.9,"reason":"原释全为本义，改为核心比喻义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067bbca172044907c621d5","word":"lunar","before":"月的；月亮的","after":"月球的；农历的","confidence":0.87,"reason":"月的月亮的重复，补入常用农历的","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067c62a172044907c65ac5","word":"madden","before":"发狂","after":"使发狂；激怒","confidence":0.87,"reason":"单义偏不及物，改为常用说法","flags_addressed":["pos_shape"],"decision":"rewrite"},
+{"id":"57067b99a172044907c614a2","word":"maiden","before":"少女；处女","after":"少女；少女的","confidence":0.88,"reason":"处女偏冒犯，改为常用形容词义","flags_addressed":["taboo"],"decision":"rewrite"},
+{"id":"57067bbca172044907c621d4","word":"mainstream","before":"主流","after":"主流；主流的","confidence":0.86,"reason":"补充常用的形容词义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b9ba172044907c61586","word":"manipulate","before":"(熟练地)操作；使用(机器等)；操纵(人或市价","after":"操纵；操作；控制","confidence":0.91,"reason":"修复被截断的括号义项","flags_addressed":["trunc_paren:high","leading_paren_cut:high"],"decision":"rewrite"},
+{"id":"57067c36a172044907c64dd7","word":"marsh","before":"湿地；沼泽；沼泽地","after":"沼泽；湿地","confidence":0.88,"reason":"三义重复，收紧为两义","flags_addressed":["pos_shape_noun:medium","dup_sense:medium"],"decision":"rewrite"},
+{"id":"57067beba172044907c632ec","word":"memorandum","before":"备忘录；便笺；便函","after":"备忘录；便函","confidence":0.87,"reason":"便笺偏小，精简为两义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067b99a172044907c61469","word":"mule","before":"骡；倔强之人；顽固的人","after":"骡子","confidence":0.9,"reason":"后两义为比喻冗义，只留常用义","flags_addressed":["pejorative_gloss"],"decision":"rewrite"},
+{"id":"57067bcba172044907c626f4","word":"municipal","before":"市政的；市立的；地方性的","after":"市政的；地方性的","confidence":0.87,"reason":"市立的重叠，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b78a172044907c60802","word":"nasty","before":"污秽的；肮脏的；令人厌恶的","after":"令人厌恶的；恶劣的","confidence":0.88,"reason":"三义重复，改为常用说法","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c61036","word":"nickel","before":"镍；镍币；(美国和加拿大的)五分镍币","after":"镍；镍币","confidence":0.89,"reason":"删除括号冗长注释","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067be5a172044907c630ea","word":"obese","before":"肥胖的；肥大的","after":"肥胖的；臃肿的","confidence":0.87,"reason":"肥大的偏误，改为常用的臃肿的","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067bcba172044907c626f0","word":"oversight","before":"勘漏；失察；疏忽","after":"疏忽；监督","confidence":0.88,"reason":"勘漏为错字，补入核心义监督","flags_addressed":["typo","core_sense_missing"],"decision":"rewrite"},
+{"id":"57067bc2a172044907c623eb","word":"overthrow","before":"推翻；打倒；扔得过远得球","after":"推翻；打倒","confidence":0.9,"reason":"第三义为体育误义，删去","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067c63a172044907c65b30","word":"paddy","before":"稻；谷；爱尔兰人","after":"稻田；水稻","confidence":0.89,"reason":"爱尔兰人含冒犯意味，改为常用两义","flags_addressed":["taboo","core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b97a172044907c611ad","word":"password","before":"密码；口令","after":"密码；口令","confidence":0.89,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"}
+]}

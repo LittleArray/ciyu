@@ -1,0 +1,1686 @@
+{
+ "method": "stratified random, 6 rank bands x 40, LCG seed 20251204",
+ "n": 240,
+ "items": [
+  {
+   "band": 0,
+   "rank": 184,
+   "word": "witness",
+   "pos": "noun",
+   "meaning": "证人；目击者；证据"
+  },
+  {
+   "band": 0,
+   "rank": 419,
+   "word": "committee",
+   "pos": "noun",
+   "meaning": "委员会"
+  },
+  {
+   "band": 0,
+   "rank": 220,
+   "word": "solve",
+   "pos": "verb",
+   "meaning": "解决；解答"
+  },
+  {
+   "band": 0,
+   "rank": 273,
+   "word": "rare",
+   "pos": "adjective",
+   "meaning": "稀罕的；杰出的；珍贵的"
+  },
+  {
+   "band": 0,
+   "rank": 278,
+   "word": "resident",
+   "pos": "noun",
+   "meaning": "居民"
+  },
+  {
+   "band": 0,
+   "rank": 390,
+   "word": "transfer",
+   "pos": "noun",
+   "meaning": "迁移；移动；传递"
+  },
+  {
+   "band": 0,
+   "rank": 2,
+   "word": "following",
+   "pos": "noun",
+   "meaning": "下列各项；部下；党羽"
+  },
+  {
+   "band": 0,
+   "rank": 401,
+   "word": "affection",
+   "pos": "noun",
+   "meaning": "友爱；爱情；影响"
+  },
+  {
+   "band": 0,
+   "rank": 152,
+   "word": "contact",
+   "pos": "noun",
+   "meaning": "接触；联系"
+  },
+  {
+   "band": 0,
+   "rank": 336,
+   "word": "excessive",
+   "pos": "adjective",
+   "meaning": "过多的；过分的；额外"
+  },
+  {
+   "band": 0,
+   "rank": 272,
+   "word": "probable",
+   "pos": "adjective",
+   "meaning": "很可能的；大概的"
+  },
+  {
+   "band": 0,
+   "rank": 254,
+   "word": "engage",
+   "pos": "verb",
+   "meaning": "使忙碌；雇佣；预定"
+  },
+  {
+   "band": 0,
+   "rank": 238,
+   "word": "award",
+   "pos": "noun",
+   "meaning": "奖；奖品"
+  },
+  {
+   "band": 0,
+   "rank": 422,
+   "word": "confidence",
+   "pos": "noun",
+   "meaning": "信心"
+  },
+  {
+   "band": 0,
+   "rank": 312,
+   "word": "chemical",
+   "pos": "adjective",
+   "meaning": "化学的"
+  },
+  {
+   "band": 0,
+   "rank": 94,
+   "word": "belief",
+   "pos": "noun",
+   "meaning": "信任；信心；信仰"
+  },
+  {
+   "band": 0,
+   "rank": 387,
+   "word": "switch",
+   "pos": "noun",
+   "meaning": "开关；电闸；转换"
+  },
+  {
+   "band": 0,
+   "rank": 33,
+   "word": "affect",
+   "pos": "verb",
+   "meaning": "影响；感动；侵袭"
+  },
+  {
+   "band": 0,
+   "rank": 113,
+   "word": "responsible",
+   "pos": "adjective",
+   "meaning": "有责任的；可靠的；可依赖的"
+  },
+  {
+   "band": 0,
+   "rank": 409,
+   "word": "appreciation",
+   "pos": "noun",
+   "meaning": "感谢；感激；正确评价"
+  },
+  {
+   "band": 0,
+   "rank": 372,
+   "word": "reject",
+   "pos": "noun",
+   "meaning": "被拒之人；被弃之物；不合格品"
+  },
+  {
+   "band": 0,
+   "rank": 231,
+   "word": "acquire",
+   "pos": "verb",
+   "meaning": "获得；学到"
+  },
+  {
+   "band": 0,
+   "rank": 346,
+   "word": "install",
+   "pos": "verb",
+   "meaning": "安装；安置；使就职"
+  },
+  {
+   "band": 0,
+   "rank": 35,
+   "word": "culture",
+   "pos": "noun",
+   "meaning": "文化；文明"
+  },
+  {
+   "band": 0,
+   "rank": 26,
+   "word": "system",
+   "pos": "noun",
+   "meaning": "系统；体系；制度"
+  },
+  {
+   "band": 0,
+   "rank": 428,
+   "word": "dismiss",
+   "pos": "verb",
+   "meaning": "解散；下课；开除"
+  },
+  {
+   "band": 0,
+   "rank": 261,
+   "word": "increasingly",
+   "pos": "adverb",
+   "meaning": "日益；愈加"
+  },
+  {
+   "band": 0,
+   "rank": 452,
+   "word": "global",
+   "pos": "adjective",
+   "meaning": "球形的；全球的；全世界的"
+  },
+  {
+   "band": 0,
+   "rank": 221,
+   "word": "survive",
+   "pos": "verb",
+   "meaning": "幸免于；幸存；生还"
+  },
+  {
+   "band": 0,
+   "rank": 363,
+   "word": "pace",
+   "pos": "noun",
+   "meaning": "(一)步；速度；步调"
+  },
+  {
+   "band": 0,
+   "rank": 224,
+   "word": "victim",
+   "pos": "noun",
+   "meaning": "受害人；牺牲者；牺牲品"
+  },
+  {
+   "band": 0,
+   "rank": 270,
+   "word": "pollution",
+   "pos": "noun",
+   "meaning": "污染；玷污"
+  },
+  {
+   "band": 0,
+   "rank": 444,
+   "word": "fatal",
+   "pos": "adjective",
+   "meaning": "致命的；重大的；命运注定的"
+  },
+  {
+   "band": 0,
+   "rank": 489,
+   "word": "purchase",
+   "pos": "verb",
+   "meaning": "买；购买"
+  },
+  {
+   "band": 0,
+   "rank": 118,
+   "word": "attribute",
+   "pos": "noun",
+   "meaning": "属性；品质；特征"
+  },
+  {
+   "band": 0,
+   "rank": 117,
+   "word": "aside",
+   "pos": "adverb",
+   "meaning": "在旁边；到旁边"
+  },
+  {
+   "band": 0,
+   "rank": 473,
+   "word": "obtain",
+   "pos": "verb",
+   "meaning": "获得；得到"
+  },
+  {
+   "band": 0,
+   "rank": 279,
+   "word": "resist",
+   "pos": "verb",
+   "meaning": "抵抗；反抗；抗"
+  },
+  {
+   "band": 0,
+   "rank": 359,
+   "word": "moreover",
+   "pos": "adverb",
+   "meaning": "而且；此外"
+  },
+  {
+   "band": 0,
+   "rank": 156,
+   "word": "differ",
+   "pos": "verb",
+   "meaning": "不一致；不同"
+  },
+  {
+   "band": 1,
+   "rank": 1243,
+   "word": "faculty",
+   "pos": "noun",
+   "meaning": "才能；本领；能力"
+  },
+  {
+   "band": 1,
+   "rank": 853,
+   "word": "thorough",
+   "pos": "adjective",
+   "meaning": "十分的；彻底的"
+  },
+  {
+   "band": 1,
+   "rank": 1377,
+   "word": "proceed",
+   "pos": "verb",
+   "meaning": "进行；继续下去；发生"
+  },
+  {
+   "band": 1,
+   "rank": 897,
+   "word": "cash",
+   "pos": "noun",
+   "meaning": "现金"
+  },
+  {
+   "band": 1,
+   "rank": 1187,
+   "word": "core",
+   "pos": "noun",
+   "meaning": "果核；中心；核心"
+  },
+  {
+   "band": 1,
+   "rank": 527,
+   "word": "airline",
+   "pos": "noun",
+   "meaning": "定期航线"
+  },
+  {
+   "band": 1,
+   "rank": 1366,
+   "word": "plunge",
+   "pos": "noun",
+   "meaning": "跳进；投入"
+  },
+  {
+   "band": 1,
+   "rank": 759,
+   "word": "imitate",
+   "pos": "verb",
+   "meaning": "模仿；仿效；仿制"
+  },
+  {
+   "band": 1,
+   "rank": 1457,
+   "word": "terminal",
+   "pos": "noun",
+   "meaning": "终点站；终端；接线端"
+  },
+  {
+   "band": 1,
+   "rank": 1050,
+   "word": "reinforce",
+   "pos": "verb",
+   "meaning": "加强；增援；补充"
+  },
+  {
+   "band": 1,
+   "rank": 1417,
+   "word": "shortly",
+   "pos": "adverb",
+   "meaning": "立刻；不久；简略地"
+  },
+  {
+   "band": 1,
+   "rank": 757,
+   "word": "identity",
+   "pos": "noun",
+   "meaning": "同一性；身份；一致"
+  },
+  {
+   "band": 1,
+   "rank": 705,
+   "word": "conflict",
+   "pos": "noun",
+   "meaning": "斗争；冲突"
+  },
+  {
+   "band": 1,
+   "rank": 987,
+   "word": "impressive",
+   "pos": "adjective",
+   "meaning": "给人深刻印象的；感人的"
+  },
+  {
+   "band": 1,
+   "rank": 762,
+   "word": "influential",
+   "pos": "adjective",
+   "meaning": "有影响的；有势力的"
+  },
+  {
+   "band": 1,
+   "rank": 672,
+   "word": "absence",
+   "pos": "noun",
+   "meaning": "不在；缺席；缺乏"
+  },
+  {
+   "band": 1,
+   "rank": 1017,
+   "word": "network",
+   "pos": "noun",
+   "meaning": "网络；网状物；广播网"
+  },
+  {
+   "band": 1,
+   "rank": 707,
+   "word": "congress",
+   "pos": "noun",
+   "meaning": "(代表)大会；(美国等国的)国会；议会"
+  },
+  {
+   "band": 1,
+   "rank": 1333,
+   "word": "numerous",
+   "pos": "adjective",
+   "meaning": "众多的；许多的；无数的"
+  },
+  {
+   "band": 1,
+   "rank": 1353,
+   "word": "patience",
+   "pos": "noun",
+   "meaning": "耐性；忍耐 佩兴斯(女子名)"
+  },
+  {
+   "band": 1,
+   "rank": 655,
+   "word": "swallow",
+   "pos": "noun",
+   "meaning": "燕子；吞咽；喉"
+  },
+  {
+   "band": 1,
+   "rank": 646,
+   "word": "sightseeing",
+   "pos": "noun",
+   "meaning": "观光"
+  },
+  {
+   "band": 1,
+   "rank": 568,
+   "word": "fame",
+   "pos": "noun",
+   "meaning": "名声；名望；传说"
+  },
+  {
+   "band": 1,
+   "rank": 830,
+   "word": "render",
+   "pos": "verb",
+   "meaning": "呈递；归还；着色"
+  },
+  {
+   "band": 1,
+   "rank": 1237,
+   "word": "establishment",
+   "pos": "noun",
+   "meaning": "确立；制定；设施"
+  },
+  {
+   "band": 1,
+   "rank": 1003,
+   "word": "laundry",
+   "pos": "noun",
+   "meaning": "洗衣店；要洗的衣服；洗熨"
+  },
+  {
+   "band": 1,
+   "rank": 1470,
+   "word": "undertake",
+   "pos": "verb",
+   "meaning": "承担；担任；许诺"
+  },
+  {
+   "band": 1,
+   "rank": 1071,
+   "word": "sophisticated",
+   "pos": "adjective",
+   "meaning": "诡辩的；久经世故的"
+  },
+  {
+   "band": 1,
+   "rank": 1485,
+   "word": "wisdom",
+   "pos": "noun",
+   "meaning": "智慧；明智的行为；学识"
+  },
+  {
+   "band": 1,
+   "rank": 1400,
+   "word": "revive",
+   "pos": "verb",
+   "meaning": "(使)苏醒；(使)复兴；(使)复活"
+  },
+  {
+   "band": 1,
+   "rank": 833,
+   "word": "retreat",
+   "pos": "verb",
+   "meaning": "撤退；退却"
+  },
+  {
+   "band": 1,
+   "rank": 1162,
+   "word": "chill",
+   "pos": "noun",
+   "meaning": "寒意；寒战；寒心"
+  },
+  {
+   "band": 1,
+   "rank": 615,
+   "word": "overall",
+   "pos": "adjective",
+   "meaning": "全部的；全面的"
+  },
+  {
+   "band": 1,
+   "rank": 1388,
+   "word": "react",
+   "pos": "verb",
+   "meaning": "起反应；起作用；反抗"
+  },
+  {
+   "band": 1,
+   "rank": 1461,
+   "word": "timely",
+   "pos": "adjective",
+   "meaning": "及时的；适时的"
+  },
+  {
+   "band": 1,
+   "rank": 1044,
+   "word": "raw",
+   "pos": "noun",
+   "meaning": "生肉；擦伤处；身上的痛处"
+  },
+  {
+   "band": 1,
+   "rank": 777,
+   "word": "librarian",
+   "pos": "noun",
+   "meaning": "图书馆员；图书管理员"
+  },
+  {
+   "band": 1,
+   "rank": 574,
+   "word": "globe",
+   "pos": "noun",
+   "meaning": "球体；地球仪；地球"
+  },
+  {
+   "band": 1,
+   "rank": 595,
+   "word": "lean",
+   "pos": "noun",
+   "meaning": "倾斜；倾斜度；倚靠"
+  },
+  {
+   "band": 1,
+   "rank": 1152,
+   "word": "cabin",
+   "pos": "noun",
+   "meaning": "小屋；船舱"
+  },
+  {
+   "band": 2,
+   "rank": 1895,
+   "word": "shortcoming",
+   "pos": "noun",
+   "meaning": "缺点；短处"
+  },
+  {
+   "band": 2,
+   "rank": 1994,
+   "word": "warehouse",
+   "pos": "noun",
+   "meaning": "仓库；货栈；大商店"
+  },
+  {
+   "band": 2,
+   "rank": 1516,
+   "word": "approval",
+   "pos": "noun",
+   "meaning": "赞成；承认；正式批准"
+  },
+  {
+   "band": 2,
+   "rank": 1802,
+   "word": "pad",
+   "pos": "noun",
+   "meaning": "垫；衬垫；便笺簿"
+  },
+  {
+   "band": 2,
+   "rank": 2034,
+   "word": "brilliant",
+   "pos": "adjective",
+   "meaning": "灿烂的；闪耀的；有才气的"
+  },
+  {
+   "band": 2,
+   "rank": 2572,
+   "word": "flock",
+   "pos": "noun",
+   "meaning": "羊群；(禽；畜等的)群"
+  },
+  {
+   "band": 2,
+   "rank": 1693,
+   "word": "grand",
+   "pos": "adjective",
+   "meaning": "盛大的；豪华的；重大的"
+  },
+  {
+   "band": 2,
+   "rank": 2504,
+   "word": "brake",
+   "pos": "noun",
+   "meaning": "闸；刹车"
+  },
+  {
+   "band": 2,
+   "rank": 2901,
+   "word": "fluctuate",
+   "pos": "verb",
+   "meaning": "变动；波动；涨落"
+  },
+  {
+   "band": 2,
+   "rank": 2920,
+   "word": "hectare",
+   "pos": "noun",
+   "meaning": "公顷(等于1万平方米)"
+  },
+  {
+   "band": 2,
+   "rank": 2530,
+   "word": "conquest",
+   "pos": "noun",
+   "meaning": "征服"
+  },
+  {
+   "band": 2,
+   "rank": 1729,
+   "word": "installation",
+   "pos": "noun",
+   "meaning": "安装；装置；就职"
+  },
+  {
+   "band": 2,
+   "rank": 2968,
+   "word": "pistol",
+   "pos": "noun",
+   "meaning": "手枪"
+  },
+  {
+   "band": 2,
+   "rank": 2317,
+   "word": "regional",
+   "pos": "adjective",
+   "meaning": "整个地区的；地方地；地域性地"
+  },
+  {
+   "band": 2,
+   "rank": 2096,
+   "word": "cling",
+   "pos": "verb",
+   "meaning": "粘紧；附着；紧贴"
+  },
+  {
+   "band": 2,
+   "rank": 1582,
+   "word": "conservative",
+   "pos": "adjective",
+   "meaning": "保守的；守旧的"
+  },
+  {
+   "band": 2,
+   "rank": 1714,
+   "word": "hook",
+   "pos": "noun",
+   "meaning": "钩；吊钩"
+  },
+  {
+   "band": 2,
+   "rank": 1867,
+   "word": "retiree",
+   "pos": "noun",
+   "meaning": "退休人员；退休者；歇业者"
+  },
+  {
+   "band": 2,
+   "rank": 2722,
+   "word": "shiver",
+   "pos": "verb",
+   "meaning": "颤抖；打碎；碎裂"
+  },
+  {
+   "band": 2,
+   "rank": 2895,
+   "word": "fable",
+   "pos": "noun",
+   "meaning": "寓言；神话；谎言"
+  },
+  {
+   "band": 2,
+   "rank": 2937,
+   "word": "intangible",
+   "pos": "adjective",
+   "meaning": "难以明了的；无形的"
+  },
+  {
+   "band": 2,
+   "rank": 1902,
+   "word": "slip",
+   "pos": "noun",
+   "meaning": "滑倒；事故；片"
+  },
+  {
+   "band": 2,
+   "rank": 2697,
+   "word": "pronoun",
+   "pos": "noun",
+   "meaning": "代名词"
+  },
+  {
+   "band": 2,
+   "rank": 1596,
+   "word": "craft",
+   "pos": "noun",
+   "meaning": "工艺；手艺"
+  },
+  {
+   "band": 2,
+   "rank": 2805,
+   "word": "blossom",
+   "pos": "noun",
+   "meaning": "花(尤指结果实者)；花开的状态；兴旺期"
+  },
+  {
+   "band": 2,
+   "rank": 1864,
+   "word": "restrain",
+   "pos": "verb",
+   "meaning": "抑制；制止"
+  },
+  {
+   "band": 2,
+   "rank": 1737,
+   "word": "interact",
+   "pos": "verb",
+   "meaning": "互相作用；互相影响"
+  },
+  {
+   "band": 2,
+   "rank": 1662,
+   "word": "fabric",
+   "pos": "noun",
+   "meaning": "织品；织物；布"
+  },
+  {
+   "band": 2,
+   "rank": 1546,
+   "word": "cartoon",
+   "pos": "noun",
+   "meaning": "(报刊上的)政治性漫画；讽刺画；卡通画"
+  },
+  {
+   "band": 2,
+   "rank": 2951,
+   "word": "memorandum",
+   "pos": "noun",
+   "meaning": "备忘录；便笺；便函"
+  },
+  {
+   "band": 2,
+   "rank": 1752,
+   "word": "leather",
+   "pos": "noun",
+   "meaning": "皮革；皮革制品"
+  },
+  {
+   "band": 2,
+   "rank": 1792,
+   "word": "optical",
+   "pos": "adjective",
+   "meaning": "眼的；视力的；光学的"
+  },
+  {
+   "band": 2,
+   "rank": 2420,
+   "word": "sweat",
+   "pos": "noun",
+   "meaning": "汗"
+  },
+  {
+   "band": 2,
+   "rank": 1956,
+   "word": "thereby",
+   "pos": "adverb",
+   "meaning": "因此；从而；在那方面"
+  },
+  {
+   "band": 2,
+   "rank": 2123,
+   "word": "download",
+   "pos": "other",
+   "meaning": "下载；下传"
+  },
+  {
+   "band": 2,
+   "rank": 2236,
+   "word": "mislead",
+   "pos": "verb",
+   "meaning": "误导"
+  },
+  {
+   "band": 2,
+   "rank": 2038,
+   "word": "calendar",
+   "pos": "noun",
+   "meaning": "日历；历法"
+  },
+  {
+   "band": 2,
+   "rank": 2179,
+   "word": "guitar",
+   "pos": "noun",
+   "meaning": "吉他；六弦琴"
+  },
+  {
+   "band": 2,
+   "rank": 2332,
+   "word": "respect",
+   "pos": "noun",
+   "meaning": "尊敬；敬重；注意"
+  },
+  {
+   "band": 2,
+   "rank": 2478,
+   "word": "accordingly",
+   "pos": "adverb",
+   "meaning": "因此；从而"
+  },
+  {
+   "band": 3,
+   "rank": 4188,
+   "word": "solid",
+   "pos": "noun",
+   "meaning": "固体；立体"
+  },
+  {
+   "band": 3,
+   "rank": 3760,
+   "word": "let",
+   "pos": "verb",
+   "meaning": "假设；出租；允许"
+  },
+  {
+   "band": 3,
+   "rank": 4242,
+   "word": "study",
+   "pos": "noun",
+   "meaning": "学习；研究；学科"
+  },
+  {
+   "band": 3,
+   "rank": 3902,
+   "word": "oil",
+   "pos": "noun",
+   "meaning": "油；石油；油类"
+  },
+  {
+   "band": 3,
+   "rank": 4088,
+   "word": "salt",
+   "pos": "noun",
+   "meaning": "食盐；风趣；刺激"
+  },
+  {
+   "band": 3,
+   "rank": 3238,
+   "word": "brain",
+   "pos": "noun",
+   "meaning": "脑；头脑"
+  },
+  {
+   "band": 3,
+   "rank": 4426,
+   "word": "where",
+   "pos": "adverb",
+   "meaning": "什么地方；在哪里；...的(地方)"
+  },
+  {
+   "band": 3,
+   "rank": 3215,
+   "word": "bike",
+   "pos": "noun",
+   "meaning": "脚踏车；自行车"
+  },
+  {
+   "band": 3,
+   "rank": 3971,
+   "word": "picture",
+   "pos": "noun",
+   "meaning": "画；图画；照片"
+  },
+  {
+   "band": 3,
+   "rank": 3917,
+   "word": "orange",
+   "pos": "noun",
+   "meaning": "柑；桔；橙"
+  },
+  {
+   "band": 3,
+   "rank": 3409,
+   "word": "discover",
+   "pos": "verb",
+   "meaning": "发现；发觉"
+  },
+  {
+   "band": 3,
+   "rank": 4429,
+   "word": "which",
+   "pos": "pronoun",
+   "meaning": "哪个；哪几个；...的"
+  },
+  {
+   "band": 3,
+   "rank": 3218,
+   "word": "birth",
+   "pos": "noun",
+   "meaning": "出生；产生；出身"
+  },
+  {
+   "band": 3,
+   "rank": 3703,
+   "word": "island",
+   "pos": "noun",
+   "meaning": "岛；岛屿；岛状物(孤立状态的物)"
+  },
+  {
+   "band": 3,
+   "rank": 3185,
+   "word": "basket",
+   "pos": "noun",
+   "meaning": "篮；一篮"
+  },
+  {
+   "band": 3,
+   "rank": 4428,
+   "word": "whether",
+   "pos": "conjunction",
+   "meaning": "是否；不管；无论"
+  },
+  {
+   "band": 3,
+   "rank": 3762,
+   "word": "lie",
+   "pos": "verb",
+   "meaning": "躺；平放；展现"
+  },
+  {
+   "band": 3,
+   "rank": 3943,
+   "word": "pass",
+   "pos": "noun",
+   "meaning": "经过；关口；途径"
+  },
+  {
+   "band": 3,
+   "rank": 3153,
+   "word": "answer",
+   "pos": "noun",
+   "meaning": "答案；回答；答辩"
+  },
+  {
+   "band": 3,
+   "rank": 3428,
+   "word": "drawing",
+   "pos": "noun",
+   "meaning": "图画；制图；素描术"
+  },
+  {
+   "band": 3,
+   "rank": 3809,
+   "word": "memory",
+   "pos": "noun",
+   "meaning": "记忆；记忆力；回忆"
+  },
+  {
+   "band": 3,
+   "rank": 3028,
+   "word": "crocodile",
+   "pos": "noun",
+   "meaning": "鳄鱼；鳄鱼皮"
+  },
+  {
+   "band": 3,
+   "rank": 4476,
+   "word": "yours",
+   "pos": "pronoun",
+   "meaning": "你的；你们的"
+  },
+  {
+   "band": 3,
+   "rank": 3164,
+   "word": "arrive",
+   "pos": "verb",
+   "meaning": "到达；抵达"
+  },
+  {
+   "band": 3,
+   "rank": 4440,
+   "word": "will",
+   "pos": "noun",
+   "meaning": "意志；决心；意向"
+  },
+  {
+   "band": 3,
+   "rank": 4217,
+   "word": "star",
+   "pos": "noun",
+   "meaning": "星；恒星；明星"
+  },
+  {
+   "band": 3,
+   "rank": 3338,
+   "word": "computer",
+   "pos": "noun",
+   "meaning": "计算机；电脑"
+  },
+  {
+   "band": 3,
+   "rank": 4471,
+   "word": "yesterday",
+   "pos": "noun",
+   "meaning": "昨天"
+  },
+  {
+   "band": 3,
+   "rank": 3728,
+   "word": "knee",
+   "pos": "noun",
+   "meaning": "膝；膝盖"
+  },
+  {
+   "band": 3,
+   "rank": 4267,
+   "word": "tape",
+   "pos": "noun",
+   "meaning": "带子；带；录音带"
+  },
+  {
+   "band": 3,
+   "rank": 3503,
+   "word": "fact",
+   "pos": "noun",
+   "meaning": "事实；实际；实情"
+  },
+  {
+   "band": 3,
+   "rank": 3259,
+   "word": "but",
+   "pos": "preposition",
+   "meaning": "除...以外"
+  },
+  {
+   "band": 3,
+   "rank": 3626,
+   "word": "hair",
+   "pos": "noun",
+   "meaning": "头发；毛发；毛状物"
+  },
+  {
+   "band": 3,
+   "rank": 3651,
+   "word": "herself",
+   "pos": "pronoun",
+   "meaning": "她自己；她本人亲自"
+  },
+  {
+   "band": 3,
+   "rank": 4334,
+   "word": "too",
+   "pos": "adverb",
+   "meaning": "也；太过份"
+  },
+  {
+   "band": 3,
+   "rank": 3895,
+   "word": "ocean",
+   "pos": "noun",
+   "meaning": "大海；海洋；许多"
+  },
+  {
+   "band": 3,
+   "rank": 4155,
+   "word": "silly",
+   "pos": "adjective",
+   "meaning": "愚蠢的；无聊的；失去知觉的"
+  },
+  {
+   "band": 3,
+   "rank": 4230,
+   "word": "store",
+   "pos": "verb",
+   "meaning": "贮藏；贮备；存储"
+  },
+  {
+   "band": 3,
+   "rank": 3337,
+   "word": "complete",
+   "pos": "adjective",
+   "meaning": "全部的；完全的；完成的"
+  },
+  {
+   "band": 3,
+   "rank": 3244,
+   "word": "bright",
+   "pos": "adjective",
+   "meaning": "明亮的；辉煌的；欢快的"
+  },
+  {
+   "band": 4,
+   "rank": 4900,
+   "word": "utterly",
+   "pos": "adverb",
+   "meaning": "完全地；绝对地；彻底地"
+  },
+  {
+   "band": 4,
+   "rank": 5419,
+   "word": "mineral",
+   "pos": "noun",
+   "meaning": "矿物；矿石"
+  },
+  {
+   "band": 4,
+   "rank": 4559,
+   "word": "broke",
+   "pos": "adjective",
+   "meaning": "一文不名的"
+  },
+  {
+   "band": 4,
+   "rank": 4525,
+   "word": "happen",
+   "pos": "verb",
+   "meaning": "发生；碰巧；偶然"
+  },
+  {
+   "band": 4,
+   "rank": 4686,
+   "word": "crack",
+   "pos": "noun",
+   "meaning": "裂缝；噼啪声"
+  },
+  {
+   "band": 4,
+   "rank": 5212,
+   "word": "Louisiana",
+   "pos": "noun",
+   "meaning": "路易斯安那；(美国南部的州名)"
+  },
+  {
+   "band": 4,
+   "rank": 5112,
+   "word": "confirmation",
+   "pos": "noun",
+   "meaning": "证实；确认；批准"
+  },
+  {
+   "band": 4,
+   "rank": 5253,
+   "word": "mute",
+   "pos": "noun",
+   "meaning": "哑巴；哑音字母；拒不答辩的被告"
+  },
+  {
+   "band": 4,
+   "rank": 4560,
+   "word": "paper",
+   "pos": "noun",
+   "meaning": "纸；报纸；文件"
+  },
+  {
+   "band": 4,
+   "rank": 5129,
+   "word": "refuge",
+   "pos": "noun",
+   "meaning": "庇护；避难；避难所"
+  },
+  {
+   "band": 4,
+   "rank": 4818,
+   "word": "sacred",
+   "pos": "adjective",
+   "meaning": "神的；宗教的；庄严的"
+  },
+  {
+   "band": 4,
+   "rank": 4541,
+   "word": "sound",
+   "pos": "noun",
+   "meaning": "声音；语音；噪音"
+  },
+  {
+   "band": 4,
+   "rank": 5312,
+   "word": "refund",
+   "pos": "verb",
+   "meaning": "退还；偿还"
+  },
+  {
+   "band": 4,
+   "rank": 4789,
+   "word": "mall",
+   "pos": "noun",
+   "meaning": "购物商场；商业街；林荫路"
+  },
+  {
+   "band": 4,
+   "rank": 4508,
+   "word": "next",
+   "pos": "noun",
+   "meaning": "下次的；其次的；与...连接"
+  },
+  {
+   "band": 4,
+   "rank": 4666,
+   "word": "firm",
+   "pos": "noun",
+   "meaning": "公司；(合伙)商号"
+  },
+  {
+   "band": 4,
+   "rank": 5385,
+   "word": "anticipation",
+   "pos": "noun",
+   "meaning": "预期；预料"
+  },
+  {
+   "band": 4,
+   "rank": 4600,
+   "word": "normal",
+   "pos": "noun",
+   "meaning": "正规；常态；法线"
+  },
+  {
+   "band": 4,
+   "rank": 5268,
+   "word": "prop",
+   "pos": "noun",
+   "meaning": "支持者；倚靠人；道具"
+  },
+  {
+   "band": 4,
+   "rank": 5037,
+   "word": "deliberately",
+   "pos": "adverb",
+   "meaning": "故意地"
+  },
+  {
+   "band": 4,
+   "rank": 4683,
+   "word": "fortune",
+   "pos": "noun",
+   "meaning": "财富；运气；大量财产"
+  },
+  {
+   "band": 4,
+   "rank": 4851,
+   "word": "unable",
+   "pos": "adjective",
+   "meaning": "不能的；不会的"
+  },
+  {
+   "band": 4,
+   "rank": 4858,
+   "word": "transcript",
+   "pos": "noun",
+   "meaning": "抄本"
+  },
+  {
+   "band": 4,
+   "rank": 5180,
+   "word": "unlucky",
+   "pos": "other",
+   "meaning": "不幸的；不吉的"
+  },
+  {
+   "band": 4,
+   "rank": 5172,
+   "word": "gradually",
+   "pos": "adverb",
+   "meaning": "逐渐地"
+  },
+  {
+   "band": 4,
+   "rank": 5250,
+   "word": "napkin",
+   "pos": "noun",
+   "meaning": "餐巾；餐巾纸；尿布"
+  },
+  {
+   "band": 4,
+   "rank": 4646,
+   "word": "center",
+   "pos": "noun",
+   "meaning": "中心；中央；中心点"
+  },
+  {
+   "band": 4,
+   "rank": 5010,
+   "word": "honesty",
+   "pos": "noun",
+   "meaning": "诚实；正直"
+  },
+  {
+   "band": 4,
+   "rank": 5316,
+   "word": "slash",
+   "pos": "verb",
+   "meaning": "猛砍；鞭打；砍伤"
+  },
+  {
+   "band": 4,
+   "rank": 4846,
+   "word": "labor",
+   "pos": "noun",
+   "meaning": "劳动；努力；工作"
+  },
+  {
+   "band": 4,
+   "rank": 4621,
+   "word": "heavy",
+   "pos": "adjective",
+   "meaning": "重的；繁重的；巨大的"
+  },
+  {
+   "band": 4,
+   "rank": 5153,
+   "word": "caution",
+   "pos": "noun",
+   "meaning": "小心；谨慎；警告"
+  },
+  {
+   "band": 4,
+   "rank": 4667,
+   "word": "market",
+   "pos": "noun",
+   "meaning": "市场；销路；行情"
+  },
+  {
+   "band": 4,
+   "rank": 5392,
+   "word": "casualty",
+   "pos": "noun",
+   "meaning": "伤亡"
+  },
+  {
+   "band": 4,
+   "rank": 5357,
+   "word": "fore",
+   "pos": "adjective",
+   "meaning": "在前部的；以前的"
+  },
+  {
+   "band": 4,
+   "rank": 4768,
+   "word": "degree",
+   "pos": "noun",
+   "meaning": "度数；度；程度"
+  },
+  {
+   "band": 4,
+   "rank": 4562,
+   "word": "master",
+   "pos": "noun",
+   "meaning": "主人；雇主；(男)教师"
+  },
+  {
+   "band": 4,
+   "rank": 4715,
+   "word": "sharp",
+   "pos": "noun",
+   "meaning": "高调；内行；利刃"
+  },
+  {
+   "band": 4,
+   "rank": 4792,
+   "word": "ignore",
+   "pos": "verb",
+   "meaning": "不理睬；忽视；(因证据不足而)驳回诉讼"
+  },
+  {
+   "band": 4,
+   "rank": 4891,
+   "word": "Roman",
+   "pos": "adjective",
+   "meaning": "罗马的；罗马人的"
+  },
+  {
+   "band": 5,
+   "rank": 5586,
+   "word": "tumble",
+   "pos": "noun",
+   "meaning": "跌倒；摔跤；翻斤斗"
+  },
+  {
+   "band": 5,
+   "rank": 5912,
+   "word": "socialism",
+   "pos": "noun",
+   "meaning": "社会主义；社会主义运动"
+  },
+  {
+   "band": 5,
+   "rank": 5813,
+   "word": "notable",
+   "pos": "adjective",
+   "meaning": "值得注意的；显著的；著名的"
+  },
+  {
+   "band": 5,
+   "rank": 6139,
+   "word": "cigaret",
+   "pos": "noun",
+   "meaning": "香烟"
+  },
+  {
+   "band": 5,
+   "rank": 5669,
+   "word": "endlessly",
+   "pos": "adverb",
+   "meaning": "不断地；无穷尽地"
+  },
+  {
+   "band": 5,
+   "rank": 5977,
+   "word": "overestimate",
+   "pos": "verb",
+   "meaning": "评价过高"
+  },
+  {
+   "band": 5,
+   "rank": 5695,
+   "word": "slum",
+   "pos": "noun",
+   "meaning": "贫民窟"
+  },
+  {
+   "band": 5,
+   "rank": 5982,
+   "word": "distort",
+   "pos": "verb",
+   "meaning": "弄歪(嘴脸等)；扭曲；歪曲(真理"
+  },
+  {
+   "band": 5,
+   "rank": 5805,
+   "word": "handmade",
+   "pos": "adjective",
+   "meaning": "手工的；手制的"
+  },
+  {
+   "band": 5,
+   "rank": 5555,
+   "word": "gasp",
+   "pos": "verb",
+   "meaning": "喘息；气喘"
+  },
+  {
+   "band": 5,
+   "rank": 5623,
+   "word": "listener",
+   "pos": "noun",
+   "meaning": "收听者；听众"
+  },
+  {
+   "band": 5,
+   "rank": 5667,
+   "word": "overflow",
+   "pos": "noun",
+   "meaning": "溢出；超值；泛滥"
+  },
+  {
+   "band": 5,
+   "rank": 6008,
+   "word": "sympathise",
+   "pos": "verb",
+   "meaning": "同情；赞同"
+  },
+  {
+   "band": 5,
+   "rank": 5537,
+   "word": "inadequate",
+   "pos": "adjective",
+   "meaning": "不充分的；不适当的"
+  },
+  {
+   "band": 5,
+   "rank": 5873,
+   "word": "deport",
+   "pos": "verb",
+   "meaning": "举止；驱逐"
+  },
+  {
+   "band": 5,
+   "rank": 6086,
+   "word": "collaborative",
+   "pos": "adjective",
+   "meaning": "合作的；协作的；协力完成的"
+  },
+  {
+   "band": 5,
+   "rank": 6121,
+   "word": "emigrant",
+   "pos": "noun",
+   "meaning": "移居外国者；移民"
+  },
+  {
+   "band": 5,
+   "rank": 6176,
+   "word": "policymaker",
+   "pos": "noun",
+   "meaning": "政策制定者；决策人"
+  },
+  {
+   "band": 5,
+   "rank": 6136,
+   "word": "videophone",
+   "pos": "noun",
+   "meaning": "电视电话"
+  },
+  {
+   "band": 5,
+   "rank": 5919,
+   "word": "tuberculosis",
+   "pos": "noun",
+   "meaning": "肺结核"
+  },
+  {
+   "band": 5,
+   "rank": 5653,
+   "word": "caravan",
+   "pos": "noun",
+   "meaning": "(商队；游客经过沙漠时为安全起见而结队同行的)沙漠；旅行队"
+  },
+  {
+   "band": 5,
+   "rank": 6059,
+   "word": "permanence",
+   "pos": "noun",
+   "meaning": "永久；持久"
+  },
+  {
+   "band": 5,
+   "rank": 5891,
+   "word": "optimum",
+   "pos": "noun",
+   "meaning": "最适宜"
+  },
+  {
+   "band": 5,
+   "rank": 5807,
+   "word": "statistical",
+   "pos": "adjective",
+   "meaning": "统计的；统计学的"
+  },
+  {
+   "band": 5,
+   "rank": 6081,
+   "word": "pare",
+   "pos": "verb",
+   "meaning": "剥；削；修"
+  },
+  {
+   "band": 5,
+   "rank": 6099,
+   "word": "erode",
+   "pos": "verb",
+   "meaning": "侵蚀；腐蚀；使变化"
+  },
+  {
+   "band": 5,
+   "rank": 6160,
+   "word": "centralise",
+   "pos": "verb",
+   "meaning": "集中；中央集权化"
+  },
+  {
+   "band": 5,
+   "rank": 5907,
+   "word": "align",
+   "pos": "verb",
+   "meaning": "排列"
+  },
+  {
+   "band": 5,
+   "rank": 5717,
+   "word": "partition",
+   "pos": "noun",
+   "meaning": "分割；划分；瓜分"
+  },
+  {
+   "band": 5,
+   "rank": 6115,
+   "word": "recoverable",
+   "pos": "adjective",
+   "meaning": "可重获的"
+  },
+  {
+   "band": 5,
+   "rank": 5959,
+   "word": "paralyze",
+   "pos": "verb",
+   "meaning": "使瘫痪；使麻痹"
+  },
+  {
+   "band": 5,
+   "rank": 5621,
+   "word": "franc",
+   "pos": "noun",
+   "meaning": "法郎"
+  },
+  {
+   "band": 5,
+   "rank": 6101,
+   "word": "measurable",
+   "pos": "adjective",
+   "meaning": "可测量的"
+  },
+  {
+   "band": 5,
+   "rank": 6155,
+   "word": "pluralism",
+   "pos": "noun",
+   "meaning": "复数；兼职"
+  },
+  {
+   "band": 5,
+   "rank": 5986,
+   "word": "obesity",
+   "pos": "noun",
+   "meaning": "肥胖；肥大"
+  },
+  {
+   "band": 5,
+   "rank": 5523,
+   "word": "persuasion",
+   "pos": "noun",
+   "meaning": "说服；说服力"
+  },
+  {
+   "band": 5,
+   "rank": 5744,
+   "word": "thermos",
+   "pos": "noun",
+   "meaning": "热水瓶"
+  },
+  {
+   "band": 5,
+   "rank": 6154,
+   "word": "overcrowd",
+   "pos": "verb",
+   "meaning": "容纳过多的人；使过度拥挤"
+  },
+  {
+   "band": 5,
+   "rank": 5875,
+   "word": "instantaneous",
+   "pos": "adjective",
+   "meaning": "瞬间的；即刻的；即时的"
+  },
+  {
+   "band": 5,
+   "rank": 5619,
+   "word": "thereafter",
+   "pos": "adverb",
+   "meaning": "其后；从那时以后"
+  }
+ ]
+}

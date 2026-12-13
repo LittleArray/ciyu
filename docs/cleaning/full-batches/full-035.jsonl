@@ -1,0 +1,20 @@
+{"id":"57067b8ca172044907c60d99","word":"civilization","pos":"noun","rank":701,"meaning":"文明；文化；文明社会 文明","translation":"文明；文化；文明社会 文明","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6065f","word":"code","pos":"noun","rank":702,"meaning":"代码；代号；密码","translation":"代码；代号；密码","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6091b","word":"commit","pos":"verb","rank":703,"meaning":"犯(错误)；干(坏事)；把...交托给","translation":"犯(错误)；干(坏事)；把...交托给","flags":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"action":"llm_rewrite","score":64}
+{"id":"57067b98a172044907c61329","word":"comparison","pos":"noun","rank":704,"meaning":"比较；对照；比喻","translation":"比较；对照；比喻","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6103a","word":"conflict","pos":"noun","rank":705,"meaning":"斗争；冲突","translation":"斗争；冲突 抵触；冲突","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610e3","word":"confusion","pos":"noun","rank":706,"meaning":"混乱；混淆","translation":"混乱；混淆","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61266","word":"congress","pos":"noun","rank":707,"meaning":"(代表)大会；(美国等国的)国会；议会","translation":"(代表)大会；(美国等国的)国会；议会","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c61513","word":"constitution","pos":"noun","rank":708,"meaning":"宪法；构造；体质","translation":"宪法；构造；体质","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c44","word":"consumption","pos":"noun","rank":709,"meaning":"消费；消费量；肺病","translation":"消费；消费量；肺病","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b49","word":"contest","pos":"noun","rank":710,"meaning":"论争；竞赛","translation":"论争；竞赛；争论","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60855","word":"contract","pos":"noun","rank":711,"meaning":"合同；契约；婚约","translation":"合同；契约；婚约 使缩短","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60996","word":"creature","pos":"noun","rank":712,"meaning":"人；动物；傀儡","translation":"人；动物；傀儡","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fcd","word":"curiosity","pos":"noun","rank":713,"meaning":"好奇心","translation":"好奇心","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e05","word":"debate","pos":"verb","rank":714,"meaning":"争论；辩论","translation":"争论；辩论 争论；辩论","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615de","word":"deceive","pos":"verb","rank":715,"meaning":"欺骗；行骗","translation":"欺骗；行骗","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e69","word":"definite","pos":"adjective","rank":716,"meaning":"明确的；一定的","translation":"明确的；一定的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60cbe","word":"delicate","pos":"adjective","rank":717,"meaning":"精巧的；精致的；病弱的","translation":"精巧的；精致的；病弱的","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b5b","word":"depart","pos":"verb","rank":718,"meaning":"离开；起程；不按照","translation":"离开；起程；不按照","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c6135a","word":"departure","pos":"noun","rank":719,"meaning":"启程；出发；离开","translation":"启程；出发；离开","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f8a","word":"deposit","pos":"noun","rank":720,"meaning":"堆积物；沉淀物；存款","translation":"堆积物；沉淀物；存款","flags":[],"action":"keep","score":0}

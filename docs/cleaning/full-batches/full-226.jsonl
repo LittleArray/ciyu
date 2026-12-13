@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c602d6","word":"part","pos":"noun","rank":4521,"meaning":"部分；局部；零件","translation":"部分；局部；零件","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602f6","word":"deal","pos":"noun","rank":4522,"meaning":"交易；(政治上的)密约；待遇","translation":"交易；(政治上的)密约；待遇","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c602e8","word":"mine","pos":"pronoun","rank":4523,"meaning":"矿；矿山；矿井","translation":"矿；矿山；矿井","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603b2","word":"ass","pos":"noun","rank":4524,"meaning":"驴；笨人；臀部","translation":"驴；笨人；臀部","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602ce","word":"happen","pos":"verb","rank":4525,"meaning":"发生；碰巧；偶然","translation":"发生；碰巧；偶然 发生","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602e2","word":"exactly","pos":"adverb","rank":4526,"meaning":"正确地；严密地","translation":"正确地；严密地","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602f4","word":"change","pos":"noun","rank":4527,"meaning":"改变；变化；转变","translation":"改变；变化；转变","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60365","word":"water","pos":"noun","rank":4528,"meaning":"水；雨水；海水","translation":"水；雨水；海水","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60375","word":"fire","pos":"noun","rank":4529,"meaning":"火；炉火；火灾","translation":"火；炉火；火灾","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60302","word":"rest","pos":"noun","rank":4530,"meaning":"休息；静止；支持物","translation":"休息；静止；支持物","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60372","word":"body","pos":"noun","rank":4531,"meaning":"身体；肉体；人","translation":"身体；肉体；人","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60320","word":"reason","pos":"noun","rank":4532,"meaning":"理由；原因；动机","translation":"理由；原因；动机","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6035f","word":"hot","pos":"adjective","rank":4533,"meaning":"热的；热情的；辣的","translation":"热的；热情的；辣的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603d2","word":"book","pos":"noun","rank":4534,"meaning":"书；书籍；卷","translation":"书；书籍；卷","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60380","word":"order","pos":"noun","rank":4535,"meaning":"次序；顺序；正常(工作)状态","translation":"次序；顺序；正常(工作)状态","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c6036c","word":"save","pos":"verb","rank":4536,"meaning":"解救；保存；保全","translation":"解救；保存；保全","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60386","word":"sort","pos":"noun","rank":4537,"meaning":"种类；类别","translation":"种类；类别 分类；拣选","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603bb","word":"air","pos":"noun","rank":4538,"meaning":"空气；样子；天空","translation":"空气；样子；天空","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603cd","word":"shoot","pos":"noun","rank":4539,"meaning":"射击；发射；摄影","translation":"射击；发射；摄影","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603fa","word":"power","pos":"noun","rank":4540,"meaning":"能力；力量；动力","translation":"能力；力量；动力","flags":[],"action":"keep","score":0}

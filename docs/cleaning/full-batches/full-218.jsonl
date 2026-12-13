@@ -1,0 +1,20 @@
+{"id":"57067c34a172044907c64cf8","word":"twelfth","pos":"numeral","rank":4361,"meaning":"第十二","translation":"第十二","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf9","word":"twelve","pos":"numeral","rank":4362,"meaning":"十二","translation":"十二","flags":[],"action":"keep","score":0}
+{"id":"57067be2a172044907c63073","word":"twentieth","pos":"adjective","rank":4363,"meaning":"第二十的；二十分之一的","translation":"第二十的；二十分之一的 第二十(个)；二十分之一","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cfa","word":"twenty","pos":"numeral","rank":4364,"meaning":"二十；二十个","translation":"二十；二十个","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6048e","word":"twice","pos":"adverb","rank":4365,"meaning":"两次；两倍","translation":"两次；两倍","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60224","word":"two","pos":"numeral","rank":4366,"meaning":"二；两个","translation":"二；两个","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6051a","word":"type","pos":"noun","rank":4367,"meaning":"类型；典型；模范","translation":"类型；典型；模范","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cfb","word":"uncle","pos":"noun","rank":4368,"meaning":"伯父；叔父；姨丈","translation":"伯父；叔父；姨丈","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602da","word":"under","pos":"preposition","rank":4369,"meaning":"在...之下；在...之内；在...领导下","translation":"在...之下；在...之内；在...领导下","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c6027d","word":"understand","pos":"verb","rank":4370,"meaning":"懂；了解；听说","translation":"懂；了解；听说","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cfc","word":"university","pos":"noun","rank":4371,"meaning":"(综合)大学","translation":"(综合)大学","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c602ac","word":"until","pos":"preposition","rank":4372,"meaning":"到...为止；在...以前","translation":"到...为止；在...以前 到...为止；在...以前","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c601de","word":"up","pos":"preposition","rank":4373,"meaning":"向上；到(较高的地方；北方)","translation":"向上；到(较高的地方；北方)","flags":["definitional_calque:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}
+{"id":"57067b6ea172044907c60545","word":"upon","pos":"preposition","rank":4374,"meaning":"在...之上","translation":"在...之上","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b6ea172044907c604af","word":"upstairs","pos":"adverb","rank":4375,"meaning":"向楼上；在楼上；上楼","translation":"向楼上；在楼上；上楼 楼上的","flags":[],"action":"keep","score":0}
+{"id":"57067bcca172044907c6284a","word":"upward","pos":"adjective","rank":4376,"meaning":"向上的；(声调)声高的","translation":"向上的；(声调)声高的 以上","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c6020a","word":"us","pos":"pronoun","rank":4377,"meaning":"我们；美国","translation":"我们；美国","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60290","word":"use","pos":"verb","rank":4378,"meaning":"使用；利用；耗费","translation":"使用；利用；耗费 使用","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6029f","word":"used","pos":"adjective","rank":4379,"meaning":"习惯的；旧的；用旧了的","translation":"习惯的；旧的；用旧了的","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60a85","word":"useful","pos":"adjective","rank":4380,"meaning":"有用的；有益的；有帮手的","translation":"有用的；有益的；有帮手的","flags":[],"action":"keep","score":0}

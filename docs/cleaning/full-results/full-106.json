@@ -1,0 +1,22 @@
+{"batch":"full-106","items":[
+{"id":"57067b98a172044907c61383","word":"doom","before":"厄运；毁灭；死亡","after":"厄运；毁灭","confidence":0.87,"reason":"死亡偏具体，精简为两义","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067b97a172044907c611e7","word":"dorm","before":"宿舍","after":"宿舍","confidence":0.92,"reason":"释义准确，无需改动","flags_addressed":[],"decision":"keep"},
+{"id":"57067ba2a172044907c61873","word":"download","before":"下载；下传","after":"下载","confidence":0.9,"reason":"下传为生造说法，只留常用义","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b78a172044907c6079a","word":"drag","before":"拖；拖曳；缓慢而费力地行动","after":"拖；拽；拖延","confidence":0.88,"reason":"第三义冗长，改为常用说法","flags_addressed":["verbose_gloss"],"decision":"rewrite"},
+{"id":"57067bbba172044907c62102","word":"earnings","before":"所得；收入","after":"收入；收益","confidence":0.87,"reason":"所得为单字，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b8ea172044907c6106f","word":"editor","before":"编辑；编辑器；编者","after":"编辑；主编","confidence":0.88,"reason":"编辑器偏软件，编者改为主编","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60ad5","word":"electric","before":"电的；导电的；电动的","after":"电动的；电的","confidence":0.87,"reason":"导电的偏专业，按常用度重排","flags_addressed":["technical_sense"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60f8c","word":"electricity","before":"电流；电；电学","after":"电；电力","confidence":0.88,"reason":"电流电学偏窄，改为常用说法","flags_addressed":["technical_sense"],"decision":"rewrite"},
+{"id":"57067c10a172044907c64052","word":"emigrate","before":"永久(使)移居","after":"移居国外；移民","confidence":0.9,"reason":"删除括号语法注，改为常用说法","flags_addressed":["grammar_note:high"],"decision":"rewrite"},
+{"id":"57067beba172044907c63376","word":"emission","before":"(光；热等的)散发；发射","after":"排放；排放物","confidence":0.89,"reason":"删除括号注释，改为常用两义","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c615df","word":"employ","before":"雇用；用；使用","after":"雇用；使用","confidence":0.87,"reason":"用字单用，精简为两义","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60e24","word":"encourage","before":"鼓励；怂恿","after":"鼓励；激励","confidence":0.89,"reason":"怂恿为贬义，改为中性激励","flags_addressed":["pejorative_gloss"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a26","word":"ending","before":"结尾；结局","after":"结尾；结局","confidence":0.88,"reason":"两义均准确且属常用义","flags_addressed":[],"decision":"keep"},
+{"id":"57067bdba172044907c62d62","word":"enroll","before":"登记；招收；使入伍(或入会","after":"注册；报名；招收","confidence":0.9,"reason":"修复被截断的括号义项","flags_addressed":["trunc_paren:high"],"decision":"rewrite"},
+{"id":"57067b6ea172044907c60439","word":"entire","before":"全部的；完整的；整个","after":"整个的；全部的","confidence":0.88,"reason":"整个为单字，按常用度重排","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b82a172044907c60c14","word":"entry","before":"登录；条目；进入","after":"进入；条目；参赛作品","confidence":0.88,"reason":"登录偏系统义，补入常用参赛作品","flags_addressed":["technical_sense"],"decision":"rewrite"},
+{"id":"57067b7ea172044907c60b71","word":"eve","before":"黄昏；前夕；前日 伊夫(女子名)","after":"前夕；前夜","confidence":0.9,"reason":"删除混入人名与旧义，改为常用说法","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067baca172044907c61caf","word":"evolve","before":"(使)发展；(使)进展；(使)进化","after":"演变；进化；发展","confidence":0.89,"reason":"删除括号语法注，改为常用三义","flags_addressed":["grammar_note:high"],"decision":"rewrite"},
+{"id":"57067bb0a172044907c61d57","word":"exclude","before":"拒绝接纳；把...排除在外；排斥","after":"排除；不包括；拒绝","confidence":0.9,"reason":"删除省略号占位与冗长直译","flags_addressed":["dup_punct:high","ellipsis_placeholder:medium"],"decision":"rewrite"},
+{"id":"57067b99a172044907c61452","word":"execute","before":"执行；实行；完成","after":"执行；实施；处决","confidence":0.87,"reason":"完成偏误，补入常用处决","flags_addressed":["wrong_gloss"],"decision":"rewrite"}
+]}

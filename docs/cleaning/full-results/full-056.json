@@ -1,0 +1,22 @@
+{"batch":"full-056","items":[
+{"id":"57067b99a172044907c6149b","word":"aircraft","before":"航行器","after":"飞机；航空器","confidence":0.9,"reason":"航行器为生硬直译，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067c33a172044907c64ca5","word":"ally","before":"结盟；与...(在血统；性质等上)有关联","after":"结盟；结为同盟","confidence":0.9,"reason":"删除省略号括号与冗长解释","flags_addressed":["dup_punct:high","ellipsis_placeholder:medium","qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b8ca172044907c60e2c","word":"amateur","before":"业余爱好者；业余艺术家","after":"业余爱好者；业余的","confidence":0.87,"reason":"业余艺术家偏窄，改为常用说法","flags_addressed":["rare_gloss"],"decision":"rewrite"},
+{"id":"57067b97a172044907c6129a","word":"ambition","before":"野心；雄心","after":"雄心；抱负；野心","confidence":0.87,"reason":"补入常用抱负义，按常用度排序","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c61621","word":"analyze","before":"分析；分解","after":"分析；解析","confidence":0.87,"reason":"分解偏化学义，改为常用的解析","flags_addressed":["technical_sense"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60e7a","word":"anxiety","before":"忧虑；焦急；渴望","after":"焦虑；担忧；渴望","confidence":0.87,"reason":"忧虑焦急表述生硬，改为常用说法","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067b7da172044907c609c9","word":"apology","before":"(为某种思想；宗教；哲学等)辩解","after":"道歉；歉意","confidence":0.93,"reason":"原释为生僻义且括号残缺","flags_addressed":["qualifier_paren:low","wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b99a172044907c61512","word":"apparent","before":"显然的；外观上的","after":"明显的；表面上的","confidence":0.88,"reason":"显然的偏口语，外观上的改为表面上的","flags_addressed":["unnatural_chinese"],"decision":"rewrite"},
+{"id":"57067baba172044907c61bba","word":"appliance","before":"用具；器具","after":"家用电器；器具","confidence":0.88,"reason":"补入核心义家用电器","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067baca172044907c61c8e","word":"appoint","before":"约定；指定(时间；地点)","after":"任命；指定；约定","confidence":0.9,"reason":"删除括号注释，补入核心义任命","flags_addressed":["qualifier_paren:low","core_sense_missing"],"decision":"rewrite"},
+{"id":"57067ba2a172044907c61889","word":"architecture","before":"建筑；建筑学 体系机构","after":"建筑学；建筑风格","confidence":0.9,"reason":"删除混入的残迹义项，改为常用说法","flags_addressed":["dup_punct:high"],"decision":"rewrite"},
+{"id":"57067b97a172044907c611b4","word":"artistic","before":"艺术的；有美感的；风雅的","after":"艺术的；有艺术感的","confidence":0.87,"reason":"风雅的偏旧，精简为两义","flags_addressed":["archaic_gloss"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c61623","word":"asset","before":"资产；有用的东西","after":"资产；财富；优势","confidence":0.88,"reason":"有用的东西为直译，改为常用说法","flags_addressed":["definitional_calque:medium"],"decision":"rewrite"},
+{"id":"57067baba172044907c61ba3","word":"authorize","before":"批准","after":"授权；批准","confidence":0.86,"reason":"补充常用的授权义","flags_addressed":["core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b7da172044907c60a71","word":"awkward","before":"难使用的；笨拙的","after":"尴尬的；笨拙的","confidence":0.89,"reason":"难使用的为误义，改为核心义尴尬的","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067ba1a172044907c617aa","word":"backward","before":"向后地(的)；相反地(的)；追溯","after":"向后的；落后的","confidence":0.88,"reason":"删除括号说明，改为常用两义","flags_addressed":["qualifier_paren:low"],"decision":"rewrite"},
+{"id":"57067b6ea172044907c6049c","word":"bar","before":"条；棒(常用作栅栏；扣栓物)","after":"酒吧；条；栏杆","confidence":0.89,"reason":"删除括号长注释，补入核心义酒吧","flags_addressed":["qualifier_paren:low","core_sense_missing"],"decision":"rewrite"},
+{"id":"57067b9ca172044907c6160d","word":"barber","before":"理发员；理发师","after":"理发师","confidence":0.89,"reason":"理发员与理发师重复，只留一条","flags_addressed":["duplicate_sense"],"decision":"rewrite"},
+{"id":"57067b8da172044907c60fed","word":"bare","before":"赤裸的；无遮蔽的；空的","after":"赤裸的；光秃的；仅有的","confidence":0.87,"reason":"空的为误义，改为常用说法","flags_addressed":["wrong_gloss"],"decision":"rewrite"},
+{"id":"57067b79a172044907c6096a","word":"basement","before":"地下室；墙脚","after":"地下室","confidence":0.9,"reason":"墙脚为误义，只留常用义","flags_addressed":["wrong_gloss"],"decision":"rewrite"}
+]}

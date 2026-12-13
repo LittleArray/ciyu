@@ -1,0 +1,20 @@
+{"id":"57067beba172044907c6330a","word":"restriction","pos":"noun","rank":5941,"meaning":"限制；约束","translation":"限制；约束","flags":[],"action":"keep","score":0}
+{"id":"57067bf8a172044907c636d5","word":"transistor","pos":"noun","rank":5942,"meaning":"晶体管","translation":"晶体管","flags":[],"action":"keep","score":0}
+{"id":"57067be8a172044907c63288","word":"vitally","pos":"adverb","rank":5943,"meaning":"生死攸关地；极其；紧要地","translation":"生死攸关地；极其；紧要地","flags":[],"action":"keep","score":0}
+{"id":"57067c00a172044907c63afc","word":"bough","pos":"noun","rank":5944,"meaning":"大树枝；主枝","translation":"大树枝；主枝","flags":[],"action":"keep","score":0}
+{"id":"57067beaa172044907c632a2","word":"clockwise","pos":"adjective","rank":5945,"meaning":"顺时针方向的","translation":"顺时针方向的 顺时针方向地","flags":[],"action":"keep","score":0}
+{"id":"57067c18a172044907c64358","word":"contrive","pos":"verb","rank":5946,"meaning":"发明；设计；图谋","translation":"发明；设计；图谋","flags":[],"action":"keep","score":0}
+{"id":"57067bfea172044907c63a3d","word":"exertion","pos":"noun","rank":5947,"meaning":"尽力；努力；发挥","translation":"尽力；努力；发挥","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62f89","word":"ineffective","pos":"adjective","rank":5948,"meaning":"无效的；(指人)工作效率低的","translation":"无效的；(指人)工作效率低的","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067be7a172044907c6322b","word":"inflate","pos":"verb","rank":5949,"meaning":"使膨胀；使得意；使(通货)膨胀","translation":"使膨胀；使得意；使(通货)膨胀","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067beba172044907c632dd","word":"insistence","pos":"noun","rank":5950,"meaning":"坚持；坚决主张","translation":"坚持；坚决主张","flags":[],"action":"keep","score":0}
+{"id":"57067be5a172044907c630fa","word":"quartz","pos":"noun","rank":5951,"meaning":"石英","translation":"石英","flags":[],"action":"keep","score":0}
+{"id":"57067bf6a172044907c6358a","word":"transformer","pos":"noun","rank":5952,"meaning":"变压器；使变化的人","translation":"变压器；使变化的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bdda172044907c62e31","word":"unparalleled","pos":"adjective","rank":5953,"meaning":"无比的；无双的；空前的","translation":"无比的；无双的；空前的","flags":[],"action":"keep","score":0}
+{"id":"57067beca172044907c633e8","word":"watchful","pos":"adjective","rank":5954,"meaning":"警惕的；注意的；警戒的","translation":"警惕的；注意的；警戒的","flags":[],"action":"keep","score":0}
+{"id":"57067be1a172044907c62fef","word":"booklet","pos":"noun","rank":5955,"meaning":"小册子","translation":"小册子","flags":[],"action":"keep","score":0}
+{"id":"57067be0a172044907c62f64","word":"compile","pos":"verb","rank":5956,"meaning":"编译；编辑；汇编","translation":"编译；编辑；汇编","flags":[],"action":"keep","score":0}
+{"id":"57067bf7a172044907c635ef","word":"erroneous","pos":"adjective","rank":5957,"meaning":"错误的；不正确的","translation":"错误的；不正确的","flags":[],"action":"keep","score":0}
+{"id":"5715f30084b77fda7e0a26d1","word":"oftentimes","pos":"adverb","rank":5958,"meaning":"时常地","translation":"时常地","flags":[],"action":"keep","score":0}
+{"id":"57067be7a172044907c63199","word":"paralyze","pos":"verb","rank":5959,"meaning":"使瘫痪；使麻痹","translation":"使瘫痪；使麻痹","flags":[],"action":"keep","score":0}
+{"id":"57067beaa172044907c632ba","word":"evaporate","pos":"verb","rank":5960,"meaning":"(使)蒸发；消失","translation":"(使)蒸发；消失","flags":["grammar_note:high"],"action":"auto_fix","score":25}

@@ -1,0 +1,20 @@
+{"id":"57067b99a172044907c614fb","word":"demanding","pos":"adjective","rank":5201,"meaning":"过分要求的；苛求的","translation":"过分要求的；苛求的","flags":[],"action":"keep","score":0}
+{"id":"57067be8a172044907c6325b","word":"reproach","pos":"verb","rank":5202,"meaning":"责备","translation":"责备","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615e0","word":"evaluation","pos":"noun","rank":5203,"meaning":"估价；评价；赋值","translation":"估价；评价；赋值","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617b2","word":"fling","pos":"noun","rank":5204,"meaning":"投；掷；猛冲","translation":"投；掷；猛冲","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613e5","word":"rehearse","pos":"verb","rank":5205,"meaning":"预演；排演；使排练","translation":"预演；排演；使排练","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61547","word":"distraction","pos":"noun","rank":5206,"meaning":"娱乐；分心；分心的事物","translation":"娱乐；分心；分心的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067ba1a172044907c617e5","word":"newly","pos":"adverb","rank":5207,"meaning":"重新；最近；以新的方式","translation":"重新；最近；以新的方式","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b9da172044907c6166a","word":"yoga","pos":"noun","rank":5208,"meaning":"瑜珈；瑜珈术","translation":"瑜珈；瑜珈术","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61570","word":"yummy","pos":"noun","rank":5209,"meaning":"美味","translation":"美味","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616e3","word":"flare","pos":"noun","rank":5210,"meaning":"闪光；闪耀","translation":"闪光；闪耀 闪光；突然烧起来","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61184","word":"radius","pos":"noun","rank":5211,"meaning":"半径；范围；辐射光线","translation":"半径；范围；辐射光线","flags":[],"action":"keep","score":0}
+{"id":"5715f2e984b77fda7e0a2476","word":"Louisiana","pos":"noun","rank":5212,"meaning":"路易斯安那；(美国南部的州名)","translation":"路易斯安那；(美国南部的州名)","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}
+{"id":"57067ba0a172044907c61739","word":"probe","pos":"noun","rank":5213,"meaning":"探针；探测器","translation":"探针；探测器 (以探针等)探查；查明","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611c4","word":"providing","pos":"conjunction","rank":5214,"meaning":"倘若","translation":"倘若","flags":[],"action":"keep","score":0}
+{"id":"57067ba0a172044907c61765","word":"damp","pos":"noun","rank":5215,"meaning":"湿气","translation":"湿气 潮湿的 使潮湿；阻尼；使衰减","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c61212","word":"flatter","pos":"verb","rank":5216,"meaning":"过分夸赞；奉承；阿谀","translation":"过分夸赞；奉承；阿谀","flags":[],"action":"keep","score":0}
+{"id":"57067ba1a172044907c617a1","word":"marathon","pos":"noun","rank":5217,"meaning":"马拉松赛跑(全长42；1954米)；耐力的考验","translation":"马拉松赛跑(全长42；1954米)；耐力的考验","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c6126e","word":"surrounding","pos":"noun","rank":5218,"meaning":"围绕物；环境","translation":"围绕物；环境 周围的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611a8","word":"betrayal","pos":"noun","rank":5219,"meaning":"出卖；辜负；暴露","translation":"出卖；辜负；暴露","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616c9","word":"website","pos":"noun","rank":5220,"meaning":"(环球网)的站点","translation":"(环球网)的站点","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}

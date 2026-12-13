@@ -1,0 +1,20 @@
+{"id":"57067b6da172044907c603d4","word":"eye","pos":"noun","rank":3501,"meaning":"眼睛；视力；眼光","translation":"眼睛；视力；眼光","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602d5","word":"face","pos":"noun","rank":3502,"meaning":"脸；面容；表情","translation":"脸；面容；表情","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60348","word":"fact","pos":"noun","rank":3503,"meaning":"事实；实际；实情","translation":"事实；实际；实情","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60b87","word":"factory","pos":"noun","rank":3504,"meaning":"工厂；制造厂；商住花园外的代理","translation":"工厂；制造厂；商住花园外的代理","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603bc","word":"fall","pos":"noun","rank":3505,"meaning":"秋天；落下；瀑布","translation":"秋天；落下；瀑布","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64ccb","word":"false","pos":"adjective","rank":3506,"meaning":"错误的；虚伪的；假的","translation":"错误的；虚伪的；假的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602f0","word":"family","pos":"noun","rank":3507,"meaning":"家庭；家族；家属","translation":"家庭；家族；家属","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60614","word":"famous","pos":"adjective","rank":3508,"meaning":"著名的；出名的；极好的","translation":"著名的；出名的；极好的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602fa","word":"far","pos":"adjective","rank":3509,"meaning":"(常用于书面语)远的；久远的；遥远的","translation":"(常用于书面语)远的；久远的；遥远的 (表示空间或时间上的距离)远","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b78a172044907c6090b","word":"farm","pos":"noun","rank":3510,"meaning":"农场；农庄；农田","translation":"农场；农庄；农田 耕种 种田","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610c2","word":"farmer","pos":"noun","rank":3511,"meaning":"农夫；百姓；农民","translation":"农夫；百姓；农民","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c612ab","word":"farther","pos":"adjective","rank":3512,"meaning":"更远的；进一步的","translation":"更远的；进一步的 更远地；再往前地","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60382","word":"fast","pos":"adjective","rank":3513,"meaning":"紧的；牢的；忠实的","translation":"紧的；牢的；忠实的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604df","word":"fat","pos":"noun","rank":3514,"meaning":"脂肪；肥肉","translation":"脂肪；肥肉；肥大的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602e5","word":"father","pos":"noun","rank":3515,"meaning":"父亲；岳父；公(丈夫的父亲)","translation":"父亲；岳父；公(丈夫的父亲)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6da172044907c603e4","word":"fault","pos":"noun","rank":3516,"meaning":"过错；缺点；故障","translation":"过错；缺点；故障","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6051c","word":"fear","pos":"noun","rank":3517,"meaning":"恐怖；害怕；担心","translation":"恐怖；害怕；担心","flags":[],"action":"keep","score":0}
+{"id":"57067b96a172044907c61162","word":"February","pos":"noun","rank":3518,"meaning":"二月","translation":"二月","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b73a172044907c60604","word":"feed","pos":"noun","rank":3519,"meaning":"饲养；饲料；(动物或婴儿的)一餐","translation":"饲养；饲料；(动物或婴儿的)一餐 喂养","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c60257","word":"feel","pos":"verb","rank":3520,"meaning":"摸；触；试探","translation":"摸；触；试探","flags":[],"action":"keep","score":0}

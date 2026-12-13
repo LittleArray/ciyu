@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c60281","word":"guess","pos":"verb","rank":3621,"meaning":"猜测；推测；猜中","translation":"猜测；推测；猜中","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60635","word":"guest","pos":"noun","rank":3622,"meaning":"客人；来宾；旅客","translation":"客人；来宾；旅客 招待","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c60997","word":"guide","pos":"noun","rank":3623,"meaning":"领路人；导游者；向导","translation":"领路人；导游者；向导","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603fb","word":"gun","pos":"noun","rank":3624,"meaning":"炮；枪；手枪","translation":"炮；枪；手枪","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609dc","word":"habit","pos":"noun","rank":3625,"meaning":"习惯；习性","translation":"习惯；习性","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60396","word":"hair","pos":"noun","rank":3626,"meaning":"头发；毛发；毛状物","translation":"头发；毛发；毛状物","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6032e","word":"half","pos":"numeral","rank":3627,"meaning":"一半；半时；(球赛)半场","translation":"一半；半时；(球赛)半场","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b72a172044907c605c3","word":"hall","pos":"noun","rank":3628,"meaning":"会堂；礼堂；大厅","translation":"会堂；礼堂；大厅","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c61603","word":"handkerchief","pos":"noun","rank":3629,"meaning":"手帕","translation":"手帕","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60379","word":"hang","pos":"noun","rank":3630,"meaning":"悬挂的方式；(动作的)暂停；中止","translation":"悬挂的方式；(动作的)暂停；中止 悬挂","flags":["definitional_calque:medium","qualifier_paren:low"],"action":"llm_rewrite","score":24}
+{"id":"57067b69a172044907c602df","word":"happy","pos":"adjective","rank":3631,"meaning":"快乐的；幸福的；陶醉于...的","translation":"快乐的；幸福的；陶醉于...的","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c602af","word":"hard","pos":"adjective","rank":3632,"meaning":"硬的；坚固的；(问题","translation":"硬的；坚固的；(问题","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067b6ea172044907c60533","word":"hardly","pos":"adverb","rank":3633,"meaning":"刚刚；几乎不；仅","translation":"刚刚；几乎不；仅","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6165d","word":"harvest","pos":"noun","rank":3634,"meaning":"收获；收成；结果","translation":"收获；收成；结果","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6056d","word":"hat","pos":"noun","rank":3635,"meaning":"帽子","translation":"帽子 戴帽子","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60326","word":"hate","pos":"verb","rank":3636,"meaning":"憎恨；恨；不愿","translation":"憎恨；恨；不愿","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601ca","word":"have","pos":"auxiliary","rank":3637,"meaning":"有；持有；拿","translation":"有；持有；拿","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601d5","word":"he","pos":"pronoun","rank":3638,"meaning":"他","translation":"他 男；雄；高爆炸药 氦","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60ac5","word":"headache","pos":"noun","rank":3639,"meaning":"头痛；令人头痛之事","translation":"头痛；令人头痛之事","flags":[],"action":"keep","score":0}
+{"id":"57067bbda172044907c62274","word":"headmaster","pos":"noun","rank":3640,"meaning":"英国中小学校长；男舍监","translation":"英国中小学校长；男舍监","flags":[],"action":"keep","score":0}

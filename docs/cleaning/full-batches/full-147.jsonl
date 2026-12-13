@@ -1,0 +1,20 @@
+{"id":"57067bcca172044907c627d6","word":"lass","pos":"noun","rank":2941,"meaning":"少女；爱人；情妇","translation":"少女；爱人；情妇","flags":[],"action":"keep","score":0}
+{"id":"57067c3ea172044907c65073","word":"lily","pos":"noun","rank":2942,"meaning":"百合；百合花；洁白的东西","translation":"百合；百合花；洁白的东西","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067bcba172044907c6272d","word":"logo","pos":"noun","rank":2943,"meaning":"标识语 教学语言","translation":"标识语 教学语言","flags":[],"action":"keep","score":0}
+{"id":"57067bb7a172044907c6203f","word":"loophole","pos":"noun","rank":2944,"meaning":"枪眼；望孔；射弹孔","translation":"枪眼；望孔；射弹孔","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c621d5","word":"lunar","pos":"adjective","rank":2945,"meaning":"月的；月亮的","translation":"月的；月亮的","flags":[],"action":"keep","score":0}
+{"id":"57067c62a172044907c65ac5","word":"madden","pos":"verb","rank":2946,"meaning":"发狂","translation":"发狂","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614a2","word":"maiden","pos":"noun","rank":2947,"meaning":"少女；处女","translation":"少女；处女 未婚的；纯洁的","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c621d4","word":"mainstream","pos":"noun","rank":2948,"meaning":"主流","translation":"主流","flags":[],"action":"keep","score":0}
+{"id":"57067b9ba172044907c61586","word":"manipulate","pos":"verb","rank":2949,"meaning":"(熟练地)操作；使用(机器等)；操纵(人或市价","translation":"(熟练地)操作；使用(机器等)；操纵(人或市价","flags":["trunc_paren:high","leading_paren_cut:high"],"action":"auto_fix","score":80}
+{"id":"57067c36a172044907c64dd7","word":"marsh","pos":"noun","rank":2950,"meaning":"湿地；沼泽；沼泽地","translation":"湿地；沼泽；沼泽地","flags":["pos_shape_noun:medium","dup_sense:medium"],"action":"llm_rewrite","score":27}
+{"id":"57067beba172044907c632ec","word":"memorandum","pos":"noun","rank":2951,"meaning":"备忘录；便笺；便函","translation":"备忘录；便笺；便函","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c61469","word":"mule","pos":"noun","rank":2952,"meaning":"骡；倔强之人；顽固的人","translation":"骡；倔强之人；顽固的人","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c626f4","word":"municipal","pos":"adjective","rank":2953,"meaning":"市政的；市立的；地方性的","translation":"市政的；市立的；地方性的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60802","word":"nasty","pos":"adjective","rank":2954,"meaning":"污秽的；肮脏的；令人厌恶的","translation":"污秽的；肮脏的；令人厌恶的","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c61036","word":"nickel","pos":"noun","rank":2955,"meaning":"镍；镍币；(美国和加拿大的)五分镍币","translation":"镍；镍币；(美国和加拿大的)五分镍币 镀镍于","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067be5a172044907c630ea","word":"obese","pos":"adjective","rank":2956,"meaning":"肥胖的；肥大的","translation":"肥胖的；肥大的","flags":[],"action":"keep","score":0}
+{"id":"57067bcba172044907c626f0","word":"oversight","pos":"noun","rank":2957,"meaning":"勘漏；失察；疏忽","translation":"勘漏；失察；疏忽","flags":[],"action":"keep","score":0}
+{"id":"57067bc2a172044907c623eb","word":"overthrow","pos":"noun","rank":2958,"meaning":"推翻；打倒；扔得过远得球","translation":"推翻；打倒；扔得过远得球 打倒","flags":[],"action":"keep","score":0}
+{"id":"57067c63a172044907c65b30","word":"paddy","pos":"noun","rank":2959,"meaning":"稻；谷；爱尔兰人","translation":"稻；谷；爱尔兰人","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611ad","word":"password","pos":"noun","rank":2960,"meaning":"密码；口令","translation":"密码；口令","flags":[],"action":"keep","score":0}

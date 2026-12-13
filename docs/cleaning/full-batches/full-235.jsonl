@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c607fa","word":"button","pos":"noun","rank":4701,"meaning":"钮扣；按钮","translation":"钮扣；按钮 扣住；扣紧","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60737","word":"tear","pos":"noun","rank":4702,"meaning":"破处；破缝；泪滴","translation":"破处；破缝；泪滴","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6080d","word":"lover","pos":"noun","rank":4703,"meaning":"爱人；爱好者；情人","translation":"爱人；爱好者；情人","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cb7","word":"sue","pos":"verb","rank":4704,"meaning":"控告；向...请求；请愿","translation":"控告；向...请求；请愿 提出诉讼","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b78a172044907c6079e","word":"event","pos":"noun","rank":4705,"meaning":"事件；事变；结果","translation":"事件；事变；结果","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60803","word":"investigation","pos":"noun","rank":4706,"meaning":"调查；研究","translation":"调查；研究","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6090d","word":"desert","pos":"noun","rank":4707,"meaning":"沙漠；应得的赏罚；功过","translation":"沙漠；应得的赏罚；功过 沙漠的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607ac","word":"appear","pos":"verb","rank":4708,"meaning":"出现；看来；似乎","translation":"出现；看来；似乎","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60752","word":"curious","pos":"adjective","rank":4709,"meaning":"好奇的；求知的；古怪的","translation":"好奇的；求知的；古怪的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60731","word":"badly","pos":"adverb","rank":4710,"meaning":"严重地；恶劣地","translation":"严重地；恶劣地","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60862","word":"plant","pos":"noun","rank":4711,"meaning":"植物；庄稼；工厂","translation":"植物；庄稼；工厂","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c6098c","word":"bull","pos":"noun","rank":4712,"meaning":"公牛；粗壮如牛的人","translation":"公牛；粗壮如牛的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b78a172044907c60814","word":"row","pos":"noun","rank":4713,"meaning":"排；行","translation":"排；行 划(船)","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609e3","word":"iron","pos":"noun","rank":4714,"meaning":"铁；熨斗；坚强","translation":"铁；熨斗；坚强","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607f0","word":"sharp","pos":"noun","rank":4715,"meaning":"高调；内行；利刃","translation":"高调；内行；利刃","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067b78a172044907c607c8","word":"fail","pos":"verb","rank":4716,"meaning":"失败；不及格；忘记","translation":"失败；不及格；忘记 使失望","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60861","word":"plain","pos":"noun","rank":4717,"meaning":"平原；草原","translation":"平原；草原 简单的；明白的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60823","word":"scream","pos":"verb","rank":4718,"meaning":"尖声叫；尖声喊叫","translation":"尖声叫；尖声喊叫 尖叫声；喊叫声","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6080c","word":"closet","pos":"noun","rank":4719,"meaning":"壁橱；储藏室；厕所","translation":"壁橱；储藏室；厕所 关起门来的 关入私室密谈","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607f3","word":"edge","pos":"noun","rank":4720,"meaning":"刀口；利刃；锋","translation":"刀口；利刃；锋","flags":[],"action":"keep","score":0}

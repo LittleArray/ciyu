@@ -1,0 +1,20 @@
+{"id":"57067bb0a172044907c61dd6","word":"timely","pos":"adjective","rank":1461,"meaning":"及时的；适时的","translation":"及时的；适时的","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dd7","word":"tolerant","pos":"adjective","rank":1462,"meaning":"容忍的；宽恕的；有耐药力的","translation":"容忍的；宽恕的；有耐药力的","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610f5","word":"tolerate","pos":"verb","rank":1463,"meaning":"忍受；容忍","translation":"忍受；容忍","flags":[],"action":"keep","score":0}
+{"id":"57067b99a172044907c614cd","word":"translation","pos":"noun","rank":1464,"meaning":"翻译；译文；转化","translation":"翻译；译文；转化","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c95","word":"trend","pos":"noun","rank":1465,"meaning":"倾向；趋势","translation":"倾向；趋势 伸向；通向","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6122a","word":"trim","pos":"adjective","rank":1466,"meaning":"整齐的；整洁的","translation":"整齐的；整洁的 整理；修整","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6064d","word":"truly","pos":"adverb","rank":1467,"meaning":"真实地；不假","translation":"真实地；不假","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bd9","word":"twist","pos":"noun","rank":1468,"meaning":"一扭；扭曲；盘旋","translation":"一扭；扭曲；盘旋","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60fb5","word":"ultimate","pos":"adjective","rank":1469,"meaning":"最后的；最终的；根本的","translation":"最后的；最终的；根本的 最终","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61cc5","word":"undertake","pos":"verb","rank":1470,"meaning":"承担；担任；许诺","translation":"承担；担任；许诺","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c6169f","word":"undoubtedly","pos":"adverb","rank":1471,"meaning":"无庸置疑地；的确地","translation":"无庸置疑地；的确地","flags":[],"action":"keep","score":0}
+{"id":"57067baaa172044907c61b2e","word":"uneasy","pos":"adjective","rank":1472,"meaning":"心神不安的；不自在的；不稳定的","translation":"心神不安的；不自在的；不稳定的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d2a","word":"unexpected","pos":"adjective","rank":1473,"meaning":"想不到的；意外的；未预料到","translation":"想不到的；意外的；未预料到","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615d9","word":"valid","pos":"adjective","rank":1474,"meaning":"有效的；有根据的；正当的","translation":"有效的；有根据的；正当的","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6159b","word":"via","pos":"preposition","rank":1475,"meaning":"经；通过；经由","translation":"经；通过；经由","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b3d","word":"vice","pos":"noun","rank":1476,"meaning":"恶习；恶行；坏脾气","translation":"恶习；恶行；坏脾气","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c6185c","word":"violin","pos":"noun","rank":1477,"meaning":"小提琴；小提琴手","translation":"小提琴；小提琴手","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e91","word":"virus","pos":"noun","rank":1478,"meaning":"病毒；滤过性微生物；毒害","translation":"病毒；滤过性微生物；毒害","flags":["rare_gloss:medium","jargon:medium"],"action":"llm_rewrite","score":29}
+{"id":"57067b83a172044907c60cb5","word":"visual","pos":"adjective","rank":1479,"meaning":"看的；视觉的；形象的","translation":"看的；视觉的；形象的","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d40","word":"vulnerable","pos":"adjective","rank":1480,"meaning":"易受攻击的；易受...的攻击","translation":"易受攻击的；易受...的攻击","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}

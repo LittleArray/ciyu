@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6029b","word":"already","pos":"adverb","rank":3141,"meaning":"已经","translation":"已经","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60325","word":"also","pos":"adverb","rank":3142,"meaning":"也；同样","translation":"也；同样","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cbd","word":"although","pos":"conjunction","rank":3143,"meaning":"虽然；尽管","translation":"虽然；尽管","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e56","word":"altogether","pos":"adverb","rank":3144,"meaning":"完全地；总而言之","translation":"完全地；总而言之","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6024b","word":"always","pos":"adverb","rank":3145,"meaning":"总是；永远；始终","translation":"总是；永远；始终","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60679","word":"among","pos":"preposition","rank":3146,"meaning":"在...之中；...之一","translation":"在...之中；...之一","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c601c0","word":"and","pos":"conjunction","rank":3147,"meaning":"和；及；并","translation":"和；及；并","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609c3","word":"anger","pos":"noun","rank":3148,"meaning":"怒；愤怒","translation":"怒；愤怒 恼火","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60530","word":"angry","pos":"adjective","rank":3149,"meaning":"生气的；愤怒的；狂暴的(风雨等)","translation":"生气的；愤怒的；狂暴的(风雨等)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60638","word":"animal","pos":"noun","rank":3150,"meaning":"动物","translation":"动物","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60ca6","word":"announce","pos":"verb","rank":3151,"meaning":"宣布；通告","translation":"宣布；通告","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60254","word":"another","pos":"adjective","rank":3152,"meaning":"另外的；又一；不同的","translation":"另外的；又一；不同的 另一个","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6034c","word":"answer","pos":"noun","rank":3153,"meaning":"答案；回答；答辩","translation":"答案；回答；答辩","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6021f","word":"any","pos":"adjective","rank":3154,"meaning":"任何的；任何一种；所有的","translation":"任何的；任何一种；所有的 无论那一个","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6031b","word":"anybody","pos":"pronoun","rank":3155,"meaning":"任何人；重要人物","translation":"任何人；重要人物","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c602dc","word":"anyone","pos":"pronoun","rank":3156,"meaning":"任何一个","translation":"任何一个","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60227","word":"anything","pos":"pronoun","rank":3157,"meaning":"任何事","translation":"任何事","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603df","word":"anywhere","pos":"adverb","rank":3158,"meaning":"无论何处","translation":"无论何处","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c6094f","word":"apple","pos":"noun","rank":3159,"meaning":"苹果；似苹果的果实","translation":"苹果；似苹果的果实","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60c8e","word":"April","pos":"noun","rank":3160,"meaning":"四月","translation":"四月","flags":["proper_noun:low"],"action":"review","score":3}

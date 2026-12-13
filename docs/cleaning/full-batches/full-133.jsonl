@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61cc6","word":"mosquito","pos":"noun","rank":2661,"meaning":"蚊子","translation":"蚊子","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c47","word":"mushroom","pos":"noun","rank":2662,"meaning":"蘑菇；暴发户","translation":"蘑菇；暴发户 迅速生长；迅速增加","flags":[],"action":"keep","score":0}
+{"id":"57067baca172044907c61c77","word":"nationality","pos":"noun","rank":2663,"meaning":"国籍；国家；部落","translation":"国籍；国家；部落","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613e2","word":"naval","pos":"adjective","rank":2664,"meaning":"海军的","translation":"海军的","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616ec","word":"Negro","pos":"noun","rank":2665,"meaning":"黑人","translation":"黑人","flags":["taboo:high","proper_noun:low"],"action":"llm_rewrite","score":53}
+{"id":"57067b8ca172044907c60e1d","word":"niece","pos":"noun","rank":2666,"meaning":"侄女；甥女","translation":"侄女；甥女","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60835","word":"nightmare","pos":"noun","rank":2667,"meaning":"梦魇；恶梦；可怕的事物","translation":"梦魇；恶梦；可怕的事物","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067ba6a172044907c6196a","word":"noodle","pos":"noun","rank":2668,"meaning":"面条(常用复数)；笨蛋；傻瓜","translation":"面条(常用复数)；笨蛋；傻瓜","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067be5a172044907c630e8","word":"noun","pos":"noun","rank":2669,"meaning":"名词","translation":"名词","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60f00","word":"offensive","pos":"adjective","rank":2670,"meaning":"讨厌的；无礼的；攻击性的","translation":"讨厌的；无礼的；攻击性的 进攻","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615ed","word":"onion","pos":"noun","rank":2671,"meaning":"洋葱","translation":"洋葱 加洋葱于；因洋葱掉泪","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c61663","word":"ounce","pos":"noun","rank":2672,"meaning":"盎司；少量；雪豹","translation":"盎司；少量；雪豹","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d2f","word":"outset","pos":"noun","rank":2673,"meaning":"开端；开始","translation":"开端；开始","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61d3c","word":"oval","pos":"adjective","rank":2674,"meaning":"卵形的；椭圆的","translation":"卵形的；椭圆的 卵形；椭圆形","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c615d3","word":"overhead","pos":"adjective","rank":2675,"meaning":"在头上的；高架的","translation":"在头上的；高架的 企业一般管理费用；天花板 在头顶上","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c59","word":"palm","pos":"noun","rank":2676,"meaning":"手掌；棕榈；(象征胜利的)棕榈叶","translation":"手掌；棕榈；(象征胜利的)棕榈叶 与...握手","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baca172044907c61ceb","word":"paste","pos":"noun","rank":2677,"meaning":"糊；面团；黏土团","translation":"糊；面团；黏土团 用浆糊粘","flags":[],"action":"keep","score":0}
+{"id":"57067c32a172044907c64c82","word":"pat","pos":"noun","rank":2678,"meaning":"轻拍；(黄油)小块","translation":"轻拍；(黄油)小块 轻拍 适时；正好","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b99a172044907c61475","word":"peach","pos":"noun","rank":2679,"meaning":"桃子；桃树；桃色","translation":"桃子；桃树；桃色","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60e6f","word":"pepper","pos":"noun","rank":2680,"meaning":"胡椒粉","translation":"胡椒粉","flags":[],"action":"keep","score":0}

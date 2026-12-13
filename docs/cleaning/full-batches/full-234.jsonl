@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c607cc","word":"pride","pos":"noun","rank":4681,"meaning":"自豪；自尊(心)；骄傲","translation":"自豪；自尊(心)；骄傲","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60724","word":"deliver","pos":"verb","rank":4682,"meaning":"递送；陈述；释放","translation":"递送；陈述；释放","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60740","word":"fortune","pos":"noun","rank":4683,"meaning":"财富；运气；大量财产","translation":"财富；运气；大量财产","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609da","word":"France","pos":"noun","rank":4684,"meaning":"法国；法兰西","translation":"法国；法兰西","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b73a172044907c606a5","word":"clearly","pos":"adverb","rank":4685,"meaning":"明朗地；明显地；无疑地","translation":"明朗地；明显地；无疑地","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606b7","word":"crack","pos":"noun","rank":4686,"meaning":"裂缝；噼啪声","translation":"裂缝；噼啪声 (使)破裂；裂纹","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60778","word":"season","pos":"noun","rank":4687,"meaning":"季；季节","translation":"季；季节 (使)适应；(使)适用","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606f7","word":"brave","pos":"adjective","rank":4688,"meaning":"勇敢的","translation":"勇敢的","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60851","word":"pizza","pos":"noun","rank":4689,"meaning":"比萨饼(一种涂有乳酪核番茄酱的意大利式有馅烘饼)","translation":"比萨饼(一种涂有乳酪核番茄酱的意大利式有馅烘饼)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c60696","word":"rush","pos":"noun","rank":4690,"meaning":"匆促；冲进；急流","translation":"匆促；冲进；急流","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607cb","word":"knowledge","pos":"noun","rank":4691,"meaning":"知识；学问；认识","translation":"知识；学问；认识","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6086d","word":"object","pos":"noun","rank":4692,"meaning":"物体；目标；宾语","translation":"物体；目标；宾语","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60798","word":"shoulder","pos":"noun","rank":4693,"meaning":"肩；肩部；侧翼","translation":"肩；肩部；侧翼 肩负","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c606d7","word":"warning","pos":"noun","rank":4694,"meaning":"警告；预告；通知","translation":"警告；预告；通知","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c6081c","word":"awesome","pos":"adjective","rank":4695,"meaning":"引起敬畏的；可怕的","translation":"引起敬畏的；可怕的","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6075c","word":"period","pos":"noun","rank":4696,"meaning":"时期；学时；节","translation":"时期；学时；节","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60750","word":"tip","pos":"noun","rank":4697,"meaning":"顶；尖端；梢","translation":"顶；尖端；梢","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6073d","word":"shopping","pos":"noun","rank":4698,"meaning":"买东西；购物","translation":"买东西；购物","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60906","word":"desire","pos":"verb","rank":4699,"meaning":"想望；期望；希望","translation":"想望；期望；希望","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607ca","word":"wound","pos":"noun","rank":4700,"meaning":"创伤；伤口","translation":"创伤；伤口 伤；伤寒 击伤","flags":[],"action":"keep","score":0}

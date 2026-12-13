@@ -1,0 +1,20 @@
+{"id":"57067bc1a172044907c623bf","word":"harmful","pos":"adjective","rank":5641,"meaning":"有害的；伤害的","translation":"有害的；伤害的","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6220b","word":"realization","pos":"noun","rank":5642,"meaning":"实现","translation":"实现","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6217b","word":"reproduction","pos":"noun","rank":5643,"meaning":"繁殖；再现；复制品","translation":"繁殖；再现；复制品","flags":[],"action":"keep","score":0}
+{"id":"57067bb0a172044907c61dd8","word":"tract","pos":"noun","rank":5644,"meaning":"广阔的地面；土地；地方","translation":"广阔的地面；土地；地方","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62bde","word":"typhoon","pos":"noun","rank":5645,"meaning":"台风","translation":"台风","flags":[],"action":"keep","score":0}
+{"id":"57067bb8a172044907c620b8","word":"dazzle","pos":"verb","rank":5646,"meaning":"(使)眼花；眩耀","translation":"(使)眼花；眩耀 耀眼","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067bb0a172044907c61d9e","word":"defiance","pos":"noun","rank":5647,"meaning":"挑战；蔑视；挑衅","translation":"挑战；蔑视；挑衅","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c624fb","word":"dispense","pos":"verb","rank":5648,"meaning":"分发；分配","translation":"分发；分配","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c6261a","word":"edible","pos":"adjective","rank":5649,"meaning":"可食用的","translation":"可食用的","flags":[],"action":"keep","score":0}
+{"id":"57067bb6a172044907c61f80","word":"groan","pos":"noun","rank":5650,"meaning":"呻吟；叹息","translation":"呻吟；叹息 呻吟；受折磨","flags":[],"action":"keep","score":0}
+{"id":"57067bd8a172044907c62c85","word":"hasten","pos":"verb","rank":5651,"meaning":"催促；赶紧；促进","translation":"催促；赶紧；促进","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c6253e","word":"attacker","pos":"noun","rank":5652,"meaning":"攻击者","translation":"攻击者","flags":[],"action":"keep","score":0}
+{"id":"57067bbba172044907c6214e","word":"caravan","pos":"noun","rank":5653,"meaning":"(商队；游客经过沙漠时为安全起见而结队同行的)沙漠；旅行队","translation":"(商队；游客经过沙漠时为安全起见而结队同行的)沙漠；旅行队","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bc6a172044907c625b2","word":"commonly","pos":"adverb","rank":5654,"meaning":"普通地；一般地","translation":"普通地；一般地","flags":[],"action":"keep","score":0}
+{"id":"57067bc5a172044907c624ff","word":"confer","pos":"verb","rank":5655,"meaning":"授予(称号；学位等)；赠与","translation":"授予(称号；学位等)；赠与","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bbca172044907c621ea","word":"delegation","pos":"noun","rank":5656,"meaning":"代表团；授权；委托","translation":"代表团；授权；委托","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6221d","word":"merge","pos":"verb","rank":5657,"meaning":"合并；并入；结合","translation":"合并；并入；结合","flags":[],"action":"keep","score":0}
+{"id":"57067bbca172044907c6225f","word":"pebble","pos":"noun","rank":5658,"meaning":"小圆石；小鹅卵石","translation":"小圆石；小鹅卵石","flags":[],"action":"keep","score":0}
+{"id":"57067bc6a172044907c62588","word":"reclaim","pos":"verb","rank":5659,"meaning":"要求归还；收回；开垦","translation":"要求归还；收回；开垦","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bf6","word":"advertisement","pos":"noun","rank":5660,"meaning":"广告；做广告","translation":"广告；做广告","flags":[],"action":"keep","score":0}

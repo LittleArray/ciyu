@@ -1,0 +1,20 @@
+{"id":"57067c16a172044907c6425d","word":"measurable","pos":"adjective","rank":6101,"meaning":"可测量的","translation":"可测量的","flags":[],"action":"keep","score":0}
+{"id":"57067c16a172044907c64262","word":"midweek","pos":"noun","rank":6102,"meaning":"一周的中间；星期三","translation":"一周的中间；星期三 一周中间的；星期三的","flags":[],"action":"keep","score":0}
+{"id":"57067c20a172044907c64616","word":"misinterpretation","pos":"noun","rank":6103,"meaning":"误译；曲解","translation":"误译；曲解","flags":[],"action":"keep","score":0}
+{"id":"57067c1aa172044907c6441a","word":"modernize","pos":"verb","rank":6104,"meaning":"使现代化","translation":"使现代化","flags":[],"action":"keep","score":0}
+{"id":"57067c1ca172044907c644af","word":"summarise","pos":"verb","rank":6105,"meaning":"总结；概括","translation":"总结；概括","flags":[],"action":"keep","score":0}
+{"id":"57067c17a172044907c642ef","word":"undocumented","pos":"adjective","rank":6106,"meaning":"无正式文件的；无事实证明的","translation":"无正式文件的；无事实证明的","flags":[],"action":"keep","score":0}
+{"id":"57067c1ca172044907c644d6","word":"unobtainable","pos":"adjective","rank":6107,"meaning":"难获得的","translation":"难获得的","flags":[],"action":"keep","score":0}
+{"id":"57067c18a172044907c64366","word":"cyclist","pos":"noun","rank":6108,"meaning":"骑脚踏车的人","translation":"骑脚踏车的人","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067c18a172044907c64371","word":"desktop","pos":"noun","rank":6109,"meaning":"桌面；台式的","translation":"桌面；台式的","flags":["pos_shape_noun:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067c32a172044907c64c2d","word":"erg","pos":"noun","rank":6110,"meaning":"尔格(功之单位)","translation":"尔格(功之单位)","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067c19a172044907c643de","word":"immigrate","pos":"verb","rank":6111,"meaning":"使移居入境","translation":"使移居入境 移来","flags":[],"action":"keep","score":0}
+{"id":"57067c19a172044907c643fb","word":"kilometre","pos":"noun","rank":6112,"meaning":"公里","translation":"公里","flags":[],"action":"keep","score":0}
+{"id":"57067c1aa172044907c64419","word":"modernization","pos":"noun","rank":6113,"meaning":"现代化","translation":"现代化","flags":[],"action":"keep","score":0}
+{"id":"57067c5ca172044907c658a7","word":"practicable","pos":"adjective","rank":6114,"meaning":"能实行的；行得通的；可以实行的","translation":"能实行的；行得通的；可以实行的","flags":[],"action":"keep","score":0}
+{"id":"57067c1ba172044907c6446d","word":"recoverable","pos":"adjective","rank":6115,"meaning":"可重获的","translation":"可重获的","flags":["core_sense_missing:high"],"action":"llm_rewrite","score":34}
+{"id":"57067c1ca172044907c644ac","word":"subsidy","pos":"noun","rank":6116,"meaning":"补助金；津贴","translation":"补助金；津贴","flags":[],"action":"keep","score":0}
+{"id":"57067c22a172044907c64707","word":"animate","pos":"verb","rank":6117,"meaning":"鼓舞","translation":"鼓舞 生气勃勃的","flags":[],"action":"keep","score":0}
+{"id":"57067c1da172044907c64505","word":"approachable","pos":"adjective","rank":6118,"meaning":"可接近的；平易近人的；亲切的","translation":"可接近的；平易近人的；亲切的","flags":[],"action":"keep","score":0}
+{"id":"57067c1da172044907c6450e","word":"aural","pos":"adjective","rank":6119,"meaning":"听觉的","translation":"听觉的","flags":[],"action":"keep","score":0}
+{"id":"57067c1da172044907c64535","word":"characterise","pos":"verb","rank":6120,"meaning":"描述…的特征；以…为特征","translation":"描述…的特征；以…为特征","flags":["ellipsis_placeholder:medium"],"action":"llm_rewrite","score":15}

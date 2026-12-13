@@ -1,0 +1,20 @@
+{"id":"57067c2da172044907c64aae","word":"kilogram","pos":"noun","rank":3721,"meaning":"千克；公斤","translation":"千克；公斤","flags":[],"action":"keep","score":0}
+{"id":"57067beda172044907c63459","word":"kilometer","pos":"noun","rank":3722,"meaning":"千米；公里","translation":"千米；公里","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60255","word":"kind","pos":"noun","rank":3723,"meaning":"种类；性质","translation":"种类；性质 仁慈的；和蔼的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60583","word":"king","pos":"noun","rank":3724,"meaning":"国王；君主；(部落的)首领","translation":"国王；君主；(部落的)首领","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60423","word":"kiss","pos":"noun","rank":3725,"meaning":"吻；(风；浪等)拂","translation":"吻；(风；浪等)拂 吻","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b6ea172044907c60546","word":"kitchen","pos":"noun","rank":3726,"meaning":"厨房；炊具；炊事人员","translation":"厨房；炊具；炊事人员","flags":[],"action":"keep","score":0}
+{"id":"57067bcda172044907c6287d","word":"kite","pos":"noun","rank":3727,"meaning":"风筝；(微风时使用的)高而轻的帆；空头支票","translation":"风筝；(微风时使用的)高而轻的帆；空头支票","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b7ea172044907c60adf","word":"knee","pos":"noun","rank":3728,"meaning":"膝；膝盖","translation":"膝；膝盖","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60686","word":"knife","pos":"noun","rank":3729,"meaning":"刀；餐刀","translation":"刀；餐刀","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604d0","word":"knock","pos":"verb","rank":3730,"meaning":"敲；敲打；敲击","translation":"敲；敲打；敲击","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e4","word":"know","pos":"verb","rank":3731,"meaning":"知道；了解；认识","translation":"知道；了解；认识","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6076f","word":"lab","pos":"noun","rank":3732,"meaning":"实验室；研究室","translation":"实验室；研究室","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c618c6","word":"labour","pos":"noun","rank":3733,"meaning":"劳动；劳力；劳工","translation":"劳动；劳力；劳工","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608d1","word":"lack","pos":"noun","rank":3734,"meaning":"缺乏；短缺的东西","translation":"缺乏；短缺的东西 缺乏；没有","flags":["definitional_calque:medium"],"action":"llm_rewrite","score":15}
+{"id":"57067b8fa172044907c610ee","word":"ladder","pos":"noun","rank":3735,"meaning":"梯子；阶梯","translation":"梯子；阶梯 袜子抽丝；装设梯子","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60364","word":"lady","pos":"noun","rank":3736,"meaning":"女士；夫人；小姐","translation":"女士；夫人；小姐","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d5c","word":"lamp","pos":"noun","rank":3737,"meaning":"灯","translation":"灯 照亮","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604d5","word":"land","pos":"noun","rank":3738,"meaning":"陆地；(书面语)国家；国土","translation":"陆地；(书面语)国家；国土","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c606c3","word":"language","pos":"noun","rank":3739,"meaning":"语言；语言文学；术语","translation":"语言；语言文学；术语","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60601","word":"large","pos":"adjective","rank":3740,"meaning":"大的；巨大的；宽大的","translation":"大的；巨大的；宽大的","flags":[],"action":"keep","score":0}

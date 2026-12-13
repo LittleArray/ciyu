@@ -1,0 +1,20 @@
+{"id":"57067b78a172044907c607fb","word":"bloody","pos":"adjective","rank":2501,"meaning":"血腥的；嗜杀的；有血的","translation":"血腥的；嗜杀的；有血的","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611e6","word":"blouse","pos":"noun","rank":2502,"meaning":"宽松的上衣；似衬衫的上衣","translation":"宽松的上衣；似衬衫的上衣","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6101b","word":"bounce","pos":"verb","rank":2503,"meaning":"(使)反跳；弹起；(指支票)被银行退票","translation":"(使)反跳；弹起；(指支票)被银行退票","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b96a172044907c6115f","word":"brake","pos":"noun","rank":2504,"meaning":"闸；刹车","translation":"闸；刹车 刹车","flags":[],"action":"keep","score":0}
+{"id":"57067b8ea172044907c6108c","word":"breeze","pos":"noun","rank":2505,"meaning":"微风；煤屑；焦炭渣","translation":"微风；煤屑；焦炭渣","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61bdb","word":"brow","pos":"noun","rank":2506,"meaning":"眉毛；额；(面部)表情","translation":"眉毛；额；(面部)表情","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067baba172044907c61bd8","word":"bulk","pos":"noun","rank":2507,"meaning":"大小；体积；大批","translation":"大小；体积；大批","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60772","word":"bullet","pos":"noun","rank":2508,"meaning":"子弹","translation":"子弹","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60bbe","word":"bump","pos":"noun","rank":2509,"meaning":"撞击；肿块","translation":"撞击；肿块 碰(伤)；撞(破)","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611f3","word":"butterfly","pos":"noun","rank":2510,"meaning":"蝴蝶 蝶泳","translation":"蝴蝶 蝶泳","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c607a4","word":"cab","pos":"noun","rank":2511,"meaning":"出租马车；出租汽车；计程车","translation":"一种压缩文件格式；出租马车；出租汽车","flags":[],"action":"keep","score":0}
+{"id":"57067ba6a172044907c61997","word":"cabbage","pos":"noun","rank":2512,"meaning":"甘蓝；卷心菜","translation":"甘蓝；卷心菜","flags":[],"action":"keep","score":0}
+{"id":"57067b9da172044907c616e0","word":"camel","pos":"noun","rank":2513,"meaning":"骆驼；(打捞用的)浮筒","translation":"骆驼；(打捞用的)浮筒","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b97a172044907c61220","word":"canal","pos":"noun","rank":2514,"meaning":"运河；小道；导管","translation":"运河；小道；导管","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c6123c","word":"cargo","pos":"noun","rank":2515,"meaning":"船货；(车；船","translation":"船货；(车；船","flags":["trunc_paren:high"],"action":"auto_fix","score":40}
+{"id":"57067baca172044907c61ca3","word":"centimetre","pos":"noun","rank":2516,"meaning":"厘米；公分","translation":"厘米；公分","flags":[],"action":"keep","score":0}
+{"id":"57067c03a172044907c63c3b","word":"centimeter","pos":"noun","rank":2517,"meaning":"厘米","translation":"厘米","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b29","word":"champion","pos":"noun","rank":2518,"meaning":"冠军；拥护者；战士","translation":"冠军；拥护者；战士 拥护","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c03","word":"chop","pos":"noun","rank":2519,"meaning":"砍；排骨；官印","translation":"砍；排骨；官印","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6056e","word":"Christ","pos":"noun","rank":2520,"meaning":"救世主(特指耶稣基督)","translation":"救世主(特指耶稣基督)","flags":["qualifier_paren:low","proper_noun:low"],"action":"review","score":12}

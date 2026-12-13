@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6021d","word":"thing","pos":"noun","rank":4301,"meaning":"东西；物；所有物","translation":"东西；物；所有物","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601f3","word":"think","pos":"verb","rank":4302,"meaning":"想；思索；认为","translation":"想；思索；认为 认为","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60483","word":"third","pos":"numeral","rank":4303,"meaning":"第三；三分之一","translation":"第三；三分之一","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf6","word":"thirteen","pos":"numeral","rank":4304,"meaning":"十三","translation":"十三","flags":[],"action":"keep","score":0}
+{"id":"57067c34a172044907c64cf7","word":"thirty","pos":"numeral","rank":4305,"meaning":"三十","translation":"三十","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601cc","word":"this","pos":"pronoun","rank":4306,"meaning":"这；这个；今","translation":"这；这个；今","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c6023c","word":"those","pos":"pronoun","rank":4307,"meaning":"那些","translation":"那些","flags":["pos_shape_adj:medium"],"action":"llm_rewrite","score":18}
+{"id":"57067b69a172044907c60337","word":"though","pos":"conjunction","rank":4308,"meaning":"虽然；可是","translation":"虽然；可是 虽然；尽管","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60234","word":"thought","pos":"noun","rank":4309,"meaning":"思考；想法；思想","translation":"思考；想法；思想","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6054e","word":"thousand","pos":"numeral","rank":4310,"meaning":"一千；一千个","translation":"一千；一千个 许多；无数","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60277","word":"three","pos":"numeral","rank":4311,"meaning":"三","translation":"三","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c6025e","word":"through","pos":"preposition","rank":4312,"meaning":"穿过；通过；从开始到结束","translation":"穿过；通过；从开始到结束","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60391","word":"throw","pos":"noun","rank":4313,"meaning":"投；掷","translation":"投；掷 扔；抛","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c608b5","word":"Thursday","pos":"noun","rank":4314,"meaning":"星期四","translation":"星期四","flags":["proper_noun:low"],"action":"review","score":3}
+{"id":"57067b83a172044907c60d6a","word":"thus","pos":"adverb","rank":4315,"meaning":"因而；从而；这样","translation":"因而；从而；这样","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c60602","word":"tie","pos":"noun","rank":4316,"meaning":"带子；线；鞋带","translation":"带子；线；鞋带","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c42","word":"tiger","pos":"noun","rank":4317,"meaning":"老虎；虎；凶暴的人","translation":"老虎；虎；凶暴的人","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60549","word":"tight","pos":"adjective","rank":4318,"meaning":"紧的；绷紧的；紧密的","translation":"紧的；绷紧的；紧密的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60363","word":"till","pos":"preposition","rank":4319,"meaning":"直到；在...以前；迄","translation":"直到；在...以前；迄 在...以前","flags":["dup_punct:high","ellipsis_placeholder:medium"],"action":"llm_rewrite","score":55}
+{"id":"57067b69a172044907c601f0","word":"time","pos":"noun","rank":4320,"meaning":"时间；时侯；时机","translation":"时间；时侯；时机","flags":[],"action":"keep","score":0}

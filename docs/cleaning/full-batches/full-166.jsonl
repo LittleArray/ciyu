@@ -1,0 +1,20 @@
+{"id":"57067b83a172044907c60d33","word":"cloud","pos":"noun","rank":3321,"meaning":"云；烟云；天空","translation":"云；烟云；天空","flags":[],"action":"keep","score":0}
+{"id":"57067baba172044907c61b84","word":"cloudy","pos":"adjective","rank":3322,"meaning":"多云的；阴天的；阴沉","translation":"多云的；阴天的；阴沉","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c604ae","word":"club","pos":"noun","rank":3323,"meaning":"俱乐部；夜总会；社","translation":"俱乐部；夜总会；社","flags":[],"action":"keep","score":0}
+{"id":"57067b98a172044907c613d0","word":"coal","pos":"noun","rank":3324,"meaning":"煤","translation":"煤 加煤","flags":[],"action":"keep","score":0}
+{"id":"57067b78a172044907c60897","word":"coast","pos":"noun","rank":3325,"meaning":"海岸；滑坡","translation":"海岸；滑坡 沿海岸而行","flags":[],"action":"keep","score":0}
+{"id":"57067b8fa172044907c610ec","word":"cock","pos":"noun","rank":3326,"meaning":"公鸡；雄鸟；头目","translation":"公鸡；雄鸟；头目","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603f0","word":"coffee","pos":"noun","rank":3327,"meaning":"咖啡；咖啡树；咖啡茶","translation":"咖啡；咖啡树；咖啡茶","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603a8","word":"cold","pos":"noun","rank":3328,"meaning":"寒冷；零下温度；伤风","translation":"寒冷；零下温度；伤风","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60515","word":"college","pos":"noun","rank":3329,"meaning":"(综合大学中的)学院；(独立的)学院；大学","translation":"(综合大学中的)学院；(独立的)学院；大学","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b73a172044907c6063b","word":"color","pos":"noun","rank":3330,"meaning":"颜色；色彩；脸色","translation":"颜色；色彩；脸色","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c601e7","word":"come","pos":"verb","rank":3331,"meaning":"来；来临；到达","translation":"来；来临；到达","flags":[],"action":"keep","score":0}
+{"id":"57067b79a172044907c60946","word":"comfort","pos":"noun","rank":3332,"meaning":"安慰；舒适；安慰者","translation":"安慰；舒适；安慰者 安慰","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60561","word":"comfortable","pos":"adjective","rank":3333,"meaning":"舒适的","translation":"舒适的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60598","word":"common","pos":"adjective","rank":3334,"meaning":"共同的；公共的；公有的","translation":"共同的；公共的；公有的","flags":[],"action":"keep","score":0}
+{"id":"57067bc3a172044907c6248b","word":"communism","pos":"noun","rank":3335,"meaning":"共产主义","translation":"共产主义","flags":[],"action":"keep","score":0}
+{"id":"57067b9ca172044907c6163f","word":"communist","pos":"noun","rank":3336,"meaning":"共产主义者；共产党员","translation":"共产主义者；共产党员 共产主义者的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6052e","word":"complete","pos":"adjective","rank":3337,"meaning":"全部的；完全的；完成的","translation":"全部的；完全的；完成的 完成","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6069c","word":"computer","pos":"noun","rank":3338,"meaning":"计算机；电脑","translation":"计算机；电脑","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60505","word":"consider","pos":"verb","rank":3339,"meaning":"考虑；照顾；认为","translation":"考虑；照顾；认为","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60564","word":"continue","pos":"verb","rank":3340,"meaning":"继续；连续；延伸","translation":"继续；连续；延伸","flags":[],"action":"keep","score":0}

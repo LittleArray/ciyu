@@ -1,0 +1,20 @@
+{"id":"57067b69a172044907c6036b","word":"sound","pos":"noun","rank":4541,"meaning":"声音；语音；噪音","translation":"声音；语音；噪音","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c8","word":"company","pos":"noun","rank":4542,"meaning":"公司；陪伴；(一)群","translation":"公司；陪伴；(一)群","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b69a172044907c603a5","word":"safe","pos":"noun","rank":4543,"meaning":"保险箱；饭橱；菜橱","translation":"保险箱；饭橱；菜橱","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cbb","word":"president","pos":"noun","rank":4544,"meaning":"总统；会长；校长","translation":"总统；会长；校长","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60385","word":"catch","pos":"noun","rank":4545,"meaning":"捕捉；捕获物；(窗)钩","translation":"捕捉；捕获物；(窗)钩 捕获","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067b69a172044907c603a7","word":"piece","pos":"noun","rank":4546,"meaning":"块；件；片","translation":"块；件；片","flags":[],"action":"keep","score":0}
+{"id":"57067c33a172044907c64cb9","word":"general","pos":"noun","rank":4547,"meaning":"普通；将军；概要","translation":"普通；将军；概要 一般的","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60462","word":"class","pos":"noun","rank":4548,"meaning":"班级；阶级；社会等级","translation":"班级；阶级；社会等级","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c60407","word":"table","pos":"noun","rank":4549,"meaning":"桌子；餐桌；工作台","translation":"桌子；餐桌；工作台","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60393","word":"calling","pos":"noun","rank":4550,"meaning":"职业；行业；邀请","translation":"职业；行业；邀请","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c603ac","word":"seeing","pos":"noun","rank":4551,"meaning":"视觉；视力；观看","translation":"视觉；视力；观看","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c60488","word":"boss","pos":"noun","rank":4552,"meaning":"老板；上司","translation":"老板；上司 指挥","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603fc","word":"mad","pos":"adjective","rank":4553,"meaning":"疯狂的；愚蠢的；狂欢的","translation":"疯狂的；愚蠢的；狂欢的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603dc","word":"tired","pos":"adjective","rank":4554,"meaning":"疲劳的；累的；疲倦的","translation":"疲劳的；累的；疲倦的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60394","word":"unless","pos":"conjunction","rank":4555,"meaning":"如果不；除非","translation":"如果不；除非","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603c5","word":"absolutely","pos":"adverb","rank":4556,"meaning":"完全地；绝对地","translation":"完全地；绝对地","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603e7","word":"act","pos":"noun","rank":4557,"meaning":"幕；法案；法令","translation":"幕；法案；法令","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6045a","word":"blue","pos":"noun","rank":4558,"meaning":"蓝色","translation":"蓝色 蓝色的；忧郁的；沮丧的","flags":[],"action":"keep","score":0}
+{"id":"57067b6da172044907c603da","word":"broke","pos":"adjective","rank":4559,"meaning":"一文不名的","translation":"一文不名的 的过去式","flags":[],"action":"keep","score":0}
+{"id":"57067b6ea172044907c6043b","word":"paper","pos":"noun","rank":4560,"meaning":"纸；报纸；文件","translation":"纸；报纸；文件","flags":[],"action":"keep","score":0}

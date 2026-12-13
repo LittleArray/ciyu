@@ -1,0 +1,20 @@
+{"id":"57067baca172044907c61ce6","word":"ore","pos":"noun","rank":2261,"meaning":"矿石；含有金属的岩石","translation":"矿石；含有金属的岩石","flags":[],"action":"keep","score":0}
+{"id":"57067c5ca172044907c6584e","word":"orient","pos":"noun","rank":2262,"meaning":"东方；东方诸国(指地中海以东各国)","translation":"东方；东方诸国(指地中海以东各国) 东方的；上升的","flags":["qualifier_paren:low"],"action":"style_normalize","score":9}
+{"id":"57067bf7a172044907c63630","word":"originate","pos":"verb","rank":2263,"meaning":"引起；发明；发起","translation":"引起；发明；发起","flags":[],"action":"keep","score":0}
+{"id":"57067bc1a172044907c62301","word":"ornament","pos":"noun","rank":2264,"meaning":"装饰物；教堂用品","translation":"装饰物；教堂用品 装饰；修饰","flags":[],"action":"keep","score":0}
+{"id":"57067bb2a172044907c61efd","word":"outdated","pos":"adjective","rank":2265,"meaning":"过时的；不流行的","translation":"过时的；不流行的","flags":[],"action":"keep","score":0}
+{"id":"57067b69a172044907c60345","word":"outside","pos":"preposition","rank":2266,"meaning":"外面；外表；外界","translation":"外面；外表；外界 外面的","flags":[],"action":"keep","score":0}
+{"id":"57067bc7a172044907c6267f","word":"oversee","pos":"verb","rank":2267,"meaning":"俯瞰；监视；检查","translation":"俯瞰；监视；检查","flags":[],"action":"keep","score":0}
+{"id":"57067bd7a172044907c62bb5","word":"overwhelm","pos":"verb","rank":2268,"meaning":"淹没；覆没；受打击","translation":"淹没；覆没；受打击","flags":[],"action":"keep","score":0}
+{"id":"57067b72a172044907c605bb","word":"pack","pos":"noun","rank":2269,"meaning":"包裹；一群；一副","translation":"包裹；一群；一副","flags":[],"action":"keep","score":0}
+{"id":"57067b97a172044907c611a1","word":"painter","pos":"noun","rank":2270,"meaning":"画家；油漆匠","translation":"画家；油漆匠","flags":[],"action":"keep","score":0}
+{"id":"57067b8da172044907c60eeb","word":"panel","pos":"noun","rank":2271,"meaning":"面板；嵌板；仪表板","translation":"面板；嵌板；仪表板","flags":[],"action":"keep","score":0}
+{"id":"57067b73a172044907c6060c","word":"patient","pos":"noun","rank":2272,"meaning":"病人；患者","translation":"病人；患者 忍耐的；耐心的","flags":[],"action":"keep","score":0}
+{"id":"57067b7ea172044907c60b03","word":"pattern","pos":"noun","rank":2273,"meaning":"模范；式样；模式","translation":"模范；式样；模式","flags":[],"action":"keep","score":0}
+{"id":"57067b7da172044907c609a8","word":"perform","pos":"verb","rank":2274,"meaning":"履行；执行；表演","translation":"履行；执行；表演","flags":[],"action":"keep","score":0}
+{"id":"57067b82a172044907c60c17","word":"permit","pos":"noun","rank":2275,"meaning":"通行证；许可证；执照","translation":"通行证；许可证；执照 许可","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e17","word":"persuade","pos":"verb","rank":2276,"meaning":"说服；劝说；(使)相信","translation":"说服；劝说；(使)相信","flags":["grammar_note:high"],"action":"auto_fix","score":25}
+{"id":"57067b7da172044907c60a7d","word":"pilot","pos":"noun","rank":2277,"meaning":"飞行员；领航员；引水员","translation":"飞行员；领航员；引水员 驾驶(飞机等)","flags":[],"action":"keep","score":0}
+{"id":"57067ba2a172044907c61857","word":"pint","pos":"noun","rank":2278,"meaning":"品脱","translation":"品脱","flags":[],"action":"keep","score":0}
+{"id":"57067b8ca172044907c60e27","word":"poet","pos":"noun","rank":2279,"meaning":"诗人","translation":"诗人","flags":[],"action":"keep","score":0}
+{"id":"57067b83a172044907c60d31","word":"poetry","pos":"noun","rank":2280,"meaning":"诗；作诗法；诗意","translation":"诗；作诗法；诗意","flags":[],"action":"keep","score":0}
