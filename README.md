@@ -1,5 +1,20 @@
 # 词屿 · CET-4 单词记忆 App
 
+## 仓库结构
+
+```text
+android/      Android 原生工程
+www/          WebView 前端与词库
+desktop/      MyGo 桌面宿主
+core/         纯 Go 决策核心
+scripts/      构建与清洗脚本
+data/         清洗数据
+docs/         文档
+```
+
+分支：`android` 为默认/HEAD；`desktop` 为桌面分支，目录结构与 `android` 分支一致。
+
+
 词屿：离线 CET-4 单词学习 App：**Capacitor + SQLite/sql.js + Material Design 3**，内置 **6,180** 个去重词条，包含音标、词性、释义、构词/词根/例句 AI 解析、错词本、OpenAPI 设置与页面微动效。
 
 > 交付 APK：`dist/cet4-vocab-debug.apk`（7.7MB，debug 签名，可直接安装）

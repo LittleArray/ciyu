@@ -1,0 +1,393 @@
+package core
+
+import (
+	"math"
+	"math/rand"
+	"sort"
+	"time"
+)
+
+const (
+	Minute        int64 = 60 * 1000
+	Day           int64 = 24 * 60 * 60 * 1000
+	MaxDailyCount       = 2
+	WrongCooldown       = 10 * Minute
+)
+
+var Intervals = []int{1, 2, 4, 7, 14}
+
+func dayKey(now int64) string {
+	return time.UnixMilli(now).Format("2006-01-02")
+}
+
+func capOK(p Progress, today string) bool {
+	return p.DailyDay != today || p.DailyCount < MaxDailyCount
+}
+
+func progressMap(rows []Progress) map[string]Progress {
+	out := make(map[string]Progress, len(rows))
+	for _, row := range rows {
+		out[row.WordID] = row
+	}
+	return out
+}
+
+func wrongMap(rows []Wrong) map[string]Wrong {
+	out := make(map[string]Wrong, len(rows))
+	for _, row := range rows {
+		out[row.WordID] = row
+	}
+	return out
+}
+
+func shuffle(ids []string, rng *rand.Rand) {
+	for i := len(ids) - 1; i > 0; i-- {
+		j := rng.Intn(i + 1)
+		ids[i], ids[j] = ids[j], ids[i]
+	}
+}
+
+func contains(set map[string]bool, id string) bool { return set[id] }
+
+// Select builds one round. It deliberately keeps all storage outside the core:
+// callers pass a snapshot, and persist the returned IDs.
+func Select(req SelectRequest) Session {
+	if req.Goal <= 0 {
+		req.Goal = 20
+	}
+	if req.Today == "" {
+		req.Today = dayKey(req.Now)
+	}
+	rng := rand.New(rand.NewSource(req.Seed))
+	progress := progressMap(req.Progress)
+	wrong := wrongMap(req.Wrong)
+	words := make(map[string]Word, len(req.Words))
+	for _, w := range req.Words {
+		words[w.ID] = w
+	}
+
+	reviewQuota := int(math.Round(float64(req.Goal) * 0.4))
+	newQuota := req.Goal - reviewQuota
+	masteredQuota := int(math.Round(float64(req.Goal) * 0.1))
+	ids := make([]string, 0, req.Goal)
+	seen := make(map[string]bool)
+
+	add := func(id string) {
+		if id == "" || seen[id] {
+			return
+		}
+		if _, ok := words[id]; !ok {
+			return
+		}
+		seen[id] = true
+		ids = append(ids, id)
+	}
+
+	// Wrong words are exempt from the daily cap and have a 10-minute cooldown.
+	type dueItem struct {
+		id         string
+		due        int64
+		wrongCount int
+	}
+	wrongDue := make([]dueItem, 0, len(wrong))
+	for id, w := range wrong {
+		if w.Mastered || w.ReinforcedDay == req.Today {
+			continue
+		}
+		p, ok := progress[id]
+		if !ok || p.DueAt == 0 || p.DueAt > req.Now {
+			continue
+		}
+		wrongDue = append(wrongDue, dueItem{id, p.DueAt, w.WrongCount})
+	}
+	sort.Slice(wrongDue, func(i, j int) bool {
+		if wrongDue[i].wrongCount != wrongDue[j].wrongCount {
+			return wrongDue[i].wrongCount > wrongDue[j].wrongCount
+		}
+		if wrongDue[i].due != wrongDue[j].due {
+			return wrongDue[i].due < wrongDue[j].due
+		}
+		return wrongDue[i].id < wrongDue[j].id
+	})
+	for _, item := range wrongDue {
+		if len(ids) >= reviewQuota {
+			break
+		}
+		add(item.id)
+	}
+
+	// Ordinary due review excludes wrong words and obeys the 2/day cap.
+	remaining := reviewQuota - len(ids)
+	if remaining > 0 {
+		type dueItem struct {
+			id  string
+			due int64
+		}
+		due := make([]dueItem, 0)
+		for id, p := range progress {
+			if p.Mastered || !capOK(p, req.Today) || p.DueAt == 0 || p.DueAt > req.Now {
+				continue
+			}
+			if _, isWrong := wrong[id]; isWrong {
+				continue
+			}
+			due = append(due, dueItem{id, p.DueAt})
+		}
+		sort.Slice(due, func(i, j int) bool {
+			if due[i].due != due[j].due {
+				return due[i].due < due[j].due
+			}
+			return due[i].id < due[j].id
+		})
+		for _, item := range due {
+			if len(ids) >= reviewQuota {
+				break
+			}
+			add(item.id)
+		}
+	}
+
+	// New words: no progress row.
+	reviewAdded := len(ids)
+	newTarget := req.Goal - reviewAdded
+	if extra := reviewQuota - reviewAdded; extra > 0 {
+		newTarget = newQuota + extra
+	}
+	if newTarget > req.Goal-reviewAdded {
+		newTarget = req.Goal - reviewAdded
+	}
+	fresh := make([]Word, 0)
+	for _, w := range req.Words {
+		if _, seen := progress[w.ID]; !seen {
+			fresh = append(fresh, w)
+		}
+	}
+	sort.Slice(fresh, func(i, j int) bool {
+		if fresh[i].Rank != fresh[j].Rank {
+			return fresh[i].Rank < fresh[j].Rank
+		}
+		return fresh[i].ID < fresh[j].ID
+	})
+	if len(fresh) > newTarget*3 {
+		fresh = fresh[:newTarget*3]
+	}
+	freshIDs := make([]string, len(fresh))
+	for i, w := range fresh {
+		freshIDs[i] = w.ID
+	}
+	shuffle(freshIDs, rng)
+	newAdded := 0
+	for _, id := range freshIDs {
+		if newAdded >= newTarget || len(ids) >= req.Goal {
+			break
+		}
+		before := len(ids)
+		add(id)
+		if len(ids) > before {
+			newAdded++
+		}
+	}
+
+	// Mastered refresher: only when due, about 10% of the time.
+	masteredDue := make([]string, 0)
+	for id, p := range progress {
+		if !p.Mastered || !capOK(p, req.Today) || p.DueAt == 0 || p.DueAt > req.Now {
+			continue
+		}
+		masteredDue = append(masteredDue, id)
+	}
+	sort.Strings(masteredDue)
+	shuffle(masteredDue, rng)
+	picked := 0
+	for _, id := range masteredDue {
+		if picked >= masteredQuota || rng.Float64() >= 0.1 {
+			continue
+		}
+		if seen[id] {
+			continue
+		}
+		if len(ids) >= req.Goal {
+			removed := ids[len(ids)-1]
+			delete(seen, removed)
+			ids = ids[:len(ids)-1]
+		}
+		add(id)
+		picked++
+	}
+
+	// Fill short rounds with ordinary seen words, then any non-wrong word.
+	if len(ids) < req.Goal {
+		fill := make([]Progress, 0)
+		for id, p := range progress {
+			if p.Mastered || !capOK(p, req.Today) {
+				continue
+			}
+			if _, isWrong := wrong[id]; isWrong {
+				continue
+			}
+			fill = append(fill, p)
+		}
+		sort.Slice(fill, func(i, j int) bool {
+			if fill[i].LastSeen != fill[j].LastSeen {
+				return fill[i].LastSeen < fill[j].LastSeen
+			}
+			return fill[i].WordID < fill[j].WordID
+		})
+		for _, p := range fill {
+			if len(ids) >= req.Goal {
+				break
+			}
+			add(p.WordID)
+		}
+	}
+	if len(ids) < req.Goal {
+		random := make([]string, 0, len(req.Words))
+		for _, w := range req.Words {
+			if _, isWrong := wrong[w.ID]; isWrong {
+				continue
+			}
+			p, ok := progress[w.ID]
+			if ok && (p.Mastered || !capOK(p, req.Today)) {
+				continue
+			}
+			random = append(random, w.ID)
+		}
+		shuffle(random, rng)
+		for _, id := range random {
+			if len(ids) >= req.Goal {
+				break
+			}
+			add(id)
+		}
+	}
+	shuffle(ids, rng)
+
+	reviewCount := 0
+	for _, id := range ids {
+		if _, ok := progress[id]; ok {
+			reviewCount++
+		}
+	}
+	return Session{IDs: ids, ReviewCount: reviewCount, NewCount: len(ids) - reviewCount, Goal: req.Goal}
+}
+
+// Answer applies one correct/wrong answer and returns the records to persist.
+func Answer(req AnswerRequest) AnswerResult {
+	if req.Today == "" {
+		req.Today = dayKey(req.Now)
+	}
+	var previous Progress
+	for _, p := range req.Progress {
+		if p.WordID == req.WordID {
+			previous = p
+			break
+		}
+	}
+	var wrongPtr *Wrong
+	for i := range req.Wrong {
+		if req.Wrong[i].WordID == req.WordID {
+			w := req.Wrong[i]
+			wrongPtr = &w
+			break
+		}
+	}
+
+	dailyCount := 1
+	if previous.DailyDay == req.Today {
+		dailyCount = previous.DailyCount + 1
+	}
+	nextStreak := 0
+	if req.Correct {
+		nextStreak = previous.Streak + 1
+	}
+	previousWrongStreak := 0
+	if wrongPtr != nil {
+		previousWrongStreak = wrongPtr.CorrectStreak
+	}
+	nextWrongStreak := 0
+	if req.Correct && wrongPtr != nil {
+		nextWrongStreak = previousWrongStreak + 1
+	}
+	inReinforcement := wrongPtr != nil && previousWrongStreak < 2
+
+	stage := previous.Stage
+	interval := previous.IntervalDays
+	mastered := previous.Mastered
+	dueAt := previous.DueAt
+	if req.Correct {
+		stage = min(5, stage+1)
+		interval = Intervals[max(0, stage-1)]
+		dueAt = req.Now + int64(interval)*Day
+		mastered = mastered || stage >= 5
+		if inReinforcement && nextWrongStreak < 2 {
+			dueAt = req.Now + WrongCooldown
+		}
+	} else {
+		stage = 0
+		interval = 0
+		dueAt = req.Now + WrongCooldown
+		mastered = false
+	}
+
+	progress := Progress{
+		WordID:       req.WordID,
+		SeenCount:    previous.SeenCount + 1,
+		CorrectCount: previous.CorrectCount,
+		WrongCount:   previous.WrongCount,
+		Streak:       nextStreak,
+		Mastered:     mastered,
+		LastSeen:     req.Now,
+		Stage:        stage,
+		IntervalDays: interval,
+		DueAt:        dueAt,
+		DailyCount:   dailyCount,
+		DailyDay:     req.Today,
+	}
+	if req.Correct {
+		progress.CorrectCount++
+	} else {
+		progress.WrongCount++
+	}
+
+	var updatedWrong *Wrong
+	if !req.Correct {
+		count := 1
+		lastAt := req.Now
+		if wrongPtr != nil {
+			count = wrongPtr.WrongCount + 1
+		}
+		updatedWrong = &Wrong{
+			WordID:     req.WordID,
+			WrongCount: count,
+			LastAt:     lastAt,
+		}
+	} else if wrongPtr != nil {
+		reinforced := ""
+		if nextWrongStreak >= 2 {
+			reinforced = req.Today
+		}
+		updatedWrong = &Wrong{
+			WordID:        req.WordID,
+			WrongCount:    wrongPtr.WrongCount,
+			CorrectStreak: nextWrongStreak,
+			Mastered:      mastered,
+			Selected:      wrongPtr.Selected,
+			LastAt:        wrongPtr.LastAt,
+			ReinforcedDay: reinforced,
+		}
+	}
+	return AnswerResult{Progress: progress, Wrong: updatedWrong, Mastered: mastered}
+}
+
+func min(a, b int) int {
+	if a < b {
+		return a
+	}
+	return b
+}
+func max(a, b int) int {
+	if a > b {
+		return a
+	}
+	return b
+}

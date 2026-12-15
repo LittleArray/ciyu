@@ -1,0 +1,8 @@
+{
+  "name": "词屿",
+  "slug": "ciyu",
+  "identifier": "com.ciyu.app",
+  "version": "0.1.0",
+  "frontendDist": "frontend",
+  "out": "build"
+}
