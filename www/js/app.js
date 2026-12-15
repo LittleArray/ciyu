@@ -649,25 +649,30 @@
   }
 
   /* 逐词指示器：一个点代表本轮一个词。
-     绿=已答对，红=答错，长条=当前词。位置放在卡片下方，不挤占首屏内容。 */
+     绿=本轮答对，红=本轮答错，长条=当前词。位置放在卡片下方，不挤占首屏内容。
+     必须按「本轮结果」着色：用 db.getWrongEntry() 会查到历史错词记录，
+     导致词一旦进过错词本，之后每轮答对也显示红点。 */
   function roundDotsHTML(total, doneCount, currentIndex) {
+    const results = db.sessionResults(SESSION);
     return `
       <div class="word-dots" role="progressbar" aria-valuemin="0" aria-valuemax="${total}"
            aria-valuenow="${doneCount}" aria-label="本轮进度 ${doneCount} / ${total}">
         ${SESSION.ids
           .map((id, index) => {
             const doneWord = index < doneCount;
-            const wrong = doneWord && db.getWrongEntry(id);
+            const outcome = results[id];
             const cls = [
               'word-dot',
               doneWord ? 'is-done' : '',
               index === currentIndex ? 'is-current' : '',
-              wrong ? 'is-wrong' : ''
+              outcome === 'wrong' ? 'is-wrong' : ''
             ]
               .filter(Boolean)
               .join(' ');
             const w = db.map.get(id);
-            return `<span class="${cls}" title="${esc(w ? w.word : '')}"></span>`;
+            const title = w ? w.word : '';
+            const state = outcome === 'wrong' ? '答错' : outcome === 'correct' ? '答对' : '未作答';
+            return `<span class="${cls}" title="${esc(title)}" aria-label="${esc(title)} ${state}"></span>`;
           })
           .join('')}
       </div>`;

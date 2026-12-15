@@ -475,6 +475,25 @@
     }
   }
 
+  /* 本轮逐词作答结果：{ wordId: 'correct' | 'wrong' }。
+     口径与 repairSessionStats 一致——只看本轮开始之后的记录，
+     因此「这个词以前错过」不会影响本轮标记。 */
+  function sessionResults(session) {
+    const out = {};
+    if (!session || !Array.isArray(session.ids) || !session.ids.length) return out;
+    const startedAt = Number(session.startedAt) || 0;
+    if (!startedAt) return out;
+    const placeholders = session.ids.map(() => '?').join(',');
+    const rows = all(
+      `SELECT word_id, last_result FROM progress WHERE word_id IN (${placeholders}) AND last_seen >= ?`,
+      [...session.ids, startedAt]
+    );
+    for (const row of rows) {
+      if (row.last_result === 'correct' || row.last_result === 'wrong') out[row.word_id] = row.last_result;
+    }
+    return out;
+  }
+
   function saveSession(session) {
     transaction(() => {
       run('INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)', ['session', JSON.stringify(session)], false);
@@ -1101,6 +1120,7 @@
     getStats,
     getLearningSummary,
     getSession,
+    sessionResults,
     buildSession,
     resetSession,
     currentWord,
