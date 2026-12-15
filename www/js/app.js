@@ -1328,6 +1328,11 @@
                 </div>
                 <p class="field-note">兼容 Chat Completions。Key 只保存在本机，不会上传。</p>
 
+                <label class="field field--inline">
+                  <input id="set-model" type="text" placeholder=" " autocomplete="off" spellcheck="false" value="${esc(SETTINGS.model)}" />
+                  <span>模型</span>
+                </label>
+
                 <div class="setting-row setting-row--slider">
                   <div class="setting-row-copy">
                     <b>温度 <span class="range-value" id="temp-value">${Number(SETTINGS.temperature).toFixed(1)}</span></b>
@@ -1429,17 +1434,19 @@
   function collectAiSettings() {
     const baseUrl = document.getElementById('set-base').value.trim();
     const apiKey = document.getElementById('set-key').value.trim();
+    const model = document.getElementById('set-model').value.trim();
     const temperature = Number(document.getElementById('set-temp').value);
     const jsonMode = document.getElementById('toggle-jsonMode').checked;
 
     if (baseUrl && !/^https?:\/\//i.test(baseUrl)) {
       throw new Error('Base URL 需要以 http:// 或 https:// 开头');
     }
-    /* 模型与提示词模板不在界面里：保留数据库中的现值 */
+    /* 提示词模板不在界面里：清空模型时回落到旧值，保留数据库中的现值 */
     return {
       ...SETTINGS,
       baseUrl,
       apiKey,
+      model: model || SETTINGS.model,
       temperature: Number.isFinite(temperature) ? temperature : 0.4,
       jsonMode
     };

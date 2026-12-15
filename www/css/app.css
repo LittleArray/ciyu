@@ -2031,6 +2031,12 @@ html[data-theme="dark"] .ambient {
   line-height: 1.6;
 }
 
+/* A field that sits alone in the disclosure body (model name): keeps the
+   grid spacing of the pair above it instead of the generic .field margin. */
+.settings-disclosure-body .field--inline {
+  margin-top: 10px;
+}
+
 .settings-head {
   display: flex;
   align-items: flex-start;
