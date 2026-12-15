@@ -4027,10 +4027,12 @@ dialog.md-dialog.stats-dialog {
 .option-gloss.is-correct .option-gloss-meaning { color: var(--md-on-surface); }
 
 /* ---------------------------------------------------------------- search -- */
+/* --topbar-h / --navbar-h are published by syncChromeHeight() from the real
+   element heights; the fallbacks only cover the first paint. */
 .chat-page {
   display: flex;
   flex-direction: column;
-  min-height: calc(100dvh - var(--topbar-h, 76px) - 172px - var(--safe-bottom));
+  min-height: calc(100dvh - var(--topbar-h, 76px) - var(--navbar-h, 76px) - 24px);
 }
 .chat-head {
   padding: 2px 0 12px;
@@ -4170,9 +4172,12 @@ dialog.md-dialog.stats-dialog {
   0%, 60%, 100% { opacity: 0.3; transform: translateY(0); }
   30% { opacity: 1; transform: translateY(-3px); }
 }
+/* The keyboard height already spans from the layout bottom up to the IME, so
+   the dock cannot be added on top of it — that pushes the composer (and the
+   suggestion sheet above it) behind the keyboard. */
 .chat-composer {
   position: sticky;
-  bottom: calc(var(--keyboard-height, 0px) + 76px + var(--safe-bottom));
+  bottom: calc(var(--keyboard-height, 0px) + var(--navbar-h, 76px));
   display: flex;
   align-items: center;
   gap: 8px;
@@ -4306,9 +4311,11 @@ dialog.md-dialog.stats-dialog {
   .chat-suggestions { grid-template-columns: 1fr 1fr; }
 }
 
-/* Keyboard-aware mode: hide navbar and keep composer just above IME */
+/* Keyboard-aware mode: hide navbar and keep composer just above IME.
+   --keyboard-height already covers the navigation-bar inset that the dock used
+   to add, so --safe-bottom must not be added a second time here. */
 html.is-keyboard-open .navbar { display: none; }
-html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 12px + var(--safe-bottom)); }
+html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 8px); }
 html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
 
 /* Translation inside the selectable option after answering */

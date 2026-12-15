@@ -290,6 +290,7 @@
     renderNav(stats);
     updateThemeButton();
     if (topbar) topbar.classList.toggle('is-scrolled', window.scrollY > 6);
+    syncChromeHeight();
   }
 
   function renderNav(stats) {
@@ -1759,6 +1760,17 @@
     syncChatViewport();
   };
 
+  /* Publish the measured chrome heights: the topbar shrinks on short viewports,
+     so a hard-coded value is only correct on one screen size. The navbar is
+     hidden while the keyboard is open, hence 0. */
+  function syncChromeHeight() {
+    const root = document.documentElement;
+    const navbar = document.getElementById('bottom-nav');
+    if (topbar) root.style.setProperty('--topbar-h', `${Math.round(topbar.getBoundingClientRect().height)}px`);
+    const docked = navbar && getComputedStyle(navbar).display !== 'none';
+    root.style.setProperty('--navbar-h', `${docked ? Math.round(navbar.getBoundingClientRect().height) : 0}px`);
+  }
+
   function syncChatSheet() {
     const sheet = document.getElementById('chat-sheet');
     const backdrop = document.getElementById('chat-sheet-backdrop');
@@ -2264,7 +2276,11 @@
     window.visualViewport.addEventListener('resize', syncChatViewport);
     window.visualViewport.addEventListener('scroll', syncChatViewport);
   }
-  window.addEventListener('resize', syncChatViewport);
+  window.addEventListener('resize', () => {
+    syncChromeHeight();
+    syncChatViewport();
+  });
+  syncChromeHeight();
   syncChatViewport();
 
   window.addEventListener('hashchange', navigate);
