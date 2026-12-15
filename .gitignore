@@ -16,3 +16,8 @@ desktop/desktop
 
 # Go 测试二进制
 core/*.test
+
+# Go core 构建产物：由 scripts/build-wasm.sh 生成，与本机 Go 版本绑定。
+# 不入库（体积大且随 Go 版本变化）；克隆后执行 npm run build:core 或 npm run sync。
+www/core/core.wasm
+www/core/wasm_exec.js

@@ -5,10 +5,12 @@
   "type": "module",
   "description": "CET-4 vocabulary Android app: Capacitor + SQLite (sql.js) + MD3",
   "scripts": {
+    "build:core": "./scripts/build-wasm.sh",
     "build:db": "node scripts/build-db.mjs",
     "serve": "node scripts/serve.mjs",
-    "sync": "cap sync android",
-    "apk": "cd android && ./gradlew assembleDebug",
+    "build:app": "npm run build:core && npm run build:db && cap sync android",
+    "sync": "./scripts/build-wasm.sh && cap sync android",
+    "apk": "npm run sync && cd android && ./gradlew assembleDebug",
     "frames": "node scripts/frames.mjs"
   },
   "dependencies": {

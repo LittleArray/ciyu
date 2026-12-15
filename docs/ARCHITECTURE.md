@@ -58,7 +58,7 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 
 ### Core
 
-- `www/core/core.wasm`（源码在 `core/`，由 `scripts/build-wasm.sh` 构建）
+- `www/core/core.wasm` —— **构建产物，不入库**，源码在 `core/`，用 `npm run build:core` 生成
 - `www/core/ciyu-core.js`
 - 会话选择、答题调度、总结、诊断
 - 改完 `core/` 必须重新跑 `scripts/build-wasm.sh`，否则前端跑的还是旧逻辑

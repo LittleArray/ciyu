@@ -20,8 +20,11 @@
 | `core/wasm/main.go` | WASM 入口，暴露 `CiyuCore.invoke(method, payload)` |
 | `scripts/build-wasm.sh` | 构建脚本，输出 `www/core/core.wasm` 与 `www/core/wasm_exec.js` |
 
+**`core.wasm` 与 `wasm_exec.js` 是构建产物，不入库。** 克隆仓库后必须先构建，
+否则 `www/core/` 下只有 `ciyu-core.js`，应用启动即报「core 未加载」。
+
 ```bash
-./scripts/build-wasm.sh
+npm run build:core     # 等价于 ./scripts/build-wasm.sh
 ```
 
 脚本会从 `go env GOROOT` 复制 `wasm_exec.js`，因此二者始终同版本。若 `go` 不在 PATH：
@@ -30,13 +33,22 @@
 GO_BIN=/path/to/go/bin/go ./scripts/build-wasm.sh
 ```
 
+打包与预览都会先重建 core，无需手动记得这一步：
+
+| 命令 | 行为 |
+| --- | --- |
+| `npm run build:core` | 只重建 `core.wasm` + `wasm_exec.js` |
+| `npm run sync` | 重建 core，再 `cap sync android` |
+| `npm run apk` | 重建 core → `cap sync` → `gradlew assembleDebug` |
+| `npm run serve` | 本地预览（不重建，用现有产物） |
+
 单测：
 
 ```bash
 cd core && go test ./...
 ```
 
-**修改 `core/*.go` 后必须重新执行构建脚本**，否则 Android 仍运行旧的 `core.wasm`。
+**修改 `core/*.go` 后必须重新构建**，否则跑的还是旧的 `core.wasm`。
 `wasm_exec.js` 与 `core.wasm` 必须成对更新，版本不匹配会导致运行时加载失败。
 
 ## Android
