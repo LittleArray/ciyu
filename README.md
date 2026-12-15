@@ -48,29 +48,10 @@
 - 学习总结一键截图分享
 - 深色 / 浅色 / 跟随系统
 
-## 两个宿主
+## 两个版本
 
-| 平台 | 形态 |
-| --- | --- |
-| Android | Capacitor + WebView，可直接安装 |
-| Desktop | MyGo 桌面窗口，原生 Go core |
-
-两端共用同一套词库与学习逻辑，但各自保留平台宿主能力。
-
-## 仓库
-
-```text
-android/    Android 原生工程
-www/        WebView 前端与词库
-desktop/    MyGo 桌面宿主
-core/       Go 决策核心
-docs/       文档
-```
-
-分支：
-
-- `android`：默认分支
-- `desktop`：桌面分支，与 Android 使用同一套根目录
+手机 Android 端和电脑桌面端，共用同一套词库与学习逻辑。  
+分支：`android`（默认）、`desktop`。
 
 ## 文档
 
