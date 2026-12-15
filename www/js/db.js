@@ -7,7 +7,11 @@
   'use strict';
 
   const SCHEMA_VERSION = 3;
-  const DATA_VERSION = 5;
+  /* 数据版本：
+       5 —— 旧调度（首次答对即 1 天档，mastered 只看 stage）
+       6 —— S1 首次答对排 12 小时确认；S2 间隔按 ease 缩放；S3 错过的词不单次升格
+     版本变更时会把已有进度按新规则重算一次，历史计数（seen/correct/wrong）不变。 */
+  const DATA_VERSION = 6;
   const DAY_MS = 24 * 60 * 60 * 1000;
   // Exam-sprint spacing: 1 → 2 → 4 → 7 → 14 days.
   const INTERVALS = [1, 2, 4, 7, 14];
@@ -136,6 +140,43 @@
       db.run('ALTER TABLE wrong_words ADD COLUMN reinforced_day TEXT');
     }
     db.exec('PRAGMA user_version = 3');
+  }
+
+  /* S1–S3 迁移：用与 core 相同的规则重算每条的 stage / interval / due_at。
+     目的不是改写历史，而是让旧数据不再继承「首次答对就给 1 天档」的假设。 */
+  function rescheduleForRulesV6() {
+    const rows = all('SELECT * FROM progress');
+    if (!rows.length) return 0;
+    const now = Date.now();
+    const DAY = DAY_MS;
+    transaction(() => {
+      for (const row of rows) {
+        const seen = Number(row.seen_count) || 0;
+        const correct = Number(row.correct_count) || 0;
+        const wrong = Number(row.wrong_count) || 0;
+        const mastered = Number(row.mastered) === 1;
+        const seenBefore = Math.max(0, seen - 1);
+        const acc = seenBefore > 0 ? Math.min(1, Math.max(0, (correct - (Number(row.last_result) === 'correct' ? 1 : 0)) / seenBefore)) : 1;
+        // S2：ease 与 core/diagnose.go 的 EaseFor 同口径（seen<3 时中性）
+        const ease = seenBefore < 3 ? 1 : Math.min(1.5, Math.max(0.6, 0.5 + acc));
+        const stage = Math.min(5, Math.max(0, Number(row.stage) || 0));
+        let interval = Number(row.interval_days) || 0;
+        if (stage > 0) {
+          interval = Math.max(1, Math.round(INTERVALS[stage - 1] * ease));
+        }
+        const lastSeen = Number(row.last_seen) || now;
+        // 只重算「还在未来」的排期；已到期的保持到期，让它们按优先级被排进复习
+        const dueAt = interval > 0 ? lastSeen + interval * DAY : lastSeen;
+        // S3：错 3 次以上的词，若连对不足 4 次则撤销既有的已掌握标记
+        const keepMastered = mastered && !(wrong >= 3 && (Number(row.correct_streak) || 0) < 4);
+        run(
+          'UPDATE progress SET stage = ?, interval_days = ?, due_at = ?, mastered = ? WHERE word_id = ?',
+          [stage, interval, dueAt, keepMastered ? 1 : 0, row.word_id],
+          false
+        );
+      }
+    }, false);
+    return rows.length;
   }
 
   function normalizeScheduling() {
@@ -277,8 +318,15 @@
       persistNow().catch(() => {});
     } else {
       migrate();
-      if (getMeta('data_version') !== String(DATA_VERSION)) {
+      const storedDataVersion = Number(getMeta('data_version')) || 0;
+      if (storedDataVersion !== DATA_VERSION) {
         await refreshWordsFromAsset();
+        if (storedDataVersion > 0 && storedDataVersion < 6) {
+          const moved = rescheduleForRulesV6();
+          if (moved) console.info(`[cet4] 已按新调度规则重算 ${moved} 条进度`);
+          await persistNow().catch(() => {});
+        }
+        setMeta('data_version', String(DATA_VERSION));
       }
       loadWords();
     }
@@ -1095,7 +1143,7 @@
       {
         app: 'cet4-vocab-apk',
         version: 2,
-        dataVersion: 5,
+        dataVersion: 6,
         contentWords: Number((one('SELECT COUNT(*) AS n FROM words') || {}).n || 0),
         exportedAt: new Date().toISOString(),
         settings,

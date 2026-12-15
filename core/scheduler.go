@@ -12,6 +12,8 @@ const (
 	Day           int64 = 24 * 60 * 60 * 1000
 	MaxDailyCount       = 2
 	WrongCooldown       = 10 * Minute
+	// FirstCorrectDelay 是首次答对后的确认间隔（S1）：先短确认，再进入常规间隔。
+	FirstCorrectDelay int64 = 12 * 60 * Minute
 )
 
 var Intervals = []int{1, 2, 4, 7, 14}
@@ -316,9 +318,15 @@ func Answer(req AnswerRequest) AnswerResult {
 	dueAt := previous.DueAt
 	if req.Correct {
 		stage = min(5, stage+1)
-		interval = Intervals[max(0, stage-1)]
+		interval = scaledInterval(stage, previous)
 		dueAt = req.Now + int64(interval)*Day
-		mastered = mastered || stage >= 5
+		// S1：第一次答对只算「建立」，12 小时后再确认一次，
+		// 否则大量词会在次日集中到期（真实数据里 2112 词有 1559 词如此）。
+		if previous.SeenCount == 0 {
+			dueAt = req.Now + FirstCorrectDelay
+		}
+		// S3：错过的词不靠单次答对升格为已掌握。
+		mastered = mastered || deservesMastery(stage, previous)
 		if inReinforcement && nextWrongStreak < 2 {
 			dueAt = req.Now + WrongCooldown
 		}
@@ -377,6 +385,41 @@ func Answer(req AnswerRequest) AnswerResult {
 		}
 	}
 	return AnswerResult{Progress: progress, Wrong: updatedWrong, Mastered: mastered}
+}
+
+// scaledInterval applies the per-word ease to the stage's base interval (S2).
+// A word answered correctly every time keeps the base interval; a word that
+// keeps missing backs off to 60% of it.
+func scaledInterval(stage int, previous Progress) int {
+	base := Intervals[max(0, min(stage-1, len(Intervals)-1))]
+	if base <= 0 {
+		return base
+	}
+	acc := 1.0
+	if previous.SeenCount > 0 {
+		acc = float64(previous.CorrectCount) / float64(previous.SeenCount)
+	}
+	ease := EaseFor(acc, previous.SeenCount)
+	scaled := int(math.Round(float64(base) * ease))
+	if scaled < 1 {
+		scaled = 1
+	}
+	return scaled
+}
+
+// deservesMastery guards the mastery flag (S3). Reaching the last stage is
+// enough for a word that was rarely missed; a word missed three or more times
+// has to earn four correct answers in a row first.
+func deservesMastery(stage int, previous Progress) bool {
+	if stage < 5 {
+		return false
+	}
+	if previous.WrongCount < 3 {
+		return true
+	}
+	// previous.Streak 是作答前的连对次数；本次答对后变为 Streak+1，
+	// 因此这里要求作答前已连对 3 次，即总共连对 4 次。
+	return previous.Streak >= 3
 }
 
 func min(a, b int) int {

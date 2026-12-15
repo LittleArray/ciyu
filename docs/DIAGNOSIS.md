@@ -114,9 +114,8 @@ layerBonus: A=+3.0  B=+2.0  C=+0.5  D=+1.0  F=0  E=0
 
 ## 6. 调度算法
 
-> **当前状态**：S1–S5 已在 `core/diagnose.go` 的 `planFor` 与诊断报告中给出建议值，
-> 但尚未改写 `core/scheduler.go` 的 `Answer`。诊断确认规则有效后再落到调度，
-> 避免一次改动同时影响复习节奏与诊断结论。
+> **当前状态**：S1–S3 已落到 `core/scheduler.go` 的 `Answer`，S4–S5 在
+> `core/diagnose.go` 的 `planFor` 里给出建议配额，尚未自动应用到取词。
 
 
 
@@ -130,15 +129,34 @@ layerBonus: A=+3.0  B=+2.0  C=+0.5  D=+1.0  F=0  E=0
 
 ### 6.2 改动
 
-| 编号 | 改动 | 规则 |
-| --- | --- | --- |
-| **S1** | 首次答对不直接进 1 天档 | `seen == 1` 时 `interval = 1`，但 `due_at = now + 12h`；第二次答对才进正常档位 |
-| **S2** | 间隔按词难度自适应 | `interval = Intervals[stage] × ease`，`ease = clamp(0.6, 1.5, 0.5 + acc)`，`acc` 为当前正确率 |
-| **S3** | 假掌握不生成 | `mastered` 追加条件：`wrong_count >= 3` 时须 `correct_streak >= 4` 才置真 |
-| **S4** | 复习配额动态 | `reviewQuota = clamp(goal×0.4, ceil(dueCount×0.1), goal×0.7)` |
-| **S5** | 新词配额随积压下降 | `dueCount > 200` 时新词配额减半，优先消化积压 |
+| 编号 | 状态 | 改动 | 规则 |
+| --- | --- | --- | --- |
+| **S1** | 已实现 | 首次答对不直接进 1 天档 | 作答前 `seen == 0` 时 `due_at = now + 12h`（`FirstCorrectDelay`），通过后第二次答对才进常规档位 |
+| **S2** | 已实现 | 间隔按词难度自适应 | `interval = round(Intervals[stage-1] × ease)`，`ease = clamp(0.6, 1.5, 0.5 + acc)`；`acc` 取**作答前**的历史正确率，`seen < 3` 时不采信、保持 1.0 |
+| **S3** | 已实现 | 假掌握不生成 | `wrong_count >= 3` 的词须作答前已连对 3 次（即总共连对 4 次）才置为已掌握 |
+| **S4** | 仅建议 | 复习配额动态 | `reviewQuota = clamp(goal×0.4, ceil(dueCount×0.1), goal×0.7)`，在诊断页展示 |
+| **S5** | 仅建议 | 新词配额随积压下降 | `dueCount > 200` 时新词配额减半，在诊断页展示 |
 
-S1、S2 改变已有词的间隔，涉及数据迁移：`dataVersion` 5 → 6，旧记录的 `interval` 按新规则重算一次，`seen_count` 等历史计数保持不变。
+实现位置：`core/scheduler.go` 的 `scaledInterval()`（S2）、`deservesMastery()`（S3）、
+`Answer()` 内的首次分支（S1）。三者都有对应单测：`TestFirstCorrectSchedule`、
+`TestEaseSlowsDownWeakWords`、`TestMasteryGuardForMissedWords`、`TestMasteryForCleanWords`。
+
+### 6.3 数据迁移
+
+S1、S2 改变已有词的间隔，因此 `dataVersion` 从 5 升到 6：
+
+1. 应用启动时若发现 `data_version < 6`，调用 `rescheduleForRulesV6()` 重算一次。
+2. 重算只改 `stage` / `interval_days` / `due_at` / `mastered`，
+   `seen_count`、`correct_count`、`wrong_count` 等历史计数保持不变。
+3. 已撤销的「假掌握」会重新回到复习队列；反之，连对 4 次以上的词保持已掌握。
+4. 迁移是幂等的：完成后写入 `data_version = 6`，再次启动不会重复执行。
+
+用真实导出数据（2,112 条进度）实测迁移结果：
+
+| 指标 | 迁移前 | 迁移后 |
+| --- | --- | --- |
+| 间隔取值种类 | 1 / 2 / 4 / 7 / 14 | 1 / 2 / 4 / 5 / 7 / 11 / 12 / 13 / 14 / 15 / 16 / 18 |
+| 已掌握 | 264 | 230（撤销 34 个假掌握） |
 
 ## 7. 报告生成
 
