@@ -26,8 +26,6 @@
   let storage = null;
   let ready = false;
 
-  const clone = (value) => JSON.parse(JSON.stringify(value));
-
   function all(sql, params = []) {
     const stmt = db.prepare(sql);
     try {
@@ -437,15 +435,6 @@
     return streak;
   }
 
-  function shuffle(list) {
-    const array = list.slice();
-    for (let i = array.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  }
-
   function repairSessionStats(session) {
     if (!session || !Array.isArray(session.ids) || !session.ids.length) return session;
     if ((Number(session.answered) || 0) > 0 || (Number(session.index) || 0) <= 0) return session;
@@ -603,163 +592,11 @@
           return session;
         }
       } catch (error) {
-        console.warn('[cet4] wasm select failed, using JS fallback', error);
+        throw new Error(`core 选词失败：${error && error.message ? error.message : error}`);
       }
     }
 
-    const today = todayKey();
-    const now = Date.now();
-    const reviewQuota = Math.round(goal * 0.4);
-    const newQuota = goal - reviewQuota;
-    const masteredQuota = Math.max(0, Math.round(goal * 0.1));
-    const dailyCap = '(p.daily_day IS NULL OR p.daily_day <> ? OR p.daily_count < ?)';
-
-    const ids = [];
-    const seen = new Set();
-    const add = (id) => {
-      if (!id || seen.has(id) || !wordMap.has(id)) return;
-      seen.add(id);
-      ids.push(id);
-    };
-
-    // Wrong-word reinforcement ignores the daily cap, but needs a 10-minute cooldown.
-    const dueWrong = all(
-      `SELECT w.id
-       FROM wrong_words ww
-       JOIN words w ON w.id = ww.word_id
-       JOIN progress p ON p.word_id = ww.word_id
-       WHERE ww.mastered = 0
-         AND (ww.reinforced_day IS NULL OR ww.reinforced_day <> ?)
-         AND p.due_at IS NOT NULL
-         AND p.due_at <= ?
-       ORDER BY ww.wrong_count DESC, p.due_at ASC
-       LIMIT ?`,
-      [today, now, reviewQuota]
-    );
-    for (const row of dueWrong) {
-      if (ids.length >= reviewQuota) break;
-      add(row.id);
-    }
-
-    // Ordinary due review excludes wrong words and enforces the 2/day cap.
-    const remainingReview = Math.max(0, reviewQuota - ids.length);
-    if (remainingReview > 0) {
-      const dueReview = all(
-        `SELECT w.id
-         FROM words w
-         JOIN progress p ON p.word_id = w.id
-         LEFT JOIN wrong_words ww ON ww.word_id = w.id
-         WHERE p.mastered = 0
-           AND COALESCE(ww.wrong_count, 0) = 0
-           AND p.due_at IS NOT NULL
-           AND p.due_at <= ?
-           AND ${dailyCap}
-         ORDER BY p.due_at ASC
-         LIMIT ?`,
-        [now, today, MAX_DAILY_EXPOSURES, remainingReview]
-      );
-      for (const row of dueReview) {
-        if (ids.length >= reviewQuota) break;
-        add(row.id);
-      }
-    }
-
-    const reviewAdded = ids.length;
-    const newTarget = Math.min(
-      goal - reviewAdded,
-      newQuota + Math.max(0, reviewQuota - reviewAdded)
-    );
-    const fresh = all(
-      `SELECT w.id
-       FROM words w
-       LEFT JOIN progress p ON p.word_id = w.id
-       WHERE p.word_id IS NULL
-       ORDER BY (w.rank + (ABS(RANDOM()) % 80))
-       LIMIT ?`,
-      [Math.max(1, newTarget * 3)]
-    );
-    let newAdded = 0;
-    for (const row of shuffle(fresh)) {
-      if (newAdded >= newTarget || ids.length >= goal) break;
-      const before = ids.length;
-      add(row.id);
-      if (ids.length > before) newAdded += 1;
-    }
-
-    // Mastered refresher: only when due, and only about 10% of the time.
-    const masteredDue = all(
-      `SELECT w.id
-       FROM words w
-       JOIN progress p ON p.word_id = w.id
-       WHERE p.mastered = 1
-         AND p.due_at IS NOT NULL
-         AND p.due_at <= ?
-         AND ${dailyCap}
-       ORDER BY p.due_at ASC
-       LIMIT 100`,
-      [now, today, MAX_DAILY_EXPOSURES]
-    );
-    const masteredPicks = shuffle(masteredDue)
-      .filter(() => Math.random() < 0.1)
-      .slice(0, masteredQuota);
-    for (const row of masteredPicks) {
-      if (seen.has(row.id)) continue;
-      if (ids.length >= goal) {
-        const removed = ids.pop();
-        seen.delete(removed);
-      }
-      add(row.id);
-    }
-
-    if (ids.length < goal) {
-      const fill = all(
-        `SELECT w.id
-         FROM words w
-         JOIN progress p ON p.word_id = w.id
-         LEFT JOIN wrong_words ww ON ww.word_id = w.id
-         WHERE p.mastered = 0
-           AND ww.word_id IS NULL
-           AND ${dailyCap}
-         ORDER BY COALESCE(p.last_seen, 0) ASC
-         LIMIT ?`,
-        [today, MAX_DAILY_EXPOSURES, goal * 3]
-      );
-      for (const row of shuffle(fill)) {
-        if (ids.length >= goal) break;
-        add(row.id);
-      }
-    }
-
-    if (ids.length < goal) {
-      const random = all(
-        `SELECT w.id
-         FROM words w
-         LEFT JOIN progress p ON p.word_id = w.id
-         WHERE (p.word_id IS NULL OR p.mastered = 0)
-           AND NOT EXISTS (SELECT 1 FROM wrong_words ww WHERE ww.word_id = w.id)
-           AND (p.daily_day IS NULL OR p.daily_day <> ? OR p.daily_count < ?)
-         ORDER BY RANDOM()
-         LIMIT ?`,
-        [today, MAX_DAILY_EXPOSURES, goal * 3]
-      );
-      for (const row of random) {
-        if (ids.length >= goal) break;
-        add(row.id);
-      }
-    }
-
-    const session = {
-      ids: shuffle(ids).slice(0, Math.min(goal, ids.length)),
-      index: 0,
-      startedAt: Date.now(),
-      done: false,
-      answered: 0,
-      correct: 0,
-      wrong: 0
-    };
-    saveSession(session);
-    persistNow().catch(() => {});
-    return session;
+    throw new Error('core 未加载：选词必须由 wasm 完成');
   }
 
   function currentWord(session) {
@@ -823,38 +660,15 @@
           today
         });
       } catch (error) {
-        console.warn('[cet4] wasm answer failed, using JS fallback', error);
+        throw new Error(`core 判题失败：${error && error.message ? error.message : error}`);
       }
     }
-    const scheduled = coreResult && coreResult.progress ? coreResult.progress : null;
-    const sameDay = previous.daily_day === today;
-    const dailyCount = (sameDay ? Number(previous.daily_count) || 0 : 0) + 1;
-    const nextStreak = isCorrect ? Number(previous.correct_streak || 0) + 1 : 0;
-    const previousWrongStreak = wrongExisting ? Number(wrongExisting.correct_streak || 0) : 0;
-    const nextWrongStreak = isCorrect && wrongExisting ? previousWrongStreak + 1 : 0;
-    const inReinforcement = Boolean(wrongExisting) && previousWrongStreak < 2;
-
-    let stage = Number(previous.stage) || 0;
-    let interval = Number(previous.interval_days) || 0;
-    let mastered = Number(previous.mastered) === 1;
-    let dueAt = previous.due_at;
-
-    if (isCorrect) {
-      stage = Math.min(5, stage + 1);
-      interval = INTERVALS[Math.max(0, stage - 1)];
-      dueAt = now + interval * DAY_MS;
-      mastered = mastered || stage >= 5;
-      // Wrong-word reinforcement: first correct only earns a 10-minute
-      // cooldown; the second consecutive correct ends today's reinforcement.
-      if (inReinforcement && nextWrongStreak < 2) {
-        dueAt = now + 10 * 60 * 1000;
-      }
-    } else {
-      stage = 0;
-      interval = 0;
-      dueAt = now + 10 * 60 * 1000;
-      mastered = false;
+    if (!coreResult || !coreResult.progress) {
+      throw new Error('core 未返回调度结果：答题必须由 wasm 完成');
     }
+
+    /* 调度结果完全来自 core，这里只负责落库与会话计数。 */
+    const scheduled = coreResult.progress;
 
     transaction(() => {
       run(
@@ -877,26 +691,23 @@
            daily_day = excluded.daily_day`,
         [
           id,
-          scheduled ? scheduled.seenCount : Number(previous.seen_count || 0) + 1,
-          scheduled ? scheduled.correctCount : Number(previous.correct_count || 0) + (isCorrect ? 1 : 0),
-          scheduled ? scheduled.wrongCount : Number(previous.wrong_count || 0) + (isCorrect ? 0 : 1),
-          scheduled ? scheduled.correctStreak : nextStreak,
-          scheduled ? (scheduled.mastered ? 1 : 0) : (mastered ? 1 : 0),
+          scheduled.seenCount,
+          scheduled.correctCount,
+          scheduled.wrongCount,
+          scheduled.correctStreak,
+          scheduled.mastered ? 1 : 0,
           now,
           isCorrect ? 'correct' : 'wrong',
-          scheduled ? scheduled.stage : stage,
-          scheduled ? scheduled.intervalDays : interval,
-          scheduled ? scheduled.dueAt : dueAt,
-          scheduled ? scheduled.dailyCount : dailyCount,
+          scheduled.stage,
+          scheduled.intervalDays,
+          scheduled.dueAt,
+          scheduled.dailyCount,
           today
         ],
         false
       );
 
       if (!isCorrect) {
-        const wrongCount = coreResult && coreResult.wrong
-          ? coreResult.wrong.wrongCount
-          : Number(wrongExisting ? wrongExisting.wrong_count : 0) + 1;
         run(
           `INSERT INTO wrong_words
              (word_id, wrong_count, correct_streak, mastered, selected, last_at, reinforced_day)
@@ -908,17 +719,20 @@
              selected = excluded.selected,
              last_at = excluded.last_at,
              reinforced_day = NULL`,
-          [id, wrongCount, selected || '', now],
+          [id, coreResult.wrong ? coreResult.wrong.wrongCount : 1, selected || '', now],
           false
         );
-      } else if (wrongExisting) {
+      } else if (wrongExisting && coreResult.wrong) {
         run(
           `UPDATE wrong_words
            SET correct_streak = ?, mastered = ?, reinforced_day = ?
            WHERE word_id = ?`,
-          coreResult && coreResult.wrong
-            ? [coreResult.wrong.correctStreak, coreResult.wrong.mastered ? 1 : 0, coreResult.wrong.reinforcedDay || null, id]
-            : [nextWrongStreak, mastered ? 1 : 0, nextWrongStreak >= 2 ? today : null, id],
+          [
+            coreResult.wrong.correctStreak,
+            coreResult.wrong.mastered ? 1 : 0,
+            coreResult.wrong.reinforcedDay || null,
+            id
+          ],
           false
         );
       }
@@ -943,10 +757,7 @@
       }
     });
     persistNow().catch(() => {});
-    return {
-      mastered: scheduled ? (scheduled.mastered ? 1 : 0) : (mastered ? 1 : 0),
-      correctStreak: scheduled ? scheduled.correctStreak : nextStreak
-    };
+    return { mastered: scheduled.mastered ? 1 : 0, correctStreak: scheduled.correctStreak };
   }
 
   function advanceSession() {
@@ -1028,58 +839,11 @@
         });
         return { ...stats, ...result, wrongTotal: stats.wrongTotal };
       } catch (error) {
-        console.warn('[cet4] wasm summary failed, using JS fallback', error);
+        throw new Error(`core 汇总失败：${error && error.message ? error.message : error}`);
       }
     }
-    const today = todayKey();
-    const todayRow = one('SELECT count FROM daily_log WHERE day = ?', [today]);
-    const active = one('SELECT COUNT(*) AS n FROM daily_log WHERE count > 0');
-    const totals = one(
-      'SELECT COALESCE(SUM(correct_count), 0) AS correct, COALESCE(SUM(wrong_count), 0) AS wrong FROM progress'
-    );
-    const rows = all('SELECT day, count FROM daily_log ORDER BY day DESC LIMIT 7');
-    const byDay = new Map(rows.map((row) => [row.day, Number(row.count) || 0]));
-    const week = [];
-    const labels = ['日', '一', '二', '三', '四', '五', '六'];
-    for (let offset = 6; offset >= 0; offset -= 1) {
-      const date = new Date();
-      date.setHours(12, 0, 0, 0);
-      date.setDate(date.getDate() - offset);
-      const key = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
-      week.push({ day: key, label: labels[date.getDay()], count: byDay.get(key) || 0, today: offset === 0 });
-    }
-    const correct = Number(totals ? totals.correct : 0);
-    const wrong = Number(totals ? totals.wrong : 0);
-    /* 仅当 wasm 不可用时才走这里。判定口径必须与 core 的 summarizeRound 一致，
-       否则后备路径会给出与主路径不同的数字。 */
-    const session = getSession();
-    let round = null;
-    if (session) {
-      const total = session.ids ? session.ids.length : 0;
-      const rc = Math.max(0, Math.min(total, Number(session.correct) || 0));
-      const rw = Math.max(0, Math.min(total - rc, Number(session.wrong) || 0));
-      const graded = rc + rw;
-      const answered = Math.max(graded, Math.min(total, Number(session.answered) || 0));
-      round = {
-        total,
-        answered,
-        correct: rc,
-        wrong: rw,
-        accuracy: graded > 0 ? Math.round((rc / graded) * 100) : null,
-        complete: total > 0 && answered >= total,
-        answering: total > 0 && answered > 0 && answered < total
-      };
-    }
-    return {
-      ...stats,
-      todayCount: Number(todayRow ? todayRow.count : 0) || 0,
-      activeDays: Number(active ? active.n : 0) || 0,
-      correct,
-      wrong,
-      accuracy: correct + wrong ? Math.round((correct / (correct + wrong)) * 100) : null,
-      week,
-      round
-    };
+
+    throw new Error('core 未加载：学习汇总必须由 wasm 完成');
   }
 
   function getWrongEntry(id) {
@@ -1336,7 +1100,6 @@
     saveSettings,
     getStats,
     getLearningSummary,
-    getStreak,
     getSession,
     buildSession,
     resetSession,
@@ -1355,7 +1118,6 @@
     clearWrong,
     searchWords,
     todayKey,
-    persistNow,
     query: all,
     queryOne: one
   };

@@ -75,7 +75,6 @@
     });
 
   const icon = (id, cls) => `<svg class="icon ${cls || ''}" aria-hidden="true"><use href="#${id}"></use></svg>`;
-  const pad2 = (n) => String(n).padStart(2, '0');
 
   const MEANING_OVERRIDES = {
     bible: '圣经', fiber: '纤维；光纤', after: '在…之后；在…后面；模仿', theatre: '剧院；戏剧',

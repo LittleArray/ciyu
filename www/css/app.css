@@ -36,10 +36,6 @@ body {
   transition: background-color 0.3s var(--ease-standard), color 0.3s var(--ease-standard);
 }
 
-body.no-scroll {
-  overflow: hidden;
-}
-
 button,
 input,
 textarea,
@@ -940,10 +936,6 @@ html[data-theme="dark"] .ambient {
   display: flex;
   align-items: center;
   gap: 8px;
-}
-
-.card-top .sound-btn {
-  margin-left: auto;
 }
 
 .word-head {
@@ -2576,13 +2568,6 @@ dialog.md-dialog .btn--danger {
     align-items: start;
   }
 
-  .settings-card--ai {
-    grid-column: 1 / -1;
-  }
-
-  .settings-card--wide {
-    grid-column: 1 / -1;
-  }
 }
 
 /* 矮屏：四个选项 + 卡片头会超出可视区，略收内边距但保持大字号 */

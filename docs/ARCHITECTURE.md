@@ -38,10 +38,13 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 }
 ```
 
-前端只做两件事：把会话计数原样传进 `requestFor`→`Summarize` 的请求，把返回
-的 `round` 渲染出来。`complete` 决定是否进入小结页，`answering` 决定首页进度
-卡片是否收起。JS 兜底路径（WASM 不可用时）必须复刻同一套收敛规则，否则两条
-路径会给出不同的数字。
+前端只做两件事：把会话计数原样传进请求，把返回的 `round` 渲染出来。
+`complete` 决定是否进入小结页，`answering` 决定首页进度卡片是否收起。
+
+**前端没有 JS 兜底。** 选词（`selectSession`）、判题调度（`answer`）、汇总
+（`summary`）在 WASM 不可用时一律抛出错误，页面显示失败原因与「重试」，
+不再用一套写在 JS 里的近似算法顶上去——两套实现必然漂移，只会让数字对不上
+更难排查。
 
 ## Android
 
@@ -59,7 +62,7 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 - `www/core/ciyu-core.js`
 - 会话选择、答题调度、总结、诊断
 - 改完 `core/` 必须重新跑 `scripts/build-wasm.sh`，否则前端跑的还是旧逻辑
-- WASM 不可用时回退 JS（兜底实现需与 core 口径一致）
+- 无 JS 兜底：WASM 不可用时直接报错，不静默降级
 
 ### 原生桥
 
