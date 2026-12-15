@@ -1,7 +1,7 @@
 {
  "generatedAt": "2026-12-03T16:18:57.049Z",
  "generator": "scripts/cleaning/audit-meanings.mjs",
- "db": "/home/littlearray/prj/cet4-apk/www/assets/cet4.db",
+ "db": "/path/to/cet4-apk/www/assets/cet4.db",
  "dbSha256": "f90cb78fee629100fc024a700d39485a14a76546ab767edfe5d5386afe98ffc3",
  "total": 6180,
  "summary": {

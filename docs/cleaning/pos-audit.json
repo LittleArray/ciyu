@@ -1,8 +1,8 @@
 {
  "generatedAt": "2026-12-03T16:19:18.589Z",
  "generator": "scripts/cleaning/audit-pos.mjs",
- "db": "/home/littlearray/prj/cet4-apk/www/assets/cet4.db",
- "csv": "/home/littlearray/prj/cet4-apk/data/word_translation.csv",
+ "db": "/path/to/cet4-apk/www/assets/cet4.db",
+ "csv": "/path/to/cet4-apk/data/word_translation.csv",
  "total": 6180,
  "resolved": 6180,
  "unresolvedCount": 0,

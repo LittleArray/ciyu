@@ -18,7 +18,7 @@
 ## 命令
 
 ```bash
-cd /home/littlearray/prj/cet4-apk
+cd /path/to/cet4-apk
 
 # 释义审计（只读，可重复执行）
 node scripts/cleaning/audit-meanings.mjs
