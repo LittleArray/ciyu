@@ -1,5 +1,4 @@
 @font-face {
-  font-family: "CET Mono";
   src: url("../fonts/NotoSansMono-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
@@ -25,7 +24,7 @@ html {
 body {
   margin: 0;
   min-height: 100dvh;
-  font-family: var(--font-sans);
+  font-family: var(--font-app);
   font-size: 15px;
   line-height: 1.55;
   color: var(--md-on-surface);
@@ -183,7 +182,6 @@ html[data-theme="dark"] .ambient {
   place-items: center;
   background: linear-gradient(145deg, var(--md-primary), color-mix(in srgb, var(--md-primary) 62%, var(--md-tertiary)));
   color: var(--md-on-primary);
-  font-family: var(--font-display);
   font-weight: 800;
   font-size: 19px;
   letter-spacing: -0.06em;
@@ -353,7 +351,6 @@ html[data-theme="dark"] .ambient {
 }
 
 .page-head h2 {
-  font-family: var(--font-sans);
   font-size: clamp(19px, 5vw, 21px);
   font-weight: 720;
   line-height: 1.25;
@@ -399,7 +396,6 @@ html[data-theme="dark"] .ambient {
 .progress-ring span {
   position: relative;
   z-index: 1;
-  font-family: var(--font-sans);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -681,7 +677,6 @@ html[data-theme="dark"] .ambient {
   border-radius: 6px;
   background: var(--md-surface-container-low);
   color: var(--md-on-surface-variant);
-  font-family: var(--font-sans);
   font-size: 11px;
 }
 
@@ -693,7 +688,6 @@ html[data-theme="dark"] .ambient {
   min-height: 180px;
   max-height: 60vh;
   resize: vertical;
-  font-family: var(--font-sans);
   font-size: 12.5px;
   line-height: 1.6;
 }
@@ -707,7 +701,6 @@ html[data-theme="dark"] .ambient {
   border-radius: 12px;
   background: var(--md-surface-container-low);
   color: var(--md-on-surface-variant);
-  font-family: var(--font-mono);
   font-size: 11.5px;
   line-height: 1.6;
   white-space: pre-wrap;
@@ -924,7 +917,6 @@ html[data-theme="dark"] .ambient {
 }
 
 .word {
-  font-family: var(--font-display);
   font-size: clamp(42px, 13.5vw, 56px);
   font-weight: 800;
   line-height: 1.02;
@@ -944,7 +936,6 @@ html[data-theme="dark"] .ambient {
 }
 
 .phonetic {
-  font-family: var(--font-mono);
   font-size: 14.5px;
   color: var(--md-on-surface-variant);
   letter-spacing: 0.01em;
@@ -1232,7 +1223,6 @@ html[data-theme="dark"] .ambient {
 
 .summary-card h3 {
   position: relative;
-  font-family: var(--font-display);
   font-size: 27px;
   font-weight: 780;
   letter-spacing: -0.03em;
@@ -1265,7 +1255,6 @@ html[data-theme="dark"] .ambient {
 
 .summary-stat b {
   display: block;
-  font-family: var(--font-sans);
   font-size: 22px;
   font-weight: 780;
   line-height: 1.2;
@@ -1301,7 +1290,6 @@ html[data-theme="dark"] .ambient {
 
 .stat-card b {
   display: block;
-  font-family: var(--font-sans);
   font-size: 22px;
   font-weight: 780;
   line-height: 1.15;
@@ -1377,7 +1365,6 @@ html[data-theme="dark"] .ambient {
 
 .wrong-word-line {
   display: block;
-  font-family: var(--font-display);
   font-size: 22px;
   font-weight: 760;
   line-height: 1.15;
@@ -1388,7 +1375,6 @@ html[data-theme="dark"] .ambient {
 .wrong-phonetic {
   display: block;
   margin-top: 3px;
-  font-family: var(--font-mono);
   font-size: 11px;
   color: var(--md-on-surface-variant);
 }
@@ -1541,7 +1527,6 @@ html[data-theme="dark"] .ambient {
 }
 
 .part-chip b {
-  font-family: var(--font-mono);
   font-size: 13px;
   font-weight: 700;
   color: var(--md-on-surface);
@@ -1600,7 +1585,6 @@ html[data-theme="dark"] .ambient {
 }
 
 .root-top b {
-  font-family: var(--font-mono);
   font-size: 16px;
   letter-spacing: -0.01em;
 }
@@ -1632,7 +1616,6 @@ html[data-theme="dark"] .ambient {
 }
 
 .root-related .chip b {
-  font-family: var(--font-mono);
   font-weight: 700;
 }
 
@@ -1935,7 +1918,6 @@ html[data-theme="dark"] .ambient {
 
 .setting-row--slider .range-value {
   margin-left: 0;
-  font-family: var(--font-sans);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
@@ -2065,7 +2047,6 @@ html[data-theme="dark"] .ambient {
 .field textarea {
   min-height: 132px;
   resize: vertical;
-  font-family: var(--font-mono);
   font-size: 11.5px;
   line-height: 1.6;
 }
@@ -2287,7 +2268,6 @@ html[data-theme="dark"] .ambient {
 .range-value {
   min-width: 38px;
   text-align: center;
-  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -2522,7 +2502,6 @@ dialog.md-dialog .btn--danger {
     border-radius: 15px 15px 15px 5px;
     background: linear-gradient(145deg, var(--md-primary), color-mix(in srgb, var(--md-primary) 60%, var(--md-tertiary)));
     color: var(--md-on-primary);
-    font-family: var(--font-display);
     font-weight: 800;
     font-size: 18px;
     letter-spacing: -0.04em;
@@ -2659,7 +2638,6 @@ dialog.md-dialog .btn--danger {
   border-radius: 28px 28px 28px 10px;
   background: linear-gradient(145deg, var(--md-primary), color-mix(in srgb, var(--md-primary) 58%, var(--md-tertiary)));
   color: var(--md-on-primary);
-  font-family: var(--font-display);
   font-size: 32px;
   font-weight: 800;
   letter-spacing: -0.05em;
@@ -2669,7 +2647,6 @@ dialog.md-dialog .btn--danger {
 
 .boot-screen h2 {
   margin-top: 22px;
-  font-family: var(--font-display);
   font-size: 24px;
   font-weight: 760;
   letter-spacing: -0.03em;
@@ -3130,12 +3107,6 @@ dialog.md-dialog .btn--danger {
 
 }
 
-/* IPA also needs to apply outside the word page */
-.wrong-phonetic,
-.word-meta-line [lang="en"] {
-  font-family: var(--font-mono);
-}
-
 /* --------------------------------------------------- reverse direction -- */
 .prompt-label {
   display: inline-flex;
@@ -3148,7 +3119,6 @@ dialog.md-dialog .btn--danger {
 }
 
 .prompt-meaning {
-  font-family: var(--font-sans);
   font-size: clamp(25px, 7.2vw, 32px);
   font-weight: 750;
   line-height: 1.35;
@@ -3167,7 +3137,6 @@ dialog.md-dialog .btn--danger {
 }
 
 .option--word {
-  font-family: var(--font-mono);
   font-size: 15px;
   letter-spacing: 0;
 }
@@ -3177,7 +3146,6 @@ dialog.md-dialog .btn--danger {
 }
 
 .meaning--en {
-  font-family: var(--font-mono);
   font-size: clamp(28px, 8.2vw, 40px);
   font-weight: 700;
   line-height: 1.12;
@@ -3418,7 +3386,6 @@ dialog.md-dialog .btn--danger {
 }
 
 .wrong-pick-line b {
-  font-family: var(--font-mono);
   font-size: 14px;
   font-weight: 700;
   color: var(--md-on-surface);
@@ -3787,7 +3754,6 @@ dialog.md-dialog.stats-dialog {
 }
 .chat-head h2 {
   margin: 0 0 2px;
-  font-family: var(--font-sans);
   font-size: clamp(19px, 5vw, 21px);
   font-weight: 720;
   letter-spacing: -0.02em;
@@ -3877,7 +3843,6 @@ dialog.md-dialog.stats-dialog {
   outline-offset: 2px;
 }
 .chat-starter b {
-  font-family: var(--font-mono);
   font-size: 14px;
   font-weight: 650;
   letter-spacing: -0.01em;
@@ -3926,7 +3891,6 @@ dialog.md-dialog.stats-dialog {
 .md p { margin: 0 0 8px; }
 .md-h {
   margin: 16px 0 7px;
-  font-family: var(--font-sans);
   font-size: 15px;
   font-weight: 760;
   line-height: 1.35;
@@ -3955,7 +3919,6 @@ dialog.md-dialog.stats-dialog {
   padding: 1px 5px;
   border-radius: 5px;
   background: color-mix(in srgb, var(--md-on-surface) 8%, transparent);
-  font-family: var(--font-mono);
   font-size: 0.92em;
 }
 .md-pre {
@@ -4058,8 +4021,10 @@ dialog.md-dialog.stats-dialog {
   outline: 0;
   background: transparent;
   color: var(--md-on-surface);
-  font: inherit;
+  /* 英文 / 数字走等宽；中文由字体栈自动回落系统字族 */
   font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0;
 }
 .chat-composer input::placeholder { color: var(--md-outline); }
 .chat-send {
@@ -4198,7 +4163,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
 
 /* 作答前的选项正文：真题选项以中文释义为主，统一走正文字族 */
 .option-text {
-  font-family: var(--font-sans);
   font-size: 16px;
   font-weight: 560;
   line-height: 1.45;
@@ -4208,7 +4172,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
 
 /* 中→英题型作答前，选项是英文原词 */
 .option--word .option-text {
-  font-family: var(--font-mono);
   font-size: 15.5px;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -4216,7 +4179,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
 
 /* 作答后：英文原词 */
 .option-source {
-  font-family: var(--font-mono);
   font-size: 15px;
   font-weight: 750;
   line-height: 1.35;
@@ -4227,7 +4189,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
 
 /* 作答后：中文释义 */
 .option-meaning {
-  font-family: var(--font-sans);
   font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
@@ -4281,7 +4242,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
   color: var(--md-on-surface-variant);
 }
 .diag-hero-main b {
-  font-family: var(--font-sans);
   font-size: 21px;
   font-weight: 760;
   letter-spacing: -0.01em;
@@ -4365,7 +4325,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
   font-weight: 700;
 }
 .diag-layer-count {
-  font-family: var(--font-sans);
   font-size: 18px;
   font-weight: 760;
   font-variant-numeric: tabular-nums;
@@ -4387,7 +4346,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
   border-radius: 6px;
   background: var(--md-surface-container);
   color: var(--md-on-surface-variant);
-  font-family: var(--font-mono);
   font-size: 11px;
 }
 
@@ -4417,7 +4375,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
   flex-wrap: wrap;
 }
 .diag-priority-main b {
-  font-family: var(--font-mono);
   font-size: 14px;
   font-weight: 750;
 }
@@ -4473,7 +4430,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
   flex-wrap: wrap;
 }
 .diag-confusion-head b {
-  font-family: var(--font-mono);
   font-size: 13.5px;
   font-weight: 750;
 }
@@ -4489,7 +4445,6 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
   overflow-wrap: anywhere;
 }
 .diag-confusion-body b {
-  font-family: var(--font-mono);
   color: var(--md-on-surface);
 }
 

@@ -69,13 +69,20 @@
 
   /* 正文一律走系统默认字族：中文在各自平台由系统挑选最合适的字形。
      只有英文单词/音标/代码等需要字母对齐的地方才用等宽。 */
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC",
-    "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-  --font-display: var(--font-sans);
-  /* "CET Mono" 是随包携带的 Noto Sans Mono，必须排在通用等宽前面：
-     Android WebView 里 ui-monospace 会回退到缺 IPA 字形的字体，音标会显示成方框。 */
-  --font-mono: "CET Mono", ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Mono",
-    "Roboto Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  /* 全站唯一字体定义。优先级自左向右回落：
+     1. CET Mono —— 随包的 Noto Sans Mono，只含英数与 IPA 字形
+     2. 系统等宽 —— CET Mono 缺少的码位（如中文）先按等宽回落一次
+     3. 系统中文字族 / 通用无衬线 —— 最终落到平台默认正文字体
+
+     因为 CET Mono 没有中文字形，中文会自动走到第 3 段，得到系统字体；
+     英文、音标、数字则固定落在第 1 段。所以不需要第二套变量，
+     也不需要 unicode-range。必须排在 ui-monospace 之前：Android WebView
+     的 ui-monospace 缺 IPA 字形，音标会显示成方框。
+     任何元素要换字体只改这一行，其余地方一律继承。 */
+  --font-app: "CET Mono", ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Mono",
+    "Roboto Mono", "DejaVu Sans Mono", Menlo, Consolas,
+    "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
 
   --page-max: 680px;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
