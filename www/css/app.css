@@ -3803,6 +3803,8 @@ dialog.md-dialog.stats-dialog {
   flex-direction: column;
   gap: 12px;
   padding: 4px 0 16px;
+  /* 关键：横向不得溢出，长度由气泡内部换行消化 */
+  min-width: 0;
 }
 
 .chat-thread > *:last-child {
@@ -3823,6 +3825,8 @@ dialog.md-dialog.stats-dialog {
   align-items: flex-end;
   gap: 8px;
   max-width: min(88%, 600px);
+  /* flex/grid 子项默认 min-width:auto，会被最长的不可断词或 URL 撑破容器 */
+  min-width: 0;
   animation: chat-in 0.25s var(--ease-emphasized) both;
 }
 @keyframes chat-in {
@@ -3888,6 +3892,8 @@ dialog.md-dialog.stats-dialog {
   text-overflow: ellipsis;
 }
 .chat-bubble-body {
+  min-width: 0;
+  max-width: 100%;
   padding: 11px 14px;
   border-radius: 18px;
   background: var(--md-surface-container-high);
@@ -3895,6 +3901,7 @@ dialog.md-dialog.stats-dialog {
   font-size: 14px;
   line-height: 1.65;
   overflow-wrap: anywhere;
+  word-break: break-word;
   white-space: normal;
 }
 .chat-bubble--user .chat-bubble-body {
@@ -3906,6 +3913,14 @@ dialog.md-dialog.stats-dialog {
 
 /* --------------------------------------------------- markdown in replies -- */
 /* 模型回复里的 Markdown：结构与气泡内边距一起收，避免标题把气泡撑高 */
+/* 整块 Markdown 内容统一换行策略：超长英文单词、URL、路径都必须能在块内折行，
+   不能让任何一段把气泡顶宽。表格/代码块超出时由自身滚动，不撑破外层。 */
+.md {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
 .md > :first-child { margin-top: 0; }
 .md > :last-child { margin-bottom: 0; }
 .md p { margin: 0 0 8px; }
@@ -3921,6 +3936,7 @@ dialog.md-dialog.stats-dialog {
 .md h1.md-h, .md h2.md-h { font-size: 17px; }
 .md h3.md-h, .md h4.md-h { font-size: 15px; }
 .md h5.md-h, .md h6.md-h { font-size: 13.5px; color: var(--md-on-surface-variant); }
+.md-h, .md-list li, .md-quote { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
 /* 小节标题前加一道细线，长回复里便于扫读 */
 .md-h:not(:first-child) {
   padding-top: 12px;
