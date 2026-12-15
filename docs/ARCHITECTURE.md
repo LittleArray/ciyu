@@ -89,14 +89,36 @@ DesktopService
 ## 搜搜
 
 1. 输入框触发 `input`
-2. 根据输入生成候选问题
+2. 根据输入生成候选问题（语义 / 语法 / 搭配 / 组合句子 / 词根词缀 / 易混词）
 3. 半屏候选面板
 4. 选中问题后：
    - `db.searchWords()` 匹配词条
-   - 把词性、音标、释义、完整释义注入消息
+   - `prompts.requestFor(query, kind, { words })` 组装请求：系统提示词（输出规范 + 本次模板 + 事实边界）、用户指令与【词库信息】
    - `llm.chat()` 调用 OpenAPI
-   - 回复进入气泡对话
-5. Android IME 高度由原生 Insets 提供，输入框和候选面板跟随键盘上移
+   - 回复按 Markdown 渲染后进入气泡
+5. 键盘弹出时 IME 高度由原生 Insets 提供，输入框和候选面板跟随键盘上移
+
+### 提示词模板
+
+`www/js/prompts.js` 负责搜索页的全部请求拼装，对外挂在 `window.CET4.prompts`：
+
+| 接口 | 用途 |
+| --- | --- |
+| `requestFor(query, kind, opts)` | 六类候选问题入口 |
+| `requestForFreeform(text, opts)` | 自由输入；命中词库按语义模板，否则走通用模板 |
+| `definitionFor(id)` / `bodyFor(id)` | 取当前生效的模板定义与正文 |
+| `setOverrides(map)` / `getOverrides()` | 设置页写入/读取用户覆盖 |
+| `previewSystemPrompt(id)` | 预览最终系统提示词 |
+
+返回的 request 结构为 `{ kind, label, messages, query, word, userText, contract }`，`messages` 可直接交给 `llm.chat()`。
+
+三点约束：
+
+- **结构固定**：每类模板有固定的小节顺序，输出增加或删减小节即视为不合规；`OUTPUT_CONTRACT` 与 `GROUNDING` 全局共用，不随类别变化。
+- **覆盖范围**：用户可改写的是「本次模板」正文（`body`），输出规范与事实边界不可覆盖，避免结构失控。
+- **气泡与请求分离**：`userText` 是气泡显示的文本，模板正文只进入请求，不作为历史消息回灌，避免上一轮的模板指令污染下一轮。
+
+Markdown 渲染器在 `www/js/app.js` 内实现，无第三方依赖。所有文本先经 `esc()`，只输出白名单标签；链接不解析、不产生 `<a>`。
 
 ## 错词选项
 
