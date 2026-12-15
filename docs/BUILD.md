@@ -7,8 +7,37 @@
 - JDK 21
 - Android SDK 35
 - Gradle 8.11.1
-- Go 1.27+（桌面端）
+- Go 1.27+（Go core 与桌面端）
 - MyGo 0.11+（桌面端）
+
+## Go core（WASM）
+
+`core/` 是独立的 Go module，Android 与 Web 端通过 `www/core/core.wasm` 调用：
+
+| 路径 | 作用 |
+| --- | --- |
+| `core/*.go` | 决策核心：`Select` / `Answer` / `Summarize` |
+| `core/wasm/main.go` | WASM 入口，暴露 `CiyuCore.invoke(method, payload)` |
+| `scripts/build-wasm.sh` | 构建脚本，输出 `www/core/core.wasm` 与 `www/core/wasm_exec.js` |
+
+```bash
+./scripts/build-wasm.sh
+```
+
+脚本会从 `go env GOROOT` 复制 `wasm_exec.js`，因此二者始终同版本。若 `go` 不在 PATH：
+
+```bash
+GO_BIN=/path/to/go/bin/go ./scripts/build-wasm.sh
+```
+
+单测：
+
+```bash
+cd core && go test ./...
+```
+
+**修改 `core/*.go` 后必须重新执行构建脚本**，否则 Android 仍运行旧的 `core.wasm`。
+`wasm_exec.js` 与 `core.wasm` 必须成对更新，版本不匹配会导致运行时加载失败。
 
 ## Android
 
