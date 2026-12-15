@@ -35,6 +35,7 @@
       selectSession: (payload) => invoke('selectSession', payload),
       answer: (payload) => invoke('answer', payload),
       summary: (payload) => invoke('summary', payload),
+      diagnose: (payload) => invoke('diagnose', payload),
       version: () => invoke('version', {})
     };
   }

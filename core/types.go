@@ -2,11 +2,12 @@ package core
 
 // Word is the immutable content the scheduler needs.
 type Word struct {
-	ID      string `json:"id"`
-	Word    string `json:"word"`
-	Pos     string `json:"pos"`
-	Meaning string `json:"meaning"`
-	Rank    int    `json:"rank"`
+	ID       string `json:"id"`
+	Word     string `json:"word"`
+	Pos      string `json:"pos"`
+	PosLabel string `json:"posLabel,omitempty"`
+	Meaning  string `json:"meaning"`
+	Rank     int    `json:"rank"`
 }
 
 // Progress is the user's scheduling state for one word.
@@ -23,6 +24,10 @@ type Progress struct {
 	DueAt        int64  `json:"dueAt"`
 	DailyCount   int    `json:"dailyCount"`
 	DailyDay     string `json:"dailyDay"`
+
+	// LastResult is only read by Diagnose; Answer leaves it empty so callers
+	// that persist the returned Progress never clear the stored value.
+	LastResult string `json:"lastResult,omitempty"`
 }
 
 // Wrong is the reinforcement state for a word that was answered wrong.
@@ -70,4 +75,141 @@ type AnswerResult struct {
 	Progress Progress `json:"progress"`
 	Wrong    *Wrong   `json:"wrong,omitempty"`
 	Mastered bool     `json:"mastered"`
+}
+
+// DiagnoseWeights tunes the priority score. Zero values fall back to the
+// defaults in diagnose.go, so callers can override a single field.
+type DiagnoseWeights struct {
+	Wrong           float64 `json:"wrong"`
+	WrongCap        float64 `json:"wrongCap"`
+	Overdue         float64 `json:"overdue"`
+	OverdueCap      float64 `json:"overdueCap"`
+	LastWrong       float64 `json:"lastWrong"`
+	Rank            float64 `json:"rank"`
+	MasteredPenalty float64 `json:"masteredPenalty"`
+}
+
+// DiagnoseRequest is a pure snapshot for one diagnosis run. Words carry the
+// content fields the report needs; Progress and Wrong are the scheduler rows.
+type DiagnoseRequest struct {
+	Words    []Word           `json:"words"`
+	Progress []Progress       `json:"progress"`
+	Wrong    []Wrong          `json:"wrong,omitempty"`
+	Weights  *DiagnoseWeights `json:"weights,omitempty"`
+	Goal     int              `json:"goal"`
+	Now      int64            `json:"now"`
+}
+
+// Layer is the diagnosis bucket of one word. Layers are mutually exclusive
+// and decided in the order A, B, C, D, E, F.
+type Layer string
+
+const (
+	LayerFalseMastery Layer = "A"
+	LayerRepeated     Layer = "B"
+	LayerFragile      Layer = "C"
+	LayerOverdue      Layer = "D"
+	LayerStable       Layer = "E"
+	LayerNormal       Layer = "F"
+)
+
+// DiagnoseRow is one word's derived metrics plus its layer and score.
+type DiagnoseRow struct {
+	WordID       string  `json:"wordId"`
+	Word         string  `json:"word"`
+	Pos          string  `json:"pos"`
+	Meaning      string  `json:"meaning"`
+	Seen         int     `json:"seen"`
+	Correct      int     `json:"correct"`
+	Wrong        int     `json:"wrong"`
+	Acc          float64 `json:"acc"`
+	Streak       int     `json:"streak"`
+	Interval     int     `json:"interval"`
+	Overdue      float64 `json:"overdue"`
+	OverdueRatio float64 `json:"overdueRatio"`
+	LastWrong    bool    `json:"lastWrong"`
+	Mastered     bool    `json:"mastered"`
+	RankNorm     float64 `json:"rankNorm"`
+	Layer        Layer   `json:"layer"`
+	Score        float64 `json:"score"`
+}
+
+// DiagnoseCounts is the layer histogram plus headline totals.
+type DiagnoseCounts struct {
+	FalseMastery int `json:"A"`
+	Repeated     int `json:"B"`
+	Fragile      int `json:"C"`
+	Overdue      int `json:"D"`
+	Stable       int `json:"E"`
+	Normal       int `json:"F"`
+	Total        int `json:"total"`
+	Learned      int `json:"learned"`
+	Mastered     int `json:"mastered"`
+	DueNow       int `json:"dueNow"`
+	OverdueRows  int `json:"overdueRows"`
+}
+
+// DiagnoseLayer is one bucket's summary, with a few example words.
+type DiagnoseLayer struct {
+	Label  string   `json:"label"`
+	Count  int      `json:"count"`
+	Sample []string `json:"sample"`
+}
+
+// DiagnosePriority is one entry of the "what to study first" list.
+type DiagnosePriority struct {
+	Word         string  `json:"word"`
+	Pos          string  `json:"pos"`
+	Meaning      string  `json:"meaning"`
+	Layer        Layer   `json:"layer"`
+	LayerLabel   string  `json:"layerLabel"`
+	Score        float64 `json:"score"`
+	Wrong        int     `json:"wrong"`
+	OverdueRatio float64 `json:"overdueRatio"`
+	LastWrong    bool    `json:"lastWrong"`
+}
+
+// ConfusionCandidate is a dictionary entry the user may have confused.
+type ConfusionCandidate struct {
+	Word       string  `json:"word"`
+	Meaning    string  `json:"meaning"`
+	Similarity float64 `json:"similarity"`
+}
+
+// DiagnoseConfusion pairs a wrong answer with the meanings it was confused with.
+type DiagnoseConfusion struct {
+	Word         string               `json:"word"`
+	Meaning      string               `json:"meaning"`
+	SelectedText string               `json:"selectedText"`
+	WrongCount   int                  `json:"wrongCount"`
+	Candidates   []ConfusionCandidate `json:"candidates"`
+}
+
+// DiagnosePlan is the daily quota recommendation.
+type DiagnosePlan struct {
+	Goal        int      `json:"goal"`
+	DailyReview int      `json:"dailyReview"`
+	DailyNew    int      `json:"dailyNew"`
+	DueNow      int      `json:"dueNow"`
+	Focus       []string `json:"focus"`
+	Backlogged  bool     `json:"backlogged"`
+}
+
+// DiagnoseMetrics holds the headline numbers shown on the page.
+type DiagnoseMetrics struct {
+	Acc           float64 `json:"acc"`
+	AvgSeen       float64 `json:"avgSeen"`
+	NeverReviewed int     `json:"neverReviewed"`
+}
+
+// DiagnoseReport is the full result of one run.
+type DiagnoseReport struct {
+	GeneratedAt int64                    `json:"generatedAt"`
+	Counts      DiagnoseCounts           `json:"counts"`
+	Layers      map[string]DiagnoseLayer `json:"layers"`
+	Priority    []DiagnosePriority       `json:"priority"`
+	Confusions  []DiagnoseConfusion      `json:"confusions"`
+	Unresolved  int                      `json:"unresolved"`
+	Plan        DiagnosePlan             `json:"plan"`
+	Metrics     DiagnoseMetrics          `json:"metrics"`
 }

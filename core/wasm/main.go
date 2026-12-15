@@ -51,6 +51,12 @@ func invoke(this js.Value, args []js.Value) any {
 			return reply(nil, err)
 		}
 		return reply(core.Answer(req), nil)
+	case "diagnose":
+		var req core.DiagnoseRequest
+		if err := json.Unmarshal([]byte(payload), &req); err != nil {
+			return reply(nil, err)
+		}
+		return reply(core.Diagnose(req), nil)
 	default:
 		return reply(nil, &jsonError{"unknown method: " + method})
 	}

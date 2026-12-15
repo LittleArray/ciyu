@@ -7,6 +7,7 @@
   const db = CET4.db;
   const llm = CET4.llm;
   const prompts = CET4.prompts;
+  const diagnosis = CET4.diagnosis;
   const view = document.getElementById('view');
   const bottomNav = document.getElementById('bottom-nav');
   const railNav = document.getElementById('rail-nav');
@@ -19,7 +20,7 @@
   const dialogRoot = document.getElementById('dialog-root');
   const themeMeta = document.querySelector('meta[name="theme-color"]');
 
-  const ROUTES = ['words', 'wrong', 'search', 'settings'];
+  const ROUTES = ['words', 'wrong', 'search', 'settings', 'diagnosis'];
   const PAGE_LIMIT = 30;
   const PART_LABELS = { prefix: '前缀', root: '词根', suffix: '后缀', word: '单词' };
 
@@ -1300,6 +1301,209 @@
     return lines.length > 0;
   }
 
+  /* -------------------------------------------------------------- diagnosis -- */
+  /* 诊断页：数据全部来自 Go core，这里只负责排版与解释。
+     报告里的每个数字都能由导出文件重算，规则见 docs/DIAGNOSIS.md。 */
+  let DIAG = null;        // 最近一次诊断结果
+  let DIAG_AT = 0;        // 生成时间，用于「刚刚更新」提示
+  let DIAG_BUSY = false;
+
+  async function loadDiagnosis(force) {
+    if (DIAG && !force) return DIAG;
+    const words = db.words.map((w) => ({
+      id: w.id, word: w.word, pos: w.pos, pos_label: w.pos_label, meaning: w.meaning, rank: w.rank
+    }));
+    const progress = db.query('SELECT * FROM progress');
+    const wrong = db.query('SELECT * FROM wrong_words');
+    DIAG = await diagnosis.run({
+      words,
+      progress,
+      wrong,
+      goal: Number(SETTINGS.dailyGoal) || 20,
+      now: Date.now()
+    });
+    DIAG_AT = Date.now();
+    return DIAG;
+  }
+
+  function renderDiagnosis() {
+    if (!diagnosis.hasCore()) {
+      view.innerHTML = `
+        <div class="page-head">
+          <div class="page-head-copy">
+            <div class="eyebrow">${icon('i-target')}学习诊断</div>
+            <h2>学习诊断</h2>
+          </div>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">${icon('i-alert')}</div>
+          <h3>Go core 不可用</h3>
+          <p>诊断的计算全部在 Go core 里完成，当前没有加载成功，无法运行。</p>
+        </div>`;
+      updateShell();
+      return;
+    }
+    view.innerHTML = `
+      <div class="page-head">
+        <div class="page-head-copy">
+          <h2>学习诊断</h2>
+          <p class="page-sub">${DIAG ? '按当前学习记录生成，可随时重新计算' : '先把学习记录分好层，再决定今天复习哪些'}</p>
+        </div>
+      </div>
+      <div id="diag-body">${DIAG ? diagnosisBodyHTML(DIAG) : ''}</div>
+      <div class="diag-actions">
+        <button class="btn btn--filled" type="button" data-action="diag-run">
+          ${icon('i-refresh')}${DIAG ? '重新诊断' : '开始诊断'}
+        </button>
+      </div>`;
+    updateShell();
+    if (!DIAG) runDiagnosis();
+  }
+
+  async function runDiagnosis() {
+    if (DIAG_BUSY) return;
+    DIAG_BUSY = true;
+    const body = document.getElementById('diag-body');
+    if (body) body.innerHTML = `<div class="diag-loading">${icon('i-refresh', 'spin')}正在计算分层与优先级…</div>`;
+    try {
+      await loadDiagnosis(true);
+      if (route === 'diagnosis') renderDiagnosis();
+    } catch (error) {
+      if (body) {
+        body.innerHTML = `<div class="empty-state"><div class="empty-icon">${icon('i-alert')}</div>
+          <h3>诊断失败</h3><p>${esc(error.message || '未知错误')}</p></div>`;
+      }
+    } finally {
+      DIAG_BUSY = false;
+    }
+  }
+
+  function diagnosisBodyHTML(report) {
+    const c = report.counts || {};
+    const plan = report.plan || {};
+    const layers = report.layers || {};
+    const priority = report.priority || [];
+    const confusions = report.confusions || [];
+    const metrics = report.metrics || {};
+
+    /* 没有学习记录时不能给出一堆 0，那既没信息也像出错 */
+    if (!c.learned) {
+      return `<div class="empty-state">
+        <div class="empty-icon">${icon('i-target')}</div>
+        <h3>还没有学习记录</h3>
+        <p>先学几个词，这里会按分层、优先词与记混的词给出诊断。</p>
+        <a class="btn btn--filled" href="#/words">${icon('i-book')}去背单词</a>
+      </div>`;
+    }
+    return `
+      <section class="diag-summary">
+        <div class="diag-hero">
+          <div class="diag-hero-main">
+            <span class="diag-hero-label">今天建议</span>
+            <b>复习 ${plan.dailyReview} · 新词 ${plan.dailyNew}</b>
+          </div>
+          <div class="diag-hero-side">
+            ${c.dueNow > 0 ? `<span>${c.dueNow.toLocaleString()} 词已到期</span>` : '<span>暂无到期复习</span>'}
+            ${plan.backlogged ? '<span class="diag-flag">积压较多</span>' : ''}
+          </div>
+        </div>
+        <div class="diag-facts">
+          <span><b>${c.learned.toLocaleString()}</b> 已学</span>
+          <span><b>${Math.round((metrics.acc || 0) * 100)}%</b> 正确率</span>
+          <span><b>${Number(metrics.avgSeen || 0).toFixed(1)}</b> 次/词</span>
+          <span><b>${c.mastered.toLocaleString()}</b> 已掌握</span>
+        </div>
+      </section>
+
+      <section class="diag-section">
+        <h3 class="diag-section-title">分层</h3>
+        <p class="diag-section-note">五层互斥，按「假掌握 → 反复错 → 单次脆记 → 逾期待救 → 已稳固」判定，命中即停。</p>
+        <div class="diag-layers">
+          ${LAYER_ROWS.map((layer) => diagLayerRowHTML(layer, layers[layer.id])).join('')}
+        </div>
+      </section>
+
+      ${
+        priority.length
+          ? `<section class="diag-section">
+              <h3 class="diag-section-title">先复习这些</h3>
+              <p class="diag-section-note">按错误次数、逾期程度、最近是否答错与词频综合排序，已稳固的词不进入此列。</p>
+              <ol class="diag-priority">
+                ${priority.map((item) => diagPriorityHTML(item)).join('')}
+              </ol>
+            </section>`
+          : ''
+      }
+
+      ${
+        confusions.length
+          ? `<section class="diag-section">
+              <h3 class="diag-section-title">记混的词</h3>
+              <p class="diag-section-note">从答错时选择的释义反推：你把这些词认成了另一个词。只收有明确对应词条的记录${
+                report.unresolved ? `，另有 ${report.unresolved} 次误选找不到对应词，视为随机点选` : ''
+              }。</p>
+              <div class="diag-confusions">
+                ${confusions.slice(0, 12).map((item) => diagConfusionHTML(item)).join('')}
+              </div>
+            </section>`
+          : ''
+      }
+
+      <p class="diag-foot">分层与排序由 Go core 计算，可用同一份导出数据复算。规则见 docs/DIAGNOSIS.md。</p>`;
+  }
+
+  const LAYER_ROWS = [
+    { id: 'A', tone: 'danger', why: '系统判为已掌握，但至少错过 3 次' },
+    { id: 'B', tone: 'warn', why: '错 2 次以上，或错 1 次但已作答 3 次以上' },
+    { id: 'C', tone: 'muted', why: '只答对过一次，尚未经过检验' },
+    { id: 'D', tone: 'warn', why: '逾期超过自身复习间隔的两倍' },
+    { id: 'E', tone: 'ok', why: '间隔 7 天以上且没有错记录' },
+    { id: 'F', tone: 'muted', why: '其余词' }
+  ];
+
+  function diagLayerRowHTML(layer, data) {
+    const info = data || { label: '', count: 0, sample: [] };
+    return `
+      <div class="diag-layer diag-layer--${layer.tone}">
+        <div class="diag-layer-head">
+          <b>${esc(info.label || layer.id)}</b>
+          <span class="diag-layer-count">${Number(info.count || 0).toLocaleString()}</span>
+        </div>
+        <p class="diag-layer-why">${esc(layer.why)}</p>
+        ${info.sample && info.sample.length ? `<p class="diag-layer-sample">${info.sample.map((w) => `<span lang="en">${esc(w)}</span>`).join('')}</p>` : ''}
+      </div>`;
+  }
+
+  function diagPriorityHTML(item) {
+    return `
+      <li class="diag-priority-row">
+        <div class="diag-priority-main">
+          <b lang="en">${esc(item.word)}</b>
+          <span class="diag-priority-pos">${esc(item.pos)}</span>
+          <span class="diag-priority-meaning">${esc(item.meaning)}</span>
+        </div>
+        <div class="diag-priority-meta">
+          <span class="diag-badge diag-badge--${item.layer === 'A' ? 'danger' : 'warn'}">${esc(item.layerLabel)}</span>
+          <span>错 ${item.wrong} 次</span>
+          ${item.overdueRatio > 0 ? `<span>逾期 ${item.overdueRatio.toFixed(1)} 倍间隔</span>` : ''}
+        </div>
+      </li>`;
+  }
+
+  function diagConfusionHTML(item) {
+    const top = item.candidates[0];
+    return `
+      <div class="diag-confusion">
+        <div class="diag-confusion-head">
+          <b lang="en">${esc(item.word)}</b>
+          <span>${esc(item.meaning)}</span>
+        </div>
+        <p class="diag-confusion-body">
+          误选「${esc(item.selectedText)}」→ 对应 <b lang="en">${esc(top.word)}</b>：${esc(top.meaning)}
+        </p>
+      </div>`;
+  }
+
   function renderSettings() {
     refreshStats();
     SETTINGS = db.getSettings();
@@ -1449,6 +1653,15 @@
                 </button>`).join('')}
             </div>
             <div class="tpl-editor" id="tpl-editor">${templateEditorHTML()}</div>
+          </div>
+        </section>
+
+        <section class="settings-group">
+          <h3 class="settings-group-title">学习诊断</h3>
+          <div class="settings-card">
+            <a class="data-action" href="#/diagnosis">
+              ${icon('i-target')}学习诊断<span>分层 · 优先词 · 计划</span>
+            </a>
           </div>
         </section>
 
@@ -1792,6 +2005,7 @@
     if (route === 'words') renderWords();
     else if (route === 'wrong') renderWrong();
     else if (route === 'search') renderSearch();
+    else if (route === 'diagnosis') renderDiagnosis();
     else {
       const chatRoot = document.getElementById('chat-root');
       if (chatRoot) chatRoot.innerHTML = '';

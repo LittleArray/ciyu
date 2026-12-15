@@ -13,3 +13,6 @@ android/local.properties
 android/capacitor-cordova-android-plugins/build/
 desktop/build/
 desktop/desktop
+
+# Go 测试二进制
+core/*.test
