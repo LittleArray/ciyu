@@ -268,8 +268,8 @@
     db.getLearningSummary()
       .then((summary) => {
         WEEK = summary.week || [];
-        /* 数据晚到时只补充，不把已收起的面板重新插回来 */
-        if (route !== 'words' || ui.locked || SESSION.index !== 0) return;
+        /* 面板常驻，数据晚到时直接补上 */
+        if (route !== 'words') return;
         const slot = document.getElementById('day-progress-slot');
         if (slot) slot.innerHTML = dayProgressHTML();
       })
@@ -500,23 +500,19 @@
        not the position it was answered from */
     const shownIndex = Math.min(SESSION.index, total - 1);
     const shownDone = ui.locked ? Math.min(total, shownIndex + 1) : done;
-    /* 进度面板只在本轮第一个词、尚未作答时出现：开始答题后空间留给单词 */
-    const isRoundStart = SESSION.index === 0 && !ui.locked;
 
-    /* 本轮进度只有一个出口：轮次起点用面板（今日/连续/掌握/错词/近7天），
-       开始答题后收成标题行里的一行文字。标题行不再挂圆环——它与面板里的
-       「今日完成」是同一个数，并排出现就是同一句话写两遍。 */
-    const roundZero = shownDone === 0;
+    /* 本轮进度只有一个出口：页面里的进度面板（今日/连续/掌握/错词/近7天）。
+       标题行不再挂圆环——它与面板里的「今日完成」是同一个数。 */
     view.innerHTML = `
       <div class="page-head page-head--session">
         <div class="page-head-copy">
-          <div class="eyebrow">${icon('i-target')}${isRoundStart || roundZero ? '标准自测' : `本轮 ${shownDone} / ${total}`}</div>
+          <div class="eyebrow">${icon('i-target')}标准自测</div>
           <h2>今天的单词</h2>
           <p class="page-sub">${ui.locked ? '答案已给出，确认后进入下一个' : reverse ? '先回忆英文拼写，再选择正确答案' : '先自评是否认识，再选择正确释义'}</p>
         </div>
       </div>
 
-      <div id="day-progress-slot">${isRoundStart ? dayProgressHTML() : ''}</div>
+      <div id="day-progress-slot">${dayProgressHTML()}</div>
 
       <article class="study-card" id="study-card">
         <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
@@ -673,7 +669,7 @@
                          <b class="option-source" lang="en">${esc(option.word || '')}</b>
                          <span class="option-meaning">${esc(option.meaning || option.text || '')}</span>
                        </span>`
-                    : `<span ${reverse ? 'lang="en"' : ''}>${esc(option.text)}</span>`}
+                    : `<span class="option-text" ${reverse ? 'lang="en"' : ''}>${esc(option.text)}</span>`}
                   ${mark}
                 </button>`;
             })

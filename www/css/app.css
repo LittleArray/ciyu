@@ -895,8 +895,8 @@ html[data-theme="dark"] .ambient {
 
 .options {
   display: grid;
-  gap: 8px;
-  margin-top: 12px;
+  gap: 10px;
+  margin-top: 14px;
 }
 
 .option {
@@ -904,15 +904,15 @@ html[data-theme="dark"] .ambient {
   align-items: center;
   gap: 12px;
   width: 100%;
-  min-height: 54px;
-  padding: 8px 13px 8px 9px;
+  min-height: 64px;
+  padding: 14px 18px;
   text-align: left;
   border: 1.5px solid var(--md-outline-variant);
-  border-radius: 18px;
+  border-radius: 20px;
   background: var(--md-surface-container-lowest);
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 560;
-  line-height: 1.4;
+  line-height: 1.45;
   transition: border-color 0.18s, background-color 0.18s, transform 0.16s;
 }
 
@@ -1950,8 +1950,9 @@ html[data-theme="dark"] .ambient {
 
 .setting-row--slider .range-value {
   margin-left: 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
+  font-variant-numeric: tabular-nums;
 }
 
 /* collapsible endpoint form: the page stays short until it is needed */
@@ -2393,9 +2394,10 @@ html[data-theme="dark"] .ambient {
 .range-value {
   min-width: 38px;
   text-align: center;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   padding: 5px 0;
   border-radius: 8px;
   background: var(--md-surface-container);
@@ -2705,6 +2707,19 @@ dialog.md-dialog .btn--danger {
 
   .settings-card--wide {
     grid-column: 1 / -1;
+  }
+}
+
+/* 矮屏：四个选项 + 卡片头会超出可视区，略收内边距但保持大字号 */
+@media (max-height: 760px) {
+  .option {
+    min-height: 58px;
+    padding: 11px 16px;
+  }
+
+  .options {
+    gap: 8px;
+    margin-top: 12px;
   }
 }
 
@@ -4324,30 +4339,61 @@ html.is-keyboard-open .navbar { display: none; }
 html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 8px); }
 html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
 
-/* Translation inside the selectable option after answering */
+/* ---------------------------------------------------------- option text -- */
+/* 选项里的文字分三种，字体语义必须显式写死，不能靠继承：
+   1. 作答前的选项正文（.option-text）——中英双向都要可读
+   2. 作答后：英文原词（.option-source）——等宽，便于字母对齐辨认
+   3. 作答后：中文释义（.option-meaning）——无衬线正文体
+   原先 .option-meaning 用了未定义的 var(--font-body)，会回落到浏览器默认字族。 */
+
 .option-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 2px;
+  gap: 3px;
   min-width: 0;
   flex: 1;
 }
-.option-source {
-  color: var(--md-on-surface);
+
+/* 作答前的选项正文：真题选项以中文释义为主，统一走正文字族 */
+.option-text {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 560;
+  line-height: 1.45;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+/* 中→英题型作答前，选项是英文原词 */
+.option--word .option-text {
   font-family: var(--font-mono);
-  font-size: 13.5px;
+  font-size: 15.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* 作答后：英文原词 */
+.option-source {
+  font-family: var(--font-mono);
+  font-size: 15px;
   font-weight: 750;
   line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--md-on-surface);
   overflow-wrap: anywhere;
 }
+
+/* 作答后：中文释义 */
 .option-meaning {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0;
   color: var(--md-on-surface-variant);
-  font-family: var(--font-body);
-  font-size: 13px;
-  line-height: 1.45;
   overflow-wrap: anywhere;
 }
+
 .option.is-correct .option-source { color: var(--md-on-success-container); }
 .option.is-wrong .option-source { color: var(--md-on-error-container); }
-.option--word .option-meaning { font-family: var(--font-body); }

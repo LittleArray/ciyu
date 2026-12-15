@@ -67,11 +67,13 @@
   --radius-2xl: 36px;
   --radius-full: 999px;
 
-  --font-sans: "CET Mono", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC",
-    "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
-  --font-display: "CET Mono", "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC",
-    system-ui, sans-serif;
-  --font-mono: "CET Mono", "Noto Sans Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+  /* 正文一律走系统默认字族：中文在各自平台由系统挑选最合适的字形。
+     只有英文单词/音标/代码等需要字母对齐的地方才用等宽。 */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC",
+    "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Mono", "Roboto Mono",
+    "DejaVu Sans Mono", Menlo, Consolas, monospace;
 
   --page-max: 680px;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
