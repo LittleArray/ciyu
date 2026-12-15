@@ -539,6 +539,27 @@
     };
   }
 
+  /* 每轮取词前先问诊断要配额（S4/S5）。诊断失败不影响取词，回退到 40% 规则。 */
+  async function planQuotas(snapshot, goal) {
+    if (!window.CET4 || !window.CET4.diagnosis || !window.CET4.diagnosis.hasCore()) return {};
+    try {
+      const words = snapshot.words || [];
+      const report = await window.CET4.diagnosis.run({
+        words,
+        progress: snapshot.progress || [],
+        wrong: snapshot.wrong || [],
+        goal,
+        now: Date.now()
+      });
+      const plan = report && report.plan;
+      if (!plan) return {};
+      return { reviewQuota: Number(plan.dailyReview) || 0, newQuota: Number(plan.dailyNew) || 0 };
+    } catch (error) {
+      console.warn('[cet4] 诊断配额不可用，回退默认比例', error);
+      return {};
+    }
+  }
+
   async function buildSession(goal) {
     /*
      * Memory scheduling (exam-sprint policy):
@@ -556,12 +577,16 @@
     if (window.CiyuCoreClient) {
       try {
         const snapshot = await schedulerSnapshot();
+        /* goal 可能省略：与 core 一致，缺省按每日目标 20 计算 */
+        const roundGoal = Number(goal) > 0 ? Number(goal) : Number(getSettings().dailyGoal) || 20;
+        const quotas = await planQuotas(snapshot, roundGoal);
         const plan = await window.CiyuCoreClient.selectSession({
           ...snapshot,
-          goal,
+          goal: roundGoal,
           now: Date.now(),
           today: todayKey(),
-          seed: Date.now()
+          seed: Date.now(),
+          ...quotas
         });
         if (plan && plan.ids && plan.ids.length) {
           const session = {

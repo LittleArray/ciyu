@@ -50,6 +50,11 @@ type SelectRequest struct {
 	Now      int64      `json:"now"`
 	Today    string     `json:"today"`
 	Seed     int64      `json:"seed"`
+
+	// ReviewQuota / NewQuota 由诊断（core/diagnose.go planFor）给出。
+	// 为 0 时按旧的 40% 固定比例回退，保证老调用方行为不变。
+	ReviewQuota int `json:"reviewQuota,omitempty"`
+	NewQuota    int `json:"newQuota,omitempty"`
 }
 
 // Session is the selected word IDs for one round.
@@ -58,6 +63,9 @@ type Session struct {
 	ReviewCount int      `json:"reviewCount"`
 	NewCount    int      `json:"newCount"`
 	Goal        int      `json:"goal"`
+	// ReviewQuota / NewQuota 是本轮实际采用的配额，便于前端说明取词依据。
+	ReviewQuota int `json:"reviewQuota"`
+	NewQuota    int `json:"newQuota"`
 }
 
 // AnswerRequest updates one word.

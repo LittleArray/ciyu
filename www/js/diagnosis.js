@@ -24,9 +24,27 @@
     return Boolean(window.CiyuCoreClient && typeof window.CiyuCoreClient.diagnose === 'function');
   }
 
-  /* progress 行来自 SQLite（snake_case），core 用 camelCase。
-     lastResult 仅供诊断使用，Answer 不会回写它。 */
+  /* progress 行可能来自 SQLite（snake_case）或调度快照（camelCase）。
+     core 用 camelCase；lastResult 仅供诊断使用，Answer 不会回写它。 */
   function toCoreProgress(row) {
+    /* 已经是 core 形状（快照直传）时原样返回，避免二次映射把字段抹掉 */
+    if (row && row.wordId !== undefined) {
+      return {
+        wordId: row.wordId,
+        seenCount: Number(row.seenCount) || 0,
+        correctCount: Number(row.correctCount) || 0,
+        wrongCount: Number(row.wrongCount) || 0,
+        correctStreak: Number(row.correctStreak) || 0,
+        mastered: Boolean(row.mastered),
+        lastSeen: Number(row.lastSeen) || 0,
+        lastResult: row.lastResult || '',
+        stage: Number(row.stage) || 0,
+        intervalDays: Number(row.intervalDays) || 0,
+        dueAt: Number(row.dueAt) || 0,
+        dailyCount: Number(row.dailyCount) || 0,
+        dailyDay: row.dailyDay || ''
+      };
+    }
     return {
       wordId: row.word_id,
       seenCount: Number(row.seen_count) || 0,
@@ -45,6 +63,17 @@
   }
 
   function toCoreWrong(row) {
+    if (row && row.wordId !== undefined) {
+      return {
+        wordId: row.wordId,
+        wrongCount: Number(row.wrongCount) || 0,
+        correctStreak: Number(row.correctStreak) || 0,
+        mastered: Boolean(row.mastered),
+        selected: row.selected || '',
+        lastAt: Number(row.lastAt) || 0,
+        reinforcedDay: row.reinforcedDay || ''
+      };
+    }
     return {
       wordId: row.word_id,
       wrongCount: Number(row.wrong_count) || 0,
@@ -61,7 +90,7 @@
       id: word.id,
       word: word.word,
       pos: word.pos || '',
-      posLabel: word.pos_label || '',
+      posLabel: word.pos_label || word.posLabel || '',
       meaning: word.meaning || '',
       rank: Number(word.rank) || 0
     };

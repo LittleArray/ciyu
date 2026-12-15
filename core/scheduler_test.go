@@ -171,3 +171,85 @@ func TestEaseSlowsDownWeakWords(t *testing.T) {
 			int(math.Round(float64(Intervals[3])*1.5)), strongInterval)
 	}
 }
+
+func quotaWords(n int) []Word {
+	out := make([]Word, n)
+	for i := range out {
+		out[i] = Word{ID: "w" + itoa(i), Word: "w" + itoa(i), Meaning: "m", Rank: i + 1}
+	}
+	return out
+}
+
+// quotaDueProgress builds n already-due review rows.
+func quotaDueProgress(n int, now int64) []Progress {
+	out := make([]Progress, n)
+	for i := range out {
+		out[i] = Progress{
+			WordID: "w" + itoa(i), SeenCount: 2, CorrectCount: 2,
+			Stage: 2, IntervalDays: 2, DueAt: now - Day,
+		}
+	}
+	return out
+}
+
+// S4：不传配额时回退到旧的 40% 逻辑，老调用方行为不变。
+// 这里没有复习词可排，余量全部给新词，因此新词应占满一轮。
+func TestQuotaFallback(t *testing.T) {
+	s := Select(SelectRequest{Words: quotaWords(200), Goal: 20, Now: 1, Today: "d", Seed: 1})
+	if len(s.IDs) != 20 {
+		t.Fatalf("无复习词时应凑满 20 个新词，got %d", len(s.IDs))
+	}
+	if s.NewCount != 20 {
+		t.Fatalf("无复习词时应全部是新词，got %d", s.NewCount)
+	}
+}
+
+// S4/S5：诊断给出的配额要真正约束取词，而不只是回显字段。
+func TestQuotaDrivesActualSelection(t *testing.T) {
+	now := int64(1_000_000)
+	words := quotaWords(100)
+	progress := quotaDueProgress(40, now)
+
+	low := Select(SelectRequest{Words: words, Progress: progress, Goal: 20, Now: now, Today: "d",
+		Seed: 1, ReviewQuota: 5, NewQuota: 15})
+	if low.ReviewCount > 5 {
+		t.Fatalf("复习配额 5 时实际复习了 %d 个", low.ReviewCount)
+	}
+	if low.NewCount > 15 {
+		t.Fatalf("新词配额 15 时实际学了 %d 个", low.NewCount)
+	}
+
+	high := Select(SelectRequest{Words: words, Progress: progress, Goal: 20, Now: now, Today: "d",
+		Seed: 1, ReviewQuota: 14, NewQuota: 6})
+	if high.ReviewCount <= low.ReviewCount {
+		t.Fatalf("高复习配额应取更多复习词：low=%d high=%d", low.ReviewCount, high.ReviewCount)
+	}
+	if high.NewCount > 6 {
+		t.Fatalf("新词配额 6 时实际学了 %d 个", high.NewCount)
+	}
+}
+
+// 配额加起来超过 goal 时不得超出本轮长度。
+func TestQuotaClampedToGoal(t *testing.T) {
+	now := int64(1_000_000)
+	s := Select(SelectRequest{Words: quotaWords(200), Progress: quotaDueProgress(50, now),
+		Goal: 10, Now: now, Today: "d", Seed: 1, ReviewQuota: 50, NewQuota: 50})
+	if len(s.IDs) != 10 {
+		t.Fatalf("本轮应正好 10 个，got %d", len(s.IDs))
+	}
+}
+
+// 新词不够时，余量应回到复习，而不是让本轮变短。
+func TestQuotaSpareGoesToReview(t *testing.T) {
+	now := int64(1_000_000)
+	words := quotaWords(10)              // 只有 10 个词
+	progress := quotaDueProgress(8, now) // 其中 8 个已学，仅 2 个新词
+	s := Select(SelectRequest{Words: words, Progress: progress, Goal: 10, Now: now, Today: "d",
+		Seed: 1, ReviewQuota: 3, NewQuota: 7})
+	if len(s.IDs) != 10 {
+		t.Fatalf("应凑满 10 个，got %d", len(s.IDs))
+	}
+	if s.NewCount > 2 {
+		t.Fatalf("新词最多 2 个，got %d", s.NewCount)
+	}
+}

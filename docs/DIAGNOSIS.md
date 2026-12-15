@@ -114,8 +114,9 @@ layerBonus: A=+3.0  B=+2.0  C=+0.5  D=+1.0  F=0  E=0
 
 ## 6. 调度算法
 
-> **当前状态**：S1–S3 已落到 `core/scheduler.go` 的 `Answer`，S4–S5 在
-> `core/diagnose.go` 的 `planFor` 里给出建议配额，尚未自动应用到取词。
+> **当前状态**：S1–S5 全部生效。S1–S3 在 `core/scheduler.go` 的 `Answer`；
+> S4–S5 由 `core/diagnose.go` 的 `planFor` 产出配额，经 `SelectRequest.ReviewQuota / NewQuota`
+> 传给 `Select` 约束每轮取词。
 
 
 
@@ -134,14 +135,29 @@ layerBonus: A=+3.0  B=+2.0  C=+0.5  D=+1.0  F=0  E=0
 | **S1** | 已实现 | 首次答对不直接进 1 天档 | 作答前 `seen == 0` 时 `due_at = now + 12h`（`FirstCorrectDelay`），通过后第二次答对才进常规档位 |
 | **S2** | 已实现 | 间隔按词难度自适应 | `interval = round(Intervals[stage-1] × ease)`，`ease = clamp(0.6, 1.5, 0.5 + acc)`；`acc` 取**作答前**的历史正确率，`seen < 3` 时不采信、保持 1.0 |
 | **S3** | 已实现 | 假掌握不生成 | `wrong_count >= 3` 的词须作答前已连对 3 次（即总共连对 4 次）才置为已掌握 |
-| **S4** | 仅建议 | 复习配额动态 | `reviewQuota = clamp(goal×0.4, ceil(dueCount×0.1), goal×0.7)`，在诊断页展示 |
-| **S5** | 仅建议 | 新词配额随积压下降 | `dueCount > 200` 时新词配额减半，在诊断页展示 |
+| **S4** | 已实现 | 复习配额动态 | `reviewQuota = clamp(goal×0.4, ceil(dueCount×0.1), goal×0.7)`；每轮取词前由 `planQuotas()` 现算并传给 `Select` |
+| **S5** | 已实现 | 新词配额随积压下降 | `dueCount > 200` 时新词配额减半；配额未传时 `Select` 回退旧的 40% 比例 |
 
 实现位置：`core/scheduler.go` 的 `scaledInterval()`（S2）、`deservesMastery()`（S3）、
 `Answer()` 内的首次分支（S1）。三者都有对应单测：`TestFirstCorrectSchedule`、
 `TestEaseSlowsDownWeakWords`、`TestMasteryGuardForMissedWords`、`TestMasteryForCleanWords`。
 
-### 6.3 数据迁移
+### 6.3 配额如何影响取词
+
+`Select` 的配额语义：
+
+1. `ReviewQuota` / `NewQuota` 未传（都为 0）→ 沿用旧的 40% 固定比例，老调用方行为不变。
+2. 传入时按 `goal` 夹取；两段之和不足一轮时，**余量给复习**，积压时优先消化旧词。
+3. 复习池或新词池不够时，把剩余额度让给另一段，保证本轮仍凑满 `goal`。
+4. 返回的 `Session.reviewQuota / newQuota` 是**实际分配**，不是请求值。
+
+前端链路：`db.buildSession()` → `planQuotas()` 调 `diagnosis.run()` 取 `plan.dailyReview / plan.dailyNew`
+→ 作为 `reviewQuota / newQuota` 传给 `selectSession`。诊断失败时自动回退，不影响取词。
+
+用真实数据（1,842 词到期、积压状态）实测：诊断建议 14 复习 / 3 新词，
+实际取出 17 复习 + 3 新词（新词池有限，余量回到复习）。
+
+### 6.4 数据迁移
 
 S1、S2 改变已有词的间隔，因此 `dataVersion` 从 5 升到 6：
 

@@ -68,8 +68,17 @@ func Select(req SelectRequest) Session {
 		words[w.ID] = w
 	}
 
+	// S4 / S5：优先采用诊断给出的配额；未提供时回退到固定 40%，保持兼容。
 	reviewQuota := int(math.Round(float64(req.Goal) * 0.4))
 	newQuota := req.Goal - reviewQuota
+	if req.ReviewQuota > 0 || req.NewQuota > 0 {
+		reviewQuota = clampInt(req.ReviewQuota, 0, req.Goal)
+		newQuota = clampInt(req.NewQuota, 0, req.Goal-reviewQuota)
+		// 两段加起来不足一轮时，把余量让给复习：积压时优先消化旧词。
+		if spare := req.Goal - reviewQuota - newQuota; spare > 0 {
+			reviewQuota += spare
+		}
+	}
 	masteredQuota := int(math.Round(float64(req.Goal) * 0.1))
 	ids := make([]string, 0, req.Goal)
 	seen := make(map[string]bool)
@@ -270,7 +279,16 @@ func Select(req SelectRequest) Session {
 			reviewCount++
 		}
 	}
-	return Session{IDs: ids, ReviewCount: reviewCount, NewCount: len(ids) - reviewCount, Goal: req.Goal}
+	// 回报实际采用的配额：复习不足时新词会吃掉余量，这里反映真实分配。
+	actualNew := len(ids) - reviewCount
+	return Session{
+		IDs:         ids,
+		ReviewCount: reviewCount,
+		NewCount:    actualNew,
+		Goal:        req.Goal,
+		ReviewQuota: len(ids) - actualNew,
+		NewQuota:    actualNew,
+	}
 }
 
 // Answer applies one correct/wrong answer and returns the records to persist.
@@ -420,6 +438,16 @@ func deservesMastery(stage int, previous Progress) bool {
 	// previous.Streak 是作答前的连对次数；本次答对后变为 Streak+1，
 	// 因此这里要求作答前已连对 3 次，即总共连对 4 次。
 	return previous.Streak >= 3
+}
+
+func clampInt(v, lo, hi int) int {
+	if v < lo {
+		return lo
+	}
+	if v > hi {
+		return hi
+	}
+	return v
 }
 
 func min(a, b int) int {
