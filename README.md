@@ -57,9 +57,9 @@
 
 ## 界面
 
-| 搜搜 | 键盘适配 |
+| 搜搜对话 | 候选问题 |
 | --- | --- |
-| ![搜搜](docs/screenshots/feature-search.png) | ![键盘适配](docs/screenshots/feature-search-ime.png) |
+| ![搜搜对话](docs/screenshots/feature-search.png) | ![候选问题](docs/screenshots/feature-search-suggestions.png) |
 
 | 答题反馈与选项释义 |
 | --- |
