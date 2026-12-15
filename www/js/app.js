@@ -448,7 +448,7 @@
       });
       view.innerHTML = `
         <div class="boot-screen">
-          <div class="boot-mark">Aa</div>
+          <div class="boot-mark">屿</div>
           <h2>正在准备本轮</h2>
           <p>Go core 正在挑选单词</p>
           <div class="boot-bar"><span></span></div>
