@@ -6,6 +6,7 @@
 
   const db = CET4.db;
   const llm = CET4.llm;
+  const prompts = CET4.prompts;
   const view = document.getElementById('view');
   const bottomNav = document.getElementById('bottom-nav');
   const railNav = document.getElementById('rail-nav');
@@ -59,7 +60,9 @@
     chatInput: '',
     chatSheetOpen: false,
     chatLoading: false,
-    chatError: ''
+    chatError: '',
+    tplKind: 'semantics',
+    tplPreview: false
   };
 
   /* --------------------------------------------------------------- helpers -- */
@@ -403,7 +406,7 @@
           <div class="phonetic-row">
             <div class="phonetic-pair">
               ${word.phonetic_us ? `<span class="phonetic" lang="en">${esc(word.phonetic_us)}</span>` : ''}
-              ${word.phonetic_uk && word.phonetic_uk !== word.phonetic_us ? `<span class="phonetic" lang="en">UK ${esc(word.phonetic_uk)}</span>` : ''}
+              ${word.phonetic_uk && word.phonetic_uk !== word.phonetic_us ? `<span class="phonetic" lang="en">${esc(word.phonetic_uk)}</span>` : ''}
             </div>
             <button class="mini-sound" type="button" data-action="speak" aria-label="朗读 ${esc(word.word)}">
               ${icon('i-volume')}
@@ -738,7 +741,7 @@
     const phoneticPair = `
       <div class="phonetic-pair">
         ${word.phonetic_us ? `<span class="phonetic" lang="en">${esc(word.phonetic_us)}</span>` : ''}
-        ${word.phonetic_uk && word.phonetic_uk !== word.phonetic_us ? `<span class="phonetic" lang="en">UK ${esc(word.phonetic_uk)}</span>` : ''}
+        ${word.phonetic_uk && word.phonetic_uk !== word.phonetic_us ? `<span class="phonetic" lang="en">${esc(word.phonetic_uk)}</span>` : ''}
       </div>`;
     return `
       <div class="reveal">
@@ -972,10 +975,6 @@
     </button>`;
   }
 
-  function filterChip(value, label, count) {
-    return `<button class="filter-chip" type="button" data-action="wrong-filter" data-filter="${value}" aria-pressed="${ui.wrongFilter === value}">${label} ${count}</button>`;
-  }
-
   function advancedFilterCount() {
     return (ui.wrongPos !== 'all' ? 1 : 0) + (ui.wrongErrors !== 'all' ? 1 : 0);
   }
@@ -1038,7 +1037,7 @@
                   <span>${icon('i-database')}难度 ${entry.difficulty || '—'}</span>
                   <span>${icon('i-database')}词频 ${Number(entry.frequency || 0).toFixed(2)}</span>
                   <span>${icon('i-book')}${entry.sources || 1} 本词书</span>
-                  ${entry.phonetic_uk && entry.phonetic_uk !== entry.phonetic_us ? `<span lang="en">UK ${esc(entry.phonetic_uk)}</span>` : ''}
+                  ${entry.phonetic_uk && entry.phonetic_uk !== entry.phonetic_us ? `<span lang="en">${esc(entry.phonetic_uk)}</span>` : ''}
                 </div>
                 <details class="full-meaning" style="margin-top:10px">
                   <summary>完整释义</summary>
@@ -1235,9 +1234,77 @@
   }
 
   /* ---------------------------------------------------------- settings page -- */
+  /* ------------------------------------------------- 搜搜模板编辑 (设置页) -- */
+  function currentOverrides() {
+    return (SETTINGS && SETTINGS.promptOverrides) || {};
+  }
+
+  function hasOverride(kind) {
+    const lines = currentOverrides()[kind];
+    return Array.isArray(lines) && lines.length > 0;
+  }
+
+  function templateEditorHTML() {
+    const kind = ui.tplKind;
+    const definition = prompts.definitionFor(kind);
+    const overrides = currentOverrides();
+    const body = hasOverride(kind) ? overrides[kind] : definition.body;
+    const isCustom = hasOverride(kind);
+
+    return `
+      <div class="tpl-editor-head">
+        <b>${esc(definition.label)}</b>
+        <span>${isCustom ? '已自定义' : '使用内置模板'}</span>
+      </div>
+
+      <div class="tpl-contract">
+        <span class="tpl-contract-label">固定小节</span>
+        ${definition.sections
+          .map((line) => `<code>${esc(line.replace(/^#+\s*/, ''))}</code>`)
+          .join('')}
+      </div>
+
+      ${ui.tplPreview
+        ? `<pre class="tpl-preview">${esc(prompts.previewSystemPrompt(kind))}</pre>`
+        : `
+        <label class="field tpl-field">
+          <textarea id="tpl-body" rows="9" spellcheck="false" placeholder="每行一条小节说明，例如：「### 义项」：按频率列 1–3 条…">${esc(body.join('\n'))}</textarea>
+          <span>模板正文</span>
+        </label>
+        <p class="field-note">一行对应一个说明条目，顺序即输出顺序。留空并保存等于恢复内置模板。</p>`}
+
+      <div class="tpl-actions">
+        <button class="btn btn--text" type="button" data-action="tpl-preview">
+          ${icon(ui.tplPreview ? 'i-pencil' : 'i-eye')}${ui.tplPreview ? '编辑' : '预览完整提示词'}
+        </button>
+        <button class="btn btn--outlined" type="button" data-action="tpl-reset" ${isCustom ? '' : 'disabled'}>恢复默认</button>
+        <button class="btn btn--filled" type="button" data-action="tpl-save" data-kind="${esc(kind)}">${icon('i-check')}保存模板</button>
+      </div>`;
+  }
+
+  function refreshTemplateEditor() {
+    const host = document.getElementById('tpl-editor');
+    if (host) host.innerHTML = templateEditorHTML();
+  }
+
+  function saveTemplateBody(kind, text) {
+    const lines = String(text || '')
+      .split('\n')
+      .map((line) => line.trim())
+      .filter(Boolean);
+    const overrides = { ...currentOverrides() };
+    if (lines.length) overrides[kind] = lines;
+    else delete overrides[kind];
+    SETTINGS = db.saveSettings({ promptOverrides: overrides });
+    prompts.setOverrides(SETTINGS.promptOverrides);
+    return lines.length > 0;
+  }
+
   function renderSettings() {
     refreshStats();
     SETTINGS = db.getSettings();
+    /* 设置页渲染前同步覆盖，保证编辑器与运行时用的是同一份数据 */
+    prompts.setOverrides(SETTINGS.promptOverrides);
     const configured = llm.isConfigured(SETTINGS);
     const endpoint = configured ? llm.chatUrl(SETTINGS.baseUrl) : '未配置';
 
@@ -1344,12 +1411,44 @@
                   ${switchHTML('jsonMode', SETTINGS.jsonMode, 'JSON 模式')}
                 </div>
 
+                <details class="prompt-details">
+                  <summary>提示词模板</summary>
+                  <label class="field">
+                    <textarea id="set-prompt" rows="9" placeholder=" " spellcheck="false">${esc(SETTINGS.prompt)}</textarea>
+                    <span>模板内容</span>
+                  </label>
+                  <p class="field-note">
+                    留空则使用内置模板。占位符：<code>{word}</code> <code>{phonetic}</code> <code>{pos}</code> <code>{meaning}</code>。
+                    模板必须要求模型输出 <code>JSON</code>，否则构词解析无法解析。
+                  </p>
+                </details>
+
                 <div class="form-actions">
                   <button class="btn btn--outlined" type="button" data-action="test-ai">${icon('i-zap')}测试连接</button>
                   <button class="btn btn--filled" type="button" data-action="save-ai">${icon('i-check')}保存配置</button>
                 </div>
               </div>
             </details>
+          </div>
+        </section>
+
+        <section class="settings-group">
+          <h3 class="settings-group-title">搜搜提示词</h3>
+          <div class="settings-card">
+            <div class="setting-row">
+              <div class="setting-row-copy">
+                <b>按类别改写模板</b>
+                <span>只改本次模板；输出规范与事实边界全局统一，不受影响</span>
+              </div>
+            </div>
+            <div class="tpl-picker" role="tablist" aria-label="模板类别">
+              ${prompts.kindList().map((k) => `
+                <button class="tpl-chip ${ui.tplKind === k.id ? 'is-active' : ''}" type="button" role="tab"
+                  aria-selected="${ui.tplKind === k.id}" data-action="tpl-select" data-kind="${esc(k.id)}">
+                  ${esc(k.label)}${hasOverride(k.id) ? '<i class="tpl-dot" aria-hidden="true"></i>' : ''}
+                </button>`).join('')}
+            </div>
+            <div class="tpl-editor" id="tpl-editor">${templateEditorHTML()}</div>
           </div>
         </section>
 
@@ -1433,18 +1532,21 @@
     const model = document.getElementById('set-model').value.trim();
     const temperature = Number(document.getElementById('set-temp').value);
     const jsonMode = document.getElementById('toggle-jsonMode').checked;
+    const promptEl = document.getElementById('set-prompt');
+    const prompt = promptEl ? promptEl.value.trim() : SETTINGS.prompt;
 
     if (baseUrl && !/^https?:\/\//i.test(baseUrl)) {
       throw new Error('Base URL 需要以 http:// 或 https:// 开头');
     }
-    /* 提示词模板不在界面里：清空模型时回落到旧值，保留数据库中的现值 */
     return {
       ...SETTINGS,
       baseUrl,
       apiKey,
       model: model || SETTINGS.model,
       temperature: Number.isFinite(temperature) ? temperature : 0.4,
-      jsonMode
+      jsonMode,
+      /* 留空即清空自定义模板，运行时回落到 llm.js 的 FALLBACK_PROMPT */
+      prompt
     };
   }
 
@@ -1700,17 +1802,15 @@
 
 
   /* ---------------------------------------------------------------- search -- */
+  /* 选项列表来自模板模块，文案只在 prompts.js 维护；
+     这里的 prompt 字段仅为兼容旧调用保留，请求组装已统一走 sendChat(q, id)。 */
   function chatSuggestions(query) {
     const q = String(query || '').trim();
     if (!q) return [];
-    return [
-      { id: 'semantics', label: '语义', hint: '义项 · 考点', prompt: `请解释「${q}」的语义、常见义项和 CET-4 考点。` },
-      { id: 'grammar', label: '语法', hint: '词性 · 句型', prompt: `请说明「${q}」的词性、语法结构和常见句型。` },
-      { id: 'collocation', label: '搭配', hint: '短语 · 固定搭配', prompt: `请列出「${q}」的常见搭配、固定短语，并给例句。` },
-      { id: 'sentence', label: '组合句子', hint: '造句 · 翻译', prompt: `请用「${q}」造 3 个 CET-4 水平的句子，并附中文翻译。` },
-      { id: 'roots', label: '词根词缀', hint: '构词 · 记忆', prompt: `请拆解「${q}」的词根词缀，并给出记忆方法。` },
-      { id: 'confusable', label: '易混词', hint: '辨析 · 对比', prompt: `请辨析「${q}」的易混词，说明区别和用法。` }
-    ];
+    return prompts.kindList().filter((kind) => kind.id !== 'freeform').map((kind) => ({
+      ...kind,
+      prompt: prompts.requestFor(q, kind.id)?.messages[1].content || q
+    }));
   }
 
   function chatContext(query) {
@@ -1726,14 +1826,181 @@
     };
   }
 
+    /* ------------------------------------------------------------ markdown -- */
+    /* 搜搜的模型回复按 Markdown 渲染。安全前提：所有文本先走 esc()，只输出白名单标签。
+       链接不做解析：不产生 <a>、不可跳转，[文字](url) 只保留文字。 */
+
+
+  /* 代码片段：内容已在 parseInline 之前被替换为占位符 */
+  function inline(text) {
+    let out = esc(text);
+
+    // 行内代码 `x`
+    out = out.replace(/`([^`\n]+)`/g, (_, code) => `<code>${code}</code>`);
+
+    // 粗体 **x** / __x__
+    out = out.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
+    out = out.replace(/(^|[^\w])__([^_\n]+)__(?!\w)/g, '$1<strong>$2</strong>');
+
+    // 斜体 *x* / _x_（不与粗体冲突）
+    out = out.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>');
+    out = out.replace(/(^|[^\w])_([^_\n]+)_(?!\w)/g, '$1<em>$2</em>');
+
+    // 删除线 ~~x~~
+    out = out.replace(/~~([^~\n]+)~~/g, '<del>$1</del>');
+
+    /* 链接不做解析：离线词典应用里跳转没有意义，且外链会把用户带离应用。
+       [文字](url) 只保留文字，丢掉地址；裸链接保留为普通文本。 */
+    out = out.replace(/\[([^\]\n]+)\]\((?:[^()\s]|\([^()\s]*\))*\)/g, '$1');
+
+    return out;
+  }
+
+  function splitRow(line) {
+    return line.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map((c) => c.trim());
+  }
+
+  function isDelimiterRow(line) {
+    return /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(line);
+  }
+
+  function renderMarkdown(src) {
+    const lines = String(src || '').replace(/\r\n?/g, '\n').split('\n');
+    const out = [];
+    let i = 0;
+
+    const flushParagraph = (buf) => {
+      if (!buf.length) return;
+      out.push(`<p>${buf.map(inline).join('<br>')}</p>`);
+      buf.length = 0;
+    };
+    const para = [];
+
+    while (i < lines.length) {
+      const line = lines[i];
+
+      // 围栏代码块
+      const fence = line.match(/^\s*```(\w*)\s*$/);
+      if (fence) {
+        flushParagraph(para);
+        const lang = fence[1] || '';
+        const body = [];
+        i += 1;
+        while (i < lines.length && !/^\s*```\s*$/.test(lines[i])) {
+          body.push(lines[i]);
+          i += 1;
+        }
+        i += 1;
+        out.push(
+          `<pre class="md-pre"${lang ? ` data-lang="${esc(lang)}"` : ''}><code>${esc(body.join('\n'))}</code></pre>`
+        );
+        continue;
+      }
+
+      // 空行
+      if (!line.trim()) {
+        flushParagraph(para);
+        i += 1;
+        continue;
+      }
+
+      // 标题
+      const heading = line.match(/^(#{1,6})\s+(.*)$/);
+      if (heading) {
+        flushParagraph(para);
+        const level = Math.min(6, heading[1].length);
+        out.push(`<h${level} class="md-h">${inline(heading[2])}</h${level}>`);
+        i += 1;
+        continue;
+      }
+
+      // 分隔线
+      if (/^\s*([-*_])\s*\1\s*\1[\s\-*_]*$/.test(line)) {
+        flushParagraph(para);
+        out.push('<hr class="md-hr">');
+        i += 1;
+        continue;
+      }
+
+      // 引用
+      if (/^\s*>\s?/.test(line)) {
+        flushParagraph(para);
+        const inner = [];
+        while (i < lines.length && /^\s*>\s?/.test(lines[i])) {
+          inner.push(lines[i].replace(/^\s*>\s?/, ''));
+          i += 1;
+        }
+        out.push(`<blockquote class="md-quote">${renderMarkdown(inner.join('\n'))}</blockquote>`);
+        continue;
+      }
+
+      // 表格
+      if (line.includes('|') && i + 1 < lines.length && isDelimiterRow(lines[i + 1])) {
+        flushParagraph(para);
+        const head = splitRow(line);
+        i += 2;
+        const rows = [];
+        while (i < lines.length && lines[i].includes('|') && lines[i].trim()) {
+          rows.push(splitRow(lines[i]));
+          i += 1;
+        }
+        out.push(
+          '<div class="md-table-wrap"><table class="md-table"><thead><tr>' +
+            head.map((c) => `<th>${inline(c)}</th>`).join('') +
+            '</tr></thead><tbody>' +
+            rows
+              .map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`)
+              .join('') +
+            '</tbody></table></div>'
+        );
+        continue;
+      }
+
+      // 列表
+      const bullet = line.match(/^(\s*)([-*+])\s+(.*)$/);
+      const ordered = line.match(/^(\s*)(\d+)[.)]\s+(.*)$/);
+      if (bullet || ordered) {
+        flushParagraph(para);
+        const isOrdered = Boolean(ordered);
+        const items = [];
+        while (i < lines.length) {
+          const m = isOrdered
+            ? lines[i].match(/^(\s*)(\d+)[.)]\s+(.*)$/)
+            : lines[i].match(/^(\s*)([-*+])\s+(.*)$/);
+          if (!m) break;
+          items.push(m[3]);
+          i += 1;
+        }
+        const tag = isOrdered ? 'ol' : 'ul';
+        out.push(
+          `<${tag} class="md-list">${items.map((t) => `<li>${inline(t)}</li>`).join('')}</${tag}>`
+        );
+        continue;
+      }
+
+      para.push(line);
+      i += 1;
+    }
+
+    flushParagraph(para);
+    return out.join('');
+  }
+
+
   function chatBubbleHTML(message) {
     const user = message.role === 'user';
-    const text = String(message.text || '').replace(/\n/g, '<br>');
+    /* 用户输入按纯文本，模型回复按 Markdown */
+    const body = user
+      ? escapedLines(message.text)
+      : `<div class="md">${renderMarkdown(message.text)}</div>`;
     return `
       <div class="chat-bubble ${user ? 'chat-bubble--user' : 'chat-bubble--assistant'}">
-        ${user ? '' : `<span class="chat-avatar">${icon('i-sparkles')}</span>`}
-        <div class="chat-bubble-body">${text}</div>
+        <div class="chat-bubble-body">${body}</div>
       </div>`;
+  }
+
+  function escapedLines(text) {
+    return String(text || '').replace(/\n/g, '<br>');
   }
 
   function syncChatViewport() {
@@ -1850,7 +2117,7 @@
         <div class="chat-thread" id="chat-thread">
           ${ui.chatMessages.map(chatBubbleHTML).join('')}
           ${firstRun ? chatStartersHTML() : ''}
-          ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing"><span class="chat-avatar">${icon('i-sparkles')}</span><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
+          ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing"><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
         </div>
         <form class="chat-composer" id="chat-form">
           <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="输入单词 / 中文释义 / 问题…" autocomplete="off" enterkeyhint="send" />
@@ -1879,11 +2146,19 @@
     scrollChatToEnd();
   }
 
-  async function sendChat(promptText, queryOverride) {
+  /* 搜搜请求只在这里组装：模板与系统提示词来自 CET4.prompts。
+     kind 为 null 时按自由输入处理（命中词库走语义模板，否则走自由提问模板）。 */
+  async function sendChat(queryOverride, kind) {
     const query = String(queryOverride == null ? ui.chatInput : queryOverride).trim();
     if (!query || ui.chatLoading) return;
-    const prompt = String(promptText || `请解释「${query}」的语义、常见义项和 CET-4 考点。`).trim();
-    ui.chatMessages.push({ role: 'user', text: prompt });
+    const context = chatContext(query);
+    const request = kind
+      ? prompts.requestFor(query, kind, { words: context.words, userText: query })
+      : prompts.requestForFreeform(query, { words: context.words });
+    if (!request) return;
+
+    /* 气泡只显示用户自己的话，模板正文不进入可见历史 */
+    ui.chatMessages.push({ role: 'user', text: request.userText });
     ui.chatInput = '';
     ui.chatSheetOpen = false;
     ui.chatLoading = true;
@@ -1900,19 +2175,8 @@
       return;
     }
 
-    const context = chatContext(query);
-    const messages = [
-      {
-        role: 'system',
-        content: '你是“词屿”的 CET-4 英语词汇助教。用简体中文回答，结合给出的词库信息；不确定时明确说明。回答要具体、简洁，优先给可记忆的用法和例句。'
-      },
-      ...ui.chatMessages.slice(-8).map((message) => ({ role: message.role, content: message.text }))
-    ];
-    const last = messages[messages.length - 1];
-    last.content += `\n\n【词库信息】\n${context.text}`;
-
     try {
-      const reply = await llm.chat(messages, SETTINGS);
+      const reply = await llm.chat(request.messages, SETTINGS);
       ui.chatMessages.push({ role: 'assistant', text: reply || '模型没有返回内容，请换一种问法。' });
     } catch (error) {
       ui.chatError = error.message || '生成失败';
@@ -2033,6 +2297,45 @@
         applyTheme();
         syncThemeControls();
         toast(next === 'dark' ? '已切换到深色模式' : '已切换到浅色模式');
+        break;
+      }
+      case 'tpl-select': {
+        const kind = actionEl.dataset.kind;
+        if (!kind || !prompts.KINDS[kind]) return;
+        ui.tplKind = kind;
+        ui.tplPreview = false;
+        renderSettings();
+        const host = document.getElementById('tpl-editor');
+        if (host) host.scrollIntoView({ block: 'nearest' });
+        break;
+      }
+      case 'tpl-preview': {
+        const text = document.getElementById('tpl-body');
+        /* 从编辑切到预览时先把当前输入落到状态里，避免预览与所见不符 */
+        if (!ui.tplPreview && text) ui.tplPending = text.value;
+        ui.tplPreview = !ui.tplPreview;
+        refreshTemplateEditor();
+        break;
+      }
+      case 'tpl-reset': {
+        const overrides = { ...currentOverrides() };
+        delete overrides[ui.tplKind];
+        SETTINGS = db.saveSettings({ promptOverrides: overrides });
+        prompts.setOverrides(SETTINGS.promptOverrides);
+        ui.tplPreview = false;
+        refreshTemplateEditor();
+        toast('已恢复内置模板');
+        break;
+      }
+      case 'tpl-save': {
+        const kind = actionEl.dataset.kind || ui.tplKind;
+        const text = document.getElementById('tpl-body');
+        if (!text) return;
+        const custom = saveTemplateBody(kind, text.value);
+        ui.tplPreview = false;
+        refreshTemplateEditor();
+        renderSettings();
+        toast(custom ? '模板已保存，下一问生效' : '已清空，恢复内置模板');
         break;
       }
       case 'set-theme': {
@@ -2224,21 +2527,20 @@
   document.addEventListener('submit', (event) => {
     if (event.target.id !== 'chat-form') return;
     event.preventDefault();
-    sendChat(null, ui.chatInput);
+    sendChat(ui.chatInput);
   });
 
   document.addEventListener('click', (event) => {
     const starter = event.target.closest('[data-chat-starter]');
     if (starter) {
-      const word = starter.dataset.chatStarter;
-      sendChat(`请解释「${word}」的语义和常见义项，列出一两个固定搭配，再给一个 CET-4 水平的例句。`, word);
+      sendChat(starter.dataset.chatStarter, 'semantics');
       return;
     }
     const suggest = event.target.closest('[data-chat-suggest]');
     if (suggest) {
       const items = chatSuggestions(ui.chatInput);
       const item = items[Number(suggest.dataset.chatSuggest)];
-      if (item) sendChat(item.prompt, ui.chatInput);
+      if (item) sendChat(ui.chatInput, item.id);
       return;
     }
     if (event.target.closest('[data-chat-close]')) {
@@ -2331,6 +2633,8 @@
         word.pos_label = fixedPos.label;
       }
       SETTINGS = db.getSettings();
+      /* 启动即把用户自定义模板交给 prompts，避免首轮搜索用到内置模板 */
+      prompts.setOverrides(SETTINGS.promptOverrides);
       STATS = db.getStats();
       SESSION = db.getSession();
       if (!SESSION) SESSION = await db.buildSession(SETTINGS.dailyGoal);

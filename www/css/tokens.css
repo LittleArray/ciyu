@@ -72,8 +72,10 @@
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC",
     "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
   --font-display: var(--font-sans);
-  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Mono", "Roboto Mono",
-    "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  /* "CET Mono" 是随包携带的 Noto Sans Mono，必须排在通用等宽前面：
+     Android WebView 里 ui-monospace 会回退到缺 IPA 字形的字体，音标会显示成方框。 */
+  --font-mono: "CET Mono", ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Mono",
+    "Roboto Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
 
   --page-max: 680px;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);

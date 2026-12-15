@@ -290,6 +290,29 @@
     return { count: words.length };
   }
 
+  /* 搜搜模板覆盖：{ kindId: [行, …] }。空数组等同于未覆盖。 */
+  function parsePromptOverrides(raw) {
+    if (!raw) return {};
+    try {
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
+      const out = {};
+      for (const [key, lines] of Object.entries(parsed)) {
+        if (Array.isArray(lines) && lines.some((line) => typeof line === 'string' && line.trim())) {
+          out[key] = lines.filter((line) => typeof line === 'string' && line.trim());
+        }
+      }
+      return out;
+    } catch (error) {
+      return {};
+    }
+  }
+
+  function serializePromptOverrides(value) {
+    const clean = parsePromptOverrides(JSON.stringify(value || {}));
+    return Object.keys(clean).length ? JSON.stringify(clean) : '';
+  }
+
   function getSettings() {
     const rows = all('SELECT key, value FROM settings');
     const raw = Object.fromEntries(rows.map((row) => [row.key, row.value]));
@@ -303,7 +326,8 @@
       model: raw.model || 'gpt-4o-mini',
       temperature: Number.isFinite(Number(raw.temperature)) ? Number(raw.temperature) : 0.4,
       jsonMode: raw.jsonMode !== '0',
-      prompt: raw.prompt || ''
+      prompt: raw.prompt || '',
+      promptOverrides: parsePromptOverrides(raw.promptOverrides)
     };
   }
 
@@ -320,7 +344,8 @@
         model: values.model || 'gpt-4o-mini',
         temperature: String(values.temperature),
         jsonMode: values.jsonMode ? '1' : '0',
-        prompt: values.prompt || ''
+        prompt: values.prompt || '',
+        promptOverrides: serializePromptOverrides(values.promptOverrides)
       };
       for (const [key, value] of Object.entries(pairs)) {
         run('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)', [key, String(value)], false);
@@ -1185,10 +1210,6 @@
     );
   }
 
-  function allWrongIds() {
-    return all('SELECT word_id FROM wrong_words WHERE mastered = 0 ORDER BY last_at ASC').map((row) => row.word_id);
-  }
-
   window.addEventListener('pagehide', () => {
     persistNow().catch(() => {});
   });
@@ -1230,7 +1251,6 @@
     resetProgress,
     clearWrong,
     searchWords,
-    allWrongIds,
     todayKey,
     persistNow,
     query: all,

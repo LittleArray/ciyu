@@ -150,6 +150,33 @@
 
   const DEFAULT_KIND = 'semantics';
 
+  /* ------------------------------------------------------------ 用户覆盖 -- */
+  /* 用户可以在设置页改写每类模板的正文（body）。覆盖只影响【本次模板】那一段，
+     OUTPUT_CONTRACT 与 GROUNDING 保持全局一致，否则输出结构会失控。
+     overrides 形如 { semantics: ['「### 义项」：…', …], grammar: [...] } */
+  let OVERRIDES = {};
+
+  function setOverrides(map) {
+    OVERRIDES = map && typeof map === 'object' && !Array.isArray(map) ? { ...map } : {};
+  }
+
+  /* 取某一类当前生效的正文：用户覆盖优先，否则用内置 body */
+  function bodyFor(id) {
+    const definition = KINDS[resolveKind(id)];
+    if (!definition) return [];
+    const custom = OVERRIDES[definition === KINDS[id] ? id : DEFAULT_KIND];
+    if (Array.isArray(custom) && custom.length) {
+      return custom.filter((line) => typeof line === 'string' && line.trim()).map((line) => line.trim());
+    }
+    return definition.body;
+  }
+
+  /* 取某一类当前生效的完整定义（含覆盖后的 body），供预览与拼装共用 */
+  function definitionFor(id) {
+    const resolved = resolveKind(id);
+    return { ...KINDS[resolved], id: resolved, body: bodyFor(resolved) };
+  }
+
   /* -------------------------------------------------------------- 工具函数 -- */
   function kindList() {
     return Object.keys(KINDS).map((id) => ({ id, label: KINDS[id].label, hint: KINDS[id].hint }));
@@ -208,7 +235,7 @@
   function buildRequest(kind, query, options) {
     const opts = options || {};
     const id = resolveKind(kind);
-    const definition = KINDS[id];
+    const definition = definitionFor(id);
     const words = Array.isArray(opts.words) ? opts.words : [];
     const messages = [
       { role: 'system', content: systemPromptHTML(definition) },
@@ -249,6 +276,13 @@
     systemPromptHTML,
     contextBlock,
     requestFor,
-    requestForFreeform
+    requestForFreeform,
+    /* 设置页用：读取/写入用户覆盖，并预览最终系统提示词 */
+    setOverrides,
+    getOverrides: () => ({ ...OVERRIDES }),
+    definitionFor,
+    bodyFor,
+    defaultBodyFor: (id) => KINDS[resolveKind(id)].body.slice(),
+    previewSystemPrompt: (id) => systemPromptHTML(definitionFor(id))
   };
 })();
