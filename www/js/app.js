@@ -11,7 +11,6 @@
   const railNav = document.getElementById('rail-nav');
   const snackbar = document.getElementById('snackbar');
   const snackbarText = document.getElementById('snackbar-text');
-  const brandSub = document.getElementById('brand-sub');
   const streakChip = document.getElementById('streak-chip');
   const streakLabel = document.getElementById('streak-label');
   const themeBtn = document.getElementById('theme-btn');
@@ -29,6 +28,7 @@
   let SETTINGS = null;
   let STATS = null;
   let SESSION = null;
+  let WEEK = null;
   let wordAnim = false;
 
   const ui = {
@@ -262,19 +262,29 @@
     return STATS;
   }
 
+  /* 近 7 天与今日学习量：一次异步拉取，学习后置空重算 */
+  function ensureWeek() {
+    if (WEEK) return;
+    db.getLearningSummary()
+      .then((summary) => {
+        WEEK = summary.week || [];
+        /* 数据晚到时只补充，不把已收起的面板重新插回来 */
+        if (route !== 'words' || ui.locked || SESSION.index !== 0) return;
+        const slot = document.getElementById('day-progress-slot');
+        if (slot) slot.innerHTML = dayProgressHTML();
+      })
+      .catch(() => {
+        WEEK = [];
+      });
+  }
+
+  function invalidateWeek() {
+    WEEK = null;
+  }
+
   function updateShell() {
     if (!READY) return;
     const stats = STATS || refreshStats();
-    if (brandSub) {
-      brandSub.textContent =
-        route === 'words'
-          ? `${stats.total.toLocaleString()} 词 · 已学 ${stats.learned.toLocaleString()}`
-          : route === 'wrong'
-            ? `错词复习 · ${stats.wrongTotal} 个`
-            : route === 'search'
-              ? '问词 · 语义 · 语法 · 搭配'
-              : 'OpenAPI · 学习偏好';
-    }
     if (streakLabel) streakLabel.textContent = `${stats.streak} 天`;
     if (streakChip) streakChip.classList.toggle('is-hot', stats.streak > 0);
     renderNav(stats);
@@ -481,28 +491,37 @@
     }
 
     const direction = currentDirection();
+    const reverse = direction === 'zh2en';
     const headHTML = direction === 'en2zh' ? wordHeadHTML(word) : meaningHeadHTML(word);
     const total = SESSION.ids.length;
     const done = Math.min(total, Number(SESSION.index) || 0);
-    const overall = STATS;
-    const pct = total ? Math.round((done / total) * 100) : 0;
+    /* while the answer is revealed the bar should describe the word on screen,
+       not the position it was answered from */
+    const shownIndex = Math.min(SESSION.index, total - 1);
+    const shownDone = ui.locked ? Math.min(total, shownIndex + 1) : done;
+    /* 进度面板只在本轮第一个词、尚未作答时出现：开始答题后空间留给单词 */
+    const isRoundStart = SESSION.index === 0 && !ui.locked;
 
+    /* 本轮进度只有一个出口：轮次起点用面板（今日/连续/掌握/错词/近7天），
+       开始答题后收成标题行里的一行文字。标题行不再挂圆环——它与面板里的
+       「今日完成」是同一个数，并排出现就是同一句话写两遍。 */
+    const roundZero = shownDone === 0;
     view.innerHTML = `
-      <div class="page-head">
+      <div class="page-head page-head--session">
         <div class="page-head-copy">
-          <div class="eyebrow">${icon('i-target')}CET-4 · SESSION</div>
+          <div class="eyebrow">${icon('i-target')}${isRoundStart || roundZero ? '标准自测' : `本轮 ${shownDone} / ${total}`}</div>
           <h2>今天的单词</h2>
-          <p class="page-sub">本轮 <b>${Math.min(SESSION.index + 1, total)}</b> / ${total} · 已学 <b>${overall.learned.toLocaleString()}</b> / ${overall.total.toLocaleString()}</p>
+          <p class="page-sub">${ui.locked ? '答案已给出，确认后进入下一个' : reverse ? '先回忆英文拼写，再选择正确答案' : '先自评是否认识，再选择正确释义'}</p>
         </div>
-        ${progressRingHTML(done, total)}
       </div>
+
+      <div id="day-progress-slot">${isRoundStart ? dayProgressHTML() : ''}</div>
 
       <article class="study-card" id="study-card">
         <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
         <div class="card-top">
           <span class="chip ${posChipClass(word.pos)}">${esc(word.pos_label)}</span>
-          <span class="chip chip--outline">${direction === 'en2zh' ? '英 → 中' : '中 → 英'}</span>
-          <span class="card-index">${pad2(SESSION.index + 1)} / ${pad2(total)}</span>
+          ${reverse ? `<span class="chip chip--outline">中 → 英</span>` : ''}
         </div>
 
         ${headHTML}
@@ -510,30 +529,6 @@
         ${ui.stage === 'reveal' ? '' : '<div class="stage-divider"></div>'}
         ${stageHTML(word, direction)}
       </article>
-
-      <div class="tip-strip">
-        ${icon('i-lightbulb')}
-        <span>先回忆，再看答案。答错或不知道会自动进入错词本；错词页可调用 OpenAPI 生成构词法、词根与例句。</span>
-      </div>
-
-      <div class="word-dots" aria-hidden="true">
-        ${SESSION.ids
-          .map((id, index) => {
-            const doneWord = index < SESSION.index;
-            const wrong = doneWord && db.getWrongEntry(id);
-            const cls = [
-              'word-dot',
-              doneWord ? 'is-done' : '',
-              index === SESSION.index ? 'is-current' : '',
-              wrong ? 'is-wrong' : ''
-            ]
-              .filter(Boolean)
-              .join(' ');
-            const w = db.map.get(id);
-            return `<span class="${cls}" title="${esc(w ? w.word : '')}"></span>`;
-          })
-          .join('')}
-      </div>
     `;
 
     const card = document.getElementById('study-card');
@@ -557,6 +552,8 @@
       setTimeout(() => card.classList.remove('is-shaking'), 440);
     }
 
+    ensureWeek();
+
     if (ui.locked && ui.scrollReveal) {
       ui.scrollReveal = false;
       requestAnimationFrame(() => {
@@ -570,6 +567,56 @@
     }
 
     updateShell();
+  }
+
+  /* 首页进度：把「我今天学到哪了」放在一眼能看到的位置，并给出下一步入口 */
+  function dayProgressHTML() {
+    const s = STATS || refreshStats();
+    const week = WEEK || [];
+    const today = week.length ? Number(week[week.length - 1].count) || 0 : 0;
+    const goal = Number(SETTINGS.dailyGoal) || 20;
+    const pct = Math.min(100, Math.round((today / goal) * 100));
+    const mastered = s.mastered.toLocaleString();
+    const maxDay = Math.max(1, ...week.map((d) => Number(d.count) || 0));
+
+    return `
+      <section class="day-progress" aria-label="学习进度">
+        <div class="day-progress-main">
+          <div class="day-progress-copy">
+            <b>今日完成</b>
+            <span>${today} / ${goal} 个${today >= goal ? ' · 已达标' : ''}</span>
+          </div>
+          <div class="day-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${today}" aria-label="今日目标进度">
+            <i style="width:${pct}%"></i>
+          </div>
+        </div>
+
+        <div class="day-progress-facts">
+          <span><b>${s.streak}</b> 天连续</span>
+          <span class="dot-sep"></span>
+          <span><b>${mastered}</b> 词已掌握</span>
+          <a href="#/wrong" class="${s.wrongReview ? 'is-active' : ''}">${icon('i-bookmark')}<b>${s.wrongReview}</b> 错词待复习</a>
+        </div>
+
+        ${
+          week.length
+            ? week.every((day) => !Number(day.count))
+              ? `<p class="week-empty">近 7 天还没有学习记录</p>`
+              : `<div class="week-strip" aria-label="近 7 天学习量">
+                  <span class="week-strip-label">近 7 天</span>
+                  ${week
+                    .map(
+                      (day) => `
+                    <span class="week-col ${day.today ? 'is-today' : ''}" title="${esc(day.day)} · ${Number(day.count) || 0} 个">
+                      <i style="height:${Math.max(2, Math.round(((Number(day.count) || 0) / maxDay) * 30))}px"></i>
+                      <small>${esc(day.label)}</small>
+                    </span>`
+                    )
+                    .join('')}
+                </div>`
+            : ''
+        }
+      </section>`;
   }
 
   function posChipClass(pos) {
@@ -588,8 +635,6 @@
     if (ui.stage === 'gate') {
       return `
         <div class="gate">
-          <h3 class="gate-q">${reverse ? '知道它的英文吗？' : '认识这个单词吗？'}</h3>
-          <p class="gate-hint">${reverse ? '先回忆英文拼写，再查看答案' : '先凭记忆判断，再查看释义'} · 第 ${SESSION.index + 1} 个</p>
           <div class="gate-actions">
             <button class="btn btn--filled" type="button" data-action="know">
               ${icon('i-check')}${reverse ? '知道' : '认识'}
@@ -603,9 +648,7 @@
 
     if (ui.stage === 'choice') {
       return `
-        <div class="stage-eyebrow">${icon('i-sparkles')}${reverse ? '第 2 步 · 拼写回忆' : '第 2 步 · 词义辨析'}</div>
         <h3 class="stage-title">${reverse ? '哪个是它的英文？' : '它是什么意思？'}</h3>
-        <p class="gate-hint">${reverse ? '从 4 个单词中选出对应项' : '从 4 个释义中选出最接近的一项'}</p>
         <div class="options">
           ${ui.options
             .map((option, index) => {
@@ -623,8 +666,7 @@
                 }
               }
               return `
-                <button class="${cls}${reverse ? ' option--word' : ''}" style="--i:${index}" type="button" data-action="choose" data-index="${index}" ${ui.locked ? 'disabled' : ''}>
-                  <span class="option-letter">${String.fromCharCode(65 + index)}</span>
+                <button class="${cls}${reverse ? ' option--word' : ''}" style="--i:${index}" type="button" data-action="choose" data-index="${index}" aria-label="选项 ${String.fromCharCode(65 + index)}" ${ui.locked ? 'disabled' : ''}>
                   ${ui.locked
                     ? `<span class="option-copy">
                          <b class="option-source" lang="en">${esc(option.word || '')}</b>
@@ -636,7 +678,6 @@
             })
             .join('')}
         </div>
-        ${ui.locked ? answerNoteHTML() : ''}
         ${ui.locked ? revealHTML(word, direction) : ''}`;
     }
 
@@ -683,20 +724,19 @@
       </div>`;
   }
 
-  function answerNoteHTML() {
-    if (ui.outcome === 'correct') {
-      return `<div class="answer-note answer-note--success">${icon('i-check-circle')}<span>选对了，记忆 +1。保持这个节奏。</span></div>`;
-    }
-    return `<div class="answer-note answer-note--error">${icon('i-alert')}<span>选错了，正确答案已标出。该词已自动加入错词本。</span></div>`;
+  /* one result band; the old layout repeated the same message in three places */
+  function resultBandHTML() {
+    const correct = ui.outcome === 'correct';
+    return `
+      <div class="result-band ${correct ? 'is-correct' : 'is-wrong'}">
+        ${icon(correct ? 'i-check-circle' : 'i-alert')}
+        <span>${correct ? '回答正确 · 复习间隔已延后' : '回答错误 · 该词已加入错词本'}</span>
+      </div>`;
   }
 
   function revealHTML(word, direction) {
     const reverse = direction === 'zh2en';
     const isLast = SESSION.index >= SESSION.ids.length - 1;
-    const status =
-      ui.outcome === 'correct'
-        ? `<span class="chip chip--success correct-chip">${icon('i-check')}回答正确</span>`
-        : `<span class="chip chip--error">${icon('i-bookmark')}已记入错词本</span>`;
     const full = word.translation && word.translation !== word.meaning;
     const phoneticPair = `
       <div class="phonetic-pair">
@@ -705,15 +745,12 @@
       </div>`;
     return `
       <div class="reveal">
-        <div class="reveal-top">
-          <span class="reveal-label">${reverse ? '英文单词' : '中文释义'}</span>
-          ${status}
-        </div>
+        ${resultBandHTML()}
         ${reverse
           ? `<p class="meaning meaning--en" lang="en">${esc(word.word)}</p>
              <div class="phonetic-row">${phoneticPair}</div>
              <p class="meaning-zh">${esc(word.meaning)}</p>`
-          : `<p class="meaning">${esc(word.meaning)}</p>`}
+          : ''}
         <div class="meaning-meta">
           <span>${esc(word.pos_label)}</span>
           ${reverse ? '' : `<span class="dot-sep"></span><span>${esc(word.phonetic_us || word.phonetic_uk || '')}</span>`}
@@ -731,10 +768,6 @@
             ${isLast ? '完成本轮' : '下一个'}
             ${icon(isLast ? 'i-check' : 'i-arrow-right')}
           </button>
-        </div>
-        <div class="key-hint">
-          <span class="kbd">1</span><span class="kbd">4</span> 选择选项
-          <span class="kbd">Enter</span> 下一个
         </div>
       </div>`;
   }
@@ -770,30 +803,19 @@
     const answered = Math.min(total, Math.max(rawAnswered, graded));
     const consistent = graded > 0 && graded <= answered;
     const accuracy = consistent ? Math.round((correct / graded) * 100) : null;
-    const accuracyText = accuracy == null ? '—' : `${accuracy}%`;
-    const message =
-      accuracy == null
-        ? '这一轮没有留下答题统计，重新来一轮即可。'
-        : accuracy >= 80
-          ? '状态很稳，继续保持这个节奏。'
-          : accuracy >= 50
-            ? '已经记下大部分，错词再刷一轮会更牢。'
-            : '别急，错词页的 AI 解析会帮你记住它们。';
 
+    /* 环里已有 20/20，标题下方不再重复正确率；文字只在能说明后果时出现 */
     return `
       <div class="page-head">
         <div class="page-head-copy">
-          <div class="eyebrow">${icon('i-graduation')}Session Complete</div>
           <h2>本轮完成</h2>
-          <p class="page-sub">正确率 <b>${accuracyText}</b> · ${message}</p>
+          ${wrong > 0 ? `<p class="page-sub">错词已加入错词本，复习后重新评估</p>` : ''}
         </div>
         ${progressRingHTML(total, total)}
       </div>
 
       <div class="summary-card">
         <div class="summary-badge">${icon('i-check-circle')}</div>
-        <h3>${answered} 个词，走完一轮</h3>
-        <p>${esc(message)}</p>
         <div class="summary-stats">
           <div class="summary-stat"><b>${answered}</b><span>完成</span></div>
           <div class="summary-stat"><b>${consistent ? correct : '—'}</b><span>答对</span></div>
@@ -811,14 +833,6 @@
         </div>
       </div>
 
-      <div class="tip-strip">
-        ${icon('i-sparkles')}
-        <span>词库共 ${STATS.total.toLocaleString()} 词，已学 ${STATS.learned.toLocaleString()}，掌握 ${STATS.mastered.toLocaleString()}。每天 ${SETTINGS.dailyGoal} 个，积少成多。</span>
-      </div>
-
-      <div class="word-dots" aria-hidden="true">
-        ${SESSION.ids.map(() => '<span class="word-dot is-done"></span>').join('')}
-      </div>
     `;
   }
 
@@ -849,34 +863,19 @@
       ui.expanded.add(data.rows[0].id);
       ui.wrongTouched = true;
     }
+    const configured = llm.isConfigured(SETTINGS);
 
     view.innerHTML = `
       <div class="page-head">
         <div class="page-head-copy">
-          <div class="eyebrow">${icon('i-bookmark')}Review Deck</div>
           <h2>错词本</h2>
-          <p class="page-sub">构词法 · 词根 · AI 例句</p>
         </div>
       </div>
 
-      <div class="stats-row">
-        <div class="stat-card stat-card--accent">
-          <b>${STATS.wrongReview}</b>
-          <span>待复习</span>
-        </div>
-        <div class="stat-card">
-          <b>${STATS.wrongMastered}</b>
-          <span>已掌握</span>
-        </div>
-        <div class="stat-card">
-          <b>${STATS.wrongEvents}</b>
-          <span>累计错误</span>
-        </div>
-      </div>
-
-      <div class="tip-strip">
-        ${icon('i-sparkles')}
-        <span>解析由设置页的 OpenAPI 生成；未配置时先看词典信息，配置后可生成构词、词根与例句。<a href="#/settings">去配置</a></span>
+      <div class="stats-row stats-row--tabs" role="tablist" aria-label="错词筛选">
+        ${statTab('review', '待复习', STATS.wrongReview)}
+        ${statTab('mastered', '已掌握', STATS.wrongMastered)}
+        ${statTab('all', '全部错词', STATS.wrongTotal)}
       </div>
 
       ${
@@ -889,21 +888,27 @@
             <a class="btn btn--filled" href="#/words">${icon('i-book')}去背单词</a>
           </div>`
           : `
-          <label class="search-field" style="margin-top:14px">
-            ${icon('i-search')}
-            <input id="wrong-search" type="search" placeholder="搜索错词 / 释义…" value="${esc(ui.wrongSearch)}" autocomplete="off" />
-          </label>
-          <div class="filter-row">
-            ${filterChip('all', '全部', STATS.wrongTotal)}
-            ${filterChip('review', '待复习', STATS.wrongReview)}
-            ${filterChip('mastered', '已掌握', STATS.wrongMastered)}
-          </div>
-          <div class="filter-tools">
-            <button class="filter-toggle ${ui.filtersOpen ? 'is-open' : ''}" type="button" data-action="toggle-filters" aria-expanded="${ui.filtersOpen}">
-              ${icon('i-filter')}高级筛选${advancedFilterCount() ? ` · ${advancedFilterCount()}` : ''}
+          <div class="deck-toolbar">
+            <label class="search-field">
+              ${icon('i-search')}
+              <input id="wrong-search" type="search" placeholder="搜索错词 / 释义…" value="${esc(ui.wrongSearch)}" autocomplete="off" />
+            </label>
+            <button class="filter-toggle ${ui.filtersOpen ? 'is-open' : ''}" type="button" data-action="toggle-filters" aria-expanded="${ui.filtersOpen}" aria-label="高级筛选">
+              ${icon('i-filter')}${advancedFilterCount() ? `<span class="filter-count">${advancedFilterCount()}</span>` : ''}
             </button>
-            ${advancedFilterCount() ? `<button class="filter-reset" type="button" data-action="reset-filters">清除</button>` : ''}
           </div>
+          ${
+            advancedFilterCount()
+              ? `<div class="filter-row filter-row--tight">
+                  <button class="filter-reset" type="button" data-action="reset-filters">清除高级筛选</button>
+                </div>`
+              : ''
+          }
+          ${
+            configured
+              ? ''
+              : `<div class="deck-note">${icon('i-sparkles')}<span>AI 构词解析未启用 · <a href="#/settings">去配置</a></span></div>`
+          }
           ${ui.filtersOpen ? `
             <div class="filter-panel">
               <div class="filter-group">
@@ -960,6 +965,14 @@
       });
     }
     updateShell();
+  }
+
+  function statTab(value, label, count) {
+    return `<button class="stat-card stat-card--tab ${ui.wrongFilter === value ? 'is-active' : ''}" type="button" role="tab"
+      aria-selected="${ui.wrongFilter === value}" data-action="wrong-filter" data-filter="${value}">
+      <b>${count}</b>
+      <span>${label}</span>
+    </button>`;
   }
 
   function filterChip(value, label, count) {
@@ -1070,7 +1083,7 @@
         <div class="analysis-empty-icon">${icon('i-sparkles')}</div>
         <div class="analysis-empty-text">
           <b>还没有构词解析</b>
-          <span>${configured ? '调用已配置的 OpenAPI 生成前缀 / 词根 / 后缀、同根词与 2 条例句。' : '先在设置页配置 OpenAPI，即可生成构词法、词根与带翻译例句。'}</span>
+          <span>${configured ? '调用已配置的 AI 接口生成前缀 / 词根 / 后缀、同根词与 2 条例句。' : '先在设置页配置 AI 接口，即可生成构词法、词根与带翻译例句。'}</span>
         </div>
         <button class="icon-btn icon-btn--tonal" type="button" data-action="generate-analysis" data-id="${esc(entry.id)}" aria-label="生成 AI 解析">
           ${icon('i-arrow-right')}
@@ -1179,7 +1192,7 @@
     if (!word) return;
     if (!llm.isConfigured(SETTINGS)) {
       if (route === 'wrong') ui.expanded.add(id);
-      toast('请先在设置页配置 OpenAPI 接口', 'error');
+      toast('请先在设置页配置 AI 接口', 'error');
       refreshAnalysisView();
       return;
     }
@@ -1234,171 +1247,129 @@
     view.innerHTML = `
       <div class="page-head">
         <div class="page-head-copy">
-          <div class="eyebrow">${icon('i-settings')}Preferences</div>
           <h2>设置</h2>
-          <p class="page-sub">接口、主题与学习数据</p>
         </div>
       </div>
 
       <div class="settings-stack">
-        <section class="settings-card settings-card--ai">
-          <div class="settings-head">
-            <div class="settings-icon settings-icon--tertiary">${icon('i-sparkles')}</div>
-            <div>
-              <h3>AI 解析 · OpenAPI</h3>
-              <p>错词页的构词法、词根与例句由大模型生成</p>
-            </div>
-          </div>
-
-          <div class="ai-status">
-            <span class="status-dot ${configured ? 'is-on' : 'is-mock'}"></span>
-            <span>${configured ? `已配置 <b>${esc(SETTINGS.model)}</b> · ${llm.canUseNativeHttp() ? '原生 HTTP' : '浏览器 fetch'}` : '未配置 · 错词页先展示词典数据'}</span>
-          </div>
-
-          <label class="field">
-            <input id="set-base" type="url" placeholder=" " autocomplete="off" spellcheck="false" value="${esc(SETTINGS.baseUrl)}" />
-            <span>Base URL</span>
-          </label>
-          <span class="field-hint">例如 <code>https://api.openai.com/v1</code>，需兼容 Chat Completions</span>
-          <span class="field-hint">APK 使用原生 HTTP 通道，不受浏览器 CORS 限制；模拟器访问电脑请用 <code>10.0.2.2</code>。</span>
-
-          <label class="field field--action">
-            <input id="set-key" type="password" placeholder=" " autocomplete="off" spellcheck="false" value="${esc(SETTINGS.apiKey)}" />
-            <span>API Key</span>
-            <button class="icon-btn icon-btn--sm field-action" type="button" data-action="toggle-key" aria-label="显示或隐藏 API Key">
-              ${icon('i-eye')}
-            </button>
-          </label>
-          <span class="field-hint">仅保存在本机 SQLite 数据库，不会上传到别处</span>
-
-          <div class="form-row">
-            <label class="field">
-              <input id="set-model" type="text" placeholder=" " autocomplete="off" spellcheck="false" value="${esc(SETTINGS.model)}" />
-              <span>模型</span>
-            </label>
-            <div>
-              <div class="setting-row" style="border:0;padding:17px 0 0;margin:0">
-                <div class="setting-row-copy"><b>温度</b><span>越低越稳定</span></div>
-                <span class="range-value" id="temp-value">${Number(SETTINGS.temperature).toFixed(1)}</span>
+        <section class="settings-group">
+          <h3 class="settings-group-title">学习节奏</h3>
+          <div class="settings-card">
+            <div class="setting-row">
+              <div class="setting-row-copy">
+                <b>每轮词数</b>
               </div>
-              <input id="set-temp" type="range" min="0" max="1" step="0.1" value="${Number(SETTINGS.temperature)}" aria-label="生成温度" style="width:100%;margin-top:6px;accent-color:var(--md-primary)" />
+              <div class="segmented segmented--compact" role="radiogroup" aria-label="每轮词数">
+                ${goalButton(10, SETTINGS.dailyGoal)}
+                ${goalButton(20, SETTINGS.dailyGoal)}
+                ${goalButton(30, SETTINGS.dailyGoal)}
+              </div>
             </div>
-          </div>
-
-          <div class="setting-row">
-            <div class="setting-row-copy">
-              <b>JSON 模式</b>
-              <span>请求 response_format=json_object，兼容 OpenAI 协议</span>
+            <div class="setting-row">
+              <div class="setting-row-copy">
+                <b>自动发音</b>
+              </div>
+              ${switchHTML('autoSpeak', SETTINGS.autoSpeak, '自动发音')}
             </div>
-            ${switchHTML('jsonMode', SETTINGS.jsonMode, 'JSON 模式')}
-          </div>
-
-          <details class="prompt-details">
-            <summary>高级 · 提示词模板</summary>
-            <label class="field">
-              <textarea id="set-prompt" placeholder=" " spellcheck="false">${esc(SETTINGS.prompt)}</textarea>
-              <span>提示词模板</span>
-            </label>
-            <span class="field-hint">占位符：<code>{word}</code> <code>{phonetic}</code> <code>{pos}</code> <code>{meaning}</code></span>
-          </details>
-
-          <div class="form-actions">
-            <button class="btn btn--outlined" type="button" data-action="test-ai">${icon('i-zap')}测试连接</button>
-            <button class="btn btn--filled" type="button" data-action="save-ai">${icon('i-check')}保存配置</button>
-          </div>
-          <span class="field-hint">接口地址：<code>${esc(endpoint)}</code></span>
-        </section>
-
-        <section class="settings-card">
-          <div class="settings-head">
-            <div class="settings-icon">${icon('i-target')}</div>
-            <div>
-              <h3>学习节奏</h3>
-              <p>每轮单词数与每日目标</p>
+            <div class="setting-row">
+              <div class="setting-row-copy">
+                <b>触感反馈</b>
+              </div>
+              ${switchHTML('haptics', SETTINGS.haptics, '触感反馈')}
             </div>
-          </div>
-          <div class="setting-row">
-            <div class="setting-row-copy">
-              <b>每轮词数</b>
-              <span>下一轮生效，当前进度不受影响</span>
-            </div>
-            <span class="range-value">${SETTINGS.dailyGoal}</span>
-          </div>
-          <div class="segmented goal-segmented" role="radiogroup" aria-label="每轮词数">
-            ${goalButton(10, SETTINGS.dailyGoal)}
-            ${goalButton(20, SETTINGS.dailyGoal)}
-            ${goalButton(30, SETTINGS.dailyGoal)}
-          </div>
-
-          <div class="setting-row">
-            <div class="setting-row-copy">
-              <b>自动发音</b>
-              <span>进入新单词时自动朗读</span>
-            </div>
-            ${switchHTML('autoSpeak', SETTINGS.autoSpeak, '自动发音')}
-          </div>
-
-          <div class="setting-row">
-            <div class="setting-row-copy">
-              <b>触感反馈</b>
-              <span>答错时轻微震动（支持的手机会生效）</span>
-            </div>
-            ${switchHTML('haptics', SETTINGS.haptics, '触感反馈')}
           </div>
         </section>
 
-        <section class="settings-card">
-          <div class="settings-head">
-            <div class="settings-icon">${icon('i-sun')}</div>
-            <div>
-              <h3>外观</h3>
-              <p>跟随系统，或固定浅色 / 深色</p>
+        <section class="settings-group">
+          <h3 class="settings-group-title">外观</h3>
+          <div class="settings-card">
+            <div class="setting-row setting-row--segmented">
+              <div class="setting-row-copy">
+                <b>主题</b>
+              </div>
+              <div class="segmented" role="radiogroup" aria-label="主题">
+                ${themeButton('system', '跟随系统', SETTINGS.theme)}
+                ${themeButton('light', '浅色', SETTINGS.theme)}
+                ${themeButton('dark', '深色', SETTINGS.theme)}
+              </div>
             </div>
-          </div>
-          <div class="segmented" role="radiogroup" aria-label="主题" style="margin-top:16px">
-            ${themeButton('system', '跟随系统', SETTINGS.theme)}
-            ${themeButton('light', '浅色', SETTINGS.theme)}
-            ${themeButton('dark', '深色', SETTINGS.theme)}
           </div>
         </section>
 
-        <section class="settings-card">
-          <div class="settings-head">
-            <div class="settings-icon settings-icon--secondary">${icon('i-database')}</div>
-            <div>
-              <h3>离线词库</h3>
-              <p>${STATS.total.toLocaleString()} 个 CET-4 词条 · SQLite</p>
+        <section class="settings-group">
+          <h3 class="settings-group-title">AI 构词解析</h3>
+          <div class="settings-card">
+            <div class="setting-row setting-row--status">
+              <div class="setting-row-copy">
+                <b><span class="status-dot ${configured ? 'is-on' : 'is-mock'}"></span>${configured ? `已连接 · ${esc(SETTINGS.model)}` : '未配置接口'}</b>
+                <span>${configured ? (llm.canUseNativeHttp() ? '走原生 HTTP 通道' : '走浏览器 fetch') : '未配置时无法生成构词解析'}</span>
+              </div>
             </div>
+
+            <details class="settings-disclosure" ${configured ? '' : 'open'}>
+              <summary>
+                <span class="settings-disclosure-label">${icon('i-key')}接口配置</span>
+                ${icon('i-chevron-down', 'settings-disclosure-chevron')}
+              </summary>
+              <div class="settings-disclosure-body">
+                <div class="field-grid">
+                  <label class="field">
+                    <input id="set-base" type="url" placeholder=" " autocomplete="off" spellcheck="false" value="${esc(SETTINGS.baseUrl)}" />
+                    <span>Base URL</span>
+                  </label>
+                  <label class="field">
+                    <input id="set-key" type="password" placeholder=" " autocomplete="off" spellcheck="false" value="${esc(SETTINGS.apiKey)}" />
+                    <span>API Key</span>
+                    <button class="icon-btn icon-btn--sm field-action" type="button" data-action="toggle-key" aria-label="显示或隐藏 API Key">
+                      ${icon('i-eye')}
+                    </button>
+                  </label>
+                </div>
+                <p class="field-note">兼容 Chat Completions。Key 只保存在本机，不会上传。</p>
+
+                <div class="setting-row setting-row--slider">
+                  <div class="setting-row-copy">
+                    <b>温度 <span class="range-value" id="temp-value">${Number(SETTINGS.temperature).toFixed(1)}</span></b>
+                    <span>越低输出越稳定</span>
+                  </div>
+                  <input id="set-temp" type="range" min="0" max="1" step="0.1" value="${Number(SETTINGS.temperature)}" aria-label="生成温度" />
+                </div>
+
+                <div class="setting-row">
+                  <div class="setting-row-copy">
+                    <b>JSON 模式</b>
+                  </div>
+                  ${switchHTML('jsonMode', SETTINGS.jsonMode, 'JSON 模式')}
+                </div>
+
+                <div class="form-actions">
+                  <button class="btn btn--outlined" type="button" data-action="test-ai">${icon('i-zap')}测试连接</button>
+                  <button class="btn btn--filled" type="button" data-action="save-ai">${icon('i-check')}保存配置</button>
+                </div>
+              </div>
+            </details>
           </div>
-          <div class="db-stats-grid">
-            <div class="db-stat"><b>${STATS.total.toLocaleString()}</b><span>词条总数</span></div>
-            <div class="db-stat"><b>${STATS.learned.toLocaleString()}</b><span>已学</span></div>
-            <div class="db-stat"><b>${STATS.mastered.toLocaleString()}</b><span>已掌握</span></div>
-            <div class="db-stat"><b>${STATS.streak}</b><span>连续天数</span></div>
-          </div>
-          <div class="data-actions">
-            <button class="data-action" type="button" data-action="export-data">
-              ${icon('i-download')}导出学习数据<span>JSON</span>
-            </button>
-            <button class="data-action" type="button" data-action="import-data">
-              ${icon('i-upload')}导入学习数据<span>JSON</span>
-            </button>
-            <button class="data-action" type="button" data-action="reset-progress">
-              ${icon('i-refresh')}重置学习进度<span>保留解析</span>
-            </button>
-            <button class="data-action data-action--danger" type="button" data-action="clear-wrong">
-              ${icon('i-trash')}清空错词本<span>不可撤销</span>
-            </button>
-          </div>
-          <input id="import-file" type="file" accept="application/json,.json" hidden />
         </section>
 
-        <section class="settings-card settings-card--wide">
-          <div class="settings-note">
-            ${icon('i-info')}
-            <span>CET-4 单词本为离线 APK：词库来自 DictionaryData（Apache-2.0），已去重合并为 6,180 词条并打包为 SQLite。学习进度与 AI 解析缓存在本机 IndexedDB；导出文件不包含 API Key。</span>
+        <section class="settings-group">
+          <h3 class="settings-group-title">离线词库</h3>
+          <div class="settings-card">
+            <div class="data-actions">
+              <button class="data-action" type="button" data-action="export-data">
+                ${icon('i-download')}导出学习数据<span>JSON</span>
+              </button>
+              <button class="data-action" type="button" data-action="import-data">
+                ${icon('i-upload')}导入学习数据<span>JSON</span>
+              </button>
+              <button class="data-action" type="button" data-action="reset-progress">
+                ${icon('i-refresh')}重置学习进度<span>保留解析</span>
+              </button>
+              <button class="data-action data-action--danger" type="button" data-action="clear-wrong">
+                ${icon('i-trash')}清空错词本<span>不可撤销</span>
+              </button>
+            </div>
+            <input id="import-file" type="file" accept="application/json,.json" hidden />
           </div>
-          <div class="settings-version">CET-4 VOCAB · APK · v1.0</div>
         </section>
       </div>
     `;
@@ -1457,22 +1428,19 @@
   function collectAiSettings() {
     const baseUrl = document.getElementById('set-base').value.trim();
     const apiKey = document.getElementById('set-key').value.trim();
-    const model = document.getElementById('set-model').value.trim() || 'gpt-4o-mini';
     const temperature = Number(document.getElementById('set-temp').value);
     const jsonMode = document.getElementById('toggle-jsonMode').checked;
-    const prompt = document.getElementById('set-prompt').value.trim();
 
     if (baseUrl && !/^https?:\/\//i.test(baseUrl)) {
       throw new Error('Base URL 需要以 http:// 或 https:// 开头');
     }
+    /* 模型与提示词模板不在界面里：保留数据库中的现值 */
     return {
       ...SETTINGS,
       baseUrl,
       apiKey,
-      model,
       temperature: Number.isFinite(temperature) ? temperature : 0.4,
-      jsonMode,
-      prompt: prompt || SETTINGS.prompt
+      jsonMode
     };
   }
 
@@ -1571,13 +1539,13 @@
     const pct = Math.min(100, Math.round((summary.learned / total) * 100));
     const maxDay = Math.max(1, ...summary.week.map((day) => day.count));
     const accuracy = summary.accuracy == null ? '—' : `${summary.accuracy}%`;
-    let conclusion = '今天先认识 10 个词，连续天数会从这里亮起来。';
+    let conclusion = '开始第一轮学习后，连续天数与正确率会显示在这里。';
     if (summary.streak > 0 && summary.wrongReview > 0) {
-      conclusion = `已连续 ${summary.streak} 天，还有 ${summary.wrongReview} 个错词待复习。今天再收个尾。`;
+      conclusion = `已连续 ${summary.streak} 天，还有 ${summary.wrongReview} 个错词待复习，复习后掌握情况会更新。`;
     } else if (summary.streak > 0 && summary.mastered > 0) {
-      conclusion = `连续 ${summary.streak} 天，已掌握 ${summary.mastered} 个词，保持这个节奏。`;
+      conclusion = `已连续 ${summary.streak} 天，掌握 ${summary.mastered} 个词，继续保持。`;
     } else if (summary.streak > 0) {
-      conclusion = `连续 ${summary.streak} 天，今天再认识几个新词。`;
+      conclusion = `已连续 ${summary.streak} 天，本轮可继续学习新词。`;
     }
 
     dialogRoot.innerHTML = `
@@ -1637,7 +1605,7 @@
             </button>
             <button class="btn btn--text" type="button" data-dialog="close">关闭</button>
           </div>
-          <div class="stats-foot">CET-4 单词本 · 每天进步一点</div>
+          <div class="stats-foot">CET-4 单词本 · 学习记录仅保存在本机</div>
         </div>
       </dialog>`;
 
@@ -1690,7 +1658,7 @@
 
   /* ---------------------------------------------------------------- router -- */
   function parseRoute() {
-    const hash = window.location.hash.replace(/^#\/?/, '').split('?')[0];
+    const hash = window.location.hash.replace(/^#\/?/, '').split('?')[0].split('#')[0];
     return ROUTES.includes(hash) ? hash : 'words';
   }
 
@@ -1827,24 +1795,46 @@
     });
   }
 
+  /* starter words for the empty search state: recent wrong words first, then common CET-4 words */
+  const STARTERS = ['abandon', 'sufficient', 'reluctant', 'consequence'];
+
+  function chatStartersHTML() {
+    /* 起手词必须是用户真会问的：优先最近的错词，不足再补常用词 */
+    const recent = db.wrongList('all', 2, 0, '', 'all', 'all').rows.map((entry) => entry.word);
+    const words = [...new Set([...recent, ...STARTERS])].slice(0, 4);
+    return `
+      <div class="chat-starters">
+        <div class="chat-starter-chips">
+          ${words
+            .map(
+              (word) => `
+            <button class="chat-starter" type="button" data-chat-starter="${esc(word)}">
+              <b lang="en">${esc(word)}</b>
+              <small>${esc(starterHint(word))}</small>
+            </button>`
+            )
+            .join('')}
+        </div>
+      </div>`;
+  }
+
+  function starterHint(word) {
+    const found = WORDS.find((entry) => entry.word.toLowerCase() === word.toLowerCase());
+    return found && found.meaning ? found.meaning.split(/[;；,，]/)[0].trim() : '释义 · 搭配';
+  }
+
   function renderSearch() {
-    if (!ui.chatMessages.length) {
-      ui.chatMessages.push({
-        role: 'assistant',
-        text: '输入一个单词或中文释义，我会结合词库回答。\n也可以直接输入问题，比如“abandon 怎么用？”'
-      });
-    }
+    const firstRun = !ui.chatMessages.length;
     view.innerHTML = `
-      <div class="chat-page">
+      <div class="chat-page ${firstRun ? 'is-empty' : ''}">
         <div class="chat-head">
           <div>
-            <div class="eyebrow">${icon('i-sparkles')}Ask Word Isle</div>
             <h2>搜搜</h2>
-            <p>词库命中后，把释义、词性、搭配带进对话。</p>
           </div>
         </div>
         <div class="chat-thread" id="chat-thread">
           ${ui.chatMessages.map(chatBubbleHTML).join('')}
+          ${firstRun ? chatStartersHTML() : ''}
           ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing"><span class="chat-avatar">${icon('i-sparkles')}</span><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
         </div>
         <form class="chat-composer" id="chat-form">
@@ -1888,7 +1878,7 @@
     if (!llm.isConfigured(SETTINGS)) {
       ui.chatMessages.push({
         role: 'assistant',
-        text: '还没有配置 OpenAPI。请到「设置 → OpenAPI」填写 Base URL、API Key 和模型后再试。'
+        text: 'AI 接口尚未配置。请在「设置 → AI 构词解析」中填写 Base URL、API Key 与模型后重试。'
       });
       ui.chatLoading = false;
       if (route === 'search') renderSearch();
@@ -1941,6 +1931,7 @@
         if (!word) return;
         ui.locked = true;
         await db.recordAnswer(word, 'unknown', false, '');
+        invalidateWeek();
         SESSION = db.getSession();
         refreshStats();
         ui.stage = 'reveal';
@@ -1960,6 +1951,7 @@
         if (!option || !word) return;
         ui.locked = true;
         await db.recordAnswer(word, 'know', option.correct, option.correct ? '' : option.text);
+        invalidateWeek();
         SESSION = db.getSession();
         refreshStats();
         ui.locked = true;
@@ -1976,6 +1968,13 @@
         SESSION = db.advanceSession();
         refreshStats();
         ui.wordId = null;
+        /* 上一词的作答态必须一起清掉：否则本词开局即被当作「已作答」，
+           进度、面板显隐与结果提示全部错位 */
+        ui.locked = false;
+        ui.stage = 'gate';
+        ui.outcome = null;
+        ui.selectedIndex = -1;
+        ui.options = [];
         ui.scrollReveal = false;
         renderWords();
         animatePage();
@@ -1992,11 +1991,16 @@
         refreshStats();
         ui.wordId = null;
         ui.spokenFor = null;
+        ui.locked = false;
+        ui.stage = 'gate';
+        ui.outcome = null;
+        ui.selectedIndex = -1;
+        ui.options = [];
         ui.scrollReveal = false;
         renderWords();
         animatePage();
         window.scrollTo({ top: 0, behavior: 'smooth' });
-        toast('新的一轮开始了');
+        toast('新一轮已开始');
         break;
       }
       case 'open-stats': {
@@ -2209,6 +2213,12 @@
   });
 
   document.addEventListener('click', (event) => {
+    const starter = event.target.closest('[data-chat-starter]');
+    if (starter) {
+      const word = starter.dataset.chatStarter;
+      sendChat(`请解释「${word}」的语义和常见义项，列出一两个固定搭配，再给一个 CET-4 水平的例句。`, word);
+      return;
+    }
     const suggest = event.target.closest('[data-chat-suggest]');
     if (suggest) {
       const items = chatSuggestions(ui.chatInput);
