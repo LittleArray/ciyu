@@ -18,12 +18,30 @@ Word Isle
 
 同一套纯 Go 决策核心负责：
 
-- `SelectSession`
-- `Answer`
-- `Summary`
+- `SelectSession` —— 本轮取哪些词、按什么顺序
+- `Answer` —— 单题作答后的复习间隔、错词状态
+- `Summary` —— 累计统计、连续天数、近 7 天，以及**本轮作答统计与正确率**
+- `Diagnose` —— 学习诊断分层
 - `Version`
 
 Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
+
+**职责边界：前端不推导统计量。** 凡是「答对几题、准确率多少、这一轮算不算做完」
+这类判断，都由 core 在 `Summary()` 里算出并随结果返回：
+
+```json
+{
+  "round": {
+    "total": 20, "answered": 20, "correct": 6, "wrong": 14,
+    "accuracy": 30, "complete": true, "answering": false
+  }
+}
+```
+
+前端只做两件事：把会话计数原样传进 `requestFor`→`Summarize` 的请求，把返回
+的 `round` 渲染出来。`complete` 决定是否进入小结页，`answering` 决定首页进度
+卡片是否收起。JS 兜底路径（WASM 不可用时）必须复刻同一套收敛规则，否则两条
+路径会给出不同的数字。
 
 ## Android
 
@@ -37,10 +55,11 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 
 ### Core
 
-- `www/core/core.wasm`
+- `www/core/core.wasm`（源码在 `core/`，由 `scripts/build-wasm.sh` 构建）
 - `www/core/ciyu-core.js`
-- 会话选择、答题调度、总结
-- WASM 不可用时回退 JS
+- 会话选择、答题调度、总结、诊断
+- 改完 `core/` 必须重新跑 `scripts/build-wasm.sh`，否则前端跑的还是旧逻辑
+- WASM 不可用时回退 JS（兜底实现需与 core 口径一致）
 
 ### 原生桥
 

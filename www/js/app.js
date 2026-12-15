@@ -31,6 +31,8 @@
   let STATS = null;
   let SESSION = null;
   let WEEK = null;
+  /* core 的 Summarize 结果。小结页、首页进度卡片都只读它，不再自行推算。 */
+  let SUMMARY = null;
   let wordAnim = false;
 
   const ui = {
@@ -271,9 +273,10 @@
     if (WEEK) return;
     db.getLearningSummary()
       .then((summary) => {
+        SUMMARY = summary;
         WEEK = summary.week || [];
-        /* 面板常驻，数据晚到时直接补上 */
-        if (route !== 'words') return;
+        /* 只在卡片该出现时补数据；已经进入答题态就不再插回 */
+        if (route !== 'words' || ui.locked || SESSION.index !== 0) return;
         const slot = document.getElementById('day-progress-slot');
         if (slot) slot.innerHTML = dayProgressHTML();
       })
@@ -284,6 +287,7 @@
 
   function invalidateWeek() {
     WEEK = null;
+    SUMMARY = null;
   }
 
   function updateShell() {
@@ -473,6 +477,26 @@
     }
 
     if (SESSION.done || SESSION.index >= SESSION.ids.length) {
+      /* 小结数字来自 core，异步取；先占位，拿到后原地重绘 */
+      if (!SUMMARY) {
+        ensureWeek();
+        view.innerHTML = `
+          <div class="boot-screen">
+            <div class="boot-mark">屿</div>
+            <h2>正在汇总本轮</h2>
+            <div class="boot-bar"><span></span></div>
+          </div>`;
+        updateShell();
+        const waitForSummary = setInterval(() => {
+          if (!SUMMARY) return;
+          clearInterval(waitForSummary);
+          if (route === 'words' && SESSION && (SESSION.done || SESSION.index >= SESSION.ids.length)) {
+            renderWords();
+            animatePage();
+          }
+        }, 60);
+        return;
+      }
       view.innerHTML = summaryHTML();
       updateShell();
       return;
@@ -505,8 +529,11 @@
     const shownIndex = Math.min(SESSION.index, total - 1);
     const shownDone = ui.locked ? Math.min(total, shownIndex + 1) : done;
 
-    /* 本轮进度只有一个出口：页面里的进度面板（今日/连续/掌握/错词/近7天）。
-       标题行不再挂圆环——它与面板里的「今日完成」是同一个数。 */
+    /* 进度只保留一个出口，并随阶段切换：
+       本轮起点 → 今日进度卡片（今日/连续/掌握/错词/近7天）
+       一开始答题 → 卡片让位，改用卡片下方的逐词指示器，把屏幕还给单词 */
+    /* 用户一旦开始操作（点认识/不认识）就算离开起点，卡片立即让位 */
+    const isRoundStart = SESSION.index === 0 && !ui.locked && ui.stage === 'gate';
     view.innerHTML = `
       <div class="page-head page-head--session">
         <div class="page-head-copy">
@@ -516,7 +543,7 @@
         </div>
       </div>
 
-      <div id="day-progress-slot">${dayProgressHTML()}</div>
+      <div id="day-progress-slot">${isRoundStart ? dayProgressHTML() : ''}</div>
 
       <article class="study-card" id="study-card">
         <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
@@ -530,6 +557,8 @@
         ${ui.stage === 'reveal' ? '' : '<div class="stage-divider"></div>'}
         ${stageHTML(word, direction)}
       </article>
+
+      ${isRoundStart ? '' : roundDotsHTML(total, shownDone, shownIndex)}
     `;
 
     const card = document.getElementById('study-card');
@@ -618,6 +647,31 @@
             : ''
         }
       </section>`;
+  }
+
+  /* 逐词指示器：一个点代表本轮一个词。
+     绿=已答对，红=答错，长条=当前词。位置放在卡片下方，不挤占首屏内容。 */
+  function roundDotsHTML(total, doneCount, currentIndex) {
+    return `
+      <div class="word-dots" role="progressbar" aria-valuemin="0" aria-valuemax="${total}"
+           aria-valuenow="${doneCount}" aria-label="本轮进度 ${doneCount} / ${total}">
+        ${SESSION.ids
+          .map((id, index) => {
+            const doneWord = index < doneCount;
+            const wrong = doneWord && db.getWrongEntry(id);
+            const cls = [
+              'word-dot',
+              doneWord ? 'is-done' : '',
+              index === currentIndex ? 'is-current' : '',
+              wrong ? 'is-wrong' : ''
+            ]
+              .filter(Boolean)
+              .join(' ');
+            const w = db.map.get(id);
+            return `<span class="${cls}" title="${esc(w ? w.word : '')}"></span>`;
+          })
+          .join('')}
+      </div>`;
   }
 
   function posChipClass(pos) {
@@ -794,18 +848,36 @@
     }
   }
 
+  /* 小结页的数字全部来自 core 的 Summarize().round，前端不在这里做任何推算。
+     取不到 round 时说明会话状态与 core 不同步，直接给出可操作的提示而不是编数字。 */
   function summaryHTML() {
     refreshStats();
-    const total = SESSION.ids.length;
-    const rawAnswered = Math.max(Number(SESSION.answered) || 0, Number(SESSION.index) || 0);
-    const correct = Math.max(0, Number(SESSION.correct) || 0);
-    const wrong = Math.max(0, Number(SESSION.wrong) || 0);
-    const graded = correct + wrong;
-    const answered = Math.min(total, Math.max(rawAnswered, graded));
-    const consistent = graded > 0 && graded <= answered;
-    const accuracy = consistent ? Math.round((correct / graded) * 100) : null;
+    const round = SUMMARY && SUMMARY.round;
 
-    /* 环里已有 20/20，标题下方不再重复正确率；文字只在能说明后果时出现 */
+    if (!round) {
+      return `
+        <div class="page-head">
+          <div class="page-head-copy">
+            <h2>本轮完成</h2>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-badge">${icon('i-info')}</div>
+          <p class="page-sub">本轮统计数据暂不可用。</p>
+          <div class="summary-actions">
+            <button class="btn btn--filled btn--lg" type="button" data-action="replay">
+              ${icon('i-rotate')}再来一轮
+            </button>
+          </div>
+        </div>`;
+    }
+
+    const total = round.total;
+    const answered = round.answered;
+    const correct = round.correct;
+    const wrong = round.wrong;
+
+    /* 环里已有 N/N，标题下方不再重复正确率；文字只在能说明后果时出现 */
     return `
       <div class="page-head">
         <div class="page-head-copy">
@@ -819,8 +891,8 @@
         <div class="summary-badge">${icon('i-check-circle')}</div>
         <div class="summary-stats">
           <div class="summary-stat"><b>${answered}</b><span>完成</span></div>
-          <div class="summary-stat"><b>${consistent ? correct : '—'}</b><span>答对</span></div>
-          <div class="summary-stat"><b>${consistent ? wrong : '—'}</b><span>错词</span></div>
+          <div class="summary-stat"><b>${correct}</b><span>答对</span></div>
+          <div class="summary-stat"><b>${wrong}</b><span>错词</span></div>
         </div>
         <div class="summary-actions">
           <button class="btn btn--filled btn--lg" type="button" data-action="replay">

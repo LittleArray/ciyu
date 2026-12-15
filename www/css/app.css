@@ -1,4 +1,5 @@
 @font-face {
+  font-family: "CET Mono";
   src: url("../fonts/NotoSansMono-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
@@ -727,6 +728,39 @@ html[data-theme="dark"] .ambient {
 .tpl-actions .btn--text .icon {
   width: 15px;
   height: 15px;
+}
+
+/* ------------------------------------------------------ round dots -- */
+/* 逐词进度指示：一个点一个词，卡片下方居中。
+   答题进行中用它替代首页进度卡片，不占首屏内容空间。 */
+.word-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin: 16px 0 4px;
+  padding: 0 8px;
+}
+
+.word-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--md-surface-container-highest);
+  transition: width 0.3s var(--ease-emphasized), background-color 0.3s;
+}
+
+.word-dot.is-done {
+  background: var(--md-primary);
+}
+
+.word-dot.is-wrong {
+  background: var(--md-error);
+}
+
+.word-dot.is-current {
+  width: 18px;
+  background: var(--md-tertiary);
 }
 
 /* ------------------------------------------------------- day progress -- */

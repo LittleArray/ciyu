@@ -998,8 +998,17 @@
           'SELECT word_id, wrong_count, correct_streak, mastered FROM wrong_words'
         );
         const dailyRows = all('SELECT day, count FROM daily_log ORDER BY day DESC LIMIT 60');
+        const session = getSession();
         const result = await window.CiyuCoreClient.summary({
           total: stats.total,
+          round: session
+            ? {
+                total: session.ids ? session.ids.length : 0,
+                answered: Number(session.answered) || 0,
+                correct: Number(session.correct) || 0,
+                wrong: Number(session.wrong) || 0
+              }
+            : null,
           progress: progressRows.map((row) => ({
             wordId: row.word_id,
             seenCount: Number(row.seen_count) || 0,
@@ -1041,6 +1050,26 @@
     }
     const correct = Number(totals ? totals.correct : 0);
     const wrong = Number(totals ? totals.wrong : 0);
+    /* 仅当 wasm 不可用时才走这里。判定口径必须与 core 的 summarizeRound 一致，
+       否则后备路径会给出与主路径不同的数字。 */
+    const session = getSession();
+    let round = null;
+    if (session) {
+      const total = session.ids ? session.ids.length : 0;
+      const rc = Math.max(0, Math.min(total, Number(session.correct) || 0));
+      const rw = Math.max(0, Math.min(total - rc, Number(session.wrong) || 0));
+      const graded = rc + rw;
+      const answered = Math.max(graded, Math.min(total, Number(session.answered) || 0));
+      round = {
+        total,
+        answered,
+        correct: rc,
+        wrong: rw,
+        accuracy: graded > 0 ? Math.round((rc / graded) * 100) : null,
+        complete: total > 0 && answered >= total,
+        answering: total > 0 && answered > 0 && answered < total
+      };
+    }
     return {
       ...stats,
       todayCount: Number(todayRow ? todayRow.count : 0) || 0,
@@ -1048,7 +1077,8 @@
       correct,
       wrong,
       accuracy: correct + wrong ? Math.round((correct / (correct + wrong)) * 100) : null,
-      week
+      week,
+      round
     };
   }
 
