@@ -680,7 +680,8 @@
             <b>今日完成</b>
             <span>${today} / ${goal} 个${today >= goal ? ' · 已达标' : ''}</span>
           </div>
-          <div class="day-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${today}" aria-label="今日目标进度">
+          <div class="day-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${today}"
+               aria-valuetext="${today} / ${goal} 个" aria-label="今日目标进度">
             <i style="width:${pct}%"></i>
           </div>
         </div>
@@ -721,7 +722,7 @@
     const results = db.sessionResults(SESSION);
     return `
       <div class="word-dots" role="progressbar" aria-valuemin="0" aria-valuemax="${total}"
-           aria-valuenow="${doneCount}" aria-label="本轮进度 ${doneCount} / ${total}">
+           aria-valuenow="${doneCount}" aria-valuetext="第 ${doneCount} / ${total} 个" aria-label="本轮进度">
         ${SESSION.ids
           .map((id, index) => {
             const doneWord = index < doneCount;
@@ -2618,12 +2619,12 @@
         <div class="chat-thread" id="chat-thread">
           ${ui.chatMessages.map(chatBubbleHTML).join('')}
           ${firstRun ? chatStartersHTML() : ''}
-          ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing"><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
+          ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing" role="status" aria-live="polite" aria-label="正在生成回复"><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
         </div>
       </div>
       <form class="chat-composer" id="chat-form">
         <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="输入单词 / 中文释义 / 问题…" autocomplete="off" enterkeyhint="send" />
-        <button class="chat-send" type="submit" aria-label="发送">${icon('i-arrow-right')}</button>
+        <button class="chat-send" type="submit" aria-label="发送" ${ui.chatLoading ? 'disabled aria-disabled="true"' : ''}>${icon('i-arrow-right')}</button>
       </form>
       <div class="chat-sheet-backdrop" id="chat-sheet-backdrop" data-chat-close></div>
       <section class="chat-sheet" id="chat-sheet" aria-hidden="true">
