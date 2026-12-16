@@ -2112,8 +2112,8 @@
       });
       if (typeof dialog.showModal === 'function') dialog.showModal();
       else dialog.setAttribute('open', '');
-      /* 让返回键先关弹窗（见 popstate 处理） */
-      pushOverlayHistory();
+      /* 让返回键先关弹窗（见 window.__handleBack） */
+      pushOverlay('dialog');
     });
   }
 
@@ -2212,7 +2212,7 @@
     });
     if (typeof dialog.showModal === 'function') dialog.showModal();
     else dialog.setAttribute('open', '');
-    pushOverlayHistory();
+    pushOverlay('dialog');
   }
 
   function shareStats() {
@@ -3102,7 +3102,7 @@
     ui.chatInput = input.value;
     const wasOpen = ui.chatSheetOpen;
     ui.chatSheetOpen = Boolean(input.value.trim());
-    if (ui.chatSheetOpen && !wasOpen) pushOverlayHistory();
+    if (ui.chatSheetOpen && !wasOpen) pushOverlay('sheet');
     syncChatViewport();
     syncChatSheet();
   });
@@ -3181,29 +3181,16 @@
 
   /* Android 返回键（以及浏览器的 back）先关浮层，而不是直接离开应用：
      系统返回在单 Activity 的 WebView 里会直接 finish，用户点开弹窗或候选面板后
-     按返回就退出到桌面，需要重新打开。这里接管历史：打开浮层时压一条历史记录，
-     返回时消费它并关闭浮层。 */
-  function hasOpenOverlay() {
-    return Boolean(document.querySelector('#dialog-root dialog[open]')) || ui.chatSheetOpen;
-  }
+     按返回就退出到桌面。原生侧通过 window.__handleBack() 询问页面（见 MainActivity）。
 
-  function closeTopOverlay() {
-    const dialog = document.querySelector('#dialog-root dialog[open]');
-    if (dialog) {
-      dialog.close();
-      return true;
-    }
-    if (ui.chatSheetOpen) {
-      ui.chatSheetOpen = false;
-      syncChatSheet();
-      return true;
-    }
-    return false;
-  }
+     这里用显式的浮层栈，而不是 history.back()：popstate 是异步派发的，
+     一次返回可能同时触发「关浮层」和「浏览历史回退」，两个浮层会被一起关掉；
+     弹窗和面板叠在一起时就表现为「关了一个，另一个也跟着消失」。 */
+  const overlayStack = [];
 
-  /* 打开浮层时调用：压入一条相同的 hash 作为「返回层级」 */
-  function pushOverlayHistory() {
-    if (history.state && history.state.overlay) return;
+  function pushOverlay(kind) {
+    if (overlayStack[overlayStack.length - 1] === kind) return;
+    overlayStack.push(kind);
     try {
       history.pushState({ overlay: true }, '');
     } catch (error) {
@@ -3211,27 +3198,49 @@
     }
   }
 
-  window.addEventListener('popstate', () => {
-    if (closeTopOverlay()) return;
-    /* 没有可关的浮层：若历史里还有应用页面就正常回退，否则停在原地 */
-  });
+  function popOverlay(kind) {
+    const index = overlayStack.lastIndexOf(kind);
+    if (index === -1) return;
+    overlayStack.splice(index, 1);
+  }
 
-  /* 原生返回键的入口（见 MainActivity.dispatchBackToPage）：
-     返回 true 表示「已处理，别退出应用」，false 交给系统默认行为。
-     浏览器里没有原生桥，这个函数只会被测试或未来的宿主调用。 */
-  window.__handleBack = function handleBack() {
-    if (closeTopOverlay()) {
-      /* 浮层关闭时 history 里还压着一条 overlay 记录，弹掉它，
-         避免下一次返回被这条记录吃掉、看起来「按了没反应」 */
-      if (history.state && history.state.overlay) history.back();
+  function hasOpenOverlay() {
+    return Boolean(document.querySelector('#dialog-root dialog[open]')) || ui.chatSheetOpen;
+  }
+
+  /* 只关一层：弹窗优先（后开的通常在最上面），否则关候选面板 */
+  function closeTopOverlay() {
+    const dialog = document.querySelector('#dialog-root dialog[open]');
+    if (dialog) {
+      popOverlay('dialog');
+      dialog.close();
       return true;
     }
-    if (history.state && history.state.overlay) {
-      history.back();
+    if (ui.chatSheetOpen) {
+      popOverlay('sheet');
+      ui.chatSheetOpen = false;
+      syncChatSheet();
       return true;
     }
     return false;
+  }
+
+  /* 页面侧的返回入口：原生返回键与浏览器 back 都走这里 */
+  window.__handleBack = function handleBack() {
+    const closed = closeTopOverlay();
+    /* 浮层关闭时历史里还压着一条 overlay 记录：弹掉它，否则下一次返回会被这条
+       记录吃掉，看起来「按了没反应」。这一步是异步的，但不影响上面已经关掉的浮层。 */
+    if (history.state && history.state.overlay) history.back();
+    return closed;
   };
+
+  /* 浏览器 / 手势返回也要能关浮层：Android 只走原生回调（__handleBack），
+     但网页预览、桌面端和手势返回走的是 popstate。这里不再依赖 history.back()
+     的异步时序——popstate 到达时直接关一层，并把栈里对应项弹掉。 */
+  window.addEventListener('popstate', () => {
+    if (closeTopOverlay()) return;
+    if (!hasOpenOverlay()) overlayStack.length = 0;
+  });
 
   window.addEventListener('hashchange', navigate);
   window.addEventListener('scroll', () => {
