@@ -463,7 +463,7 @@ html[data-theme="dark"] .ambient {
 }
 
 .btn--text {
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 12px;
   color: var(--md-primary);
 }
@@ -612,14 +612,21 @@ html[data-theme="dark"] .ambient {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  height: 32px;
-  padding: 0 12px;
+  height: 36px;
+  padding: 0 13px;
   border: 1px solid var(--md-outline-variant);
   border-radius: var(--radius-full);
   color: var(--md-on-surface-variant);
   font-size: 12.5px;
   font-weight: 650;
   transition: background-color 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.tpl-chip::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+  border-radius: inherit;
 }
 
 .tpl-chip.is-active {
@@ -725,8 +732,8 @@ html[data-theme="dark"] .ambient {
 }
 
 .tpl-actions .btn {
-  min-height: 40px;
-  padding: 0 14px;
+  min-height: 44px;
+  padding: 0 16px;
   font-size: 13px;
 }
 
@@ -1737,9 +1744,9 @@ html[data-theme="dark"] .ambient {
 }
 
 .wrong-actions .btn {
-  min-height: 38px;
-  padding: 0 14px;
-  font-size: 12px;
+  min-height: 44px;
+  padding: 0 15px;
+  font-size: 12.5px;
 }
 
 .wrong-actions .btn--icon {
@@ -1926,7 +1933,7 @@ html[data-theme="dark"] .ambient {
   font-size: 12.5px;
 }
 
-.setting-row--segmented {
+.setting-row.setting-row--segmented {
   display: grid;
   grid-template-columns: 1fr;
   gap: 10px;
@@ -1952,32 +1959,38 @@ html[data-theme="dark"] .ambient {
   gap: 8px;
 }
 
-.setting-row--slider {
+.setting-row.setting-row--slider {
   display: grid;
-  gap: 2px;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+  gap: 6px;
 }
 
 .setting-row--slider .setting-row-copy {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  flex-direction: column;
+  gap: 2px;
   width: 100%;
 }
 
-.setting-row--slider .setting-row-copy > span {
-  order: 3;
-  flex-basis: 100%;
+.setting-row--slider .setting-row-copy b {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 
 .setting-row--slider input[type="range"] {
   width: 100%;
-  margin: 6px 0 2px;
+  height: 44px;
+  margin: 0;
   accent-color: var(--md-primary);
+  cursor: pointer;
 }
 
 .setting-row--slider .range-value {
   margin-left: 0;
+  padding: 3px 9px;
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
@@ -2143,7 +2156,9 @@ html[data-theme="dark"] .ambient {
 .field-action {
   position: absolute;
   top: 50%;
-  right: 4px;
+  right: 2px;
+  width: 44px;
+  height: 44px;
   transform: translateY(-50%);
 }
 
@@ -2157,11 +2172,13 @@ html[data-theme="dark"] .ambient {
   display: flex;
   align-items: center;
   gap: 6px;
+  min-height: 44px;
+  margin: -6px 0;
   cursor: pointer;
   list-style: none;
   width: fit-content;
   color: var(--md-primary);
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 680;
 }
 
@@ -2354,10 +2371,11 @@ html[data-theme="dark"] .ambient {
   align-items: center;
   gap: 10px;
   width: 100%;
-  padding: 11px 12px;
+  min-height: 48px;
+  padding: 12px;
   border-radius: 13px;
   text-align: left;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 600;
   transition: background-color 0.18s;
 }
@@ -2559,7 +2577,21 @@ dialog.md-dialog .btn--danger {
   }
 
   .topbar {
+    justify-content: flex-end;
     padding: calc(6px + var(--safe-top, 0px)) 18px 6px;
+    background: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .topbar.is-scrolled {
+    background: color-mix(in srgb, var(--md-surface) 92%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+    backdrop-filter: blur(18px) saturate(1.3);
+  }
+
+  .topbar .brand {
+    display: none;
   }
 }
 
@@ -2636,7 +2668,21 @@ dialog.md-dialog .btn--danger {
   }
 
   .topbar {
-    padding: calc(18px + var(--safe-top, 0px)) 40px 12px;
+    justify-content: flex-end;
+    padding: calc(16px + var(--safe-top, 0px)) 40px 8px;
+    background: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .topbar .brand {
+    display: none;
+  }
+
+  .topbar.is-scrolled {
+    background: color-mix(in srgb, var(--md-surface) 92%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+    backdrop-filter: blur(18px) saturate(1.3);
   }
 
   .navbar {
@@ -3025,10 +3071,11 @@ dialog.md-dialog .btn--danger {
 .search-field input {
   flex: 1;
   min-width: 0;
+  height: 42px;
   border: 0;
   outline: 0;
   background: transparent;
-  font-size: 13px;
+  font-size: 13.5px;
   color: var(--md-on-surface);
 }
 
@@ -3226,8 +3273,8 @@ dialog.md-dialog .btn--danger {
   }
 
   .gate-actions .btn {
-    min-height: 42px;
-    font-size: 13px;
+    min-height: 44px;
+    font-size: 13.5px;
   }
 
 }
@@ -3387,6 +3434,11 @@ dialog.md-dialog .btn--danger {
 }
 
 .deck-note a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 6px;
+  margin: -12px -6px;
   color: var(--md-primary);
   font-weight: 700;
   text-decoration: underline;
@@ -3461,9 +3513,17 @@ dialog.md-dialog .btn--danger {
 }
 
 .filter-chip--small {
-  height: 32px;
-  padding: 0 11px;
-  font-size: 11.5px;
+  position: relative;
+  height: 36px;
+  padding: 0 13px;
+  font-size: 12px;
+}
+
+.filter-chip--small::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+  border-radius: inherit;
 }
 
 /* ------------------------------------------------------ wrong feedback -- */
@@ -3620,11 +3680,11 @@ dialog.md-dialog.stats-dialog {
 
 .stats-close {
   position: absolute;
-  top: 13px;
-  right: 13px;
+  top: 12px;
+  right: 12px;
   z-index: 2;
-  width: 34px;
-  height: 34px;
+  width: 44px;
+  height: 44px;
   background: var(--md-surface-container);
 }
 
@@ -3647,7 +3707,7 @@ dialog.md-dialog.stats-dialog {
 }
 
 .stats-head {
-  padding-right: 38px;
+  padding-right: 48px;
 }
 
 .stats-head .eyebrow {
@@ -4211,8 +4271,8 @@ html.is-subpage .brand-text {
 .chat-composer input {
   min-width: 0;
   flex: 1;
-  /* 输入框自身撑到 40px：点击底栏任意处都能聚焦，而不是只有 23px 的文字行 */
-  height: 40px;
+  /* 输入框自身撑到 44px：点击底栏任意处都能聚焦 */
+  height: 44px;
   border: 0;
   outline: 0;
   background: transparent;
@@ -4226,8 +4286,8 @@ html.is-subpage .brand-text {
 .chat-send {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   flex: none;
   border: 0;
   border-radius: 50%;
