@@ -207,6 +207,9 @@ html[data-theme="dark"] .ambient {
 .streak-chip {
   display: inline-flex;
   align-items: center;
+  /* 视觉高度 32px，但可点区域要够 44px：用伪元素把点击热区撑开，
+     不改变顶栏的排版高度。 */
+  position: relative;
   gap: 5px;
   height: 32px;
   padding: 0 11px 0 9px;
@@ -217,6 +220,13 @@ html[data-theme="dark"] .ambient {
   font-size: 12px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+}
+
+.streak-chip::after {
+  content: '';
+  position: absolute;
+  inset: -6px -4px;
+  border-radius: inherit;
 }
 
 .streak-chip .icon {
@@ -977,6 +987,7 @@ html[data-theme="dark"] .ambient {
 }
 
 .mini-sound {
+  position: relative;
   width: 32px;
   height: 32px;
   display: grid;
@@ -985,6 +996,14 @@ html[data-theme="dark"] .ambient {
   color: var(--md-primary);
   background: color-mix(in srgb, var(--md-primary-container) 55%, transparent);
   transition: background-color 0.2s, transform 0.16s;
+}
+
+/* 32px 的喇叭图标对拇指太小：热区扩到 44px，视觉尺寸不变 */
+.mini-sound::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
 }
 
 .mini-sound:hover {
@@ -1897,6 +1916,8 @@ html[data-theme="dark"] .ambient {
 
 .segmented--compact button {
   min-width: 44px;
+  /* 38px 的分段按钮对拇指偏小：撑到 44px，与全局按钮高度一致 */
+  min-height: 44px;
   padding: 6px 12px;
   font-size: 12.5px;
 }
@@ -2218,7 +2239,9 @@ html[data-theme="dark"] .ambient {
 
 .switch input {
   position: absolute;
-  inset: 0;
+  /* 开关视觉高度 32px，热区上下各让 6px 到 44px */
+  inset: -6px 0;
+  cursor: pointer;
   z-index: 2;
   width: 100%;
   height: 100%;
@@ -2282,7 +2305,8 @@ html[data-theme="dark"] .ambient {
   align-items: center;
   justify-content: center;
   gap: 5px;
-  height: 38px;
+  /* 38px 对拇指偏小；主题 / 词数这类常用开关统一到 44px */
+  height: 44px;
   border-radius: var(--radius-full);
   color: var(--md-on-surface-variant);
   font-size: 12px;
@@ -4281,6 +4305,8 @@ html.is-subpage .brand-text {
    --keyboard-height already covers the navigation-bar inset that the dock used
    to add, so --safe-bottom must not be added a second time here. */
 html.is-keyboard-open .navbar { display: none; }
+/* 键盘弹出时底栏隐藏，页面底部的固定留白（88px + 安全区）就空在那里；
+   让出这段高度，揭示态的「下一个」不会停在键盘下面。 */
 html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 8px); }
 html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
 
