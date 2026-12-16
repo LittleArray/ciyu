@@ -2118,13 +2118,18 @@
     hideToast();
     const summary = await db.getLearningSummary();
     const total = Math.max(1, summary.total);
-    const pct = Math.min(100, Math.round((summary.learned / total) * 100));
     const maxDay = Math.max(1, ...summary.week.map((day) => day.count));
     const accuracy = summary.accuracy == null ? '—' : `${summary.accuracy}%`;
     /* 同一页不允许出现语义重复的元素：
        - 「连续天数」先占了 hero，「今日已学」也归 hero（近期/今日同属时间维度）；
        - 「已学」已经用「N / 总数」表达，不再单列一张「已学」卡；
-       - 「近 7 天」的副标与顶部「N 天有记录」是同一件事，删掉副标。 */
+       - 「近 7 天」的副标与顶部「N 天有记录」是同一件事，删掉副标。
+       已学进度用「已学 / 总数」，而不是 learned/total：分母是词库总量（6,180），
+       两者相除后只要学了几十个词就显示 0%，和「已学 25」并排看像出错了。 */
+    const learnedRatio = summary.learned / total;
+    const progressText = learnedRatio > 0 && learnedRatio < 0.01
+      ? '<1%'
+      : `${Math.round(learnedRatio * 100)}%`;
     const conclusion = summary.streak > 0
       ? `已连续 ${summary.streak} 天并有 ${summary.wrongReview} 个错词待复习，复习后掌握情况会更新。`
       : '开始第一轮学习后，连续天数与正确率会显示在这里。';
@@ -2153,7 +2158,7 @@
           </div>
 
           <div class="stats-grid">
-            <div><b>${pct}%</b><span>已学进度</span></div>
+            <div><b>${progressText}</b><span>已学进度</span></div>
             <div><b>${summary.mastered.toLocaleString()}</b><span>掌握</span></div>
             <div><b>${summary.wrongReview}</b><span>待复习</span></div>
             <div><b>${accuracy}</b><span>正确率</span></div>
