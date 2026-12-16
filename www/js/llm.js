@@ -17,11 +17,18 @@
     return Boolean(settings && settings.baseUrl && settings.apiKey);
   }
 
+  /* 接口地址有两种常见填法：
+     1. 只有主机，包含版本段（https://api.example.com/v1）→ 补 /chat/completions
+     2. 已经填了完整资源地址（…/v1/chat/completions、Azure 的 …/chat/completions?api-version=…）
+        → 原样使用；再补一次就会变成 /chat/completions/chat/completions。
+     判断依据是路径里是否已经出现过 chat/completions，而不是只看结尾。 */
   function chatUrl(baseUrl) {
-    const base = String(baseUrl || '').trim().replace(/\/+$/, '');
+    const base = String(baseUrl || '').trim();
     if (!base) return '';
-    if (/\/chat\/completions$/i.test(base)) return base;
-    return `${base}/chat/completions`;
+    const withoutSlash = base.replace(/\/+$/, '');
+    const path = base.replace(/^[a-z]+:\/\/[^/]+/i, '').split('?')[0];
+    if (/chat\/completions/i.test(path)) return withoutSlash;
+    return `${withoutSlash}/chat/completions`;
   }
 
   function authHeader(apiKey) {

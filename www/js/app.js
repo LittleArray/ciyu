@@ -1215,14 +1215,27 @@
 
   function analysisEmptyHTML(entry) {
     const configured = llm.isConfigured(SETTINGS);
+    /* 没配置接口时，唯一的动作应该是「去配置」：给一个点了只会弹错误的生成箭头，
+       等于让用户先撞一次墙。 */
+    if (!configured) {
+      return `
+        <div class="analysis-empty">
+          <div class="analysis-empty-icon">${icon('i-sparkles')}</div>
+          <div class="analysis-empty-text">
+            <b>还没有构词解析</b>
+            <span>配置 AI 接口后可生成前缀 / 词根 / 后缀、同根词与 2 条例句。</span>
+          </div>
+          <a class="btn btn--text btn--sm" href="#/settings">去配置</a>
+        </div>`;
+    }
     return `
       <div class="analysis-empty">
         <div class="analysis-empty-icon">${icon('i-sparkles')}</div>
         <div class="analysis-empty-text">
           <b>还没有构词解析</b>
-          <span>${configured ? '调用已配置的 AI 接口生成前缀 / 词根 / 后缀、同根词与 2 条例句。' : '先在设置页配置 AI 接口，即可生成构词法、词根与带翻译例句。'}</span>
+          <span>调用已配置的接口生成前缀 / 词根 / 后缀、同根词与 2 条例句。</span>
         </div>
-        <button class="icon-btn icon-btn--tonal" type="button" data-action="generate-analysis" data-id="${esc(entry.id)}" aria-label="生成 AI 解析">
+        <button class="icon-btn icon-btn--tonal" type="button" data-action="generate-analysis" data-id="${esc(entry.id)}" aria-label="生成构词解析">
           ${icon('i-arrow-right')}
         </button>
       </div>`;
