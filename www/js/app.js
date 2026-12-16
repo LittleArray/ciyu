@@ -207,10 +207,14 @@
     return pref === 'dark' ? 'dark' : 'light';
   }
 
-  function applySafeArea(top, bottom) {
+  /* 原生只负责测量，这里统一发布成 CSS 变量。
+     left/right 是横屏刘海的安全区；旧版 APK 不传时按 0 处理。 */
+  function applySafeArea(top, bottom, left, right) {
     const root = document.documentElement;
     root.style.setProperty('--safe-top', `${Math.max(0, Number(top) || 0)}px`);
     root.style.setProperty('--safe-bottom', `${Math.max(0, Number(bottom) || 0)}px`);
+    root.style.setProperty('--safe-left', `${Math.max(0, Number(left) || 0)}px`);
+    root.style.setProperty('--safe-right', `${Math.max(0, Number(right) || 0)}px`);
   }
 
   window.__setSafeArea = applySafeArea;
@@ -219,7 +223,7 @@
     try {
       if (window.AndroidTheme && typeof window.AndroidTheme.getSafeArea === 'function') {
         const value = JSON.parse(window.AndroidTheme.getSafeArea() || '{}');
-        applySafeArea(value.top, value.bottom);
+        applySafeArea(value.top, value.bottom, value.left, value.right);
         if (typeof window.AndroidTheme.getImeHeight === 'function') {
           window.__setImeHeight(Number(window.AndroidTheme.getImeHeight()) || 0);
         }
@@ -2910,7 +2914,8 @@
           window.CiyuCoreClient = await window.loadCiyuCore();
           console.info('[cet4] wasm core ready');
         } catch (error) {
-          console.warn('[cet4] wasm core unavailable, using JS fallback', error);
+          /* 没有 JS 兜底：core 不可用时数据层直接抛错，页面显示原因与重试 */
+          console.warn('[cet4] wasm core unavailable', error);
         }
       }
       const result = await db.init();

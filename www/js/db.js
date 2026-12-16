@@ -417,6 +417,12 @@
     return `${y}-${m}-${d}`;
   }
 
+  /* core 跑在 wasm 里，拿不到设备时区（time.Local 恒为 UTC）。
+     凡是要 core 推导「今天」的地方，都把当前偏移一并带过去。 */
+  function utcOffsetSeconds(date = new Date()) {
+    return -date.getTimezoneOffset() * 60;
+  }
+
   function getStreak() {
     const rows = all('SELECT day FROM daily_log ORDER BY day DESC');
     if (!rows.length) return 0;
@@ -593,6 +599,7 @@
           goal: roundGoal,
           now: Date.now(),
           today: todayKey(),
+          utcOffset: utcOffsetSeconds(),
           seed: Date.now(),
           ...quotas
         });
@@ -676,7 +683,8 @@
             : [],
           correct: isCorrect,
           now,
-          today
+          today,
+          utcOffset: utcOffsetSeconds()
         });
       } catch (error) {
         throw new Error(`core 判题失败：${error && error.message ? error.message : error}`);

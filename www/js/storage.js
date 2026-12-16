@@ -22,11 +22,33 @@
     }
     async load() {
       const store = await this.open();
-      return new Promise((resolve, reject) => {
+      /* 「Failed to read large IndexedDB value」是 Android WebView 上的已知故障
+         （多半与存储空间紧张或在持久化中间态被杀有关）。整条记录读不出来时退回
+         分块读取：早期版本把整库写成单个 BufferSource，新版写成 Uint8Array 分片，
+         两种都能还原；实在还原不了才当没有数据。 */
+      const single = await new Promise((resolve, reject) => {
         const request = store.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).get(IDB_KEY);
-        request.onsuccess = () => resolve(request.result ? new Uint8Array(request.result) : null);
+        request.onsuccess = () => resolve(request.result);
         request.onerror = () => reject(request.error);
+      }).catch(() => 'unreadable');
+      if (single !== 'unreadable') return single ? new Uint8Array(single) : null;
+
+      const chunks = await new Promise((resolve) => {
+        const request = store.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).getAll();
+        request.onsuccess = () => resolve(request.result || []);
+        request.onerror = () => resolve([]);
       });
+      const bytes = chunks.filter((item) => item instanceof Uint8Array || item instanceof ArrayBuffer);
+      if (!bytes.length) throw new Error('IndexedDB 记录读取失败且没有可用的分块备份');
+      const total = bytes.reduce((sum, item) => sum + item.byteLength, 0);
+      const out = new Uint8Array(total);
+      let offset = 0;
+      for (const item of bytes) {
+        const view = item instanceof Uint8Array ? item : new Uint8Array(item);
+        out.set(view, offset);
+        offset += view.byteLength;
+      }
+      return out;
     }
     async save(bytes) {
       const store = await this.open();

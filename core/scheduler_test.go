@@ -3,6 +3,7 @@ package core
 import (
 	"math"
 	"testing"
+	"time"
 )
 
 func p(id string, due int64, daily int, today string) Progress {
@@ -251,5 +252,51 @@ func TestQuotaSpareGoesToReview(t *testing.T) {
 	}
 	if s.NewCount > 2 {
 		t.Fatalf("新词最多 2 个，got %d", s.NewCount)
+	}
+}
+
+// wasm 宿主的 time.Local 是 UTC，Today 留空时若按 UTC 取日期，
+// 东八区 00:00–08:00 的作答会记到前一天。UTCOffset 必须能纠正这一点。
+func TestTodayFollowsCallerOffset(t *testing.T) {
+	// 2026-12-16 07:00 +08:00 == 2026-12-15 23:00 UTC
+	now := time.Date(2026, 12, 15, 23, 0, 0, 0, time.UTC).UnixMilli()
+	shanghai := 8 * 60 * 60
+	utc := dayKeyIn(now, shanghai)
+	if utc != "2026-12-16" {
+		t.Fatalf("dayKeyIn = %s, want 2026-12-16", utc)
+	}
+
+	res := Answer(AnswerRequest{WordID: "a", Correct: true, Now: now, UTCOffset: shanghai})
+	if res.Progress.DailyDay != utc {
+		t.Fatalf("dailyDay = %s, want %s", res.Progress.DailyDay, utc)
+	}
+	if res.Progress.DailyDay == dayKeyIn(now, 0) {
+		t.Fatalf("dailyDay 落到了 UTC 日期 %s", res.Progress.DailyDay)
+	}
+
+	// 已有当天记录时，按偏移推出的日期要能命中，从而累加计数
+	previous := Progress{WordID: "a", DailyDay: utc, DailyCount: 1, SeenCount: 1}
+	again := Answer(AnswerRequest{WordID: "a", Progress: []Progress{previous}, Correct: true, Now: now, UTCOffset: shanghai})
+	if again.Progress.DailyCount != 2 {
+		t.Fatalf("dailyCount = %d, want 2", again.Progress.DailyCount)
+	}
+
+	// Select 在 Today 缺省时同样走偏移
+	sel := Select(SelectRequest{
+		Words:     []Word{{ID: "a", Rank: 1}},
+		Progress:  []Progress{{WordID: "a", DueAt: 1, IntervalDays: 1, DailyCount: 0, DailyDay: ""}},
+		Goal:      1,
+		Now:       now,
+		Seed:      1,
+		UTCOffset: shanghai,
+	})
+	if len(sel.IDs) != 1 {
+		t.Fatalf("select ids = %v", sel.IDs)
+	}
+
+	// 显式传入 Today 时以调用方为准
+	explicit := Answer(AnswerRequest{WordID: "a", Correct: true, Now: now, Today: "2026-01-02", UTCOffset: shanghai})
+	if explicit.Progress.DailyDay != "2026-01-02" {
+		t.Fatalf("explicit today ignored: %s", explicit.Progress.DailyDay)
 	}
 }

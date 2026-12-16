@@ -256,3 +256,29 @@ func synthMeaning(i int) string {
 	}
 	return string(b)
 }
+
+// 进度里有词库查不到的行（旧词库、导入残留）时，已学数不能少算：
+// 这些行仍然有作答记录，只是没有词条内容可展示。
+func TestDiagnoseLearnedCountsOrphanRows(t *testing.T) {
+	now := int64(1797315897693)
+	req := DiagnoseRequest{
+		Words: []Word{{ID: "a", Word: "apple", Meaning: "苹果", Rank: 1}},
+		Progress: []Progress{
+			{WordID: "a", SeenCount: 1, CorrectCount: 1, Stage: 1, IntervalDays: 1, DueAt: now + Day},
+			{WordID: "gone", SeenCount: 2, CorrectCount: 1, WrongCount: 1, Stage: 1, IntervalDays: 1, DueAt: now},
+		},
+		Goal: 20,
+		Now:  now,
+	}
+	report := Diagnose(req)
+	if report.Counts.Learned != 2 {
+		t.Fatalf("learned = %d, want 2", report.Counts.Learned)
+	}
+	if report.Counts.Total != 1 {
+		t.Fatalf("total = %d, want 1", report.Counts.Total)
+	}
+	// 查不到词条的行不进入分层桶，避免出现空词条的优先项
+	if got := report.Counts.FalseMastery + report.Counts.Repeated + report.Counts.Fragile + report.Counts.Overdue + report.Counts.Stable + report.Counts.Normal; got != 1 {
+		t.Fatalf("分层合计 = %d, want 1", got)
+	}
+}

@@ -50,6 +50,9 @@ type SelectRequest struct {
 	Now      int64      `json:"now"`
 	Today    string     `json:"today"`
 	Seed     int64      `json:"seed"`
+	// UTCOffset 是设备时区相对 UTC 的秒数（东八区为 28800）。
+	// wasm 里的 time.Local 恒为 UTC，Today 留空时用它推导「今天」。
+	UTCOffset int `json:"utcOffset,omitempty"`
 
 	// ReviewQuota / NewQuota 由诊断（core/diagnose.go planFor）给出。
 	// 为 0 时按旧的 40% 固定比例回退，保证老调用方行为不变。
@@ -69,13 +72,18 @@ type Session struct {
 }
 
 // AnswerRequest updates one word.
+//
+// Today 是调用方所在时区的日期（YYYY-MM-DD）。wasm 宿主不提供时区，
+// core 里的 time.Local 是 UTC，因此调用方应当显式传入今天；
+// 留空时退回到 UTCOffset 推导，而不是按 UTC 取日期。
 type AnswerRequest struct {
-	WordID   string     `json:"wordId"`
-	Progress []Progress `json:"progress"`
-	Wrong    []Wrong    `json:"wrong"`
-	Correct  bool       `json:"correct"`
-	Now      int64      `json:"now"`
-	Today    string     `json:"today"`
+	WordID    string     `json:"wordId"`
+	Progress  []Progress `json:"progress"`
+	Wrong     []Wrong    `json:"wrong"`
+	Correct   bool       `json:"correct"`
+	Now       int64      `json:"now"`
+	Today     string     `json:"today"`
+	UTCOffset int        `json:"utcOffset,omitempty"`
 }
 
 // AnswerResult returns the updated scheduling records.

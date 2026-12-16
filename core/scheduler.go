@@ -18,8 +18,11 @@ const (
 
 var Intervals = []int{1, 2, 4, 7, 14}
 
-func dayKey(now int64) string {
-	return time.UnixMilli(now).Format("2006-01-02")
+// dayKeyIn 按调用方给出的 UTC 偏移（秒，与 JS 的 getTimezoneOffset 符号相反）取日期。
+// wasm 宿主没有时区数据库，time.Local 恒为 UTC，所以「今天」不能从 now 推导，
+// 只能由调用方说明偏移或直接传 Today。
+func dayKeyIn(now int64, offsetSeconds int) string {
+	return time.UnixMilli(now).UTC().Add(time.Duration(offsetSeconds) * time.Second).Format("2006-01-02")
 }
 
 func capOK(p Progress, today string) bool {
@@ -58,7 +61,7 @@ func Select(req SelectRequest) Session {
 		req.Goal = 20
 	}
 	if req.Today == "" {
-		req.Today = dayKey(req.Now)
+		req.Today = dayKeyIn(req.Now, req.UTCOffset)
 	}
 	rng := rand.New(rand.NewSource(req.Seed))
 	progress := progressMap(req.Progress)
@@ -294,7 +297,7 @@ func Select(req SelectRequest) Session {
 // Answer applies one correct/wrong answer and returns the records to persist.
 func Answer(req AnswerRequest) AnswerResult {
 	if req.Today == "" {
-		req.Today = dayKey(req.Now)
+		req.Today = dayKeyIn(req.Now, req.UTCOffset)
 	}
 	var previous Progress
 	for _, p := range req.Progress {

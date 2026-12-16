@@ -254,7 +254,12 @@ func Diagnose(req DiagnoseRequest) DiagnoseReport {
 
 	rows := make([]DiagnoseRow, 0, len(req.Progress))
 	for _, p := range req.Progress {
-		word := wordByID[p.WordID]
+		word, known := wordByID[p.WordID]
+		if !known {
+			// 词库查不到的行（旧词库、导入残留）没有可展示的内容，
+			// 不进分层与优先清单；已学数在 Counts.Learned 里另行统计。
+			continue
+		}
 		interval := p.IntervalDays
 		var overdue float64
 		if p.DueAt > 0 && now > p.DueAt {
@@ -292,9 +297,6 @@ func Diagnose(req DiagnoseRequest) DiagnoseReport {
 			Mastered:     p.Mastered,
 			RankNorm:     rankNorm,
 		}
-		if word.Word == "" {
-			row.Word = p.WordID
-		}
 		row.Layer = LayerOf(p.SeenCount, p.CorrectCount, p.WrongCount, interval, acc, overdueRatio, p.Mastered)
 		row.Score = scoreOf(row, w)
 		rows = append(rows, row)
@@ -304,6 +306,9 @@ func Diagnose(req DiagnoseRequest) DiagnoseReport {
 		}
 		if overdue > 0 {
 			report.Counts.OverdueRows++
+		}
+		if p.Mastered {
+			report.Counts.Mastered++
 		}
 		switch row.Layer {
 		case LayerFalseMastery:
@@ -319,12 +324,10 @@ func Diagnose(req DiagnoseRequest) DiagnoseReport {
 		default:
 			report.Counts.Normal++
 		}
-		if p.Mastered {
-			report.Counts.Mastered++
-		}
 	}
 	report.Counts.Total = len(req.Words)
-	report.Counts.Learned = len(rows)
+	// learned 是「有作答记录的词」；进度里查不到词条的脏行只跳过，不能因此少算已学词
+	report.Counts.Learned = len(req.Progress)
 
 	// Layer buckets with their top examples, in a fixed order.
 	for _, layer := range LayerOrder {

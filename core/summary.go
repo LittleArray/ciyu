@@ -89,17 +89,17 @@ type WeekDay struct {
 }
 
 type Summary struct {
-	Total       int       `json:"total"`
-	Learned     int       `json:"learned"`
-	Mastered    int       `json:"mastered"`
-	WrongReview int       `json:"wrongReview"`
-	WrongEvents int       `json:"wrongEvents"`
-	WrongTotal  int       `json:"wrongTotal"`
-	Correct     int       `json:"correct"`
-	Wrong       int       `json:"wrong"`
-	Accuracy    *int      `json:"accuracy"`
-	TodayCount  int       `json:"todayCount"`
-	ActiveDays  int       `json:"activeDays"`
+	Total       int           `json:"total"`
+	Learned     int           `json:"learned"`
+	Mastered    int           `json:"mastered"`
+	WrongReview int           `json:"wrongReview"`
+	WrongEvents int           `json:"wrongEvents"`
+	WrongTotal  int           `json:"wrongTotal"`
+	Correct     int           `json:"correct"`
+	Wrong       int           `json:"wrong"`
+	Accuracy    *int          `json:"accuracy"`
+	TodayCount  int           `json:"todayCount"`
+	ActiveDays  int           `json:"activeDays"`
 	Streak      int           `json:"streak"`
 	Week        []WeekDay     `json:"week"`
 	Round       *RoundSummary `json:"round,omitempty"`

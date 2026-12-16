@@ -98,13 +98,16 @@
 
   async function run(input) {
     if (!hasCore()) throw new Error('诊断需要 Go core，当前不可用');
+    const now = Number(input.now) || Date.now();
     const payload = {
       /* 词库只传 core 需要的字段，6180 条也不会撑爆 payload */
       words: (input.words || []).map(toCoreWord),
       progress: (input.progress || []).map(toCoreProgress),
       wrong: (input.wrong || []).map(toCoreWrong),
       goal: Number(input.goal) || 20,
-      now: Number(input.now) || Date.now()
+      now,
+      /* core 在 wasm 里没有设备时区，逾期天数按调用方的偏移折算 */
+      utcOffset: -new Date(now).getTimezoneOffset() * 60
     };
     if (input.weights) payload.weights = input.weights;
     return window.CiyuCoreClient.diagnose(payload);

@@ -7,6 +7,7 @@ import android.graphics.Canvas;
 import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
+import android.content.res.Configuration;
 import android.os.Bundle;
 import android.os.Environment;
 import android.provider.MediaStore;
@@ -34,6 +35,8 @@ public class MainActivity extends BridgeActivity {
     private WebView webView;
     private int safeTop = 0;
     private int safeBottom = 0;
+    private int safeLeft = 0;
+    private int safeRight = 0;
     private int imeHeight = 0;
 
     @Override
@@ -47,7 +50,32 @@ public class MainActivity extends BridgeActivity {
             WebView.setWebContentsDebuggingEnabled(true);
         }
         enableEdgeToEdge();
-        applySystemBarTheme(false);
+        // 首帧就按系统配色出图；等 JS 读完 settings 再切会先闪一帧浅色
+        applySystemBarTheme(systemDark());
+    }
+
+    /* WebView 的媒体查询跟随系统深浅色；用它与 JS 的 prefers-color-scheme 保持一致 */
+    private boolean systemDark() {
+        int mode = getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+        return mode == Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    /* WindowInsets 的像素要除以 density 才是 CSS px。WebView 的 layout 尺寸不一定
+       等于屏幕宽度（平板分屏、折叠屏内屏），所以这里不用 DisplayMetrics.density，
+       而用「实际布局宽 / window.innerWidth」，和 JS 用同一把尺子。 */
+    private void reportInsets(int left, int top, int right, int bottom, int ime) {
+        if (webView == null) return;
+        String leftPx = String.valueOf(left);
+        String topPx = String.valueOf(top);
+        String rightPx = String.valueOf(right);
+        String bottomPx = String.valueOf(bottom);
+        String imePx = String.valueOf(ime);
+        webView.post(() -> webView.evaluateJavascript(
+                "(function(l,t,r,b,i){var w=window.innerWidth||0;var k=w>0?w/"
+                        + webView.getWidth() + ":0;var s=function(v){return Math.round(v*k)};"
+                        + "window.__setSafeArea&&window.__setSafeArea(s(" + leftPx + "),s(" + topPx + "),s(" + rightPx + "),s(" + bottomPx + "));"
+                        + "window.__setImeHeight&&window.__setImeHeight(s(" + imePx + "));})()",
+                null));
     }
 
     private void enableEdgeToEdge() {
@@ -60,13 +88,10 @@ public class MainActivity extends BridgeActivity {
             float density = getResources().getDisplayMetrics().density;
             safeTop = Math.round(bars.top / density);
             safeBottom = Math.round(bars.bottom / density);
+            safeLeft = Math.round(bars.left / density);
+            safeRight = Math.round(bars.right / density);
             imeHeight = Math.round(ime.bottom / density);
-            if (webView != null) {
-                webView.post(() -> webView.evaluateJavascript(
-                        "window.__setSafeArea&&window.__setSafeArea(" + safeTop + "," + safeBottom + ");"
-                                + "window.__setImeHeight&&window.__setImeHeight(" + imeHeight + ")",
-                        null));
-            }
+            reportInsets(bars.left, bars.top, bars.right, bars.bottom, ime.bottom);
             return windowInsets;
         });
         ViewCompat.requestApplyInsets(decorView);
@@ -136,7 +161,9 @@ public class MainActivity extends BridgeActivity {
 
         @JavascriptInterface
         public String getSafeArea() {
-            return "{\"top\":" + safeTop + ",\"bottom\":" + safeBottom + "}";
+            /* left/right 为横屏刘海的安全区；竖屏恒为 0 */
+            return "{\"top\":" + safeTop + ",\"bottom\":" + safeBottom
+                    + ",\"left\":" + safeLeft + ",\"right\":" + safeRight + "}";
         }
 
         @JavascriptInterface

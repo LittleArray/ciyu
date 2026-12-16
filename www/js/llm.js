@@ -159,6 +159,16 @@
     }
   }
 
+  /* HTTP 失败里最常见的三种是配置问题，而不是网络问题：
+     直接把该改哪儿写在提示里，比「请检查网络」有用。 */
+  function nameHttpError(status, detail) {
+    const tail = detail ? `：${detail}` : '';
+    if (status === 401 || status === 403) return `HTTP ${status} · API Key 无效或无权限${tail}`;
+    if (status === 404) return `HTTP 404 · 接口地址不存在${tail}`;
+    if (status === 429) return `HTTP 429 · 请求过于频繁或额度用尽${tail}`;
+    return `HTTP ${status}${detail ? ` · ${detail}` : ''}`;
+  }
+
   function nativeError(error) {
     const message = String((error && (error.message || error.error)) || error || '接口不可达');
     if (/timeout|timed out|time out/i.test(message)) {
@@ -184,16 +194,20 @@
       const status = Number(response && response.status);
       const data = parseResponseData(response && response.data);
       if (!status || status < 200 || status >= 300) {
+        const apiError = data && data.error && (data.error.message || data.error);
         const detail =
-          (data && data.error && (data.error.message || data.error)) ||
-          (typeof data === 'string' ? data.slice(0, 180) : '') ||
-          `HTTP ${status}`;
-        throw new Error(`HTTP ${status} · ${detail}`);
+          (typeof apiError === 'string' && apiError.trim() ? apiError.trim() : '') ||
+          (!data && status ? '服务器没有返回内容' : '') ||
+          (typeof data === 'string' && data.trim() ? data.slice(0, 180) : '');
+        throw new Error(nameHttpError(status, detail));
       }
       if (!data) throw new Error('响应为空');
       return data;
     } catch (error) {
-      if (error && /^HTTP d+/.test(error.message || '')) throw error;
+      /* 已经拆成可读文案的失败（HTTP 状态、空响应）直接抛：
+         再包一层会变成「原生请求失败：HTTP 401 · …，请检查网络与证书」，
+         把真正的成因藏在后面。 */
+      if (error && /^(HTTP \d|响应为空)/.test(error.message || '')) throw error;
       throw nativeError(error);
     }
   }
@@ -219,11 +233,12 @@
         /* non-JSON body */
       }
       if (!response.ok) {
+        const apiError = data && data.error && (data.error.message || data.error);
         const detail =
-          (data && data.error && (data.error.message || data.error)) ||
+          (typeof apiError === 'string' && apiError.trim() ? apiError.trim() : '') ||
           (text ? text.slice(0, 160) : '') ||
           response.statusText;
-        throw new Error(`HTTP ${response.status} · ${detail}`);
+        throw new Error(nameHttpError(response.status, detail));
       }
       if (!data) throw new Error('响应不是合法 JSON');
       return data;
