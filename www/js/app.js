@@ -217,8 +217,11 @@
     return pref === 'dark' ? 'dark' : 'light';
   }
 
-  /* 原生只负责测量，这里统一发布成 CSS 变量。
-     left/right 是横屏刘海的安全区；旧版 APK 不传时按 0 处理。 */
+  /* 安全区只走一条路：原生量好系统栏/刘海后通过 __setSafeArea 发布成 CSS 变量，
+     CSS 只读这些变量。不要同时引用 env(safe-area-inset-*)：
+     本机 WebView 实测 env() 恒为 0（decorView 消费 insets 后更确定是 0），
+     两头都写会出现「一边算、一边不算」的错位。浏览器里没有原生注入时，
+     变量保持 0，正好等于「没有刘海」的期望。 */
   function applySafeArea(top, bottom, left, right) {
     const root = document.documentElement;
     root.style.setProperty('--safe-top', `${Math.max(0, Number(top) || 0)}px`);
@@ -232,7 +235,6 @@
   function readNativeSafeArea() {
     try {
       if (window.AndroidTheme && typeof window.AndroidTheme.getSafeArea === 'function') {
-        const value = JSON.parse(window.AndroidTheme.getSafeArea() || '{}');
         applySafeArea(value.top, value.bottom, value.left, value.right);
         if (typeof window.AndroidTheme.getImeHeight === 'function') {
           window.__setImeHeight(Number(window.AndroidTheme.getImeHeight()) || 0);

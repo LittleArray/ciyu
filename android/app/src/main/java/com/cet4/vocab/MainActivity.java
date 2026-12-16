@@ -38,6 +38,16 @@ public class MainActivity extends BridgeActivity {
     private int safeLeft = 0;
     private int safeRight = 0;
     private int imeHeight = 0;
+    /* 最近一次收到的 insets 与待补发标记：insets 往往在 WebView 加载完页面之前
+       就到了，那时页面还没注册 __setSafeArea，evaluateJavascript 等于白跑。
+       这里先记下来，等页面加载完成再补发一次。 */
+    private int pendingLeftPx = 0;
+    private int pendingTopPx = 0;
+    private int pendingRightPx = 0;
+    private int pendingBottomPx = 0;
+    private int pendingImePx = 0;
+    private boolean insetsPending = false;
+    private boolean webReady = false;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -45,6 +55,14 @@ public class MainActivity extends BridgeActivity {
         webView = getBridge().getWebView();
         if (webView != null) {
             webView.addJavascriptInterface(new ThemeBridge(), "AndroidTheme");
+            /* 页面加载完再补发一次 insets：首帧那次通常早于 JS 注册 __setSafeArea */
+            webView.addOnLayoutChangeListener((view, l, t, r, b, ol, ot, or, ob) -> {
+                /* WebView 完成首次布局后文档才存在：此时把缓存的 insets 补发一次 */
+                if (!webReady && webView.getUrl() != null) {
+                    webReady = true;
+                    webView.postDelayed(this::flushInsets, 80);
+                }
+            });
         }
         if (BuildConfig.DEBUG) {
             WebView.setWebContentsDebuggingEnabled(true);
@@ -60,22 +78,39 @@ public class MainActivity extends BridgeActivity {
         return mode == Configuration.UI_MODE_NIGHT_YES;
     }
 
-    /* WindowInsets 的像素要除以 density 才是 CSS px。WebView 的 layout 尺寸不一定
-       等于屏幕宽度（平板分屏、折叠屏内屏），所以这里不用 DisplayMetrics.density，
-       而用「实际布局宽 / window.innerWidth」，和 JS 用同一把尺子。 */
-    private void reportInsets(int left, int top, int right, int bottom, int ime) {
-        if (webView == null) return;
-        String leftPx = String.valueOf(left);
-        String topPx = String.valueOf(top);
-        String rightPx = String.valueOf(right);
-        String bottomPx = String.valueOf(bottom);
-        String imePx = String.valueOf(ime);
-        webView.post(() -> webView.evaluateJavascript(
-                "(function(l,t,r,b,i){var w=window.innerWidth||0;var k=w>0?w/"
-                        + webView.getWidth() + ":0;var s=function(v){return Math.round(v*k)};"
-                        + "window.__setSafeArea&&window.__setSafeArea(s(" + leftPx + "),s(" + topPx + "),s(" + rightPx + "),s(" + bottomPx + "));"
-                        + "window.__setImeHeight&&window.__setImeHeight(s(" + imePx + "));})()",
-                null));
+    /* 上报两组数：IME 高度与系统栏安全区。
+
+       为什么不只靠 CSS 的 env()：本机 WebView 实测 env(safe-area-inset-top)
+       恒为 0，decorView 无论消费不消费 insets，页面拿到的都是 0；而原来的实现
+       又漏了侧边，导致横屏刘海区域被内容压住。所以安全区由原生量好，
+       以 CSS 变量发布，页面只读变量、不再引用 env()，避免两头算或两头都不算。
+
+       像素要换成 CSS px：WebView 的 layout 尺寸不一定等于屏幕宽度（平板分屏、
+       折叠屏内屏），所以用「实际布局宽 / window.innerWidth」，和 JS 同一把尺子。 */
+    private void reportInsets(Insets bars, int ime) {
+        pendingLeftPx = bars.left;
+        pendingTopPx = bars.top;
+        pendingRightPx = bars.right;
+        pendingBottomPx = bars.bottom;
+        pendingImePx = ime;
+        insetsPending = true;
+        flushInsets();
+    }
+
+    /* 把最近一次 insets 发给页面。页面没准备好时不做任何事，等 onPageFinished 再调。 */
+    private void flushInsets() {
+        if (!insetsPending || webView == null) return;
+        if (!webReady) return;
+        insetsPending = false;
+        final int left = pendingLeftPx, top = pendingTopPx, right = pendingRightPx, bottom = pendingBottomPx;
+        String js = "(function(l,t,r,b,i){var w=window.innerWidth||0;var k=w>0?w/"
+                + webView.getWidth() + ":0;var s=function(v){return Math.round(v*k)};"
+                + "window.__setSafeArea&&window.__setSafeArea(s(" + left + "),s(" + top + "),s(" + right + "),s(" + bottom + "));"
+                + "window.__setImeHeight&&window.__setImeHeight(s(" + pendingImePx + "));})()";
+        final String script = js;
+        webView.post(() -> {
+            if (webView != null) webView.evaluateJavascript(script, null);
+        });
     }
 
     private void enableEdgeToEdge() {
@@ -91,10 +126,16 @@ public class MainActivity extends BridgeActivity {
             safeLeft = Math.round(bars.left / density);
             safeRight = Math.round(bars.right / density);
             imeHeight = Math.round(ime.bottom / density);
-            reportInsets(bars.left, bars.top, bars.right, bars.bottom, ime.bottom);
+            reportInsets(bars, ime.bottom);
+            /* 返回原 insets，不要在这里 CONSUMED。实测：返回 CONSUMED 后这个监听
+               再也不会被调用（后续布局、键盘弹出都收不到），页面永远拿不到
+               安全区和键盘高度；返回原值则每次都正常回调。 */
             return windowInsets;
         });
         ViewCompat.requestApplyInsets(decorView);
+        /* 首次启动时 requestApplyInsets 常常在 WebView 创建之前就派发完了，
+           窗口一直拿不到 insets；首帧后再补一次。 */
+        decorView.post(() -> ViewCompat.requestApplyInsets(decorView));
     }
 
     private void applySystemBarTheme(final boolean dark) {
@@ -161,7 +202,7 @@ public class MainActivity extends BridgeActivity {
 
         @JavascriptInterface
         public String getSafeArea() {
-            /* left/right 为横屏刘海的安全区；竖屏恒为 0 */
+            /* 启动时页面还没收到 inset 回调前先问一次；left/right 为横屏刘海 */
             return "{\"top\":" + safeTop + ",\"bottom\":" + safeBottom
                     + ",\"left\":" + safeLeft + ",\"right\":" + safeRight + "}";
         }
