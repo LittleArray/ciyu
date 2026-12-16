@@ -67,7 +67,9 @@
     chatLoading: false,
     chatError: '',
     tplKind: 'semantics',
-    tplPreview: false
+    tplPreview: false,
+    /* 分享面板弹出期间为 true：防止重复触发 chooser */
+    sharingBusy: false
   };
 
   /* --------------------------------------------------------------- helpers -- */
@@ -2110,6 +2112,8 @@
       });
       if (typeof dialog.showModal === 'function') dialog.showModal();
       else dialog.setAttribute('open', '');
+      /* 让返回键先关弹窗（见 popstate 处理） */
+      pushOverlayHistory();
     });
   }
 
@@ -2208,6 +2212,7 @@
     });
     if (typeof dialog.showModal === 'function') dialog.showModal();
     else dialog.setAttribute('open', '');
+    pushOverlayHistory();
   }
 
   function shareStats() {
@@ -2218,6 +2223,10 @@
       toast('截图分享请在 APK 内使用', 'error');
       return;
     }
+    /* 已经弹过系统分享面板、还没回来时不要再触发：重复点会起多个 chooser，
+       返回键在它们之间来回关，看起来像「按了没反应」。 */
+    if (ui.sharingBusy) return;
+    ui.sharingBusy = true;
     /* is-sharing 会解除弹窗的高度上限，让卡片完整展开——屏幕矮时卡片会高于视口，
        先把它滚到顶部，否则取图矩形从视口外开始，截出来的 PNG 上半截是空的。 */
     dialog.classList.add('is-sharing');
@@ -2240,6 +2249,7 @@
     setTimeout(() => {
       dialog.classList.remove('is-sharing');
       dialog.scrollTop = 0;
+      ui.sharingBusy = false;
     }, 1600);
   }
 
@@ -3090,7 +3100,9 @@
     const input = event.target.closest('#chat-input');
     if (!input) return;
     ui.chatInput = input.value;
+    const wasOpen = ui.chatSheetOpen;
     ui.chatSheetOpen = Boolean(input.value.trim());
+    if (ui.chatSheetOpen && !wasOpen) pushOverlayHistory();
     syncChatViewport();
     syncChatSheet();
   });
@@ -3166,6 +3178,43 @@
   });
   syncChromeHeight();
   syncChatViewport();
+
+  /* Android 返回键（以及浏览器的 back）先关浮层，而不是直接离开应用：
+     系统返回在单 Activity 的 WebView 里会直接 finish，用户点开弹窗或候选面板后
+     按返回就退出到桌面，需要重新打开。这里接管历史：打开浮层时压一条历史记录，
+     返回时消费它并关闭浮层。 */
+  function hasOpenOverlay() {
+    return Boolean(document.querySelector('#dialog-root dialog[open]')) || ui.chatSheetOpen;
+  }
+
+  function closeTopOverlay() {
+    const dialog = document.querySelector('#dialog-root dialog[open]');
+    if (dialog) {
+      dialog.close();
+      return true;
+    }
+    if (ui.chatSheetOpen) {
+      ui.chatSheetOpen = false;
+      syncChatSheet();
+      return true;
+    }
+    return false;
+  }
+
+  /* 打开浮层时调用：压入一条相同的 hash 作为「返回层级」 */
+  function pushOverlayHistory() {
+    if (history.state && history.state.overlay) return;
+    try {
+      history.pushState({ overlay: true }, '');
+    } catch (error) {
+      /* noop */
+    }
+  }
+
+  window.addEventListener('popstate', () => {
+    if (closeTopOverlay()) return;
+    /* 没有可关的浮层：若历史里还有应用页面就正常回退，否则停在原地 */
+  });
 
   window.addEventListener('hashchange', navigate);
   window.addEventListener('scroll', () => {
