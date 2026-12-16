@@ -3793,6 +3793,17 @@ dialog.md-dialog.stats-dialog {
 /* 搜搜页由两块组成：可滚动的内容区（.chat-page）和贴在底部的输入栏（.chat-composer）。
    输入栏不在 .chat-page 里：.view 入场时有 translateY，会让 position:sticky 的定位
    基准随动画变化，触发按钮与上下滑的 suggestion sheet 都会错位。 */
+/* 页面头离下面的内容太远时，首屏就被标题吃掉一截（用户取向：内容要占住首屏）。
+   错词本的筛选行就是内容主体，页头贴紧它即可。 */
+.page-head--compact {
+  margin-bottom: 4px;
+}
+
+/* 子页面收起顶栏品牌名（见 updateShell 的 is-subpage） */
+html.is-subpage .brand-text {
+  display: none;
+}
+
 .chat-page {
   display: flex;
   flex-direction: column;
@@ -3845,6 +3856,21 @@ dialog.md-dialog.stats-dialog {
 /* empty-state starters: the suggestion sheet only appears while typing, so
    first-run users need something tappable right here */
 /* 空态里唯一可点的东西：起手词，左缘与消息对齐 */
+/* 空态撑到输入栏上方：起手词贴在首屏中部，底下不留一大片空白 */
+.chat-page.is-empty {
+  flex: 1 1 auto;
+}
+.chat-page.is-empty .chat-thread {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 24px;
+}
+.chat-empty-hint {
+  margin: 0 0 4px;
+  color: var(--md-on-surface-variant);
+  font-size: 12.5px;
+}
 .chat-starters {
   margin-top: 2px;
   animation: chat-in 0.3s var(--ease-emphasized) 0.06s both;

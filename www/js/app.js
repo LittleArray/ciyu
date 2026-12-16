@@ -303,8 +303,14 @@
     SUMMARY = null;
   }
 
+  /* 顶栏的品牌名在子页面上是重复信息：页头已经写着「学习诊断 / 设置 / 搜搜」，
+     顶栏再显示一次「词屿」只是噪音。首页保留品牌名，其余页面把它收起来，
+     给功能腾出一行高度（用户取向：标题小、重心在内容）。 */
+  const brandlessRoutes = new Set(['wrong', 'search', 'settings', 'diagnosis']);
+
   function updateShell() {
     if (!READY) return;
+    document.documentElement.classList.toggle('is-subpage', brandlessRoutes.has(route));
     const stats = STATS || refreshStats();
     if (streakLabel) streakLabel.textContent = `${stats.streak} 天`;
     if (streakChip) streakChip.classList.toggle('is-hot', stats.streak > 0);
@@ -1001,7 +1007,7 @@
     const configured = llm.isConfigured(SETTINGS);
 
     view.innerHTML = `
-      <div class="page-head">
+      <div class="page-head page-head--compact">
         <div class="page-head-copy">
           <h2>错词本</h2>
         </div>
@@ -1510,7 +1516,6 @@
       view.innerHTML = `
         <div class="page-head">
           <div class="page-head-copy">
-            <div class="eyebrow">${icon('i-target')}学习诊断</div>
             <h2>学习诊断</h2>
           </div>
         </div>
@@ -1522,6 +1527,7 @@
       updateShell();
       return;
     }
+    /* 与「Go core 不可用」分支保持同一套页面头，不要一处有 eyebrow 一处没有 */
     view.innerHTML = `
       <div class="page-head">
         <div class="page-head-copy">
@@ -2054,14 +2060,13 @@
     const pct = Math.min(100, Math.round((summary.learned / total) * 100));
     const maxDay = Math.max(1, ...summary.week.map((day) => day.count));
     const accuracy = summary.accuracy == null ? '—' : `${summary.accuracy}%`;
-    let conclusion = '开始第一轮学习后，连续天数与正确率会显示在这里。';
-    if (summary.streak > 0 && summary.wrongReview > 0) {
-      conclusion = `已连续 ${summary.streak} 天，还有 ${summary.wrongReview} 个错词待复习，复习后掌握情况会更新。`;
-    } else if (summary.streak > 0 && summary.mastered > 0) {
-      conclusion = `已连续 ${summary.streak} 天，掌握 ${summary.mastered} 个词，继续保持。`;
-    } else if (summary.streak > 0) {
-      conclusion = `已连续 ${summary.streak} 天，本轮可继续学习新词。`;
-    }
+    /* 同一页不允许出现语义重复的元素：
+       - 「连续天数」先占了 hero，「今日已学」也归 hero（近期/今日同属时间维度）；
+       - 「已学」已经用「N / 总数」表达，不再单列一张「已学」卡；
+       - 「近 7 天」的副标与顶部「N 天有记录」是同一件事，删掉副标。 */
+    const conclusion = summary.streak > 0
+      ? `已连续 ${summary.streak} 天并有 ${summary.wrongReview} 个错词待复习，复习后掌握情况会更新。`
+      : '开始第一轮学习后，连续天数与正确率会显示在这里。';
 
     dialogRoot.innerHTML = `
       <dialog class="md-dialog stats-dialog" aria-label="学习数据总结">
@@ -2072,7 +2077,7 @@
           <div class="stats-head">
             <span class="eyebrow">${icon('i-target')}学习总结</span>
             <h3>${summary.streak} 天连续学习</h3>
-            <p>${summary.activeDays} 天有记录 · 共 ${summary.total.toLocaleString()} 词</p>
+            <p>${summary.activeDays} 天有记录 · 已学 ${summary.learned.toLocaleString()} / ${summary.total.toLocaleString()}</p>
           </div>
 
           <div class="stats-hero">
@@ -2087,19 +2092,14 @@
           </div>
 
           <div class="stats-grid">
-            <div><b>${summary.learned.toLocaleString()}</b><span>已学</span></div>
+            <div><b>${pct}%</b><span>已学进度</span></div>
             <div><b>${summary.mastered.toLocaleString()}</b><span>掌握</span></div>
             <div><b>${summary.wrongReview}</b><span>待复习</span></div>
             <div><b>${accuracy}</b><span>正确率</span></div>
           </div>
 
-          <div class="stats-progress">
-            <div class="stats-progress-label"><span>已学进度</span><b>${pct}%</b></div>
-            <div class="stats-track"><i style="width:${pct}%"></i></div>
-          </div>
-
           <div class="stats-week">
-            <div class="stats-week-head"><span>近 7 天</span><small>${summary.activeDays} 天有学习</small></div>
+            <div class="stats-week-head"><span>近 7 天</span></div>
             <div class="stats-week-bars">
               ${summary.week
                 .map(
@@ -2570,6 +2570,7 @@
     const recent = db.wrongList('all', 2, 0, '', 'all', 'all').rows.map((entry) => entry.word);
     const words = [...new Set([...recent, ...STARTERS])].slice(0, 4);
     return `
+      <p class="chat-empty-hint">输入单词或中文释义，选一种讲解方式；也可以直接提问</p>
       <div class="chat-starters">
         <div class="chat-starter-chips">
           ${words
