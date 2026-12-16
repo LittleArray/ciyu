@@ -2253,8 +2253,26 @@
 
 
   /* 代码片段：内容已在 parseInline 之前被替换为占位符 */
+  /* 反斜杠转义：表格里的 \| 和模型偶尔给出的 \* 都是字面字符。
+     先把「反斜杠 + 标点」换成占位符，渲染完再还原，避免被后面的 Markdown 规则吃掉。 */
+  const ESCAPE_PATTERN = /\\([\\`*_{}[\]()#+\-.!|])/g;
+
+  function protectEscapes(text) {
+    const kept = [];
+    const out = String(text).replace(ESCAPE_PATTERN, (_, char) => {
+      kept.push(char);
+      return `\u0000ESC${kept.length - 1}\u0000`;
+    });
+    return { out, kept };
+  }
+
+  function restoreEscapes(html, kept) {
+    return html.replace(/\u0000ESC(\d+)\u0000/g, (_, index) => esc(kept[Number(index)] ?? ''));
+  }
+
   function inline(text) {
-    let out = esc(text);
+    const { out: protectedText, kept } = protectEscapes(text);
+    let out = esc(protectedText);
 
     // 行内代码 `x`
     out = out.replace(/`([^`\n]+)`/g, (_, code) => `<code>${code}</code>`);
@@ -2274,11 +2292,30 @@
        [文字](url) 只保留文字，丢掉地址；裸链接保留为普通文本。 */
     out = out.replace(/\[([^\]\n]+)\]\((?:[^()\s]|\([^()\s]*\))*\)/g, '$1');
 
-    return out;
+    return restoreEscapes(out, kept);
   }
 
   function splitRow(line) {
-    return line.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map((c) => c.trim());
+    const text = String(line).trim();
+    /* 行首/行尾的竖线是可选的边界；表格单元格里的转义竖线 \| 是内容，不切分 */
+    const body = text.startsWith('|') ? text.slice(1) : text;
+    const inner = body.endsWith('|') && !body.endsWith('\\|') ? body.slice(0, -1) : body;
+    const cells = [];
+    let buffer = '';
+    for (let i = 0; i < inner.length; i += 1) {
+      const char = inner[i];
+      if (char === '\\' && inner[i + 1] === '|') {
+        buffer += '|';
+        i += 1;
+      } else if (char === '|') {
+        cells.push(buffer.trim());
+        buffer = '';
+      } else {
+        buffer += char;
+      }
+    }
+    cells.push(buffer.trim());
+    return cells;
   }
 
   function isDelimiterRow(line) {

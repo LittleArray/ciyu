@@ -3956,6 +3956,9 @@ dialog.md-dialog.stats-dialog {
   border-radius: 5px;
   background: color-mix(in srgb, var(--md-on-surface) 8%, transparent);
   font-size: 0.92em;
+  /* 长单词（incomprehensible 这类）不换行会把表格撑出容器，被横向裁掉 */
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 .md-pre {
   margin: 8px 0;

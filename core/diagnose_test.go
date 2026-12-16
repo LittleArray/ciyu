@@ -282,3 +282,63 @@ func TestDiagnoseLearnedCountsOrphanRows(t *testing.T) {
 		t.Fatalf("分层合计 = %d, want 1", got)
 	}
 }
+
+// 快照本身可能缺字段（老备份、手工改过的 JSON）。这些输入不能让 core 崩溃，
+// 也不能算出负数或 NaN 之类的不可展示值。
+func TestDiagnoseSurvivesDegenerateSnapshot(t *testing.T) {
+	now := int64(1797315897693)
+	req := DiagnoseRequest{
+		Words: []Word{
+			{ID: "w0", Word: "zero", Meaning: "", Rank: 0},
+			{ID: "w1", Word: "neg", Meaning: "负数", Rank: -5},
+		},
+		Progress: []Progress{
+			{WordID: "w0", DueAt: -1, IntervalDays: -2, SeenCount: 0},
+			{WordID: "w1", DueAt: 0, IntervalDays: 0, SeenCount: 3, CorrectCount: 5, WrongCount: 9},
+		},
+		Wrong: []Wrong{{WordID: "w1", WrongCount: 0, Selected: "   "}},
+		Now:   now,
+	}
+	report := Diagnose(req)
+	if report.Counts.Learned != 2 {
+		t.Fatalf("learned = %d", report.Counts.Learned)
+	}
+	for _, item := range report.Priority {
+		if math.IsNaN(item.OverdueRatio) || math.IsInf(item.OverdueRatio, 0) {
+			t.Fatalf("overdueRatio 不是有限值：%v", item.OverdueRatio)
+		}
+	}
+	if math.IsNaN(report.Metrics.Acc) || math.IsNaN(report.Metrics.AvgSeen) {
+		t.Fatalf("metrics 含 NaN：%+v", report.Metrics)
+	}
+	// 空白 selected 不应产生混淆记录
+	if len(report.Confusions) != 0 || report.Unresolved != 0 {
+		t.Fatalf("空白 selected 不该进入混淆统计：%d / %d", len(report.Confusions), report.Unresolved)
+	}
+}
+
+// 配额在极端目标下的边界：goal=1 时复习至少 1 个、新词不能为负；
+// 大量到期也不能把复习配额顶到超过 goal。
+func TestPlanQuotasEdges(t *testing.T) {
+	cases := []struct {
+		goal  int
+		due   int
+		wantR int
+		wantN int
+	}{
+		{1, 0, 1, 0},
+		{1, 500, 1, 0},
+		{20, 0, 8, 12},
+		{20, 5000, 14, 3}, // 70% 上限，积压阈值以上新词减半
+		{30, 0, 12, 18},
+	}
+	for _, c := range cases {
+		plan := planFor(c.goal, DiagnoseCounts{DueNow: c.due})
+		if plan.DailyReview != c.wantR || plan.DailyNew != c.wantN {
+			t.Errorf("goal=%d due=%d -> review=%d new=%d, want %d/%d", c.goal, c.due, plan.DailyReview, plan.DailyNew, c.wantR, c.wantN)
+		}
+		if plan.DailyReview < 0 || plan.DailyNew < 0 {
+			t.Errorf("配额出现负数：%+v", plan)
+		}
+	}
+}
