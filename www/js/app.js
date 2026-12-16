@@ -2637,7 +2637,8 @@
           ${words
             .map(
               (word) => `
-            <button class="chat-starter" type="button" data-chat-starter="${esc(word)}">
+            <button class="chat-starter" type="button" data-chat-starter="${esc(word)}"
+                    aria-label="讲解 ${esc(word)}：${esc(starterHint(word))}">
               <b lang="en">${esc(word)}</b>
               <small>${esc(starterHint(word))}</small>
             </button>`
