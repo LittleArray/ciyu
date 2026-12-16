@@ -1064,12 +1064,14 @@
     if (!data || !Array.isArray(data.progress)) throw new Error('备份文件格式不正确');
     if (Number(data.version || 1) > 2) throw new Error('备份文件版本高于当前 App');
     /* 逐条先校验再写：备份来自别的版本或被手工改过时，任何一条坏行都不该
-       把整库换掉（现在是在事务里先 DELETE 再插入，坏行会让用户进度全没了） */
-    const rowsOf = (list, name) => {
+       把整库换掉（现在是在事务里先 DELETE 再插入，坏行会让用户进度全没了）。
+       注意不同表的主键字段不同：daily_log 用 day，没有 word_id，
+       所以校验哪个字段必须由调用方指定。 */
+    const rowsOf = (list, name, key = 'word_id') => {
       if (list == null) return [];
       if (!Array.isArray(list)) throw new Error(`备份文件里的 ${name} 不是数组`);
       return list.filter((row) => {
-        if (!row || typeof row !== 'object' || !row.word_id) {
+        if (!row || typeof row !== 'object' || !row[key]) {
           console.warn(`[cet4] 备份文件里有一条无效的 ${name} 记录，已跳过`, row);
           return false;
         }
@@ -1079,7 +1081,9 @@
     const progressRows = rowsOf(data.progress, 'progress');
     const wrongRows = rowsOf(data.wrong, 'wrong');
     const analysisRows = rowsOf(data.analyses, 'analyses');
-    const dailyRows = rowsOf(data.daily, 'daily');
+    /* 「今日已学 / 连续天数 / 近 7 天」全都来自这张表：整表被过滤掉，
+       导入后首页会显示 0 天、今日 0 个，像是进度丢了。 */
+    const dailyRows = rowsOf(data.daily, 'daily', 'day');
     transaction(() => {
       run('DELETE FROM progress', [], false);
       run('DELETE FROM wrong_words', [], false);
