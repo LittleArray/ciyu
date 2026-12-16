@@ -222,12 +222,40 @@
      本机 WebView 实测 env() 恒为 0（decorView 消费 insets 后更确定是 0），
      两头都写会出现「一边算、一边不算」的错位。浏览器里没有原生注入时，
      变量保持 0，正好等于「没有刘海」的期望。 */
+  /* 原生量的是「系统栏 + 刘海」的并集：真机上状态栏与刘海重叠时，这个值可能
+     比 CSS env(safe-area-inset-top) 小（实测原生 48，WebView 里 env 也是 48，
+     但在部分机型上原生只报了状态栏那一截，刘海被漏掉）。这里逐边取较大值兜底：
+     两个来源任一有值都不会让内容压到状态栏/刘海下面。 */
+  function readEnvSafeArea() {
+    try {
+      const probe = document.createElement('div');
+      probe.style.cssText =
+        'position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;' +
+        'padding-top:env(safe-area-inset-top, 0px);padding-bottom:env(safe-area-inset-bottom, 0px);' +
+        'padding-left:env(safe-area-inset-left, 0px);padding-right:env(safe-area-inset-right, 0px);';
+      document.body.appendChild(probe);
+      const cs = getComputedStyle(probe);
+      const value = {
+        top: parseFloat(cs.paddingTop) || 0,
+        bottom: parseFloat(cs.paddingBottom) || 0,
+        left: parseFloat(cs.paddingLeft) || 0,
+        right: parseFloat(cs.paddingRight) || 0
+      };
+      probe.remove();
+      return value;
+    } catch (error) {
+      return { top: 0, bottom: 0, left: 0, right: 0 };
+    }
+  }
+
   function applySafeArea(top, bottom, left, right) {
     const root = document.documentElement;
-    root.style.setProperty('--safe-top', `${Math.max(0, Number(top) || 0)}px`);
-    root.style.setProperty('--safe-bottom', `${Math.max(0, Number(bottom) || 0)}px`);
-    root.style.setProperty('--safe-left', `${Math.max(0, Number(left) || 0)}px`);
-    root.style.setProperty('--safe-right', `${Math.max(0, Number(right) || 0)}px`);
+    const env = readEnvSafeArea();
+    const pick = (a, b) => Math.max(0, Math.round(Math.max(Number(a) || 0, Number(b) || 0)));
+    root.style.setProperty('--safe-top', `${pick(top, env.top)}px`);
+    root.style.setProperty('--safe-bottom', `${pick(bottom, env.bottom)}px`);
+    root.style.setProperty('--safe-left', `${pick(left, env.left)}px`);
+    root.style.setProperty('--safe-right', `${pick(right, env.right)}px`);
   }
 
   window.__setSafeArea = applySafeArea;

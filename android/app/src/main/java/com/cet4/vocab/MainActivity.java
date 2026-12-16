@@ -55,14 +55,27 @@ public class MainActivity extends BridgeActivity {
         webView = getBridge().getWebView();
         if (webView != null) {
             webView.addJavascriptInterface(new ThemeBridge(), "AndroidTheme");
-            /* 页面加载完再补发一次 insets：首帧那次通常早于 JS 注册 __setSafeArea */
-            webView.addOnLayoutChangeListener((view, l, t, r, b, ol, ot, or, ob) -> {
-                /* WebView 完成首次布局后文档才存在：此时把缓存的 insets 补发一次 */
-                if (!webReady && webView.getUrl() != null) {
-                    webReady = true;
-                    webView.postDelayed(this::flushInsets, 80);
+            /* insets 回调往往早于页面注册 __setSafeArea（实测 evaluateJavascript 返回 null）。
+               轮询到页面真正有文档且 JS 注入成功后补发一次缓存值。 */
+            final Runnable readyPoll = new Runnable() {
+                private int attempts = 0;
+
+                @Override
+                public void run() {
+                    if (webReady) return;
+                    attempts++;
+                    if (webView.getUrl() != null) {
+                        webView.evaluateJavascript("typeof window.__setSafeArea", value -> {
+                            if (!webReady && value != null && value.contains("function")) {
+                                webReady = true;
+                                flushInsets();
+                            }
+                        });
+                    }
+                    if (!webReady && attempts < 40) webView.postDelayed(this, 150);
                 }
-            });
+            };
+            webView.postDelayed(readyPoll, 300);
         }
         if (BuildConfig.DEBUG) {
             WebView.setWebContentsDebuggingEnabled(true);
@@ -97,11 +110,11 @@ public class MainActivity extends BridgeActivity {
         flushInsets();
     }
 
-    /* 把最近一次 insets 发给页面。页面没准备好时不做任何事，等 onPageFinished 再调。 */
+    /* 把最近一次 insets 发给页面。页面没准备好时不做任何事，等 readyPoll 再调。 */
     private void flushInsets() {
         if (!insetsPending || webView == null) return;
-        if (!webReady) return;
-        insetsPending = false;
+        /* 页面还没就绪就保留 pending，readyPoll 之后会再试 */
+        if (!webReady && webView.getUrl() == null) return;
         final int left = pendingLeftPx, top = pendingTopPx, right = pendingRightPx, bottom = pendingBottomPx;
         String js = "(function(l,t,r,b,i){var w=window.innerWidth||0;var k=w>0?w/"
                 + webView.getWidth() + ":0;var s=function(v){return Math.round(v*k)};"
