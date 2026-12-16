@@ -3589,15 +3589,18 @@ button.streak-chip {
   cursor: pointer;
 }
 
+/* 学习总结弹窗。为了「分享截图」能取到一张完整的卡片，这里有意不把卡片做成圆角内凹：
+   取图区域是卡片的矩形，矩形内的四角如果落在圆角之外，截出来就是透明的，
+   分享图四角会露出页面背景（真机实测）。所以卡片保持圆角视觉、圆角以内的矩形
+   也铺同色底，截出来才是一张方正的卡片。 */
 dialog.md-dialog.stats-dialog {
   width: min(390px, calc(100vw - 24px));
-  /* 真机竖屏只有 388 CSS px 宽时，卡片高度也超过一屏：直接放弃视口高度限制，
-     让整张卡片都在文档流里，分享截图（按卡片矩形取图）才能截全，
-     而不是被 --max-height 裁掉下半截。 */
+  /* 真机上卡片常比可视区高：不限制高度，让整张卡片完整渲染，
+     否则分享图会缺下半截（近 7 天、结论与按钮）。 */
   max-height: none;
   padding: 0;
   overflow: hidden;
-  background: transparent;
+  background: var(--md-surface-container-high);
   box-shadow: none;
 }
 
@@ -3605,7 +3608,6 @@ dialog.md-dialog.stats-dialog {
   position: relative;
   padding: 19px 18px 15px;
   border-radius: 28px;
-  overflow: hidden;
   background: var(--md-surface-container-high);
   box-shadow: var(--md-elevation-3);
 }
@@ -3623,6 +3625,12 @@ dialog.md-dialog.stats-dialog {
 .stats-dialog.is-sharing .stats-close,
 .stats-dialog.is-sharing .stats-actions {
   display: none;
+}
+
+/* 分享截图取的是卡片矩形：矩形内的四角在圆角之外，属于对话框而不是卡片。
+   给对话框本身也铺上卡片底色（透明只保留在更外圈），截出来的四角才是干净的。 */
+.stats-dialog {
+  background: var(--md-surface-container-high);
 }
 
 .stats-head {
