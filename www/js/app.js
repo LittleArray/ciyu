@@ -2213,7 +2213,10 @@
       toast('截图分享请在 APK 内使用', 'error');
       return;
     }
+    /* is-sharing 会解除弹窗的高度上限，让卡片完整展开——屏幕矮时卡片会高于视口，
+       先把它滚到顶部，否则取图矩形从视口外开始，截出来的 PNG 上半截是空的。 */
     dialog.classList.add('is-sharing');
+    dialog.scrollTop = 0;
     setTimeout(() => {
       const rect = card.getBoundingClientRect();
       try {
@@ -2229,7 +2232,10 @@
         toast('截图生成失败', 'error');
       }
     }, 120);
-    setTimeout(() => dialog.classList.remove('is-sharing'), 1600);
+    setTimeout(() => {
+      dialog.classList.remove('is-sharing');
+      dialog.scrollTop = 0;
+    }, 1600);
   }
 
   /* ---------------------------------------------------------------- router -- */

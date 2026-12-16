@@ -3595,11 +3595,13 @@ button.streak-chip {
    也铺同色底，截出来才是一张方正的卡片。 */
 dialog.md-dialog.stats-dialog {
   width: min(390px, calc(100vw - 24px));
-  /* 真机上卡片常比可视区高：不限制高度，让整张卡片完整渲染，
-     否则分享图会缺下半截（近 7 天、结论与按钮）。 */
-  max-height: none;
+  /* 上一版为了分享图完整去掉了 max-height，结果横屏 / 键盘态这类矮屏上
+     弹窗被视口裁掉，关闭按钮和顶部内容都点不到（844×390 实测 dialog top=-21）。
+     这里保留视口上限并允许内部滚动，再用 .is-sharing 让分享时临时解除限制。 */
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 0;
-  overflow: hidden;
   background: var(--md-surface-container-high);
   box-shadow: none;
 }
@@ -3620,6 +3622,13 @@ dialog.md-dialog.stats-dialog {
   width: 34px;
   height: 34px;
   background: var(--md-surface-container);
+}
+
+/* 分享前把按钮藏起来，同时解除高度限制：截图取的是卡片矩形，
+   卡片被迫在弹窗里滚动时只能截到可见部分，整张卡片必须在文档流里完整渲染。 */
+.stats-dialog.is-sharing {
+  max-height: none;
+  overflow: visible;
 }
 
 .stats-dialog.is-sharing .stats-close,
