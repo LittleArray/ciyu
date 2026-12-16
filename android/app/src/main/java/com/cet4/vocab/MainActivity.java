@@ -195,25 +195,30 @@ public class MainActivity extends BridgeActivity {
                 try {
                     if (webView == null || width <= 0 || height <= 0) return;
 
-                    /* 先把 dialog 的绘制状态备好：WebView 截图前要关闭硬件加速，
-                       截完再恢复；否则 draw() 可能只拿到空白或前台缓冲。 */
-                    boolean wasLayerTypeHardware = webView.getLayerType() == View.LAYER_TYPE_HARDWARE;
-                    if (wasLayerTypeHardware) webView.setLayerType(View.LAYER_TYPE_SOFTWARE, null);
-
                     int x = Math.max(0, Math.round(left * scale));
                     int y = Math.max(0, Math.round(top * scale));
                     int w = Math.min(Math.round(width * scale), webView.getWidth() - x);
                     int h = Math.min(Math.round(height * scale), webView.getHeight() - y);
                     if (w <= 0 || h <= 0) return;
 
-                    /* 宽高按卡片矩形取图；卡片可能比视口高，此时由 CSS 保证它不被
-                       dialog 的 max-height 裁剪（见 .stats-dialog），截出来才是整张卡片。 */
-                    Bitmap bitmap = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
-                    Canvas canvas = new Canvas(bitmap);
-                    canvas.translate(-x, -y);
-                    webView.draw(canvas);
+                    /* 先把 dialog 的绘制状态备好：WebView 截图前要关闭硬件加速，
+                       截完再恢复；否则 draw() 可能只拿到空白或前台缓冲。
+                       恢复必须放在 finally 里——上面任何一步提前 return，
+                       都会让 WebView 永久停在软件渲染。 */
+                    boolean wasLayerTypeHardware = webView.getLayerType() == View.LAYER_TYPE_HARDWARE;
+                    Bitmap bitmap;
+                    try {
+                        if (wasLayerTypeHardware) webView.setLayerType(View.LAYER_TYPE_SOFTWARE, null);
 
-                    if (wasLayerTypeHardware) webView.setLayerType(View.LAYER_TYPE_HARDWARE, null);
+                        /* 宽高按卡片矩形取图；卡片可能比视口高，此时由 CSS 保证它不被
+                           dialog 的 max-height 裁剪（见 .stats-dialog），截出来才是整张卡片。 */
+                        bitmap = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
+                        Canvas canvas = new Canvas(bitmap);
+                        canvas.translate(-x, -y);
+                        webView.draw(canvas);
+                    } finally {
+                        if (wasLayerTypeHardware) webView.setLayerType(View.LAYER_TYPE_HARDWARE, null);
+                    }
 
                     File dir = new File(getCacheDir(), "shared");
                     if (!dir.exists() && !dir.mkdirs()) throw new Exception("cache dir");
