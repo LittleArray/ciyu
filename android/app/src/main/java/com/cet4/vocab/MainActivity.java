@@ -151,6 +151,13 @@ public class MainActivity extends BridgeActivity {
         decorView.post(() -> ViewCompat.requestApplyInsets(decorView));
     }
 
+    /* 页面 CSS 像素宽（window.innerWidth 的近似值）：evaluateJavascript 是异步的，
+       截屏前拿不到，只能用「设备宽 / 屏幕密度」代理。全屏竖屏下二者一致。 */
+    private int cssWidthOf(WebView view) {
+        float density = getResources().getDisplayMetrics().density;
+        return Math.max(1, Math.round(view.getWidth() / density));
+    }
+
     private void applySystemBarTheme(final boolean dark) {
         runOnUiThread(() -> {
             WindowInsetsControllerCompat controller =
@@ -178,19 +185,35 @@ public class MainActivity extends BridgeActivity {
         public void shareSummary(int left, int top, int width, int height, String filename) {
             final String safeName = (filename == null ? "cet4-stats.png" : filename)
                     .replaceAll("[^a-zA-Z0-9._-]", "_");
+            /* CSS px → 视图像素：换算比例 = WebView 宽 / 页面 innerWidth。
+               这里用「设备宽 / 密度」代理 innerWidth——它在全屏竖屏下与 innerWidth 一致，
+               分屏时也按同一把尺子缩放，比直接用 DisplayMetrics.density 更贴近页面坐标系。 */
+            final float scale = webView != null && webView.getWidth() > 0
+                    ? webView.getWidth() / (float) Math.max(1, cssWidthOf(webView))
+                    : getResources().getDisplayMetrics().density;
             runOnUiThread(() -> {
                 try {
                     if (webView == null || width <= 0 || height <= 0) return;
-                    float density = getResources().getDisplayMetrics().density;
-                    int x = Math.max(0, Math.round(left * density));
-                    int y = Math.max(0, Math.round(top * density));
-                    int w = Math.min(Math.round(width * density), webView.getWidth() - x);
-                    int h = Math.min(Math.round(height * density), webView.getHeight() - y);
+
+                    /* 先把 dialog 的绘制状态备好：WebView 截图前要关闭硬件加速，
+                       截完再恢复；否则 draw() 可能只拿到空白或前台缓冲。 */
+                    boolean wasLayerTypeHardware = webView.getLayerType() == View.LAYER_TYPE_HARDWARE;
+                    if (wasLayerTypeHardware) webView.setLayerType(View.LAYER_TYPE_SOFTWARE, null);
+
+                    int x = Math.max(0, Math.round(left * scale));
+                    int y = Math.max(0, Math.round(top * scale));
+                    int w = Math.min(Math.round(width * scale), webView.getWidth() - x);
+                    int h = Math.min(Math.round(height * scale), webView.getHeight() - y);
                     if (w <= 0 || h <= 0) return;
+
+                    /* 宽高按卡片矩形取图；卡片可能比视口高，此时由 CSS 保证它不被
+                       dialog 的 max-height 裁剪（见 .stats-dialog），截出来才是整张卡片。 */
                     Bitmap bitmap = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
                     Canvas canvas = new Canvas(bitmap);
                     canvas.translate(-x, -y);
                     webView.draw(canvas);
+
+                    if (wasLayerTypeHardware) webView.setLayerType(View.LAYER_TYPE_HARDWARE, null);
 
                     File dir = new File(getCacheDir(), "shared");
                     if (!dir.exists() && !dir.mkdirs()) throw new Exception("cache dir");

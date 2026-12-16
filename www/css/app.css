@@ -3591,7 +3591,10 @@ button.streak-chip {
 
 dialog.md-dialog.stats-dialog {
   width: min(390px, calc(100vw - 24px));
-  max-height: calc(100dvh - 24px);
+  /* 真机竖屏只有 388 CSS px 宽时，卡片高度也超过一屏：直接放弃视口高度限制，
+     让整张卡片都在文档流里，分享截图（按卡片矩形取图）才能截全，
+     而不是被 --max-height 裁掉下半截。 */
+  max-height: none;
   padding: 0;
   overflow: hidden;
   background: transparent;
