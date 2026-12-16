@@ -811,7 +811,7 @@
         </div>
         ${generating ? loadingHTML() : cached ? analysisHTML(entry) : analysisEmptyHTML(entry)}
         ${error && !generating ? `<div class="answer-note answer-note--error" style="margin-top:12px">${icon('i-alert')}<span>${esc(error)}</span></div>` : ''}
-        ${cached && !generating ? `
+        ${canRegenerate(entry) && cached && !generating ? `
           <button class="btn btn--text btn--icon" type="button" data-action="refresh-analysis" data-id="${esc(word.id)}">
             ${icon('i-refresh')}重新生成
           </button>` : ''}
@@ -1180,7 +1180,7 @@
                 ${error && !generating ? `<div class="answer-note answer-note--error" style="margin-top:12px">${icon('i-alert')}<span>${esc(error)}</span></div>` : ''}
                 <div class="wrong-actions">
                   ${
-                    hasAnalysis && !generating
+                    canRegenerate(entry) && !generating
                       ? `<button class="btn btn--text btn--icon" type="button" data-action="refresh-analysis" data-id="${esc(entry.id)}">
                           ${icon('i-refresh')}重新生成
                         </button>`
@@ -1228,11 +1228,35 @@
       </div>`;
   }
 
+  /* 解析里的单词相关文本会拼进 lang="en" 的容器，只显示英文句子的字段一律
+     去掉汉字，避免中文字形被当成英文渲染 */
+  function englishOnly(value) {
+    const text = String(value == null ? '' : value).trim();
+    if (!text) return '';
+    if (!/[\u3400-\u9fff]/.test(text)) return text;
+    return text
+      .split(/[\s、,，;；]+/)
+      .filter((part) => part && !/[\u3400-\u9fff]/.test(part))
+      .join(' ');
+  }
+
+  function analysisParts(analysis) {
+    const morphology = (analysis && analysis.morphology) || {};
+    const parts = Array.isArray(morphology.parts) ? morphology.parts : [];
+    return parts.filter((part) => part && englishOnly(part.text));
+  }
+
+  /* 只有外部模型算出来的解析才配「重新生成」；内置示例和用户自己的 JSON 都不该
+     用一个会失败的按钮占位 */
+  function canRegenerate(entry) {
+    return Boolean(entry && entry.analysis && entry.analysisSource === 'api');
+  }
+
   function analysisHTML(entry) {
     const analysis = entry.analysis;
     const sourceLabel = entry.analysisSource === 'api' ? 'AI 生成' : '内置示例';
     const sourceIcon = entry.analysisSource === 'api' ? 'i-sparkles' : 'i-info';
-    const parts = (analysis.morphology && analysis.morphology.parts) || [];
+    const parts = analysisParts(analysis);
     const root = analysis.root || {};
     const examples = analysis.examples || [];
     const summary = (analysis.morphology && analysis.morphology.summary) || '';
@@ -1248,7 +1272,7 @@
             (part, index) => `
             ${index > 0 ? '<span class="part-plus">+</span>' : ''}
             <span class="part-chip">
-              <b>${esc(part.text)}</b>
+              <b>${esc(englishOnly(part.text))}</b>
               <span>${esc(PART_LABELS[part.type] || part.type)}</span>
               ${part.meaning ? `<small>${esc(part.meaning)}</small>` : ''}
             </span>`
@@ -1270,7 +1294,7 @@
           root.related && root.related.length
             ? `<div class="root-related">
                 ${root.related
-                  .map((item) => `<span class="chip"><b>${esc(item.word)}</b>${item.meaning ? ` · ${esc(item.meaning)}` : ''}</span>`)
+                  .map((item) => `<span class="chip"><b>${esc(englishOnly(item.word))}</b>${item.meaning ? ` · ${esc(item.meaning)}` : ''}</span>`)
                   .join('')}
               </div>`
             : ''
@@ -1286,7 +1310,7 @@
               .map(
                 (example) => `
                 <div class="example-item">
-                  <p class="example-en" lang="en">${highlightWord(example.en, entry.word)}</p>
+                  <p class="example-en" lang="en">${highlightWord(englishOnly(example.en), entry.word)}</p>
                   ${example.zh ? `<p class="example-zh">${esc(example.zh)}</p>` : ''}
                 </div>`
               )

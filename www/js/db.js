@@ -922,7 +922,7 @@
       rows: rows.map((row) => ({
         ...row,
         mastered: Boolean(row.mastered),
-        analysis: row.analysis_json ? JSON.parse(row.analysis_json) : null,
+        analysis: parseJson(row.analysis_json),
         analysisSource: row.analysis_source || null
       })),
       total: Number(total ? total.n : 0)
@@ -970,6 +970,16 @@
       );
     });
     await persistNow().catch(() => {});
+  }
+
+  /* 一条坏记录不能让整页错词本打不开：解析失败当成「没有解析」处理 */
+  function parseJson(text) {
+    if (!text) return null;
+    try {
+      return JSON.parse(text);
+    } catch (error) {
+      return null;
+    }
   }
 
   function getAnalysis(id) {
