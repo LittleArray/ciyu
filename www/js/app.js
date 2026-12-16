@@ -3216,6 +3216,23 @@
     /* 没有可关的浮层：若历史里还有应用页面就正常回退，否则停在原地 */
   });
 
+  /* 原生返回键的入口（见 MainActivity.dispatchBackToPage）：
+     返回 true 表示「已处理，别退出应用」，false 交给系统默认行为。
+     浏览器里没有原生桥，这个函数只会被测试或未来的宿主调用。 */
+  window.__handleBack = function handleBack() {
+    if (closeTopOverlay()) {
+      /* 浮层关闭时 history 里还压着一条 overlay 记录，弹掉它，
+         避免下一次返回被这条记录吃掉、看起来「按了没反应」 */
+      if (history.state && history.state.overlay) history.back();
+      return true;
+    }
+    if (history.state && history.state.overlay) {
+      history.back();
+      return true;
+    }
+    return false;
+  };
+
   window.addEventListener('hashchange', navigate);
   window.addEventListener('scroll', () => {
     if (topbar) topbar.classList.toggle('is-scrolled', window.scrollY > 6);

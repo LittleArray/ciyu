@@ -16,6 +16,7 @@ import android.webkit.JavascriptInterface;
 import android.webkit.WebView;
 import android.widget.Toast;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.core.content.FileProvider;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -80,6 +81,7 @@ public class MainActivity extends BridgeActivity {
         if (BuildConfig.DEBUG) {
             WebView.setWebContentsDebuggingEnabled(true);
         }
+        registerBackDispatch();
         enableEdgeToEdge();
         // 首帧就按系统配色出图；等 JS 读完 settings 再切会先闪一帧浅色
         applySystemBarTheme(systemDark());
@@ -156,6 +158,40 @@ public class MainActivity extends BridgeActivity {
     private int cssWidthOf(WebView view) {
         float density = getResources().getDisplayMetrics().density;
         return Math.max(1, Math.round(view.getWidth() / density));
+    }
+
+    /* Capacitor 的 BridgeActivity 没有重写返回键（源码里搜不到 onBackPressed），
+       系统返回会直接 finish 掉 Activity——页面里 pushState 压的历史拦不住它，
+       用户点开总结弹窗 / 候选面板后按返回就直接退出到桌面。
+
+       这里接管返回：先问页面「有没有浮层要关」——页面返回 "true" 表示它关了一个
+       浮层，我们不退出；返回 "false" 或没有可关的浮层，才交给系统（退出应用）。
+       页面侧对应 window.__handleBack()。 */
+    private void registerBackDispatch() {
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                dispatchBackToPage(this);
+            }
+        });
+    }
+
+    private void dispatchBackToPage(OnBackPressedCallback callback) {
+        if (webView == null) {
+            callback.setEnabled(false);
+            getOnBackPressedDispatcher().onBackPressed();
+            return;
+        }
+        webView.evaluateJavascript(
+                "(function(){try{return String(window.__handleBack?window.__handleBack():false);}catch(e){return 'false';}})()",
+                value -> {
+                    boolean consumed = value != null && value.contains("true");
+                    if (consumed) return;
+                    /* 页面没有浮层要关：放开这个回调，让系统按默认行为退出应用 */
+                    callback.setEnabled(false);
+                    getOnBackPressedDispatcher().onBackPressed();
+                    callback.setEnabled(true);
+                });
     }
 
     private void applySystemBarTheme(final boolean dark) {
