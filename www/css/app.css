@@ -2708,14 +2708,23 @@ dialog.md-dialog .btn--danger {
    APK additions: boot, SQLite stats, long words, search, motion
    ========================================================================== */
 
+/* 骨架与加载完成后的版式对齐：标题贴顶、内容紧随其后。
+   之前用 justify-content:center 把整块居中，首屏会先「空一大截」再突然填满。 */
 .boot-screen {
   min-height: min(72vh, 620px);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 30px 20px;
+  padding: 0;
+}
+
+.boot-skeleton {
+  margin-top: 18px;
+}
+
+.boot-note {
+  margin: 22px 0 0;
+  color: var(--md-on-surface-variant);
+  font-size: 12px;
 }
 
 .boot-mark {

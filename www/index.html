@@ -201,11 +201,22 @@
       </header>
 
       <main class="view" id="view" tabindex="-1">
-      <div class="boot-screen" id="boot-screen">
-        <div class="boot-mark">屿</div>
-        <h2>正在加载离线词库</h2>
-        <p>6,180 个 CET-4 词条 · Go core</p>
-        <div class="boot-bar"><span></span></div>
+      <!-- 首屏骨架：必须在 JS 解析前就能渲染，且与加载完成后的版式保持一致，
+           避免「品牌 → 页面标题 → 内容」顺序错乱地闪一帧 -->
+      <div class="boot-screen" id="boot-screen" role="status" aria-live="polite" aria-label="正在加载离线词库">
+        <div class="page-head">
+          <div class="page-head-copy">
+            <h2>今天的单词</h2>
+            <p class="page-sub">正在加载离线词库…</p>
+          </div>
+        </div>
+        <div class="boot-skeleton">
+          <div class="skeleton" style="height:52px;width:64%"></div>
+          <div class="skeleton" style="height:14px;width:40%;margin-top:14px"></div>
+          <div class="skeleton" style="height:56px;width:100%;margin-top:26px"></div>
+          <div class="skeleton" style="height:56px;width:100%;margin-top:12px"></div>
+        </div>
+        <p class="boot-note">6,180 个 CET-4 词条 · 离线可用</p>
       </div>
     </main>
     </div>

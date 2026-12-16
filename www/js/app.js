@@ -542,10 +542,27 @@
   }
 
   /* ------------------------------------------------------------- word page -- */
-  /* 开发期探针：只在非生产构建里挂出选项生成，供浏览器端回归脚本核对干扰项。
+  /* 开发期探针：只在非生产构建里挂出内部函数，供浏览器端回归脚本驱动
+     （构造指定轮次、核对选项干扰项、测量渲染结果）。
      Android 上 Capacitor 注入的协议是 https://localhost（与 server.androidScheme 一致）。 */
   if (location.hostname !== 'localhost' || location.protocol === 'http:') {
-    window.__cet4Internals = { buildOptions, buildWordOptions };
+    window.__cet4Internals = {
+      buildOptions,
+      buildWordOptions,
+      renderWords,
+      /* 直接把当前轮次改到指定词，避免脚本只能靠点击走到第 N 个词 */
+      jumpTo(wordId, index) {
+        const session = db.getSession();
+        if (!session) return false;
+        session.ids = [wordId];
+        session.index = index === undefined ? 0 : index;
+        session.done = false;
+        db.query('INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)', ['session', JSON.stringify(session)]);
+        db.query('INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)', ['session_index', String(session.index)]);
+        renderWords();
+        return true;
+      }
+    };
   }
 
   function renderWords() {
