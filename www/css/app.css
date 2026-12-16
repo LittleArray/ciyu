@@ -231,6 +231,7 @@ html[data-theme="dark"] .ambient {
 }
 
 /* ------------------------------------------------------------- nav rail -- */
+/* 侧栏默认隐藏，只由下面两个断点打开（见 .rail 的定位规则） */
 .rail {
   display: none;
 }
@@ -2487,6 +2488,111 @@ dialog.md-dialog .btn--danger {
 
 }
 
+/* 横屏手机（844×390 这类）：整屏只有 ~390px 高，底部导航固定占掉 66px，
+   单词卡会被压到导航底下。换成左侧竖栏，把纵向空间还给内容。
+   竖栏本身的定位与排版和宽屏共用下面 960 断点里的那一份，这里只负责纵向压缩。 */
+@media (orientation: landscape) and (max-height: 520px) {
+  .app-shell {
+    padding-left: 76px;
+  }
+
+  .app-main {
+    padding-bottom: 24px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .rail {
+    display: flex;
+    width: 76px;
+    padding: calc(12px + var(--safe-top)) 0 12px;
+    gap: 4px;
+  }
+
+  .rail-mark {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 8px;
+    font-size: 15px;
+  }
+
+  .rail .nav-item {
+    width: 68px;
+  }
+
+  .rail-footer {
+    display: none;
+  }
+
+  .view {
+    padding: 8px 18px 0;
+  }
+
+  .topbar {
+    padding: calc(6px + var(--safe-top)) 18px 6px;
+  }
+}
+
+/* 侧栏定位与排版：宽屏与横屏手机共用这一份，断点里只负责打开 display */
+.rail {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 40;
+  width: 96px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: calc(20px + var(--safe-top)) 0 24px;
+  background: color-mix(in srgb, var(--md-surface-container-low) 72%, transparent);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border-right: 1px solid var(--md-outline-variant);
+}
+
+.rail-mark {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px 15px 15px 5px;
+  background: linear-gradient(145deg, var(--md-primary), color-mix(in srgb, var(--md-primary) 60%, var(--md-tertiary)));
+  color: var(--md-on-primary);
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -0.04em;
+}
+
+.rail .nav-item {
+  width: 80px;
+  max-width: none;
+  flex: none;
+  padding: 6px 0;
+  gap: 4px;
+}
+
+.rail .nav-indicator {
+  width: 56px;
+  height: 32px;
+}
+
+.rail .nav-badge {
+  right: 8px;
+  top: 1px;
+}
+
+.rail-footer {
+  margin-top: auto;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: var(--md-outline);
+  writing-mode: vertical-rl;
+}
+
 @media (min-width: 960px) {
   .app-shell {
     padding-left: 96px;
@@ -2510,61 +2616,7 @@ dialog.md-dialog .btn--danger {
   }
 
   .rail {
-    position: fixed;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    z-index: 40;
-    width: 96px;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    padding: calc(20px + var(--safe-top)) 0 24px;
-    background: color-mix(in srgb, var(--md-surface-container-low) 72%, transparent);
-    -webkit-backdrop-filter: blur(20px);
-    backdrop-filter: blur(20px);
-    border-right: 1px solid var(--md-outline-variant);
-  }
-
-  .rail-mark {
-    width: 44px;
-    height: 44px;
-    margin-bottom: 18px;
-    display: grid;
-    place-items: center;
-    border-radius: 15px 15px 15px 5px;
-    background: linear-gradient(145deg, var(--md-primary), color-mix(in srgb, var(--md-primary) 60%, var(--md-tertiary)));
-    color: var(--md-on-primary);
-    font-weight: 800;
-    font-size: 18px;
-    letter-spacing: -0.04em;
-  }
-
-  .rail .nav-item {
-    width: 80px;
-    max-width: none;
-    flex: none;
-    padding: 6px 0;
-    gap: 4px;
-  }
-
-  .rail .nav-indicator {
-    width: 56px;
-    height: 32px;
-  }
-
-  .rail .nav-badge {
-    right: 8px;
-    top: 1px;
-  }
-
-  .rail-footer {
-    margin-top: auto;
-    font-size: 9px;
-    letter-spacing: 0.08em;
-    color: var(--md-outline);
-    writing-mode: vertical-rl;
   }
 
   .snackbar {
