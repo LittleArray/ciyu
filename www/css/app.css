@@ -835,9 +835,17 @@ html[data-theme="dark"] .ambient {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  margin-left: auto;
+  /* 可点区域撑到 44px：原来的行内高度只有 18px，拇指点不中 */
+  min-height: 44px;
+  padding: 0 8px;
+  margin: 0 -8px 0 auto;
+  border-radius: 10px;
   color: var(--md-primary);
   font-weight: 650;
+}
+
+.day-progress-facts a:active {
+  background: color-mix(in srgb, var(--md-primary) 10%, transparent);
 }
 
 .day-progress-facts a .icon {
@@ -4032,10 +4040,14 @@ dialog.md-dialog.stats-dialog {
   box-shadow: 0 10px 30px color-mix(in srgb, var(--md-shadow) 12%, transparent);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
+  /* 整个底栏都是输入框的可点区域：只点到内边距时也能聚焦 */
+  cursor: text;
 }
 .chat-composer input {
   min-width: 0;
   flex: 1;
+  /* 输入框自身撑到 40px：点击底栏任意处都能聚焦，而不是只有 23px 的文字行 */
+  height: 40px;
   border: 0;
   outline: 0;
   background: transparent;

@@ -331,15 +331,52 @@
   }
 
   /* --------------------------------------------------------------- options -- */
+  /* 释义比对时先去掉「的 / 了 / 地 / 得」这类虚字，再看字面对不对得上 */
+  const MEANING_STOP_CHARS = /[的了地得]/g;
+
+  function meaningCore(text) {
+    return String(text || '').replace(MEANING_STOP_CHARS, '');
+  }
+
+  /* 释义的「词根 + 二元组」集合：用来判断两个选项是否近义。
+     只用二元组的话「充分的」与「充分的」这类差一个虚字就漏判。 */
+  function meaningGrams(text) {
+    const set = new Set();
+    for (const clause of String(text || '').split('；')) {
+      const core = meaningCore(clause);
+      if (!core) continue;
+      set.add(core);
+      for (let i = 0; i < core.length - 1; i += 1) set.add(core.slice(i, i + 2));
+    }
+    return set;
+  }
+
+  function gramOverlap(a, b) {
+    if (!a.size || !b.size) return 0;
+    let shared = 0;
+    for (const gram of a) if (b.has(gram)) shared += 1;
+    return shared / (a.size + b.size - shared);
+  }
+
+  /* 干扰项不能和正确答案说得一样：
+     - 共用完整义项（「丰富的；充足的」vs「充足的；丰富的」）等于两个正确选项；
+     - 高度近义（「充分的」vs「充足的」）等于考同义词，不是考这个单词。 */
+  function tooCloseMeaning(target, candidate) {
+    const a = meaningGrams(target);
+    const b = meaningGrams(candidate);
+    if (!a.size || !b.size) return false;
+    if (gramOverlap(a, b) >= 0.5) return true;
+    const coreA = new Set(String(target).split('；').map(meaningCore));
+    return [...coreA].some((part) => part && b.has(part));
+  }
+
   function buildOptions(word) {
     const cleanMeaning = (w) =>
       w.meaning && /[\u3400-\u9fff]/.test(w.meaning) && !/[A-Za-z]/.test(w.meaning);
-    const samePos = WORDS.filter(
-      (w) => w.id !== word.id && w.pos === word.pos && cleanMeaning(w) && w.meaning !== word.meaning
-    );
-    const other = WORDS.filter(
-      (w) => w.id !== word.id && cleanMeaning(w) && w.meaning !== word.meaning
-    );
+    const eligible = (w) =>
+      w.id !== word.id && cleanMeaning(w) && w.meaning !== word.meaning && !tooCloseMeaning(word.meaning, w.meaning);
+    const samePos = WORDS.filter((w) => w.pos === word.pos && eligible(w));
+    const other = WORDS.filter(eligible);
     const unique = (list) => {
       const used = new Set([word.meaning]);
       const picks = [];
@@ -353,6 +390,7 @@
     };
     let picks = unique(samePos);
     if (picks.length < 3) {
+      /* 同词性不够时放宽到其它词性，但同样要过近义检查 */
       const extra = unique(other).filter(
         (item) => !picks.some((pick) => pick.meaning === item.meaning)
       );
@@ -375,10 +413,9 @@
 
   function buildWordOptions(word) {
     const lower = word.word.toLowerCase();
-    const samePos = WORDS.filter(
-      (w) => w.id !== word.id && w.pos === word.pos && w.word.toLowerCase() !== lower
-    );
-    const other = WORDS.filter((w) => w.id !== word.id && w.word.toLowerCase() !== lower);
+    const eligible = (w) => w.id !== word.id && w.word.toLowerCase() !== lower;
+    const samePos = WORDS.filter((w) => w.pos === word.pos && eligible(w));
+    const other = WORDS.filter(eligible);
     const unique = (list) => {
       const used = new Set([lower]);
       const picks = [];
@@ -461,6 +498,12 @@
   }
 
   /* ------------------------------------------------------------- word page -- */
+  /* 开发期探针：只在非生产构建里挂出选项生成，供浏览器端回归脚本核对干扰项。
+     Android 上 Capacitor 注入的协议是 https://localhost（与 server.androidScheme 一致）。 */
+  if (location.hostname !== 'localhost' || location.protocol === 'http:') {
+    window.__cet4Internals = { buildOptions, buildWordOptions };
+  }
+
   function renderWords() {
     refreshStats();
     SETTINGS = db.getSettings();
@@ -1458,18 +1501,28 @@
         </button>
       </div>`;
     updateShell();
-    if (!DIAG) runDiagnosis();
-    else if (!DIAG_BUSY && diagSignature() !== DIAG_SIG) runDiagnosis();
+    if (!DIAG) runDiagnosis(true);
+    else if (!DIAG_BUSY && diagSignature() !== DIAG_SIG) runDiagnosis(false);
   }
 
-  async function runDiagnosis() {
+  /* force=false 的重算来自「进入页面时发现数据变了」，拿到的数据若与上次相同就不再算
+     第二次；手动点按钮走 force=true，总是重新计算。 */
+  async function runDiagnosis(force) {
     if (DIAG_BUSY) return;
+    const signature = diagSignature();
+    if (!force && DIAG && signature === DIAG_SIG) return;
     DIAG_BUSY = true;
     const body = document.getElementById('diag-body');
     if (body) body.innerHTML = `<div class="diag-loading">${icon('i-refresh', 'spin')}正在计算分层与优先级…</div>`;
     try {
       await loadDiagnosis(true);
-      if (route === 'diagnosis') renderDiagnosis();
+      /* 只重画报告区域，避免整页重绘把滚动位置和按钮状态一起重置 */
+      if (route === 'diagnosis' && body && DIAG) {
+        body.innerHTML = diagnosisBodyHTML(DIAG);
+        const label = document.querySelector('[data-action="diag-run"]');
+        if (label) label.innerHTML = `${icon('i-refresh')}重新诊断`;
+        document.querySelector('.diag-actions')?.classList.remove('is-stale');
+      }
     } catch (error) {
       if (body) {
         body.innerHTML = `<div class="empty-state"><div class="empty-icon">${icon('i-alert')}</div>
@@ -2712,7 +2765,7 @@
         break;
       }
       case 'diag-run': {
-        runDiagnosis();
+        runDiagnosis(true);
         break;
       }
       case 'toggle-wrong': {
@@ -2847,6 +2900,14 @@
     ui.chatSheetOpen = Boolean(input.value.trim());
     syncChatViewport();
     syncChatSheet();
+  });
+
+  /* 底栏内边距上的点击不该丢：把焦点交给输入框 */
+  document.addEventListener('click', (event) => {
+    const composer = event.target.closest('.chat-composer');
+    if (!composer || event.target.closest('input, button')) return;
+    const input = composer.querySelector('input');
+    if (input) input.focus();
   });
 
   document.addEventListener('submit', (event) => {
