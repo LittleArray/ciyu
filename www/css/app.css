@@ -2643,12 +2643,13 @@ dialog.md-dialog .btn--danger {
   }
 }
 
-/* viewport-fit=cover 下，内容区会铺到状态栏 / 手势条下面。
-   没有注入 --safe-top 的环境（浏览器预览、原生回调尚未到达）要退回
-   env()：否则顶栏第一行会被状态栏压住。原生一旦上报，行内变量优先级更高。 */
+/* viewport-fit=cover 下，内容区会铺到状态栏 / 刘海区域。
+   安全区只由 .topbar（上）、.navbar / .chat-composer（下）各自在 padding 里让出；
+   外壳不再整体让位，否则同一段安全区会被算两遍。
+   没有注入 --safe-* 的环境（浏览器预览、原生回调尚未到达）退回 env()。 */
 .app-shell {
-  padding-top: var(--safe-top, env(safe-area-inset-top, 0px));
-  padding-bottom: var(--safe-bottom, env(safe-area-inset-bottom, 0px));
+  padding-left: var(--safe-left, env(safe-area-inset-left, 0px));
+  padding-right: var(--safe-right, env(safe-area-inset-right, 0px));
 }
 
 @media (max-width: 380px) {
