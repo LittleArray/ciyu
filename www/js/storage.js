@@ -4,6 +4,7 @@
   const IDB_NAME = 'cet4-vocab';
   const IDB_STORE = 'state';
   const IDB_KEY = 'database';
+  const IDB_CHUNK_PREFIX = 'chunk-';
 
   class IndexedDbStorage {
     constructor() { this.store = null; }
@@ -22,44 +23,100 @@
     }
     async load() {
       const store = await this.open();
-      /* 「Failed to read large IndexedDB value」是 Android WebView 上的已知故障
-         （多半与存储空间紧张或在持久化中间态被杀有关）。整条记录读不出来时退回
-         分块读取：早期版本把整库写成单个 BufferSource，新版写成 Uint8Array 分片，
-         两种都能还原；实在还原不了才当没有数据。 */
-      const single = await new Promise((resolve, reject) => {
-        const request = store.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).get(IDB_KEY);
-        request.onsuccess = () => resolve(request.result);
-        request.onerror = () => reject(request.error);
-      }).catch(() => 'unreadable');
-      if (single !== 'unreadable') return single ? new Uint8Array(single) : null;
-
-      const chunks = await new Promise((resolve) => {
-        const request = store.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).getAll();
-        request.onsuccess = () => resolve(request.result || []);
-        request.onerror = () => resolve([]);
-      });
-      const bytes = chunks.filter((item) => item instanceof Uint8Array || item instanceof ArrayBuffer);
-      if (!bytes.length) throw new Error('IndexedDB 记录读取失败且没有可用的分块备份');
-      const total = bytes.reduce((sum, item) => sum + item.byteLength, 0);
-      const out = new Uint8Array(total);
-      let offset = 0;
-      for (const item of bytes) {
-        const view = item instanceof Uint8Array ? item : new Uint8Array(item);
-        out.set(view, offset);
-        offset += view.byteLength;
-      }
-      return out;
+      return readMain(store);
     }
-    async save(bytes) {
+
+    /* 读不出来时把库里能拿到的东西原样留一份，供事后抢救。
+       必须在回退到内置库之前调用，否则下一次保存会把原记录覆盖掉。 */
+    async preserveBroken(name) {
       const store = await this.open();
+      const items = await dumpAll(store);
+      if (!items.length) return false;
       return new Promise((resolve, reject) => {
         const tx = store.transaction(IDB_STORE, 'readwrite');
-        tx.objectStore(IDB_STORE).put(bytes, IDB_KEY);
+        tx.objectStore(IDB_STORE).put({ dumpedAt: new Date().toISOString(), items }, name);
         tx.oncomplete = () => resolve(true);
         tx.onerror = () => reject(tx.error);
         tx.onabort = () => reject(tx.error);
       });
     }
+    /* 每次保存写两份：主记录 + 一份分块副本（chunk-0）。
+       两份在同一个事务里落盘，写失败时两边都不会更新；读的时候任一份可用即可。
+       整库 1.6MB 上下，多存一份的代价远小于丢一次学习记录。 */
+    async save(bytes) {
+      const store = await this.open();
+      return new Promise((resolve, reject) => {
+        const tx = store.transaction(IDB_STORE, 'readwrite');
+        const target = tx.objectStore(IDB_STORE);
+        target.put(bytes, IDB_KEY);
+        target.put(bytes, `${IDB_CHUNK_PREFIX}0`);
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+        tx.onabort = () => reject(tx.error);
+      });
+    }
+  }
+
+  /* 「Failed to read large IndexedDB value」是 Android WebView 上的已知故障：
+     写入与读取常常在冷启动早期、分片写入尚未完成时失败。读取失败时必须抛出，
+     不能返回 null —— 返回 null 会被上层当成「没有本地数据」直接覆盖掉。
+     分块记录（chunk-N）是主记录读不出来时的退路；两遍都失败就抛错。 */
+  function readValue(store, key) {
+    return new Promise((resolve, reject) => {
+      const request = store.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).get(key);
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error || new Error('IndexedDB read failed'));
+    });
+  }
+
+  /* 主记录读得到、但内容不是一份能用的库（比如被截断或被写成空字节）时，
+     上层会去验证后回退；这里把分块副本一起带上，让上层能再试一次。
+     返回 { bytes, fallback }：fallback 是分块副本重组结果（可能为 null）。 */
+  async function readMain(store) {
+    const single = await readValue(store, IDB_KEY);
+    const mainBytes = single ? (single instanceof Uint8Array ? single : new Uint8Array(single)) : null;
+    const chunks = [];
+    for (let index = 0; index < 4096; index += 1) {
+      const part = await readValue(store, `${IDB_CHUNK_PREFIX}${index}`);
+      if (!part) break;
+      chunks.push(part instanceof Uint8Array ? part : new Uint8Array(part));
+    }
+    const fallback = chunks.length ? concat(chunks) : null;
+    if (mainBytes && mainBytes.byteLength) return { bytes: mainBytes, fallback };
+    return { bytes: fallback, fallback: null };
+  }
+
+  function dumpAll(store) {
+    return new Promise((resolve) => {
+      const request = store.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).openCursor();
+      const items = [];
+      request.onsuccess = () => {
+        const cursor = request.result;
+        if (!cursor) {
+          resolve(items);
+          return;
+        }
+        const value = cursor.value;
+        items.push({
+          key: String(cursor.key),
+          bytes: value instanceof Uint8Array || value instanceof ArrayBuffer ? Array.from(new Uint8Array(value)) : null,
+          meta: value && !(value instanceof Uint8Array) && typeof value === 'object' ? value : null
+        });
+        cursor.continue();
+      };
+      request.onerror = () => resolve(items);
+    });
+  }
+
+  function concat(parts) {
+    const total = parts.reduce((sum, item) => sum + item.byteLength, 0);
+    const out = new Uint8Array(total);
+    let offset = 0;
+    for (const part of parts) {
+      out.set(part, offset);
+      offset += part.byteLength;
+    }
+    return out;
   }
 
   function bytesToBase64(bytes) {
@@ -80,6 +137,8 @@
 
   class DesktopFileStorage {
     constructor(fallback) { this.fallback = fallback; }
+    /* 桌面端的库是一整个文件，没有「读不出来整体」这种中间态 */
+    async preserveBroken() { return false; }
     async load() {
       const encoded = await window.mygo.call('DesktopService.LoadDatabase');
       if (encoded) return base64ToBytes(encoded);

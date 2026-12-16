@@ -26,8 +26,8 @@
   let storage = null;
   let ready = false;
 
-  function all(sql, params = []) {
-    const stmt = db.prepare(sql);
+  function all(sql, params = [], handle = db) {
+    const stmt = handle.prepare(sql);
     try {
       stmt.bind(params);
       const rows = [];
@@ -38,8 +38,8 @@
     }
   }
 
-  function one(sql, params = []) {
-    return all(sql, params)[0] || null;
+  function one(sql, params = [], handle = db) {
+    return all(sql, params, handle)[0] || null;
   }
 
   function run(sql, params = [], defer = true) {
@@ -291,16 +291,55 @@
     });
     SQL = await window.initSqlJs({ wasmBinary: new Uint8Array(wasm) });
 
+    /* 读出来的字节要先确认「是不是一份能用的库」：不是 SQLite 文件、
+       或 words 表读不出来，都按损坏处理——先试分块副本，再走内置库。
+       成功之后在这里 loadWords，否则沿用上一轮可能残留的缓存表。 */
+    const usableDatabase = (bytes) => {
+      if (!bytes || !bytes.byteLength) throw new Error('本地数据库为空');
+      const candidate = new SQL.Database(new Uint8Array(bytes));
+      try {
+        if (!one('SELECT COUNT(*) AS n FROM words', [], candidate)) throw new Error('本地数据库里没有词条');
+        return candidate;
+      } catch (error) {
+        try { candidate.close(); } catch (ignore) { /* noop */ }
+        throw error;
+      }
+    };
+
     if (storage) {
       try {
-        const saved = await storage.load();
-        if (saved) {
-          db = new SQL.Database(new Uint8Array(saved));
-          one('SELECT COUNT(*) AS n FROM words');
+        const loaded = await storage.load();
+        const saved = loaded && loaded.bytes !== undefined ? loaded : { bytes: loaded, fallback: null };
+        try {
+          db = usableDatabase(saved.bytes);
+        } catch (error) {
+          if (!saved.fallback) throw error;
+          console.warn('[cet4] 主记录不可用，改用分块副本', error);
+          db = usableDatabase(saved.fallback);
         }
+        if (db) loadWords();
       } catch (error) {
-        console.warn('[cet4] local database load failed, using bundled database', error);
+        console.warn('[cet4] local database unreadable, falling back to bundled database', error);
         db = null;
+      }
+    }
+
+    if (!db && storage && typeof storage.preserveBroken === 'function') {
+      /* 回退到内置库之前，把读不出来的快照留一份：用户的学习记录可能还能救回来，
+         静默覆盖等于彻底删掉它。冷启动早期读失败多半是暂时的（分片写入未完成），
+         所以先稍等重试一次；仍然读不出来才动快照。 */
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+      try {
+        const retried = await storage.load();
+        const bytes = retried && retried.bytes !== undefined ? retried.bytes : retried;
+        db = usableDatabase(bytes);
+        loadWords();
+        console.info('[cet4] 本地数据库重试读取成功');
+      } catch (error) {
+        db = null;
+      }
+      if (!db) {
+        await storage.preserveBroken(`cet4-broken-${Date.now()}`).catch((error) => console.warn('[cet4] 备份损坏快照失败', error));
       }
     }
 
@@ -956,8 +995,13 @@
     await persistNow().catch(() => {});
   }
 
+  /* 确认框明确写了「错词记录和已生成的解析都会被移除」，这里就要真的删解析；
+     之前只删了 wrong_words，解析一直留在库里，和提示不一致。 */
   async function removeWrong(id) {
-    run('DELETE FROM wrong_words WHERE word_id = ?', [id]);
+    transaction(() => {
+      run('DELETE FROM wrong_words WHERE word_id = ?', [id], false);
+      run('DELETE FROM analyses WHERE word_id = ?', [id], false);
+    });
     await persistNow().catch(() => {});
   }
 
