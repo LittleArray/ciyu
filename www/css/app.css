@@ -119,7 +119,10 @@ html[data-theme="dark"] .ambient {
 }
 
 .app-main {
+  display: flex;
+  flex-direction: column;
   width: 100%;
+  min-height: 100dvh;
   max-width: var(--page-max);
   margin: 0 auto;
   padding-bottom: calc(88px + var(--safe-bottom, 0px));
@@ -1109,13 +1112,14 @@ html[data-theme="dark"] .ambient {
   color: var(--md-on-success-container);
 }
 
-.option.is-correct .option.is-wrong {
+.option.is-wrong {
   border-color: var(--md-error);
   background: var(--md-error-container);
   color: var(--md-on-error-container);
 }
 
-.option.is-wrong .option.is-dimmed {
+.option.is-dimmed {
+  animation: none;
   opacity: 0.55;
 }
 
@@ -2841,7 +2845,7 @@ dialog.md-dialog .btn--danger {
   to { opacity: 1; transform: none; }
 }
 
-.options .option {
+.options .option:not(.is-dimmed) {
   animation: option-in 0.4s var(--ease-emphasized) both;
   animation-delay: calc(var(--i, 0) * 55ms);
 }
@@ -3918,8 +3922,16 @@ html.is-subpage .brand-text {
   display: none;
 }
 
+.view:has(.chat-page) {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding-bottom: 8px;
+}
+
 .chat-page {
   display: flex;
+  flex: 1 1 auto;
   flex-direction: column;
   min-height: 0;
 }
@@ -4181,7 +4193,8 @@ html.is-subpage .brand-text {
    suggestion sheet above it) behind the keyboard. */
 .chat-composer {
   position: sticky;
-  bottom: calc(var(--keyboard-height, 0px) + var(--navbar-h, 76px));
+  bottom: calc(var(--keyboard-height, 0px) + var(--navbar-h, 76px) + 8px);
+  margin-top: auto;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -4241,7 +4254,7 @@ html.is-subpage .brand-text {
   right: 0;
   bottom: var(--chat-sheet-bottom, 138px);
   z-index: 61;
-  max-height: min(56dvh, calc(var(--visual-height, 100dvh) * 0.62));
+  max-height: min(56dvh, calc(var(--visual-height, 100dvh) - var(--chat-sheet-bottom, 138px) - var(--safe-top, 0px) - 16px));
   padding: 10px 18px calc(22px + var(--safe-bottom, 0px));
   border-radius: 28px 28px 0 0;
   background: var(--md-surface-container-low);
@@ -4384,6 +4397,8 @@ html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-
 
 .option.is-correct .option-source { color: var(--md-on-success-container); }
 .option.is-wrong .option-source { color: var(--md-on-error-container); }
+.option.is-correct .option-meaning { color: color-mix(in srgb, var(--md-on-success-container) 84%, transparent); }
+.option.is-wrong .option-meaning { color: color-mix(in srgb, var(--md-on-error-container) 84%, transparent); }
 
 /* ------------------------------------------------------------- diagnosis -- */
 .diag-actions {
