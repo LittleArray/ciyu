@@ -1961,10 +1961,16 @@
       toast(error.message, 'error');
       return;
     }
+    const saved = llm.isConfigured(config);
     SETTINGS = db.saveSettings(config);
+    /* 保存后不要整页重绘：输入到一半的模板正文、刚点开的折叠区都会被重置。
+       这里只同步受影响的几处显示。 */
+    const temp = document.getElementById('temp-value');
+    const slider = document.getElementById('set-temp');
+    if (temp && slider) temp.textContent = Number(slider.value).toFixed(1);
     applyTheme();
-    renderSettings();
-    toast(llm.isConfigured(config) ? 'AI 配置已保存' : '已保存；填写密钥后即可调用接口');
+    syncThemeControls();
+    toast(saved ? 'AI 配置已保存' : '已保存；填写密钥后即可调用接口');
   }
 
   async function testAI(button) {

@@ -1063,12 +1063,29 @@
     const data = parsed && (parsed.app === 'cet4-vocab-apk' || parsed.app === 'ciyu') ? parsed : parsed && parsed.data ? parsed.data : null;
     if (!data || !Array.isArray(data.progress)) throw new Error('备份文件格式不正确');
     if (Number(data.version || 1) > 2) throw new Error('备份文件版本高于当前 App');
+    /* 逐条先校验再写：备份来自别的版本或被手工改过时，任何一条坏行都不该
+       把整库换掉（现在是在事务里先 DELETE 再插入，坏行会让用户进度全没了） */
+    const rowsOf = (list, name) => {
+      if (list == null) return [];
+      if (!Array.isArray(list)) throw new Error(`备份文件里的 ${name} 不是数组`);
+      return list.filter((row) => {
+        if (!row || typeof row !== 'object' || !row.word_id) {
+          console.warn(`[cet4] 备份文件里有一条无效的 ${name} 记录，已跳过`, row);
+          return false;
+        }
+        return true;
+      });
+    };
+    const progressRows = rowsOf(data.progress, 'progress');
+    const wrongRows = rowsOf(data.wrong, 'wrong');
+    const analysisRows = rowsOf(data.analyses, 'analyses');
+    const dailyRows = rowsOf(data.daily, 'daily');
     transaction(() => {
       run('DELETE FROM progress', [], false);
       run('DELETE FROM wrong_words', [], false);
       run('DELETE FROM daily_log', [], false);
       run('DELETE FROM analyses', [], false);
-      for (const row of data.progress) {
+      for (const row of progressRows) {
         run(
           `INSERT OR REPLACE INTO progress
              (word_id, seen_count, correct_count, wrong_count, correct_streak, mastered, last_seen, last_result,
@@ -1092,7 +1109,7 @@
           false
         );
       }
-      for (const row of data.wrong || []) {
+      for (const row of wrongRows) {
         run(
           `INSERT OR REPLACE INTO wrong_words
              (word_id, wrong_count, correct_streak, mastered, selected, last_at, reinforced_day)
@@ -1109,14 +1126,14 @@
           false
         );
       }
-      for (const row of data.analyses || []) {
+      for (const row of analysisRows) {
         run(
           'INSERT OR REPLACE INTO analyses (word_id, json, source, updated_at) VALUES (?, ?, ?, ?)',
           [row.word_id, row.json, row.source || 'api', row.updated_at || Date.now()],
           false
         );
       }
-      for (const row of data.daily || []) {
+      for (const row of dailyRows) {
         run('INSERT OR REPLACE INTO daily_log (day, count) VALUES (?, ?)', [row.day, row.count || 0], false);
       }
       cleanupOrphanRows();
