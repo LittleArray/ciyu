@@ -3790,6 +3790,15 @@ dialog.md-dialog.stats-dialog {
   color: var(--md-on-surface-variant);
   font-size: 12.5px;
 }
+/* 搜搜页由两块组成：可滚动的内容区（.chat-page）和贴在底部的输入栏（.chat-composer）。
+   输入栏不在 .chat-page 里：.view 入场时有 translateY，会让 position:sticky 的定位
+   基准随动画变化，触发按钮与上下滑的 suggestion sheet 都会错位。 */
+.chat-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
 .chat-thread {
   display: flex;
   flex: 1;

@@ -2173,13 +2173,24 @@
   /* ---------------------------------------------------------------- search -- */
   /* 选项列表来自模板模块，文案只在 prompts.js 维护；
      这里的 prompt 字段仅为兼容旧调用保留，请求组装已统一走 sendChat(q, id)。 */
+  /* 按当前输入给候选动作。词库命中时只列模板（语义/语法/搭配…）；
+     没命中时只保留自由提问——对一句话展示「词根词缀、易混词」没有意义。 */
   function chatSuggestions(query) {
     const q = String(query || '').trim();
     if (!q) return [];
-    return prompts.kindList().filter((kind) => kind.id !== 'freeform').map((kind) => ({
-      ...kind,
-      prompt: prompts.requestFor(q, kind.id)?.messages[1].content || q
-    }));
+    const hit = db.searchWords(q, 1).length > 0;
+    if (hit) {
+      return prompts
+        .kindList()
+        .filter((kind) => kind.id !== 'freeform')
+        .map((kind) => ({
+          ...kind,
+          prompt: prompts.requestFor(q, kind.id)?.messages[1].content || q
+        }));
+    }
+    /* 每个词都能查，所以自由提问不会被占掉；这里直接交给 freeform 模板 */
+    const freeform = prompts.kindList().find((kind) => kind.id === 'freeform');
+    return freeform ? [{ ...freeform, prompt: q }] : [];
   }
 
   function chatContext(query) {
@@ -2384,11 +2395,19 @@
     root.style.setProperty('--keyboard-height', `${Math.round(keyboard)}px`);
     root.style.setProperty('--visual-height', `${Math.round(visibleHeight)}px`);
     root.classList.toggle('is-keyboard-open', keyboard > 24);
+    /* sheet 的 bottom 要正好落在输入栏上方 8px。
+       优先量输入栏（不受 .view 入场动画的层级变换影响）；没有输入栏时才退回视口底部。
+       键盘弹出时 visualViewport 会缩放，getBoundingClientRect 给的是视觉坐标，
+       而 CSS 的 bottom 按布局坐标算，这里统一用布局像素。 */
     requestAnimationFrame(() => {
       const composer = document.querySelector('.chat-composer');
-      if (!composer) return;
-      const top = composer.getBoundingClientRect().top;
-      const sheetBottom = Math.max(0, Math.round(layoutHeight - top + 8));
+      const scale = viewport && viewport.scale ? viewport.scale : 1;
+      const viewportBottomGap = Math.max(0, Math.floor((layoutHeight - offsetTop - viewportHeight) / scale));
+      /* 用 floor：Chromium 严格按「布局视口底 − bottom」约束 max-height，
+         bottom 取大 1px 内容就会被截断，取小 1px 只会多空 1px，选后者。 */
+      const sheetBottom = composer
+        ? Math.max(0, Math.floor((layoutHeight - composer.getBoundingClientRect().top) / scale + 8))
+        : viewportBottomGap;
       root.style.setProperty('--chat-sheet-bottom', `${sheetBottom}px`);
     });
   }
@@ -2401,13 +2420,17 @@
 
   /* Publish the measured chrome heights: the topbar shrinks on short viewports,
      so a hard-coded value is only correct on one screen size. The navbar is
-     hidden while the keyboard is open, hence 0. */
+     hidden while the keyboard is open, hence 0.
+
+     注意别用 getBoundingClientRect()：顶栏滚动后带 sticky 位移、底栏隐藏时
+     还可能保留 translate，量到的是屏幕位置而不是高度，会把这两个变量写成整屏
+     高度，进而把 suggestion sheet 顶出屏幕。offsetHeight 才是布局高度。 */
   function syncChromeHeight() {
     const root = document.documentElement;
     const navbar = document.getElementById('bottom-nav');
-    if (topbar) root.style.setProperty('--topbar-h', `${Math.round(topbar.getBoundingClientRect().height)}px`);
-    const docked = navbar && getComputedStyle(navbar).display !== 'none';
-    root.style.setProperty('--navbar-h', `${docked ? Math.round(navbar.getBoundingClientRect().height) : 0}px`);
+    if (topbar) root.style.setProperty('--topbar-h', `${topbar.offsetHeight}px`);
+    const docked = Boolean(navbar) && getComputedStyle(navbar).display !== 'none';
+    root.style.setProperty('--navbar-h', `${docked ? navbar.offsetHeight : 0}px`);
   }
 
   function syncChatSheet() {
@@ -2437,12 +2460,13 @@
     sheet.setAttribute('aria-hidden', open ? 'false' : 'true');
   }
 
+  /* 只滚对话区，不用 scrollIntoView：后者会滚动所有可滚动祖先，
+     suggestion sheet 有 overflow:auto，被带着滚到视口外就点不到了。 */
   function scrollChatToEnd() {
     requestAnimationFrame(() => {
       const thread = document.getElementById('chat-thread');
-      if (thread && thread.lastElementChild) {
-        thread.lastElementChild.scrollIntoView({ block: 'end', behavior: 'smooth' });
-      }
+      if (thread) thread.scrollTop = thread.scrollHeight;
+      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
     });
   }
 
@@ -2488,11 +2512,11 @@
           ${firstRun ? chatStartersHTML() : ''}
           ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing"><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
         </div>
-        <form class="chat-composer" id="chat-form">
-          <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="输入单词 / 中文释义 / 问题…" autocomplete="off" enterkeyhint="send" />
-          <button class="chat-send" type="submit" aria-label="发送">${icon('i-arrow-right')}</button>
-        </form>
       </div>
+      <form class="chat-composer" id="chat-form">
+        <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="输入单词 / 中文释义 / 问题…" autocomplete="off" enterkeyhint="send" />
+        <button class="chat-send" type="submit" aria-label="发送">${icon('i-arrow-right')}</button>
+      </form>
       <div class="chat-sheet-backdrop" id="chat-sheet-backdrop" data-chat-close></div>
       <section class="chat-sheet" id="chat-sheet" aria-hidden="true">
         <div class="chat-sheet-handle"></div>
@@ -2520,6 +2544,9 @@
   async function sendChat(queryOverride, kind) {
     const query = String(queryOverride == null ? ui.chatInput : queryOverride).trim();
     if (!query || ui.chatLoading) return;
+    /* sendChat 可能由点击触发，而 SETTINGS 只在部分渲染路径里刷新；
+       这里读一次最新的，避免设置页刚改完还按旧配置判断（或在别处重新渲染后丢失） */
+    SETTINGS = db.getSettings();
     const context = chatContext(query);
     const request = kind
       ? prompts.requestFor(query, kind, { words: context.words, userText: query })
