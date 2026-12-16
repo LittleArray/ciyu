@@ -185,6 +185,8 @@
     toastTimer = setTimeout(() => snackbar.classList.remove('is-open'), 3200);
   }
 
+  /* 朗读。Android WebView 上如果没有安装英文语音数据，speak() 会安静地什么都不做，
+     所以要提示用户去系统设置装语音，而不是让按钮看起来「没反应」。 */
   function speak(text) {
     if (!('speechSynthesis' in window)) {
       toast('当前浏览器不支持语音朗读', 'error');
@@ -196,7 +198,13 @@
       utter.lang = 'en-US';
       utter.rate = 0.9;
       utter.pitch = 1;
+      utter.onerror = () => toast('系统缺少英语语音包，可在系统设置里安装', 'error');
       window.speechSynthesis.speak(utter);
+      /* voices 为空是设备没装 TTS 语音：此时 speak() 不会报错也不会发声 */
+      const voices = window.speechSynthesis.getVoices();
+      if (voices.length === 0) setTimeout(() => {
+        if (!window.speechSynthesis.speaking) toast('系统缺少英语语音包，可在系统设置里安装', 'error');
+      }, 1200);
     } catch (error) {
       toast('朗读失败，请检查系统语音服务', 'error');
     }
@@ -1337,6 +1345,9 @@
     if (ui.generating.has(id)) return;
     const word = db.map.get(id);
     if (!word) return;
+    /* 设置可能刚在设置页保存、或在别处重新渲染后丢失：这里读一次最新的，
+       否则会误报「请先配置」 */
+    SETTINGS = db.getSettings();
     if (!llm.isConfigured(SETTINGS)) {
       if (route === 'wrong') ui.expanded.add(id);
       toast('请先在设置页配置 AI 接口', 'error');
@@ -2436,11 +2447,25 @@
     });
   }
 
+  /* 原生只报 IME 高度；这里的 --ime-height 是「顶起输入栏」的量，
+     = IME 高度 − 底部导航栏高度（导航栏在键盘弹出时被隐藏，两者本来叠在一起）。
+     直接把 IME 原始高度写进去，Android 上输入栏会被多顶起一个导航栏的高度。 */
+  function imeLiftFor(ime, navbarH) {
+    return Math.max(0, Math.round((Number(ime) || 0) - (Number(navbarH) || 0)));
+  }
+
   window.__setImeHeight = function (height) {
-    const value = Math.max(0, Number(height) || 0);
-    document.documentElement.style.setProperty('--ime-height', `${Math.round(value)}px`);
+    const root = document.documentElement;
+    const navbarH = parseFloat(root.style.getPropertyValue('--navbar-h')) || topbarNavbarHeight();
+    root.style.setProperty('--ime-raw', `${Math.max(0, Number(height) || 0)}px`);
+    root.style.setProperty('--ime-height', `${imeLiftFor(height, navbarH)}px`);
     syncChatViewport();
   };
+
+  function topbarNavbarHeight() {
+    const navbar = document.getElementById('bottom-nav');
+    return navbar ? navbar.offsetHeight : 0;
+  }
 
   /* Publish the measured chrome heights: the topbar shrinks on short viewports,
      so a hard-coded value is only correct on one screen size. The navbar is
