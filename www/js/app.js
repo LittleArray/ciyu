@@ -3225,19 +3225,31 @@
     return false;
   }
 
-  /* 页面侧的返回入口：原生返回键与浏览器 back 都走这里 */
+  /* 页面侧的返回入口：原生返回键与浏览器 back 都走这里。
+     这里绝不能再调 history.back()：它会异步派发 popstate，而 popstate 又会关一层，
+     等于一次返回关两层（弹窗和候选面板叠着时尤其明显）。overlay 记录只在返回时
+     自然被消费，不主动回退。 */
   window.__handleBack = function handleBack() {
-    const closed = closeTopOverlay();
-    /* 浮层关闭时历史里还压着一条 overlay 记录：弹掉它，否则下一次返回会被这条
-       记录吃掉，看起来「按了没反应」。这一步是异步的，但不影响上面已经关掉的浮层。 */
-    if (history.state && history.state.overlay) history.back();
-    return closed;
+    return closeTopOverlay();
   };
 
-  /* 浏览器 / 手势返回也要能关浮层：Android 只走原生回调（__handleBack），
-     但网页预览、桌面端和手势返回走的是 popstate。这里不再依赖 history.back()
-     的异步时序——popstate 到达时直接关一层，并把栈里对应项弹掉。 */
+  /* 浏览器的 popstate 只在「返回键没有被页面拦截」时到达：
+     - 原生返回键走 __handleBack，关掉浮层后 history 不再变化，popstate 不会触发；
+     - 浏览器 / 手势返回先触发 popstate，此时若还有浮层就关一层并 return。
+     为避免和 __handleBack 重复关闭，用一层「同步消费」标记隔开。 */
+  let backConsumedRecently = false;
+  window.__markBackConsumed = function markBackConsumed() {
+    backConsumedRecently = true;
+    setTimeout(() => {
+      backConsumedRecently = false;
+    }, 300);
+  };
+
   window.addEventListener('popstate', () => {
+    if (backConsumedRecently) {
+      backConsumedRecently = false;
+      return;
+    }
     if (closeTopOverlay()) return;
     if (!hasOpenOverlay()) overlayStack.length = 0;
   });
