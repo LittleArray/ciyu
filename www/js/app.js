@@ -38,6 +38,8 @@
   const ui = {
     wordId: null,
     stage: 'gate',
+    /* 选项按哪种题型生成（en2zh / zh2en），进入选项阶段时写定 */
+    choiceReverse: false,
     options: [],
     locked: false,
     selectedIndex: -1,
@@ -694,7 +696,8 @@
   }
 
   function stageHTML(word, direction) {
-    const reverse = direction === 'zh2en';
+    /* 已生成选项时以当时的题型为准；尚未进入选项阶段才看当前位置的题型 */
+    const reverse = ui.stage === 'choice' || ui.stage === 'reveal' ? Boolean(ui.choiceReverse) : direction === 'zh2en';
     if (ui.stage === 'gate') {
       return `
         <div class="gate">
@@ -729,7 +732,7 @@
                 }
               }
               return `
-                <button class="${cls}${reverse ? ' option--word' : ''}" style="--i:${index}" type="button" data-action="choose" data-index="${index}" aria-label="选项 ${String.fromCharCode(65 + index)}" ${ui.locked ? 'disabled' : ''}>
+                <button class="${cls}${reverse ? ' option--word' : ''}" style="--i:${index}" type="button" data-action="choose" data-index="${index}" aria-label="${esc(reverse ? `${option.word || option.text}，${option.meaning || ''}` : option.text)}" ${ui.locked ? 'disabled' : ''}>
                   ${ui.locked
                     ? `<span class="option-copy">
                          <b class="option-source" lang="en">${esc(option.word || '')}</b>
@@ -1386,7 +1389,23 @@
      报告里的每个数字都能由导出文件重算，规则见 docs/DIAGNOSIS.md。 */
   let DIAG = null;        // 最近一次诊断结果
   let DIAG_AT = 0;        // 生成时间，用于「刚刚更新」提示
+  let DIAG_SIG = '';      // 生成时依据的数据指纹：学习记录变了就要重算
   let DIAG_BUSY = false;
+
+  /* 诊断只在进入页面时重算，所以指纹要覆盖所有会影响结果的学习记录，
+     以及决定配额的每日目标。任何一项变了，缓存的报告就不能再用。 */
+  function diagSignature() {
+    const row = db.queryOne(
+      `SELECT (SELECT COUNT(*) FROM progress) AS p,
+              (SELECT IFNULL(MAX(last_seen), 0) FROM progress) AS seen,
+              (SELECT COUNT(*) FROM wrong_words) AS w,
+              (SELECT IFNULL(MAX(last_at), 0) FROM wrong_words) AS at,
+              (SELECT IFNULL(SUM(wrong_count), 0) FROM wrong_words) AS events,
+              (SELECT COUNT(*) FROM daily_log) AS days`
+    );
+    const parts = row ? [row.p, row.seen, row.w, row.at, row.events, row.days] : [];
+    return `${parts.join(':')}:${Number(SETTINGS.dailyGoal) || 20}`;
+  }
 
   async function loadDiagnosis(force) {
     if (DIAG && !force) return DIAG;
@@ -1395,6 +1414,7 @@
     }));
     const progress = db.query('SELECT * FROM progress');
     const wrong = db.query('SELECT * FROM wrong_words');
+    const signature = diagSignature();
     DIAG = await diagnosis.run({
       words,
       progress,
@@ -1403,6 +1423,7 @@
       now: Date.now()
     });
     DIAG_AT = Date.now();
+    DIAG_SIG = signature;
     return DIAG;
   }
 
@@ -1438,6 +1459,7 @@
       </div>`;
     updateShell();
     if (!DIAG) runDiagnosis();
+    else if (!DIAG_BUSY && diagSignature() !== DIAG_SIG) runDiagnosis();
   }
 
   async function runDiagnosis() {
@@ -2491,7 +2513,10 @@
       case 'know': {
         const word = db.currentWord(SESSION);
         if (!word) return;
-        ui.options = currentDirection() === 'zh2en' ? buildWordOptions(word) : buildOptions(word);
+        /* 方向在校验阶段就定下来：选项按反转题型生成，阶段标记必须与之一致，
+           否则渲染时按另一种方向去画，正确答案会被标错 */
+        ui.choiceReverse = currentDirection() === 'zh2en';
+        ui.options = ui.choiceReverse ? buildWordOptions(word) : buildOptions(word);
         ui.stage = 'choice';
         ui.locked = false;
         ui.outcome = null;
@@ -2548,6 +2573,7 @@
         ui.outcome = null;
         ui.selectedIndex = -1;
         ui.options = [];
+        ui.choiceReverse = false;
         ui.scrollReveal = false;
         renderWords();
         animatePage();
@@ -2569,6 +2595,7 @@
         ui.outcome = null;
         ui.selectedIndex = -1;
         ui.options = [];
+        ui.choiceReverse = false;
         ui.scrollReveal = false;
         renderWords();
         animatePage();
@@ -2682,6 +2709,10 @@
       case 'wrong-more': {
         ui.wrongLimit += PAGE_LIMIT;
         renderWrong();
+        break;
+      }
+      case 'diag-run': {
+        runDiagnosis();
         break;
       }
       case 'toggle-wrong': {
