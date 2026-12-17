@@ -2543,7 +2543,11 @@
     /* 用户输入按纯文本（必须先 HTML 转义），模型回复按 Markdown */
     const body = user
       ? `${message.label ? `<span class="chat-mode-tag">${esc(message.label)}</span>` : ''}<span class="chat-user-text">${escapedLines(message.text)}</span>`
-      : `<div class="md">${renderMarkdown(message.text)}</div>`;
+      : `${
+          message.label
+            ? `<div class="chat-card-head"><span class="chat-card-badge">${icon(CHAT_KIND_ICONS[message.kind] || 'i-sparkles')}${esc(message.label)}</span>${message.query ? `<span class="chat-card-query" lang="en">${esc(message.query)}</span>` : ''}</div>`
+            : ''
+        }<div class="md">${renderMarkdown(message.text)}</div>`;
     let actions = '';
     if (!user && message.action === 'settings') {
       actions = `<div class="chat-bubble-actions"><a class="chat-bubble-action" href="#/settings">${icon('i-settings')}前往设置</a></div>`;
@@ -2683,6 +2687,7 @@
         dict.innerHTML = '';
       }
     }
+    list.classList.toggle('is-grid', suggestions.length > 1);
     list.innerHTML = suggestions
       .map(
         (item, index) => `
@@ -2692,7 +2697,7 @@
             <b>${esc(item.label)}</b>
             <small>${esc(item.hint || '')}</small>
           </span>
-          ${icon('i-chevron-right', 'chat-suggestion-arrow')}
+          ${suggestions.length === 1 ? icon('i-chevron-right', 'chat-suggestion-arrow') : ''}
         </button>`
       )
       .join('');
@@ -2716,29 +2721,66 @@
 
   function chatStartersHTML() {
     /* 起手词必须是用户真会问的：优先最近的错词，不足再补常用词 */
-    const recent = db.wrongList('all', 2, 0, '', 'all', 'all').rows.map((entry) => entry.word);
-    const words = [...new Set([...recent, ...STARTERS])].slice(0, 4);
+    const recentRows = db.wrongList('all', 2, 0, '', 'all', 'all').rows;
+    const recentSet = new Set(recentRows.map((entry) => entry.word.toLowerCase()));
+    const words = [...new Set([...recentRows.map((entry) => entry.word), ...STARTERS])].slice(0, 4);
     return `
-      <p class="chat-empty-hint">输入单词或中文释义，选一种讲解方式；也可以直接提问</p>
+      <section class="chat-hero" aria-label="搜搜引导">
+        <div class="chat-hero-eyebrow">${icon('i-sparkles')}离线词典 · AI 精讲</div>
+        <h2 class="chat-hero-title">查一个词，按考点讲透</h2>
+        <p class="chat-empty-hint">输入英文或中文释义即刻查词发音，并按 6 种固定结构展开精讲</p>
+        <div class="chat-cap-pills" aria-hidden="true">
+          <span>${icon('i-book-open')}语义考点</span>
+          <span>${icon('i-link')}固定搭配</span>
+          <span>${icon('i-lightbulb')}词根词缀</span>
+          <span>${icon('i-zap')}易混辨析</span>
+        </div>
+      </section>
       <div class="chat-starters">
+        <div class="chat-section-label">
+          <span>${recentSet.size ? '优先巩固 & 常用词' : '试试从这些词开始'}</span>
+        </div>
         <div class="chat-starter-chips">
           ${words
-            .map(
-              (word) => `
-            <button class="chat-starter" type="button" data-chat-starter="${esc(word)}"
-                    aria-label="讲解 ${esc(word)}：${esc(starterHint(word))}">
-              <b lang="en">${esc(word)}</b>
-              <small>${esc(starterHint(word))}</small>
-            </button>`
-            )
+            .map((word) => {
+              const info = starterMeta(word);
+              const isWrong = recentSet.has(word.toLowerCase());
+              return `
+            <button class="chat-starter${isWrong ? ' is-wrong-pick' : ''}" type="button" data-chat-starter="${esc(word)}"
+                    aria-label="讲解 ${esc(word)}：${esc(info.meaning)}">
+              <div class="chat-starter-top">
+                <b lang="en">${esc(word)}</b>
+                ${
+                  isWrong
+                    ? '<span class="chat-starter-tag is-warn">待巩固</span>'
+                    : info.pos
+                      ? `<span class="chat-starter-tag">${esc(info.pos)}</span>`
+                      : ''
+                }
+              </div>
+              ${info.phonetic ? `<span class="chat-starter-phonetic" lang="en">${esc(info.phonetic)}</span>` : ''}
+              <small>${esc(info.meaning)}</small>
+            </button>`;
+            })
             .join('')}
+        </div>
+        <div class="chat-prompt-row">
+          <button class="chat-prompt-pill" type="button" data-chat-starter="affect 和 effect 怎么区分？" data-chat-kind="freeform">
+            ${icon('i-zap')}
+            <span>affect 和 effect 怎么区分？</span>
+            ${icon('i-arrow-right', 'chat-prompt-arrow')}
+          </button>
         </div>
       </div>`;
   }
 
-  function starterHint(word) {
+  function starterMeta(word) {
     const found = WORDS.find((entry) => entry.word.toLowerCase() === word.toLowerCase());
-    return found && found.meaning ? found.meaning.split(/[;；,，]/)[0].trim() : '释义 · 搭配';
+    return {
+      meaning: found && found.meaning ? found.meaning.split(/[;；,，]/)[0].trim() : '释义 · 搭配',
+      pos: found ? found.pos_label || found.pos || '' : '',
+      phonetic: found ? found.phonetic_us || found.phonetic_uk || '' : ''
+    };
   }
 
   function renderSearch() {
@@ -2747,8 +2789,9 @@
     view.innerHTML = `
       <div class="chat-page ${firstRun ? 'is-empty' : ''}">
         <div class="chat-head">
-          <div>
+          <div class="chat-head-copy">
             <h1>搜搜</h1>
+            ${firstRun ? '' : `<p>${ui.chatMessages.length} 条记录</p>`}
           </div>
           ${
             firstRun
@@ -2767,7 +2810,8 @@
         </div>
       </div>
       <form class="chat-composer" id="chat-form">
-        <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="输入单词 / 中文释义 / 问题…" autocomplete="off" enterkeyhint="send" />
+        <span class="chat-composer-icon" aria-hidden="true">${icon('i-search')}</span>
+        <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="搜单词、中文释义或直接提问…" autocomplete="off" enterkeyhint="send" />
         <button class="chat-clear" type="button" data-chat-clear-input aria-label="清空输入" ${hasText ? '' : 'hidden'}>${icon('i-x')}</button>
         <button class="chat-send" type="submit" aria-label="发送" ${ui.chatLoading || !hasText ? 'disabled aria-disabled="true"' : ''}>${icon('i-arrow-right')}</button>
       </form>
@@ -2834,7 +2878,13 @@
 
     try {
       const reply = await llm.chat(request.messages, SETTINGS);
-      ui.chatMessages.push({ role: 'assistant', text: reply || '模型没有返回内容，请换一种问法。' });
+      ui.chatMessages.push({
+        role: 'assistant',
+        text: reply || '模型没有返回内容，请换一种问法。',
+        kind: request.kind,
+        label: request.label,
+        query: request.query
+      });
     } catch (error) {
       ui.chatError = error.message || '生成失败';
       ui.chatMessages.push({
@@ -3266,7 +3316,8 @@
     }
     const starter = event.target.closest('[data-chat-starter]');
     if (starter) {
-      sendChat(starter.dataset.chatStarter, 'semantics');
+      const kind = starter.dataset.chatKind || 'semantics';
+      sendChat(starter.dataset.chatStarter, kind === 'freeform' ? null : kind);
       return;
     }
     const suggest = event.target.closest('[data-chat-suggest]');
