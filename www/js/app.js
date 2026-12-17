@@ -2270,7 +2270,7 @@
     const changed = next !== route;
     if (changed) hideToast();
     route = next;
-    ui.chatSheetOpen = false;
+    setChatSheetOpen(false);
     if (changed) window.scrollTo({ top: 0, behavior: 'auto' });
     if (READY) {
       render();
@@ -2280,40 +2280,50 @@
 
   function render() {
     if (!READY) return;
+    if (route !== 'search') {
+      const chatRoot = document.getElementById('chat-root');
+      if (chatRoot) chatRoot.innerHTML = '';
+    }
     if (route === 'words') renderWords();
     else if (route === 'wrong') renderWrong();
     else if (route === 'search') renderSearch();
     else if (route === 'diagnosis') renderDiagnosis();
-    else {
-      const chatRoot = document.getElementById('chat-root');
-      if (chatRoot) chatRoot.innerHTML = '';
-      renderSettings();
-    }
+    else renderSettings();
     updateShell();
   }
 
 
   /* ---------------------------------------------------------------- search -- */
-  /* 选项列表来自模板模块，文案只在 prompts.js 维护；
-     这里的 prompt 字段仅为兼容旧调用保留，请求组装已统一走 sendChat(q, id)。 */
+  const CHAT_KIND_ICONS = {
+    semantics: 'i-book-open',
+    grammar: 'i-layers',
+    collocation: 'i-link',
+    sentence: 'i-pencil',
+    roots: 'i-lightbulb',
+    confusable: 'i-zap',
+    freeform: 'i-sparkles'
+  };
+
   /* 按当前输入给候选动作。词库命中时只列模板（语义/语法/搭配…）；
      没命中时只保留自由提问——对一句话展示「词根词缀、易混词」没有意义。 */
-  function chatSuggestions(query) {
+  function chatSuggestions(query, prefetchedMatches) {
     const q = String(query || '').trim();
     if (!q) return [];
-    const hit = db.searchWords(q, 1).length > 0;
+    const hit = Array.isArray(prefetchedMatches)
+      ? prefetchedMatches.length > 0
+      : db.searchWords(q, 1).length > 0;
     if (hit) {
       return prompts
         .kindList()
         .filter((kind) => kind.id !== 'freeform')
         .map((kind) => ({
           ...kind,
-          prompt: prompts.requestFor(q, kind.id)?.messages[1].content || q
+          icon: CHAT_KIND_ICONS[kind.id] || 'i-sparkles'
         }));
     }
     /* 每个词都能查，所以自由提问不会被占掉；这里直接交给 freeform 模板 */
     const freeform = prompts.kindList().find((kind) => kind.id === 'freeform');
-    return freeform ? [{ ...freeform, prompt: q }] : [];
+    return freeform ? [{ ...freeform, hint: '直接向 AI 提问', icon: CHAT_KIND_ICONS.freeform }] : [];
   }
 
   function chatContext(query) {
@@ -2527,20 +2537,35 @@
   }
 
 
-  function chatBubbleHTML(message) {
+  function chatBubbleHTML(message, index) {
     const user = message.role === 'user';
-    /* 用户输入按纯文本，模型回复按 Markdown */
+    const isNew = index === ui.chatMessages.length - 1;
+    /* 用户输入按纯文本（必须先 HTML 转义），模型回复按 Markdown */
     const body = user
-      ? escapedLines(message.text)
+      ? `${message.label ? `<span class="chat-mode-tag">${esc(message.label)}</span>` : ''}<span class="chat-user-text">${escapedLines(message.text)}</span>`
       : `<div class="md">${renderMarkdown(message.text)}</div>`;
+    let actions = '';
+    if (!user && message.action === 'settings') {
+      actions = `<div class="chat-bubble-actions"><a class="chat-bubble-action" href="#/settings">${icon('i-settings')}前往设置</a></div>`;
+    } else if (!user && message.retry) {
+      actions = `<div class="chat-bubble-actions"><button class="chat-bubble-action" type="button" data-chat-retry="${index}" ${ui.chatLoading ? 'disabled' : ''}>${icon('i-rotate')}重试</button></div>`;
+    }
     return `
-      <div class="chat-bubble ${user ? 'chat-bubble--user' : 'chat-bubble--assistant'}">
-        <div class="chat-bubble-body">${body}</div>
+      <div class="chat-bubble ${user ? 'chat-bubble--user' : 'chat-bubble--assistant'}${isNew ? ' is-new' : ''}">
+        <div class="chat-bubble-body">${body}${actions}</div>
       </div>`;
   }
 
   function escapedLines(text) {
-    return String(text || '').replace(/\n/g, '<br>');
+    return esc(text).replace(/\n/g, '<br>');
+  }
+
+  function setChatSheetOpen(open) {
+    const next = Boolean(open);
+    if (next === ui.chatSheetOpen) return;
+    ui.chatSheetOpen = next;
+    if (next) pushOverlay('sheet');
+    else popOverlay('sheet');
   }
 
   function syncChatViewport() {
@@ -2572,24 +2597,30 @@
     });
   }
 
-  /* 原生只报 IME 高度；这里的 --ime-height 是「顶起输入栏」的量，
-     = IME 高度 − 底部导航栏高度（导航栏在键盘弹出时被隐藏，两者本来叠在一起）。
-     直接把 IME 原始高度写进去，Android 上输入栏会被多顶起一个导航栏的高度。 */
-  function imeLiftFor(ime, navbarH) {
-    return Math.max(0, Math.round((Number(ime) || 0) - (Number(navbarH) || 0)));
-  }
-
+  /* 原生上报的是从屏幕底边算起的完整 IME 高度（CSS px）。
+     当 keyboard > 24 时，CSS（html.is-keyboard-open）已经隐藏底栏并将输入栏
+     bottom 改为 var(--keyboard-height) + 8px（不再叠加 --navbar-h），
+     因此这里直接使用原始 IME 高度，不再扣减导航栏高度。 */
   window.__setImeHeight = function (height) {
     const root = document.documentElement;
-    const navbarH = parseFloat(root.style.getPropertyValue('--navbar-h')) || topbarNavbarHeight();
-    root.style.setProperty('--ime-raw', `${Math.max(0, Number(height) || 0)}px`);
-    root.style.setProperty('--ime-height', `${imeLiftFor(height, navbarH)}px`);
+    const raw = Math.max(0, Math.round(Number(height) || 0));
+    root.style.setProperty('--ime-raw', `${raw}px`);
+    root.style.setProperty('--ime-height', `${raw}px`);
     syncChatViewport();
   };
 
-  function topbarNavbarHeight() {
-    const navbar = document.getElementById('bottom-nav');
-    return navbar ? navbar.offsetHeight : 0;
+  function syncChatComposer() {
+    const form = document.getElementById('chat-form');
+    if (!form) return;
+    const hasText = Boolean(ui.chatInput.trim());
+    const clearBtn = form.querySelector('.chat-clear');
+    const sendBtn = form.querySelector('.chat-send');
+    if (clearBtn) clearBtn.hidden = !hasText;
+    if (sendBtn) {
+      const disabled = ui.chatLoading || !hasText;
+      sendBtn.disabled = disabled;
+      sendBtn.setAttribute('aria-disabled', disabled ? 'true' : 'false');
+    }
   }
 
   /* Publish the measured chrome heights: the topbar shrinks on short viewports,
@@ -2611,19 +2642,55 @@
     const sheet = document.getElementById('chat-sheet');
     const backdrop = document.getElementById('chat-sheet-backdrop');
     const list = document.getElementById('chat-suggestions');
+    const dict = document.getElementById('chat-sheet-dict');
     const headQuery = sheet && sheet.querySelector('.chat-sheet-head span');
     if (!sheet || !backdrop || !list) return;
-    if (headQuery) headQuery.textContent = ui.chatInput ? ui.chatInput : '输入一个词开始';
-    const suggestions = chatSuggestions(ui.chatInput);
+    const q = ui.chatInput.trim();
+    if (headQuery) headQuery.textContent = q || '输入一个词开始';
+    const matches = q ? db.searchWords(q, 4) : [];
+    const suggestions = chatSuggestions(q, matches);
     const open = ui.chatSheetOpen && suggestions.length > 0;
+    if (dict) {
+      if (matches.length) {
+        const top = matches[0];
+        const phonetic = top.phonetic_us || top.phonetic_uk || '';
+        const others = matches.slice(1);
+        dict.hidden = false;
+        dict.innerHTML = `
+          <div class="chat-dict-card">
+            <div class="chat-dict-main">
+              <div class="chat-dict-top">
+                <b lang="en">${esc(top.word)}</b>
+                ${phonetic ? `<span class="chat-dict-phonetic" lang="en">${esc(phonetic)}</span>` : ''}
+                ${top.pos_label || top.pos ? `<span class="chat-dict-pos">${esc(top.pos_label || top.pos)}</span>` : ''}
+              </div>
+              <p class="chat-dict-meaning">${esc(top.meaning || top.translation || '')}</p>
+            </div>
+            <button class="icon-btn chat-dict-speak" type="button" data-chat-speak="${esc(top.word)}" aria-label="朗读 ${esc(top.word)}">${icon('i-volume')}</button>
+          </div>
+          ${
+            others.length
+              ? `<div class="chat-dict-picks">${others
+                  .map(
+                    (w) =>
+                      `<button class="chat-dict-pick" type="button" data-chat-pick="${esc(w.word)}"><b lang="en">${esc(w.word)}</b><span>${esc((w.meaning || '').split(/[;；,，]/)[0].trim())}</span></button>`
+                  )
+                  .join('')}</div>`
+              : ''
+          }`;
+      } else {
+        dict.hidden = true;
+        dict.innerHTML = '';
+      }
+    }
     list.innerHTML = suggestions
       .map(
         (item, index) => `
         <button class="chat-suggestion" type="button" data-chat-suggest="${index}">
-          <span class="chat-suggestion-icon">${icon('i-sparkles')}</span>
+          <span class="chat-suggestion-icon">${icon(item.icon || 'i-sparkles')}</span>
           <span class="chat-suggestion-copy">
-            <b>${item.label}</b>
-            <small>${item.hint}</small>
+            <b>${esc(item.label)}</b>
+            <small>${esc(item.hint || '')}</small>
           </span>
           ${icon('i-chevron-right', 'chat-suggestion-arrow')}
         </button>`
@@ -2676,22 +2743,33 @@
 
   function renderSearch() {
     const firstRun = !ui.chatMessages.length;
+    const hasText = Boolean(ui.chatInput.trim());
     view.innerHTML = `
       <div class="chat-page ${firstRun ? 'is-empty' : ''}">
         <div class="chat-head">
           <div>
             <h1>搜搜</h1>
           </div>
+          ${
+            firstRun
+              ? ''
+              : `<button class="btn btn--text chat-clear-thread" type="button" data-chat-clear-thread aria-label="清空对话">${icon('i-trash')}清空</button>`
+          }
         </div>
         <div class="chat-thread" id="chat-thread">
           ${ui.chatMessages.map(chatBubbleHTML).join('')}
           ${firstRun ? chatStartersHTML() : ''}
-          ${ui.chatLoading ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing" role="status" aria-live="polite" aria-label="正在生成回复"><span class="typing-dots"><i></i><i></i><i></i></span></div>` : ''}
+          ${
+            ui.chatLoading
+              ? `<div class="chat-bubble chat-bubble--assistant chat-bubble--typing is-new" role="status" aria-live="polite" aria-label="正在生成回复"><div class="chat-bubble-body"><span class="typing-dots"><i></i><i></i><i></i></span></div></div>`
+              : ''
+          }
         </div>
       </div>
       <form class="chat-composer" id="chat-form">
         <input id="chat-input" type="text" value="${esc(ui.chatInput)}" placeholder="输入单词 / 中文释义 / 问题…" autocomplete="off" enterkeyhint="send" />
-        <button class="chat-send" type="submit" aria-label="发送" ${ui.chatLoading ? 'disabled aria-disabled="true"' : ''}>${icon('i-arrow-right')}</button>
+        <button class="chat-clear" type="button" data-chat-clear-input aria-label="清空输入" ${hasText ? '' : 'hidden'}>${icon('i-x')}</button>
+        <button class="chat-send" type="submit" aria-label="发送" ${ui.chatLoading || !hasText ? 'disabled aria-disabled="true"' : ''}>${icon('i-arrow-right')}</button>
       </form>
       <div class="chat-sheet-backdrop" id="chat-sheet-backdrop" data-chat-close></div>
       <section class="chat-sheet" id="chat-sheet" aria-hidden="true">
@@ -2703,6 +2781,7 @@
           </div>
           <button class="icon-btn" type="button" data-chat-close aria-label="关闭">${icon('i-x')}</button>
         </div>
+        <div class="chat-sheet-dict" id="chat-sheet-dict" hidden></div>
         <div class="chat-suggestions" id="chat-suggestions"></div>
       </section>`;
     const chatRoot = document.getElementById('chat-root');
@@ -2710,6 +2789,7 @@
       chatRoot.innerHTML = '';
       view.querySelectorAll('.chat-sheet, .chat-sheet-backdrop').forEach((node) => chatRoot.appendChild(node));
     }
+    syncChatComposer();
     syncChatViewport();
     syncChatSheet();
     scrollChatToEnd();
@@ -2730,9 +2810,13 @@
     if (!request) return;
 
     /* 气泡只显示用户自己的话，模板正文不进入可见历史 */
-    ui.chatMessages.push({ role: 'user', text: request.userText });
+    ui.chatMessages.push({
+      role: 'user',
+      text: request.userText,
+      label: kind && kind !== 'freeform' ? request.label : ''
+    });
     ui.chatInput = '';
-    ui.chatSheetOpen = false;
+    setChatSheetOpen(false);
     ui.chatLoading = true;
     ui.chatError = '';
     renderSearch();
@@ -2740,7 +2824,8 @@
     if (!llm.isConfigured(SETTINGS)) {
       ui.chatMessages.push({
         role: 'assistant',
-        text: 'AI 接口尚未配置。请在「设置 → AI 构词解析」中填写 Base URL、API Key 与模型后重试。'
+        text: 'AI 接口尚未配置。请在「设置 → AI 构词解析」中填写 Base URL、API Key 与模型后重试。',
+        action: 'settings'
       });
       ui.chatLoading = false;
       if (route === 'search') renderSearch();
@@ -2752,7 +2837,11 @@
       ui.chatMessages.push({ role: 'assistant', text: reply || '模型没有返回内容，请换一种问法。' });
     } catch (error) {
       ui.chatError = error.message || '生成失败';
-      ui.chatMessages.push({ role: 'assistant', text: `生成失败：${ui.chatError}` });
+      ui.chatMessages.push({
+        role: 'assistant',
+        text: `生成失败：${ui.chatError}`,
+        retry: { query, kind: kind || null }
+      });
     } finally {
       ui.chatLoading = false;
       if (route === 'search') renderSearch();
@@ -3100,19 +3189,26 @@
     const input = event.target.closest('#chat-input');
     if (!input) return;
     ui.chatInput = input.value;
-    const wasOpen = ui.chatSheetOpen;
-    ui.chatSheetOpen = Boolean(input.value.trim());
-    if (ui.chatSheetOpen && !wasOpen) pushOverlay('sheet');
+    setChatSheetOpen(Boolean(input.value.trim()));
+    syncChatComposer();
     syncChatViewport();
     syncChatSheet();
   });
 
-  /* 底栏内边距上的点击不该丢：把焦点交给输入框 */
+  /* 关闭候选面板后，再次点击已有内容的输入框可重新唤出候选面板 */
   document.addEventListener('click', (event) => {
+    const input = event.target.closest('#chat-input');
+    if (input && ui.chatInput.trim() && !ui.chatSheetOpen) {
+      setChatSheetOpen(true);
+      syncChatViewport();
+      syncChatSheet();
+      return;
+    }
+    /* 底栏内边距上的点击不该丢：把焦点交给输入框 */
     const composer = event.target.closest('.chat-composer');
     if (!composer || event.target.closest('input, button')) return;
-    const input = composer.querySelector('input');
-    if (input) input.focus();
+    const field = composer.querySelector('input');
+    if (field) field.focus();
   });
 
   document.addEventListener('submit', (event) => {
@@ -3122,6 +3218,52 @@
   });
 
   document.addEventListener('click', (event) => {
+    const clearInput = event.target.closest('[data-chat-clear-input]');
+    if (clearInput) {
+      ui.chatInput = '';
+      setChatSheetOpen(false);
+      const input = document.getElementById('chat-input');
+      if (input) {
+        input.value = '';
+        input.focus();
+      }
+      syncChatComposer();
+      syncChatSheet();
+      return;
+    }
+    const clearThread = event.target.closest('[data-chat-clear-thread]');
+    if (clearThread) {
+      if (ui.chatLoading) return;
+      ui.chatMessages = [];
+      ui.chatError = '';
+      setChatSheetOpen(false);
+      renderSearch();
+      toast('已清空对话');
+      return;
+    }
+    const speakBtn = event.target.closest('[data-chat-speak]');
+    if (speakBtn) {
+      speak(speakBtn.dataset.chatSpeak);
+      return;
+    }
+    const pickBtn = event.target.closest('[data-chat-pick]');
+    if (pickBtn) {
+      const picked = pickBtn.dataset.chatPick || '';
+      ui.chatInput = picked;
+      const input = document.getElementById('chat-input');
+      if (input) input.value = picked;
+      setChatSheetOpen(Boolean(picked));
+      syncChatComposer();
+      syncChatViewport();
+      syncChatSheet();
+      return;
+    }
+    const retryBtn = event.target.closest('[data-chat-retry]');
+    if (retryBtn) {
+      const msg = ui.chatMessages[Number(retryBtn.dataset.chatRetry)];
+      if (msg && msg.retry) sendChat(msg.retry.query, msg.retry.kind);
+      return;
+    }
     const starter = event.target.closest('[data-chat-starter]');
     if (starter) {
       sendChat(starter.dataset.chatStarter, 'semantics');
@@ -3135,7 +3277,7 @@
       return;
     }
     if (event.target.closest('[data-chat-close]')) {
-      ui.chatSheetOpen = false;
+      setChatSheetOpen(false);
       syncChatSheet();
     }
   });

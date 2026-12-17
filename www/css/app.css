@@ -4000,7 +4000,20 @@ dialog.md-dialog.stats-dialog {
 
 /* ------------------------------------------------------- wrong option notes -- */
 .chat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   padding: 2px 0 12px;
+}
+.chat-clear-thread {
+  flex: none;
+  color: var(--md-on-surface-variant);
+  font-size: 13px;
+}
+.chat-clear-thread .icon {
+  width: 16px;
+  height: 16px;
 }
 .chat-head h1,
 .chat-head h2 {
@@ -4072,6 +4085,8 @@ html.is-subpage .brand-text {
   max-width: min(88%, 600px);
   /* flex/grid 子项默认 min-width:auto，会被最长的不可断词或 URL 撑破容器 */
   min-width: 0;
+}
+.chat-bubble.is-new {
   animation: chat-in 0.25s var(--ease-emphasized) both;
 }
 @keyframes chat-in {
@@ -4164,11 +4179,65 @@ html.is-subpage .brand-text {
   white-space: normal;
 }
 .chat-bubble--user .chat-bubble-body {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
   border-bottom-right-radius: 5px;
   background: var(--md-primary);
   color: var(--md-on-primary);
 }
+.chat-mode-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: var(--radius-full);
+  background: color-mix(in srgb, var(--md-on-primary) 18%, transparent);
+  color: var(--md-on-primary);
+  font-size: var(--md-type-label-sm);
+  font-weight: 700;
+  line-height: 1;
+}
+.chat-user-text {
+  min-width: 0;
+}
 .chat-bubble--assistant .chat-bubble-body { border-bottom-left-radius: 5px; }
+.chat-bubble-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+}
+.chat-bubble-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--md-primary-container);
+  color: var(--md-on-primary-container);
+  font-size: 12.5px;
+  font-weight: 680;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease-standard), transform 0.15s;
+}
+.chat-bubble-action:active {
+  transform: scale(0.97);
+}
+.chat-bubble-action:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.chat-bubble-action .icon {
+  width: 14px;
+  height: 14px;
+}
 
 /* --------------------------------------------------- markdown in replies -- */
 /* 模型回复里的 Markdown：结构与气泡内边距一起收，避免标题把气泡撑高 */
@@ -4329,6 +4398,24 @@ html.is-subpage .brand-text {
   letter-spacing: 0;
 }
 .chat-composer input::placeholder { color: var(--md-outline); }
+.chat-clear {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--md-on-surface-variant);
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease-standard);
+}
+.chat-clear[hidden] { display: none; }
+.chat-clear:active {
+  background: color-mix(in srgb, var(--md-on-surface) var(--md-state-pressed), transparent);
+}
+.chat-clear .icon { width: 16px; height: 16px; }
 .chat-send {
   display: grid;
   place-items: center;
@@ -4340,12 +4427,21 @@ html.is-subpage .brand-text {
   background: var(--md-primary);
   color: var(--md-on-primary);
   cursor: pointer;
+  transition: opacity 0.18s var(--ease-standard), transform 0.15s;
+}
+.chat-send:active:not(:disabled) { transform: scale(0.94); }
+.chat-send:disabled {
+  opacity: 0.42;
+  cursor: default;
 }
 .chat-send .icon { width: 18px; height: 18px; }
 
 .chat-sheet-backdrop {
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: max(0px, calc(var(--chat-sheet-bottom, 138px) - 8px));
   z-index: 60;
   background: color-mix(in srgb, var(--md-scrim) 36%, transparent);
   opacity: 0;
@@ -4360,8 +4456,8 @@ html.is-subpage .brand-text {
   right: 0;
   bottom: var(--chat-sheet-bottom, 138px);
   z-index: 61;
-  max-height: min(56dvh, calc(var(--visual-height, 100dvh) - var(--chat-sheet-bottom, 138px) - var(--safe-top, 0px) - 16px));
-  padding: 10px 18px calc(22px + var(--safe-bottom, 0px));
+  max-height: min(62dvh, calc(100dvh - var(--chat-sheet-bottom, 138px) - var(--safe-top, 0px) - 16px));
+  padding: 10px 18px calc(20px + var(--safe-bottom, 0px));
   border-radius: 28px 28px 0 0;
   background: var(--md-surface-container-low);
   box-shadow: 0 -20px 50px color-mix(in srgb, var(--md-shadow) 24%, transparent);
@@ -4392,6 +4488,98 @@ html.is-subpage .brand-text {
   color: var(--md-on-surface-variant);
   font-size: 12px;
   overflow-wrap: anywhere;
+}
+.chat-sheet-dict {
+  margin-bottom: 10px;
+}
+.chat-sheet-dict[hidden] { display: none; }
+.chat-dict-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 12px 11px 14px;
+  border-radius: 16px;
+  background: var(--md-surface-container-high);
+}
+.chat-dict-main {
+  min-width: 0;
+  flex: 1;
+}
+.chat-dict-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 8px;
+}
+.chat-dict-top b {
+  font-size: 16px;
+  font-weight: 760;
+  letter-spacing: -0.01em;
+  color: var(--md-on-surface);
+}
+.chat-dict-phonetic {
+  font-size: 12px;
+  color: var(--md-on-surface-variant);
+}
+.chat-dict-pos {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: var(--radius-full);
+  background: var(--md-secondary-container);
+  color: var(--md-on-secondary-container);
+  font-size: var(--md-type-label-sm);
+  font-weight: 700;
+}
+.chat-dict-meaning {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--md-on-surface-variant);
+  overflow-wrap: anywhere;
+}
+.chat-dict-speak {
+  flex: none;
+  color: var(--md-primary);
+}
+.chat-dict-picks {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.chat-dict-picks::-webkit-scrollbar { display: none; }
+.chat-dict-pick {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  height: 36px;
+  padding: 0 11px;
+  border: 1px solid color-mix(in srgb, var(--md-outline-variant) 65%, transparent);
+  border-radius: var(--radius-full);
+  background: var(--md-surface-container-lowest);
+  color: var(--md-on-surface);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease-standard);
+}
+.chat-dict-pick:active {
+  background: var(--md-secondary-container);
+}
+.chat-dict-pick b {
+  font-weight: 700;
+}
+.chat-dict-pick span {
+  max-width: 96px;
+  color: var(--md-on-surface-variant);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .chat-suggestions { display: grid; gap: 6px; }
 .chat-suggestion {
@@ -4425,7 +4613,6 @@ html.is-subpage .brand-text {
 .chat-suggestion-arrow { width: 15px; height: 15px; color: var(--md-outline); }
 
 @media (min-width: 960px) {
-  .chat-page { min-height: calc(100dvh - 210px); }
   .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 18px); max-width: 760px; }
   .chat-sheet {
     left: 50%;
@@ -4444,10 +4631,13 @@ html.is-subpage .brand-text {
    --keyboard-height already covers the navigation-bar inset that the dock used
    to add, so --safe-bottom must not be added a second time here. */
 html.is-keyboard-open .navbar { display: none; }
-/* 键盘弹出时底栏隐藏，页面底部的固定留白（88px + 安全区）就空在那里；
-   让出这段高度，揭示态的「下一个」不会停在键盘下面。 */
+/* 键盘弹出时底栏隐藏，去掉为底栏预留的固定留白，改为贴合输入栏与键盘高度 */
+html.is-keyboard-open .app-main { padding-bottom: 12px; }
 html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 8px); }
-html.is-keyboard-open .chat-sheet { bottom: var(--chat-sheet-bottom, 76px); max-height: min(62dvh, calc(var(--visual-height, 100dvh) * 0.72)); }
+html.is-keyboard-open .chat-sheet {
+  bottom: var(--chat-sheet-bottom, 76px);
+  max-height: min(62dvh, calc(100dvh - var(--chat-sheet-bottom, 76px) - var(--safe-top, 0px) - 16px));
+}
 
 /* ---------------------------------------------------------- option text -- */
 /* 选项里的文字分三种，字体语义必须显式写死，不能靠继承：

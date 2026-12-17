@@ -1171,11 +1171,24 @@
 
   function searchWords(query, limit = 20) {
     if (!query || !query.trim()) return [];
-    const like = `%${query.trim()}%`;
+    const q = query.trim();
+    const lower = q.toLowerCase();
+    const like = `%${q}%`;
+    const prefix = `${lower}%`;
     return all(
       `SELECT id, word, phonetic_uk, phonetic_us, pos, pos_label, meaning, translation, rank
-       FROM words WHERE word LIKE ? OR meaning LIKE ? ORDER BY rank LIMIT ?`,
-      [like, like, limit]
+       FROM words
+       WHERE word LIKE ? OR meaning LIKE ?
+       ORDER BY
+         CASE
+           WHEN LOWER(word) = ? THEN 0
+           WHEN LOWER(word) LIKE ? THEN 1
+           WHEN word LIKE ? THEN 2
+           ELSE 3
+         END,
+         rank
+       LIMIT ?`,
+      [like, like, lower, prefix, like, limit]
     );
   }
 
