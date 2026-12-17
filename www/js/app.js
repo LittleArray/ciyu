@@ -649,7 +649,7 @@
       <div class="page-head page-head--session">
         <div class="page-head-copy">
           <div class="eyebrow">${icon('i-target')}标准自测</div>
-          <h2>今天的单词</h2>
+          <h1>今天的单词</h1>
           <p class="page-sub">${ui.locked ? '答案已给出，确认后进入下一个' : reverse ? '先回忆英文拼写，再选择正确答案' : '先自评是否认识，再选择正确释义'}</p>
         </div>
       </div>
@@ -976,7 +976,7 @@
       return `
         <div class="page-head">
           <div class="page-head-copy">
-            <h2>本轮完成</h2>
+            <h1>本轮完成</h1>
           </div>
         </div>
         <div class="summary-card">
@@ -999,7 +999,7 @@
     return `
       <div class="page-head">
         <div class="page-head-copy">
-          <h2>本轮完成</h2>
+          <h1>本轮完成</h1>
           ${wrong > 0 ? `<p class="page-sub">错词已加入错词本，复习后重新评估</p>` : ''}
         </div>
         ${progressRingHTML(total, total)}
@@ -1059,7 +1059,7 @@
     view.innerHTML = `
       <div class="page-head page-head--compact">
         <div class="page-head-copy">
-          <h2>错词本</h2>
+          <h1>错词本</h1>
         </div>
       </div>
 
@@ -1579,7 +1579,7 @@
       view.innerHTML = `
         <div class="page-head">
           <div class="page-head-copy">
-            <h2>学习诊断</h2>
+            <h1>学习诊断</h1>
           </div>
         </div>
         <div class="empty-state">
@@ -1594,7 +1594,7 @@
     view.innerHTML = `
       <div class="page-head">
         <div class="page-head-copy">
-          <h2>学习诊断</h2>
+          <h1>学习诊断</h1>
           <p class="page-sub">${DIAG ? '按当前学习记录生成，可随时重新计算' : '先把学习记录分好层，再决定今天复习哪些'}</p>
         </div>
       </div>
@@ -1774,7 +1774,7 @@
     view.innerHTML = `
       <div class="page-head">
         <div class="page-head-copy">
-          <h2>设置</h2>
+          <h1>设置</h1>
         </div>
       </div>
 
@@ -2680,7 +2680,7 @@
       <div class="chat-page ${firstRun ? 'is-empty' : ''}">
         <div class="chat-head">
           <div>
-            <h2>搜搜</h2>
+            <h1>搜搜</h1>
           </div>
         </div>
         <div class="chat-thread" id="chat-thread">

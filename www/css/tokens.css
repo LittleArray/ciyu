@@ -67,6 +67,21 @@
   --radius-2xl: 36px;
   --radius-full: 999px;
 
+  /* MD3 Type Scale (minimum readable label is 11px) */
+  --md-type-label-sm: 11px;
+  --md-type-label-md: 12px;
+  --md-type-label-lg: 14px;
+  --md-type-body-sm: 12px;
+  --md-type-body-md: 14px;
+  --md-type-body-lg: 16px;
+  --md-type-title-sm: 14px;
+  --md-type-title-md: 16px;
+  --md-type-title-lg: 22px;
+
+  /* MD3 State Layer opacities */
+  --md-state-hover: 8%;
+  --md-state-pressed: 12%;
+
   /* 正文一律走系统默认字族：中文在各自平台由系统挑选最合适的字形。
      只有英文单词/音标/代码等需要字母对齐的地方才用等宽。 */
   /* 全站唯一字体定义。优先级自左向右回落：
