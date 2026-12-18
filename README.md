@@ -107,4 +107,4 @@
 
 - 词库数据：Apache License 2.0
 - 字体：Noto Sans Mono，SIL Open Font License
-- 应用代码：本仓库
+- 应用代码：Apache License 2.0（见 [LICENSE](LICENSE)）

@@ -2,6 +2,7 @@
   "name": "cet4-vocab-apk",
   "version": "1.0.0",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "description": "CET-4 vocabulary Android app: Capacitor + SQLite (sql.js) + MD3",
   "scripts": {
