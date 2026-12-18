@@ -1,4 +1,4 @@
-package com.cet4.vocab;
+package io.github.littlearray.ciyu;
 
 import android.content.ContentValues;
 import android.content.Intent;
