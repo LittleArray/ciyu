@@ -38,6 +38,10 @@ func (CoreService) Summary(req core.SummaryRequest) core.Summary {
 	return core.Summarize(req)
 }
 
+func (CoreService) Diagnose(req core.DiagnoseRequest) core.DiagnoseReport {
+	return core.Diagnose(req)
+}
+
 type SchedulerSnapshot struct {
 	Words    []core.Word     `json:"words"`
 	Progress []core.Progress `json:"progress"`
