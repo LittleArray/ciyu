@@ -113,7 +113,7 @@ export const useStudyStore = defineStore('study', () => {
       shakeSeq.value += 1;
       app.haptic([24, 40, 24]);
     }
-    await db.recordAnswer(w, 'choice', Boolean(picked.correct), picked.correct ? '' : picked.text);
+    await db.recordAnswer(w, 'know', Boolean(picked.correct), picked.correct ? '' : picked.text);
     app.refreshStats();
     app.invalidateWeek();
     if (app.settings?.autoSpeak && choiceReverse.value) {
