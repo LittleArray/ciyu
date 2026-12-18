@@ -8,15 +8,15 @@
   "scripts": {
     "dev": "vite --config frontend/vite.config.ts",
     "typecheck": "vue-tsc -p frontend/tsconfig.json --noEmit",
-    "build:core": "./scripts/build-wasm.sh",
+    "build:core": "node scripts/build-wasm.mjs",
     "build:db": "node scripts/build-db.mjs",
     "build:web": "vite build --config frontend/vite.config.ts",
     "build:android": "vite build --config frontend/vite.config.ts --mode android",
     "build:desktop": "vite build --config frontend/vite.config.ts --mode desktop",
     "serve": "node scripts/serve.mjs",
     "build:app": "npm run build:core && npm run build:db && npm run build:android && cap sync android",
-    "sync": "./scripts/build-wasm.sh && npm run build:android && cap sync android",
-    "apk": "npm run sync && cd android && ./gradlew assembleDebug",
+    "sync": "npm run build:core && npm run build:android && cap sync android",
+    "apk": "npm run sync && node -e \"require('node:child_process').execFileSync(process.platform==='win32'?'gradlew.bat':'./gradlew',['assembleDebug'],{cwd:'android',stdio:'inherit',shell:process.platform==='win32'})\"",
     "frames": "node scripts/frames.mjs"
   },
   "dependencies": {
