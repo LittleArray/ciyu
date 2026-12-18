@@ -4266,6 +4266,7 @@ html.is-subpage .brand-text {
   flex: 1 1 auto;
   flex-direction: column;
   padding-bottom: 8px;
+  animation: none;
 }
 
 .chat-page {
@@ -4876,10 +4877,7 @@ html.is-subpage .brand-text {
 
 .chat-sheet-backdrop {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: max(0px, calc(var(--chat-sheet-bottom, 138px) - 8px));
+  inset: 0;
   z-index: 60;
   background: color-mix(in srgb, var(--md-scrim) 36%, transparent);
   opacity: 0;
@@ -5416,7 +5414,7 @@ html.is-keyboard-open .chat-sheet {
 }
 
 .chat-composer {
-  z-index: 30;
+  z-index: 65;
   width: 100%;
 }
 
