@@ -7,10 +7,10 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace "com.cet4.vocab"
+    namespace "io.github.littlearray.ciyu"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.cet4.vocab"
+        applicationId "io.github.littlearray.ciyu"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 2
