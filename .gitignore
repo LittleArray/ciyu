@@ -13,6 +13,7 @@ android/local.properties
 android/capacitor-cordova-android-plugins/build/
 desktop/build/
 desktop/desktop
+desktop/frontend/
 
 # Go 测试二进制
 core/*.test
@@ -21,3 +22,5 @@ core/*.test
 # 不入库（体积大且随 Go 版本变化）；克隆后执行 npm run build:core 或 npm run sync。
 www/core/core.wasm
 www/core/wasm_exec.js
+www/dist/
+www/index.html

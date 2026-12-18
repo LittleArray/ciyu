@@ -1,0 +1,529 @@
+<script setup lang="ts">
+import { ref, computed, watch, onMounted } from 'vue';
+import { db, llm, prompts } from '@/services';
+import { useAppStore } from '@/stores/app';
+import { useStudyStore } from '@/stores/study';
+import { useOverlayStore } from '@/stores/overlay';
+import { saveTextFile } from '@/platform/host';
+import SvgIcon from '@/components/common/SvgIcon.vue';
+
+const app = useAppStore();
+const study = useStudyStore();
+const overlay = useOverlayStore();
+
+const baseUrl = ref('');
+const apiKey = ref('');
+const model = ref('');
+const temperature = ref(0.4);
+const jsonMode = ref(true);
+const customPrompt = ref('');
+const showKey = ref(false);
+const aiTesting = ref(false);
+
+const tplKind = ref('semantics');
+const tplPreview = ref(false);
+const tplText = ref('');
+
+const importInputRef = ref<HTMLInputElement | null>(null);
+
+const configured = computed(() => llm.isConfigured(app.settings));
+const kindList = computed(() => prompts.kindList() || []);
+const currentOverrides = computed(() => app.settings?.promptOverrides || {});
+const currentDefinition = computed(() => prompts.definitionFor(tplKind.value));
+
+function hasOverride(kind: string): boolean {
+  const lines = currentOverrides.value[kind];
+  return Array.isArray(lines) && lines.length > 0;
+}
+
+function syncFormFromSettings() {
+  const s = db.getSettings();
+  app.settings = s;
+  prompts.setOverrides(s.promptOverrides);
+  baseUrl.value = s.baseUrl || '';
+  apiKey.value = s.apiKey || '';
+  model.value = s.model || '';
+  temperature.value = Number.isFinite(Number(s.temperature)) ? Number(s.temperature) : 0.4;
+  jsonMode.value = Boolean(s.jsonMode);
+  customPrompt.value = s.prompt || '';
+  syncTplText();
+}
+
+function syncTplText() {
+  const def = prompts.definitionFor(tplKind.value);
+  const body = hasOverride(tplKind.value) ? currentOverrides.value[tplKind.value] : def.body;
+  tplText.value = (body || []).join('\n');
+}
+
+watch(tplKind, () => {
+  tplPreview.value = false;
+  syncTplText();
+});
+
+async function setGoal(goal: number) {
+  app.saveSettings({ dailyGoal: goal });
+  await study.replay();
+  app.toast(`每轮词数已设为 ${goal}`);
+}
+
+function setTheme(theme: string) {
+  app.saveSettings({ theme });
+  app.toast(theme === 'system' ? '已跟随系统主题' : theme === 'dark' ? '已切换到深色主题' : '已切换到浅色主题');
+}
+
+function toggleSetting(key: 'autoSpeak' | 'haptics' | 'jsonMode', checked: boolean) {
+  if (key === 'jsonMode') {
+    jsonMode.value = checked;
+  }
+  app.saveSettings({ [key]: checked });
+}
+
+function collectAiConfig() {
+  const trimmedBase = baseUrl.value.trim();
+  if (trimmedBase && !/^https?:\/\//i.test(trimmedBase)) {
+    throw new Error('Base URL 需要以 http:// 或 https:// 开头');
+  }
+  return {
+    ...app.settings,
+    baseUrl: trimmedBase,
+    apiKey: apiKey.value.trim(),
+    model: model.value.trim() || app.settings.model,
+    temperature: Number.isFinite(Number(temperature.value)) ? Number(temperature.value) : 0.4,
+    jsonMode: jsonMode.value,
+    prompt: customPrompt.value.trim()
+  };
+}
+
+function saveAI() {
+  try {
+    const config = collectAiConfig();
+    const ok = llm.isConfigured(config);
+    app.saveSettings(config);
+    app.toast(ok ? 'AI 配置已保存' : '已保存；填写密钥后即可调用接口');
+  } catch (err: any) {
+    app.toast(err?.message || '保存失败', 'error');
+  }
+}
+
+async function testAI() {
+  if (aiTesting.value) return;
+  let config: any;
+  try {
+    config = collectAiConfig();
+  } catch (err: any) {
+    app.toast(err?.message || '配置无效', 'error');
+    return;
+  }
+  if (!llm.isConfigured(config)) {
+    app.toast('请先填写 Base URL 与 API Key', 'error');
+    return;
+  }
+  aiTesting.value = true;
+  try {
+    const result = await llm.testConnection(config);
+    app.toast(`连接成功 · ${result.latency} ms`);
+  } catch (err: any) {
+    app.toast(err?.message || '连接失败', 'error');
+  } finally {
+    aiTesting.value = false;
+  }
+}
+
+function saveTemplate() {
+  const lines = String(tplText.value || '')
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean);
+  const overrides = { ...currentOverrides.value };
+  if (lines.length) overrides[tplKind.value] = lines;
+  else delete overrides[tplKind.value];
+  app.saveSettings({ promptOverrides: overrides });
+  syncTplText();
+  app.toast(lines.length ? '模板已保存' : '已恢复内置模板');
+}
+
+function resetTemplate() {
+  const overrides = { ...currentOverrides.value };
+  delete overrides[tplKind.value];
+  app.saveSettings({ promptOverrides: overrides });
+  tplPreview.value = false;
+  syncTplText();
+  app.toast('已恢复内置模板');
+}
+
+async function exportData() {
+  const json = db.exportData();
+  const filename = `ciyu-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  const res = await saveTextFile(filename, json);
+  if (res.ok) {
+    app.toast(res.path ? `已导出到 ${res.path}` : '学习数据已导出');
+  } else {
+    app.toast('导出失败', 'error');
+  }
+}
+
+function triggerImport() {
+  importInputRef.value?.click();
+}
+
+async function onImportFileChange(event: Event) {
+  const input = event.target as HTMLInputElement;
+  const file = input.files?.[0];
+  if (!file) return;
+  try {
+    const text = await file.text();
+    await db.importData(text);
+    syncFormFromSettings();
+    study.syncFromDb();
+    app.refreshStats();
+    app.invalidateWeek();
+    void app.ensureWeek(true);
+    app.toast('学习数据已导入');
+  } catch (err: any) {
+    app.toast(err?.message || '导入失败，请检查 JSON', 'error');
+  } finally {
+    input.value = '';
+  }
+}
+
+async function resetProgress() {
+  const ok = await overlay.confirm({
+    title: '重置学习进度？',
+    body: '所有已学记录、连续天数与当前会话将被清空，已生成的构词解析会保留。',
+    confirmText: '重置',
+    danger: true
+  });
+  if (!ok) return;
+  await db.resetProgress();
+  await study.replay();
+  app.refreshStats();
+  app.invalidateWeek();
+  void app.ensureWeek(true);
+  app.toast('学习进度已重置');
+}
+
+async function clearWrong() {
+  const ok = await overlay.confirm({
+    title: '清空错词本？',
+    body: '所有错词记录与对应状态将被清空，此操作不可撤销。',
+    confirmText: '清空',
+    danger: true
+  });
+  if (!ok) return;
+  await db.clearWrong();
+  app.refreshStats();
+  app.invalidateWeek();
+  void app.ensureWeek(true);
+  app.toast('错词本已清空');
+}
+
+onMounted(() => {
+  app.refreshStats();
+  syncFormFromSettings();
+});
+</script>
+
+<template>
+  <div class="page-enter">
+    <div class="page-head">
+      <div class="page-head-copy">
+        <h1>设置</h1>
+      </div>
+    </div>
+
+    <div class="settings-stack">
+      <section class="settings-group">
+        <h3 class="settings-group-title">学习节奏</h3>
+        <div class="settings-card">
+          <div class="setting-row">
+            <div class="setting-row-copy"><b>每轮词数</b></div>
+            <div class="segmented segmented--compact" role="radiogroup" aria-label="每轮词数">
+              <button
+                v-for="val in [10, 20, 30]"
+                :key="val"
+                type="button"
+                role="radio"
+                :aria-checked="Number(app.settings?.dailyGoal) === val"
+                @click="setGoal(val)"
+              >
+                {{ val }}
+              </button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-row-copy"><b>自动发音</b></div>
+            <span class="switch">
+              <input
+                type="checkbox"
+                :checked="Boolean(app.settings?.autoSpeak)"
+                aria-label="自动发音"
+                @change="toggleSetting('autoSpeak', ($event.target as HTMLInputElement).checked)"
+              />
+              <span class="switch-track"><span class="switch-thumb"></span></span>
+            </span>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-row-copy"><b>触感反馈</b></div>
+            <span class="switch">
+              <input
+                type="checkbox"
+                :checked="Boolean(app.settings?.haptics)"
+                aria-label="触感反馈"
+                @change="toggleSetting('haptics', ($event.target as HTMLInputElement).checked)"
+              />
+              <span class="switch-track"><span class="switch-thumb"></span></span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-group">
+        <h3 class="settings-group-title">外观</h3>
+        <div class="settings-card">
+          <div class="setting-row setting-row--segmented">
+            <div class="setting-row-copy"><b>主题</b></div>
+            <div class="segmented" role="radiogroup" aria-label="主题">
+              <button
+                v-for="item in [
+                  { value: 'system', label: '跟随系统' },
+                  { value: 'light', label: '浅色' },
+                  { value: 'dark', label: '深色' }
+                ]"
+                :key="item.value"
+                type="button"
+                role="radio"
+                :aria-checked="app.settings?.theme === item.value"
+                @click="setTheme(item.value)"
+              >
+                {{ item.label }}
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-group">
+        <h3 class="settings-group-title">AI 构词解析</h3>
+        <div class="settings-card">
+          <div class="setting-row setting-row--status">
+            <div class="setting-row-copy">
+              <b>
+                <span class="status-dot" :class="configured ? 'is-on' : 'is-mock'"></span>
+                {{ configured ? `已连接 · ${app.settings?.model}` : '未配置接口' }}
+              </b>
+              <span>
+                {{
+                  configured
+                    ? llm.canUseNativeHttp()
+                      ? '走原生 HTTP 通道'
+                      : '走浏览器 fetch'
+                    : '未配置时无法生成构词解析'
+                }}
+              </span>
+            </div>
+          </div>
+
+          <details class="settings-disclosure" :open="!configured">
+            <summary>
+              <span class="settings-disclosure-label"><SvgIcon name="i-key" />接口配置</span>
+              <SvgIcon name="i-chevron-down" extra-class="settings-disclosure-chevron" />
+            </summary>
+            <div class="settings-disclosure-body">
+              <div class="field-grid">
+                <label class="field">
+                  <input v-model="baseUrl" type="url" placeholder=" " autocomplete="off" spellcheck="false" />
+                  <span>Base URL</span>
+                </label>
+                <label class="field">
+                  <input
+                    v-model="apiKey"
+                    :type="showKey ? 'text' : 'password'"
+                    placeholder=" "
+                    autocomplete="off"
+                    spellcheck="false"
+                  />
+                  <span>API Key</span>
+                  <button
+                    class="icon-btn icon-btn--sm field-action"
+                    type="button"
+                    aria-label="显示或隐藏 API Key"
+                    @click="showKey = !showKey"
+                  >
+                    <SvgIcon :name="showKey ? 'i-eye-off' : 'i-eye'" />
+                  </button>
+                </label>
+              </div>
+              <p class="field-note">兼容 Chat Completions。Key 只保存在本机，不会上传。</p>
+
+              <label class="field field--inline">
+                <input v-model="model" type="text" placeholder=" " autocomplete="off" spellcheck="false" />
+                <span>模型</span>
+              </label>
+
+              <div class="setting-row setting-row--slider">
+                <div class="setting-row-copy">
+                  <b>温度 <span class="range-value">{{ Number(temperature).toFixed(1) }}</span></b>
+                  <span>越低输出越稳定</span>
+                </div>
+                <input
+                  v-model.number="temperature"
+                  type="range"
+                  min="0"
+                  max="1"
+                  step="0.1"
+                  aria-label="生成温度"
+                />
+              </div>
+
+              <div class="setting-row">
+                <div class="setting-row-copy"><b>JSON 模式</b></div>
+                <span class="switch">
+                  <input
+                    type="checkbox"
+                    :checked="jsonMode"
+                    aria-label="JSON 模式"
+                    @change="toggleSetting('jsonMode', ($event.target as HTMLInputElement).checked)"
+                  />
+                  <span class="switch-track"><span class="switch-thumb"></span></span>
+                </span>
+              </div>
+
+              <details class="prompt-details">
+                <summary>提示词模板</summary>
+                <label class="field">
+                  <textarea v-model="customPrompt" rows="9" placeholder=" " spellcheck="false"></textarea>
+                  <span>模板内容</span>
+                </label>
+                <p class="field-note">
+                  留空则使用内置模板。占位符：<code>{word}</code> <code>{phonetic}</code> <code>{pos}</code>
+                  <code>{meaning}</code>。模板必须要求模型输出 <code>JSON</code>，否则构词解析无法解析。
+                </p>
+              </details>
+
+              <div class="form-actions">
+                <button class="btn btn--outlined" type="button" :disabled="aiTesting" @click="testAI">
+                  <SvgIcon :name="aiTesting ? 'i-refresh' : 'i-zap'" :extra-class="aiTesting ? 'spin' : ''" />
+                  {{ aiTesting ? '测试中…' : '测试连接' }}
+                </button>
+                <button class="btn btn--filled" type="button" @click="saveAI">
+                  <SvgIcon name="i-check" />保存配置
+                </button>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="settings-group">
+        <h3 class="settings-group-title">搜搜提示词</h3>
+        <div class="settings-card">
+          <div class="setting-row">
+            <div class="setting-row-copy">
+              <b>按类别改写模板</b>
+              <span>只改本次模板；输出规范与事实边界全局统一，不受影响</span>
+            </div>
+          </div>
+
+          <div class="tpl-picker" role="tablist" aria-label="模板类别">
+            <button
+              v-for="k in kindList"
+              :key="k.id"
+              class="tpl-chip"
+              :class="{ 'is-active': tplKind === k.id }"
+              type="button"
+              role="tab"
+              :aria-selected="tplKind === k.id"
+              @click="tplKind = k.id"
+            >
+              {{ k.label }}<i v-if="hasOverride(k.id)" class="tpl-dot" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div id="tpl-editor" class="tpl-editor">
+            <div class="tpl-editor-head">
+              <b>{{ currentDefinition.label }}</b>
+              <span>{{ hasOverride(tplKind) ? '已自定义' : '使用内置模板' }}</span>
+            </div>
+
+            <div class="tpl-contract">
+              <span class="tpl-contract-label">固定小节</span>
+              <code v-for="line in currentDefinition.sections" :key="line">
+                {{ line.replace(/^#+\s*/, '') }}
+              </code>
+            </div>
+
+            <pre v-if="tplPreview" class="tpl-preview">{{ prompts.previewSystemPrompt(tplKind) }}</pre>
+            <template v-else>
+              <label class="field tpl-field">
+                <textarea
+                  v-model="tplText"
+                  rows="9"
+                  spellcheck="false"
+                  placeholder="每行一条小节说明，例如：「### 义项」：按频率列 1–3 条…"
+                ></textarea>
+                <span>模板正文</span>
+              </label>
+              <p class="field-note">一行对应一个说明条目，顺序即输出顺序。留空并保存等于恢复内置模板。</p>
+            </template>
+
+            <div class="tpl-actions">
+              <button class="btn btn--text" type="button" @click="tplPreview = !tplPreview">
+                <SvgIcon :name="tplPreview ? 'i-pencil' : 'i-eye'" />
+                {{ tplPreview ? '编辑' : '预览完整提示词' }}
+              </button>
+              <button
+                class="btn btn--outlined"
+                type="button"
+                :disabled="!hasOverride(tplKind)"
+                @click="resetTemplate"
+              >
+                恢复默认
+              </button>
+              <button class="btn btn--filled" type="button" @click="saveTemplate">
+                <SvgIcon name="i-check" />保存模板
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-group">
+        <h3 class="settings-group-title">学习诊断</h3>
+        <div class="settings-card">
+          <RouterLink class="data-action" to="/diagnosis">
+            <SvgIcon name="i-target" />学习诊断<span>分层 · 优先词 · 计划</span>
+          </RouterLink>
+        </div>
+      </section>
+
+      <section class="settings-group">
+        <h3 class="settings-group-title">离线词库</h3>
+        <div class="settings-card">
+          <div class="data-actions">
+            <button class="data-action" type="button" @click="exportData">
+              <SvgIcon name="i-download" />导出学习数据<span>JSON</span>
+            </button>
+            <button class="data-action" type="button" @click="triggerImport">
+              <SvgIcon name="i-upload" />导入学习数据<span>JSON</span>
+            </button>
+            <button class="data-action" type="button" @click="resetProgress">
+              <SvgIcon name="i-refresh" />重置学习进度<span>保留解析</span>
+            </button>
+            <button class="data-action data-action--danger" type="button" @click="clearWrong">
+              <SvgIcon name="i-trash" />清空错词本<span>不可撤销</span>
+            </button>
+          </div>
+          <input
+            ref="importInputRef"
+            type="file"
+            accept="application/json,.json"
+            hidden
+            @change="onImportFileChange"
+          />
+        </div>
+      </section>
+    </div>
+  </div>
+</template>

@@ -1,7 +1,7 @@
 {
   "name": "词屿",
   "slug": "ciyu",
-  "identifier": "com.ciyu.app",
+  "identifier": "io.github.littlearray.ciyu",
   "version": "0.1.0",
   "frontendDist": "frontend",
   "out": "build"

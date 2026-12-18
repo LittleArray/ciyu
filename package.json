@@ -6,21 +6,33 @@
   "type": "module",
   "description": "CET-4 vocabulary Android app: Capacitor + SQLite (sql.js) + MD3",
   "scripts": {
+    "dev": "vite --config frontend/vite.config.ts",
+    "typecheck": "vue-tsc -p frontend/tsconfig.json --noEmit",
     "build:core": "./scripts/build-wasm.sh",
     "build:db": "node scripts/build-db.mjs",
+    "build:web": "vite build --config frontend/vite.config.ts",
+    "build:android": "vite build --config frontend/vite.config.ts --mode android",
+    "build:desktop": "vite build --config frontend/vite.config.ts --mode desktop",
     "serve": "node scripts/serve.mjs",
-    "build:app": "npm run build:core && npm run build:db && cap sync android",
-    "sync": "./scripts/build-wasm.sh && cap sync android",
+    "build:app": "npm run build:core && npm run build:db && npm run build:android && cap sync android",
+    "sync": "./scripts/build-wasm.sh && npm run build:android && cap sync android",
     "apk": "npm run sync && cd android && ./gradlew assembleDebug",
     "frames": "node scripts/frames.mjs"
   },
   "dependencies": {
     "@capacitor/android": "7.6.11",
-    "@capacitor/core": "7.6.11"
+    "@capacitor/core": "7.6.11",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
     "@capacitor/cli": "7.6.11",
+    "@vitejs/plugin-vue": "^6.1.2",
     "playwright": "1.56.1",
-    "sql.js": "1.17.0"
+    "sql.js": "1.17.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.3"
   }
 }
