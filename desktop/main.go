@@ -8,7 +8,9 @@ import (
 	"image"
 	"image/draw"
 	"image/png"
+	"io"
 	"log"
+	"net/http"
 	"os"
 	"path/filepath"
 	"strings"
@@ -581,6 +583,51 @@ func (DesktopService) SaveDatabase(ctx context.Context, encoded string) error {
 		return err
 	}
 	return os.Rename(tmp, target)
+}
+
+type HttpPostRequest struct {
+	URL       string            `json:"url"`
+	Headers   map[string]string `json:"headers"`
+	Body      string            `json:"body"`
+	TimeoutMs int               `json:"timeoutMs"`
+}
+
+type HttpPostResponse struct {
+	Status int    `json:"status"`
+	Body   string `json:"body"`
+}
+
+// HttpPost performs a native Go HTTP POST request so OpenAPI calls bypass WebView CORS.
+func (DesktopService) HttpPost(ctx context.Context, req HttpPostRequest) (HttpPostResponse, error) {
+	timeout := time.Duration(req.TimeoutMs) * time.Millisecond
+	if timeout <= 0 {
+		timeout = 45 * time.Second
+	}
+	reqCtx, cancel := context.WithTimeout(ctx, timeout)
+	defer cancel()
+
+	httpReq, err := http.NewRequestWithContext(reqCtx, http.MethodPost, req.URL, strings.NewReader(req.Body))
+	if err != nil {
+		return HttpPostResponse{}, err
+	}
+	for k, v := range req.Headers {
+		httpReq.Header.Set(k, v)
+	}
+	client := &http.Client{Timeout: timeout}
+	resp, err := client.Do(httpReq)
+	if err != nil {
+		return HttpPostResponse{}, err
+	}
+	defer resp.Body.Close()
+
+	raw, err := io.ReadAll(io.LimitReader(resp.Body, 4<<20))
+	if err != nil {
+		return HttpPostResponse{Status: resp.StatusCode}, err
+	}
+	return HttpPostResponse{
+		Status: resp.StatusCode,
+		Body:   string(raw),
+	}, nil
 }
 
 // SaveText asks where to save a JSON export and writes it there.
