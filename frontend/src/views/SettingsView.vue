@@ -40,6 +40,7 @@ const webdavUrl = ref('');
 const webdavUser = ref('');
 const webdavPass = ref('');
 const webdavFile = ref('ciyu-sync.json');
+const webdavAutoSync = ref(true);
 const showWebdavPass = ref(false);
 const webdavTesting = ref(false);
 const webdavBusy = ref<'sync' | 'upload' | 'download' | null>(null);
@@ -99,6 +100,7 @@ function syncFormFromSettings() {
   webdavUser.value = s.webdavUser || '';
   webdavPass.value = s.webdavPass || '';
   webdavFile.value = s.webdavFile || 'ciyu-sync.json';
+  webdavAutoSync.value = s.webdavAutoSync !== false;
   syncTplText();
 }
 
@@ -212,6 +214,12 @@ function resetTemplate() {
   app.toast('已恢复内置模板');
 }
 
+function toggleWebDavAutoSync(checked: boolean) {
+  webdavAutoSync.value = checked;
+  app.saveSettings({ webdavAutoSync: checked });
+  app.toast(checked ? '已开启自动同步（启动 / 答题后静默合并）' : '已关闭自动同步');
+}
+
 function collectWebDavConfig() {
   const url = webdavUrl.value.trim();
   if (url && !/^https?:\/\//i.test(url)) {
@@ -281,6 +289,7 @@ async function runWebDavSync() {
   webdavBusy.value = 'sync';
   try {
     const res = await syncWebDav(cfg);
+    app.webdavLastError = '';
     syncFormFromSettings();
     study.syncFromDb();
     app.refreshStats();
@@ -744,14 +753,32 @@ onMounted(() => {
               </b>
               <span>
                 {{
-                  webdavConfigured
-                    ? canUseNativeWebDavHttp()
-                      ? '支持坚果云 / Nextcloud / Alist · 原生通道不受 CORS 限制'
-                      : '浏览器 fetch 通道（需服务器允许 CORS）'
-                    : '多设备同步学习进度、错词本与构词解析；API Key 与密码不上传'
+                  app.webdavLastError
+                    ? `上次自动同步异常：${app.webdavLastError}`
+                    : webdavConfigured
+                      ? canUseNativeWebDavHttp()
+                        ? '支持坚果云 / Nextcloud / Alist · 原生通道不受 CORS 限制'
+                        : '浏览器 fetch 通道（需服务器允许 CORS）'
+                      : '多设备同步学习进度、错词本与构词解析；API Key 与密码不上传'
                 }}
               </span>
             </div>
+          </div>
+
+          <div v-if="webdavConfigured" class="setting-row">
+            <div class="setting-row-copy">
+              <b>自动同步</b>
+              <span>启动、答题（8 秒防抖）、完成本轮与切回前台时静默双向合并</span>
+            </div>
+            <span class="switch">
+              <input
+                type="checkbox"
+                :checked="webdavAutoSync"
+                aria-label="自动同步"
+                @change="toggleWebDavAutoSync(($event.target as HTMLInputElement).checked)"
+              />
+              <span class="switch-track"><span class="switch-thumb"></span></span>
+            </span>
           </div>
 
           <div v-if="webdavConfigured" class="webdav-sync-bar">

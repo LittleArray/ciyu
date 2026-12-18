@@ -2,6 +2,12 @@ import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
 import { bootCore, db, llm, prompts } from '@/services';
 import {
+  scheduleAutoSync,
+  flushPendingAutoSync,
+  syncIfStale,
+  type AutoSyncOutcome
+} from '@/services/webdav';
+import {
   resolveTheme,
   syncSystemTheme,
   speakText,
@@ -45,6 +51,8 @@ export const useAppStore = defineStore('app', () => {
   const analysisGenerating = ref<Record<string, boolean>>({});
   const analysisErrors = ref<Record<string, string>>({});
   const analysisVersion = ref(0);
+  const webdavLastError = ref('');
+  let visibilityBound = false;
 
   const resolvedTheme = computed(() => resolveTheme(settings.value?.theme || 'system'));
 
@@ -131,6 +139,35 @@ export const useAppStore = defineStore('app', () => {
     words.value = db.words;
   }
 
+  function handleAutoSyncOutcome(outcome: AutoSyncOutcome) {
+    if (outcome.ok) {
+      webdavLastError.value = '';
+      settings.value = db.getSettings();
+      refreshStats();
+      invalidateWeek();
+      void ensureWeek(false);
+    } else {
+      webdavLastError.value = outcome.error || '自动同步失败';
+    }
+  }
+
+  function triggerAutoSync(immediate = false) {
+    scheduleAutoSync(handleAutoSyncOutcome, { immediate });
+  }
+
+  function bindAutoSyncLifecycle() {
+    if (visibilityBound || typeof document === 'undefined') return;
+    visibilityBound = true;
+    document.addEventListener('visibilitychange', () => {
+      if (!ready.value) return;
+      if (document.visibilityState === 'hidden') {
+        flushPendingAutoSync(handleAutoSyncOutcome);
+      } else if (document.visibilityState === 'visible') {
+        syncIfStale(handleAutoSyncOutcome, 60000);
+      }
+    });
+  }
+
   async function boot() {
     ready.value = false;
     bootError.value = '';
@@ -143,6 +180,10 @@ export const useAppStore = defineStore('app', () => {
       refreshStats();
       ready.value = true;
       void ensureWeek(true);
+      bindAutoSyncLifecycle();
+      setTimeout(() => {
+        if (ready.value) syncIfStale(handleAutoSyncOutcome, 0);
+      }, 1500);
     } catch (error: any) {
       bootError.value = error?.message || '初始化失败，请重试';
     }
@@ -192,7 +233,9 @@ export const useAppStore = defineStore('app', () => {
     analysisGenerating,
     analysisErrors,
     analysisVersion,
+    webdavLastError,
     boot,
+    triggerAutoSync,
     toast,
     hideToast,
     applyTheme,
