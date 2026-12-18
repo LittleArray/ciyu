@@ -94,6 +94,18 @@ http://127.0.0.1:8090
 
 ## Desktop
 
+### 1. 安装 MyGo CLI
+
+如果本机还没有 `mygo` 命令，先安装与 `desktop/go.mod` 同版本的 CLI（需确保 `go env GOBIN` 在 `PATH` 中）：
+
+```bash
+go install github.com/egoist/mygo/cmd/mygo@v0.11.1
+```
+
+若不想全局安装，下方 `mygo build` 也可替换为 `go run github.com/egoist/mygo/cmd/mygo@v0.11.1 build`。
+
+### 2. 构建桌面应用
+
 前端产物由统一源码 `frontend/` 构建至 `desktop/frontend/`（不入库）：
 
 ```bash
@@ -104,7 +116,7 @@ go build ./...
 mygo build
 ```
 
-桌面数据库位于系统用户数据目录下的 `ciyu.db`。
+产物输出在 `desktop/build/`；桌面数据库位于系统用户数据目录下的 `ciyu.db`。
 
 ## 数据重建
 
