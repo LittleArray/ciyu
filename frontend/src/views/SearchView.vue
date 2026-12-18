@@ -152,7 +152,9 @@ onMounted(() => {
       <div class="chat-head">
         <div class="chat-head-copy">
           <h1>搜搜</h1>
-          <p v-if="!firstRun">{{ search.messages.length }} 条记录 · 可直接继续追问</p>
+          <p v-if="!firstRun">
+            {{ search.messages.length }} 条记录 · 可直接继续追问{{ search.activeDiagnosisContext ? ' · 已注入学习诊断' : '' }}
+          </p>
         </div>
         <div class="chat-head-actions">
           <button

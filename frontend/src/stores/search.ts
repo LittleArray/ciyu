@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
-import { db, llm, prompts } from '@/services';
+import { db, llm, prompts, diagnosis } from '@/services';
 import { useAppStore } from './app';
 import { useOverlayStore } from './overlay';
 
@@ -19,6 +19,7 @@ export interface ChatSession {
   title: string;
   updatedAt: number;
   messages: ChatMessage[];
+  diagnosisContext?: string;
 }
 
 export const CHAT_KIND_ICONS: Record<string, string> = {
@@ -92,10 +93,80 @@ export const useSearchStore = defineStore('search', () => {
   const loading = ref(false);
   const error = ref('');
   const openSheetOnEnter = ref(false);
+  const activeDiagnosisContext = ref<string>(
+    initial.activeId
+      ? initial.sessions.find((s) => s.id === initial.activeId)?.diagnosisContext || ''
+      : ''
+  );
 
   const activeSession = computed(
     () => sessions.value.find((s) => s.id === activeSessionId.value) || null
   );
+
+  /**
+   * 为新对话生成简洁的学习诊断背景（仅基于 Go core 已算好的事实）。
+   * 暂无学习记录或 core 不可用时返回空字符串，静默跳过。
+   */
+  async function buildDiagnosisContext(): Promise<string> {
+    if (!diagnosis || !diagnosis.hasCore()) return '';
+    try {
+      const progress = db.query('SELECT * FROM progress');
+      if (!progress || !progress.length) return '';
+      const wrong = db.query('SELECT * FROM wrong_words');
+      const words = db.words.map((w: any) => ({
+        id: w.id,
+        word: w.word,
+        pos: w.pos,
+        pos_label: w.pos_label,
+        meaning: w.meaning,
+        rank: w.rank
+      }));
+      const report = await diagnosis.run({
+        words,
+        progress,
+        wrong,
+        goal: Number(app.settings?.dailyGoal) || 20,
+        now: Date.now()
+      });
+      const summary = diagnosis.summarizeForModel(report);
+      if (!summary || !summary.counts?.learned) return '';
+
+      const lines: string[] = [
+        '【学习者当前诊断结论（仅供内部参考）】',
+        `- 学习概况：已学 ${summary.counts.learned} 词，已掌握 ${summary.counts.mastered} 词，到期复习 ${summary.counts.dueNow || 0} 词，正确率 ${Math.round((summary.metrics?.acc || 0) * 100)}%，今日建议复习 ${summary.plan?.dailyReview || 0} / 新词 ${summary.plan?.dailyNew || 0}。`
+      ];
+
+      const layerParts = Object.entries(summary.layers || {})
+        .filter(([, v]: any) => v && v.count > 0)
+        .map(([, v]: any) => `${v.label} ${v.count}`);
+      if (layerParts.length) {
+        lines.push(`- 掌握分层：${layerParts.join('、')}。`);
+      }
+
+      if (Array.isArray(summary.priority) && summary.priority.length) {
+        const topPriority = summary.priority
+          .slice(0, 6)
+          .map((p: any) => `${p.word}(${p.layerLabel},错${p.wrong}次)`)
+          .join('、');
+        lines.push(`- 优先薄弱词：${topPriority}。`);
+      }
+
+      if (Array.isArray(summary.confusions) && summary.confusions.length) {
+        const topConf = summary.confusions
+          .slice(0, 5)
+          .map((c: any) => `${c.word}常误选「${c.selectedText}」`)
+          .join('；');
+        lines.push(`- 常见记混词：${topConf}。`);
+      }
+
+      lines.push(
+        '- 使用要求：仅在讲解相关单词、易混辨析或给出记忆建议时暗中结合上述薄弱点；严格遵守上方输出规范与固定小节，不要主动复述整份诊断报告。'
+      );
+      return lines.join('\n');
+    } catch {
+      return '';
+    }
+  }
 
   function syncActiveSessionToList(titleHint?: string) {
     if (!messages.value.length) return;
@@ -106,7 +177,13 @@ export const useSearchStore = defineStore('search', () => {
       const title = (titleHint || firstUser?.text || '新对话').slice(0, 36);
       activeSessionId.value = id;
       sessions.value = [
-        { id, title, updatedAt: now, messages: messages.value.map((m) => ({ ...m })) },
+        {
+          id,
+          title,
+          updatedAt: now,
+          messages: messages.value.map((m) => ({ ...m })),
+          diagnosisContext: activeDiagnosisContext.value || undefined
+        },
         ...sessions.value
       ].slice(0, MAX_SESSIONS);
     } else {
@@ -117,7 +194,8 @@ export const useSearchStore = defineStore('search', () => {
         const updated: ChatSession = {
           ...current,
           updatedAt: now,
-          messages: snapshot
+          messages: snapshot,
+          diagnosisContext: activeDiagnosisContext.value || current.diagnosisContext
         };
         const rest = sessions.value.filter((_, i) => i !== idx);
         sessions.value = [updated, ...rest];
@@ -128,7 +206,8 @@ export const useSearchStore = defineStore('search', () => {
             id: activeSessionId.value,
             title: (titleHint || firstUser?.text || '新对话').slice(0, 36),
             updatedAt: now,
-            messages: snapshot
+            messages: snapshot,
+            diagnosisContext: activeDiagnosisContext.value || undefined
           },
           ...sessions.value
         ].slice(0, MAX_SESSIONS);
@@ -141,6 +220,7 @@ export const useSearchStore = defineStore('search', () => {
     if (loading.value) return;
     activeSessionId.value = null;
     messages.value = [];
+    activeDiagnosisContext.value = '';
     error.value = '';
     overlay.setChatHistoryOpen(false);
     persistHistory(sessions.value, null);
@@ -152,6 +232,7 @@ export const useSearchStore = defineStore('search', () => {
     if (!found) return;
     activeSessionId.value = found.id;
     messages.value = found.messages.map((m) => ({ ...m }));
+    activeDiagnosisContext.value = found.diagnosisContext || '';
     error.value = '';
     overlay.setChatHistoryOpen(false);
     persistHistory(sessions.value, activeSessionId.value);
@@ -162,6 +243,7 @@ export const useSearchStore = defineStore('search', () => {
     if (activeSessionId.value === id) {
       activeSessionId.value = null;
       messages.value = [];
+      activeDiagnosisContext.value = '';
       error.value = '';
     }
     persistHistory(sessions.value, activeSessionId.value);
@@ -172,6 +254,7 @@ export const useSearchStore = defineStore('search', () => {
     sessions.value = [];
     activeSessionId.value = null;
     messages.value = [];
+    activeDiagnosisContext.value = '';
     error.value = '';
     overlay.setChatHistoryOpen(false);
     persistHistory([], null);
@@ -239,6 +322,7 @@ export const useSearchStore = defineStore('search', () => {
     if (!request) return;
 
     const priorTurns = buildHistoryContext();
+    const isNewConversation = priorTurns.length === 0;
 
     messages.value.push({
       role: 'user',
@@ -263,10 +347,23 @@ export const useSearchStore = defineStore('search', () => {
     }
 
     try {
-      const [systemMsg, ...currentTurnMsgs] = request.messages;
+      if (isNewConversation && !activeDiagnosisContext.value) {
+        activeDiagnosisContext.value = await buildDiagnosisContext();
+        if (activeDiagnosisContext.value) syncActiveSessionToList();
+      }
+
+      const [rawSystemMsg, ...currentTurnMsgs] = request.messages;
+      const systemMsg =
+        activeDiagnosisContext.value && rawSystemMsg && rawSystemMsg.role === 'system'
+          ? {
+              ...rawSystemMsg,
+              content: `${rawSystemMsg.content}\n\n${activeDiagnosisContext.value}`
+            }
+          : rawSystemMsg;
+
       const payloadMessages = priorTurns.length
         ? [systemMsg, ...priorTurns, ...currentTurnMsgs]
-        : request.messages;
+        : [systemMsg, ...currentTurnMsgs];
 
       const reply = await llm.chat(payloadMessages, currentSettings);
       messages.value.push({
@@ -304,6 +401,7 @@ export const useSearchStore = defineStore('search', () => {
     sessions,
     activeSessionId,
     activeSession,
+    activeDiagnosisContext,
     messages,
     input,
     loading,
