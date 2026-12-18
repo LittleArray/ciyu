@@ -146,6 +146,8 @@ export const useAppStore = defineStore('app', () => {
       refreshStats();
       invalidateWeek();
       void ensureWeek(false);
+      // 同步拉回更新的 session 时通知学习页刷新
+      analysisVersion.value += 1;
     } else {
       webdavLastError.value = outcome.error || '自动同步失败';
     }

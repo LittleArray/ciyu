@@ -51,7 +51,9 @@ const configured = computed(() => llm.isConfigured(app.settings));
 const webdavConfigured = computed(() => isWebDavConfigured(app.settings));
 const webdavLastSyncLabel = computed(() => {
   const ts = Number(app.settings?.webdavLastSync) || 0;
-  return ts ? `上次同步 ${relativeTime(ts)}` : '尚未同步';
+  const rev = Number(app.settings?.webdavSyncRev) || 0;
+  if (!ts) return '尚未同步';
+  return rev > 0 ? `上次同步 ${relativeTime(ts)} · v${rev}` : `上次同步 ${relativeTime(ts)}`;
 });
 const kindList = computed(() => prompts.kindList() || []);
 const currentOverrides = computed(() => app.settings?.promptOverrides || {});
