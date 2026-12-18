@@ -1,0 +1,46 @@
+name: 使用问题
+description: 询问安装、使用或构建过程中的问题
+title: "[Question] "
+labels:
+  - question
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 问题描述
+      description: 请描述遇到的具体问题和期望的结果。
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempted
+    attributes:
+      label: 已尝试的办法
+      description: 查阅过哪些文档、试过哪些步骤？
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本
+      placeholder: 例如：v0.9.0-pre (2)
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: 设备与系统
+      placeholder: 例如：Pixel 8 / Android 15
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志、截图或补充信息
+      description: 请先移除密钥、令牌和个人信息。
+      render: text
+    validations:
+      required: false
