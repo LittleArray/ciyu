@@ -4890,10 +4890,10 @@ html.is-subpage .brand-text {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: var(--chat-sheet-bottom, 138px);
+  bottom: 0;
   z-index: 61;
-  max-height: min(62dvh, calc(100dvh - var(--chat-sheet-bottom, 138px) - var(--safe-top, 0px) - 16px));
-  padding: 10px 18px calc(20px + var(--safe-bottom, 0px));
+  max-height: min(82dvh, calc(100dvh - var(--safe-top, 0px) - 24px));
+  padding: 10px 18px calc(var(--chat-sheet-bottom, 138px) + 12px);
   border-radius: 28px 28px 0 0;
   background: var(--md-surface-container-low);
   box-shadow: 0 -20px 50px color-mix(in srgb, var(--md-shadow) 24%, transparent);
@@ -5068,11 +5068,11 @@ html.is-subpage .brand-text {
   .chat-sheet {
     left: 50%;
     right: auto;
-    width: min(620px, calc(100vw - 48px));
+    width: min(760px, calc(100vw - 48px));
     transform: translate(-50%, 105%);
-    border-radius: 28px;
-    bottom: var(--chat-sheet-bottom, 84px);
-    padding-bottom: 18px;
+    border-radius: 28px 28px 0 0;
+    bottom: 0;
+    padding-bottom: calc(var(--chat-sheet-bottom, 84px) + 12px);
   }
   .chat-sheet.is-open { transform: translate(-50%, 0); }
   .chat-suggestions { grid-template-columns: 1fr 1fr; }
@@ -5086,8 +5086,9 @@ html.is-keyboard-open .navbar { display: none; }
 html.is-keyboard-open .app-main { padding-bottom: 12px; }
 html.is-keyboard-open .chat-composer { bottom: calc(var(--keyboard-height, 0px) + 8px); }
 html.is-keyboard-open .chat-sheet {
-  bottom: var(--chat-sheet-bottom, 76px);
-  max-height: min(62dvh, calc(100dvh - var(--chat-sheet-bottom, 76px) - var(--safe-top, 0px) - 16px));
+  bottom: var(--keyboard-height, 0px);
+  padding-bottom: 84px;
+  max-height: min(76dvh, calc(100dvh - var(--keyboard-height, 0px) - var(--safe-top, 0px) - 16px));
 }
 
 /* ---------------------------------------------------------- option text -- */
