@@ -88,7 +88,7 @@
 - Android：可安装的移动端
 - 桌面：独立桌面窗口
 
-分支：`android`（默认）、`desktop`。
+分支：`main` 为默认分支（稳定主干），`dev` 为集成分支；改动先通过 PR 合入 `dev`，再按发布需要由 `dev` 合并到 `main`。原 `desktop` 分支已归档为标签 `archive/desktop`。
 
 ## 文档
 

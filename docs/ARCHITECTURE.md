@@ -168,4 +168,4 @@ data/       原始与清洗数据
 database/   SQLite 副本
 ```
 
-`android` 为默认分支；`desktop` 使用同一棵根目录树。
+`main` 为默认分支（稳定主干），`dev` 为集成分支；原 `desktop` 分支已归档为 `archive/desktop` 标签。
