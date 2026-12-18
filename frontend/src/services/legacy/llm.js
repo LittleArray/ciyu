@@ -142,7 +142,7 @@
     };
   }
 
-  function canUseNativeHttp() {
+  function canUseCapacitorHttp() {
     try {
       return Boolean(
         window.Capacitor &&
@@ -153,6 +153,18 @@
     } catch (error) {
       return false;
     }
+  }
+
+  function canUseDesktopHttp() {
+    try {
+      return Boolean(window.mygo && typeof window.mygo.call === 'function');
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function canUseNativeHttp() {
+    return canUseCapacitorHttp() || canUseDesktopHttp();
   }
 
   function parseResponseData(value) {
@@ -260,8 +272,38 @@
     }
   }
 
+  async function desktopRequest(settings, body, timeout) {
+    try {
+      const response = await window.mygo.call('DesktopService.HttpPost', {
+        url: chatUrl(settings.baseUrl),
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: authHeader(settings.apiKey)
+        },
+        body: JSON.stringify(body),
+        timeoutMs: timeout || TIMEOUT
+      });
+      const status = Number(response && response.status);
+      const data = parseResponseData(response && response.body);
+      if (!status || status < 200 || status >= 300) {
+        const apiError = data && data.error && (data.error.message || data.error);
+        const detail =
+          (typeof apiError === 'string' && apiError.trim() ? apiError.trim() : '') ||
+          (!data && status ? '服务器没有返回内容' : '') ||
+          (typeof data === 'string' && data.trim() ? data.slice(0, 180) : '');
+        throw new Error(nameHttpError(status, detail));
+      }
+      if (!data) throw new Error('响应为空');
+      return data;
+    } catch (error) {
+      if (error && /^(HTTP \d|响应为空)/.test(error.message || '')) throw error;
+      throw nativeError(error);
+    }
+  }
+
   async function request(settings, body, timeout) {
-    if (canUseNativeHttp()) return nativeRequest(settings, body, timeout);
+    if (canUseDesktopHttp()) return desktopRequest(settings, body, timeout);
+    if (canUseCapacitorHttp()) return nativeRequest(settings, body, timeout);
     return browserRequest(settings, body, timeout);
   }
 
