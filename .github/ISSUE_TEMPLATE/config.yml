@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 阅读项目文档
+    url: https://github.com/LittleArray/ciyu#readme
+    about: 查看使用、构建和架构说明
