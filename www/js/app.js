@@ -260,12 +260,19 @@
     root.style.setProperty('--safe-right', `${pick(right, env.right)}px`);
   }
 
-  window.__setSafeArea = applySafeArea;
+  /* MainActivity.flushInsets 按 Android Insets 顺序传参：(left, top, right, bottom) */
+  window.__setSafeArea = function (left, top, right, bottom) {
+    applySafeArea(top, bottom, left, right);
+  };
 
   function readNativeSafeArea() {
     try {
       if (window.AndroidTheme && typeof window.AndroidTheme.getSafeArea === 'function') {
-        applySafeArea(value.top, value.bottom, value.left, value.right);
+        const raw = window.AndroidTheme.getSafeArea();
+        const value = typeof raw === 'string' ? JSON.parse(raw) : raw;
+        if (value && typeof value === 'object') {
+          applySafeArea(value.top, value.bottom, value.left, value.right);
+        }
         if (typeof window.AndroidTheme.getImeHeight === 'function') {
           window.__setImeHeight(Number(window.AndroidTheme.getImeHeight()) || 0);
         }
@@ -652,6 +659,9 @@
           <h1>今天的单词</h1>
           <p class="page-sub">${ui.locked ? '答案已给出，确认后进入下一个' : reverse ? '先回忆英文拼写，再选择正确答案' : '先自评是否认识，再选择正确释义'}</p>
         </div>
+        <div class="session-counter" aria-label="本轮第 ${shownIndex + 1} 词，共 ${total} 词">
+          <b>${shownIndex + 1}</b><span>/ ${total}</span>
+        </div>
       </div>
 
       <div id="day-progress-slot">${isRoundStart ? dayProgressHTML() : ''}</div>
@@ -661,6 +671,7 @@
         <div class="card-top">
           <span class="chip ${posChipClass(word.pos)}">${esc(word.pos_label)}</span>
           ${reverse ? `<span class="chip chip--outline">中 → 英</span>` : ''}
+          ${word.sources ? `<span class="card-meta-tag">${word.sources} 本词书</span>` : ''}
         </div>
 
         ${headHTML}
@@ -669,7 +680,7 @@
         ${stageHTML(word, direction)}
       </article>
 
-      ${isRoundStart ? '' : roundDotsHTML(total, shownDone, shownIndex)}
+      ${isRoundStart ? homeHubHTML(total) : roundDotsHTML(total, shownDone, shownIndex)}
     `;
 
     const card = document.getElementById('study-card');
@@ -724,33 +735,44 @@
       <section class="day-progress" aria-label="学习进度">
         <div class="day-progress-main">
           <div class="day-progress-copy">
-            <b>今日完成</b>
-            <span>${today} / ${goal} 个${today >= goal ? ' · 已达标' : ''}</span>
+            <div class="day-progress-title">
+              <b>今日目标</b>
+              <span class="day-progress-pct${today >= goal ? ' is-done' : ''}">${today >= goal ? '已达标' : `${pct}%`}</span>
+            </div>
+            <span class="day-progress-num"><b>${today}</b> / ${goal} 词</span>
           </div>
           <div class="day-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${today}"
-               aria-valuetext="${today} / ${goal} 个" aria-label="今日目标进度">
+               aria-valuetext="${today} / ${goal} 词" aria-label="今日目标进度">
             <i style="width:${pct}%"></i>
           </div>
         </div>
 
-        <div class="day-progress-facts">
-          <span><b>${s.streak}</b> 天连续</span>
-          <span class="dot-sep"></span>
-          <span><b>${mastered}</b> 词已掌握</span>
-          <a href="#/wrong" class="${s.wrongReview ? 'is-active' : ''}">${icon('i-bookmark')}<b>${s.wrongReview}</b> 错词待复习</a>
+        <div class="day-metrics">
+          <div class="day-metric">
+            <b>${s.streak}</b>
+            <span>连续天数</span>
+          </div>
+          <div class="day-metric">
+            <b>${mastered}</b>
+            <span>已掌握</span>
+          </div>
+          <a href="#/wrong" class="day-metric day-metric--link${s.wrongReview ? ' is-active' : ''}">
+            <b>${s.wrongReview}</b>
+            <span>${icon('i-bookmark')}待复习</span>
+          </a>
         </div>
 
         ${
           week.length
             ? week.every((day) => !Number(day.count))
-              ? `<p class="week-empty">近 7 天还没有学习记录</p>`
+              ? `<p class="week-empty">近 7 天还没有学习记录，开始今天的第一个词吧</p>`
               : `<div class="week-strip" aria-label="近 7 天学习量">
                   <span class="week-strip-label">近 7 天</span>
                   ${week
                     .map(
                       (day) => `
                     <span class="week-col ${day.today ? 'is-today' : ''}" title="${esc(day.day)} · ${Number(day.count) || 0} 个">
-                      <i style="height:${Math.max(2, Math.round(((Number(day.count) || 0) / maxDay) * 30))}px"></i>
+                      <i style="height:${Math.max(3, Math.round(((Number(day.count) || 0) / maxDay) * 28))}px"></i>
                       <small>${esc(day.label)}</small>
                     </span>`
                     )
@@ -758,6 +780,47 @@
                 </div>`
             : ''
         }
+      </section>`;
+  }
+
+  /* 首页快捷功能区：仅在本轮起点展示，把「学习诊断」「学习总结」「搜搜精讲」「换一组词」
+     等高频/深藏功能直接摆在首屏底部留白处；一旦开始答题即自动让位给逐词进度点。 */
+  function homeHubHTML(total) {
+    return `
+      <section class="home-hub" aria-label="快捷功能">
+        <div class="home-hub-head">
+          <span>快捷工具</span>
+        </div>
+        <div class="home-hub-grid">
+          <a class="home-hub-tile" href="#/diagnosis">
+            <span class="home-hub-icon">${icon('i-layers')}</span>
+            <span class="home-hub-copy">
+              <b>学习诊断</b>
+              <small>分层 · 优先词</small>
+            </span>
+          </a>
+          <button class="home-hub-tile" type="button" data-action="open-stats">
+            <span class="home-hub-icon">${icon('i-share')}</span>
+            <span class="home-hub-copy">
+              <b>学习总结</b>
+              <small>7 天报告 · 分享</small>
+            </span>
+          </button>
+          <a class="home-hub-tile" href="#/search">
+            <span class="home-hub-icon">${icon('i-sparkles')}</span>
+            <span class="home-hub-copy">
+              <b>搜搜精讲</b>
+              <small>词典 · 6 类精讲</small>
+            </span>
+          </a>
+          <button class="home-hub-tile" type="button" data-action="replay">
+            <span class="home-hub-icon">${icon('i-rotate')}</span>
+            <span class="home-hub-copy">
+              <b>换一组词</b>
+              <small>重抽本轮 ${total} 词</small>
+            </span>
+          </button>
+        </div>
       </section>`;
   }
 
@@ -812,7 +875,7 @@
             <button class="btn btn--filled" type="button" data-action="know">
               ${icon('i-check')}${reverse ? '知道' : '认识'}
             </button>
-            <button class="btn btn--outlined" type="button" data-action="unknown">
+            <button class="btn btn--tonal" type="button" data-action="unknown">
               ${icon('i-x')}${reverse ? '不知道' : '不认识'}
             </button>
           </div>
@@ -820,6 +883,7 @@
     }
 
     if (ui.stage === 'choice') {
+      const letters = ['A', 'B', 'C', 'D'];
       return `
         <h3 class="stage-title">${reverse ? '哪个是它的英文？' : '它是什么意思？'}</h3>
         <div class="options">
@@ -840,6 +904,7 @@
               }
               return `
                 <button class="${cls}${reverse ? ' option--word' : ''}" style="--i:${index}" type="button" data-action="choose" data-index="${index}" aria-label="${esc(reverse ? `${option.word || option.text}，${option.meaning || ''}` : option.text)}" ${ui.locked ? 'disabled' : ''}>
+                  <span class="option-key" aria-hidden="true">${letters[index] || index + 1}</span>
                   ${ui.locked
                     ? `<span class="option-copy">
                          <b class="option-source" lang="en">${esc(option.word || '')}</b>
@@ -929,6 +994,7 @@
           ${reverse ? '' : `<span class="dot-sep"></span><span>${esc(word.phonetic_us || word.phonetic_uk || '')}</span>`}
           <span class="dot-sep"></span>
           <span>${word.sources} 本词书收录</span>
+          <button class="reveal-ask-chip" type="button" data-action="ask-word" data-word="${esc(word.word)}">${icon('i-sparkles')}搜搜精讲</button>
         </div>
         ${full ? `<details class="full-meaning"><summary>查看完整释义</summary><p>${esc(word.translation)}</p></details>` : ''}
         ${ui.outcome !== 'correct' ? wrongPickHTML() : ''}
@@ -2270,7 +2336,9 @@
     const changed = next !== route;
     if (changed) hideToast();
     route = next;
-    setChatSheetOpen(false);
+    const reopenSheet = next === 'search' && Boolean(ui.openChatSheetOnEnter);
+    ui.openChatSheetOnEnter = false;
+    setChatSheetOpen(reopenSheet);
     if (changed) window.scrollTo({ top: 0, behavior: 'auto' });
     if (READY) {
       render();
@@ -2978,6 +3046,14 @@
       case 'speak': {
         const word = db.currentWord(SESSION);
         if (word) speak(word.word);
+        break;
+      }
+      case 'ask-word': {
+        const targetWord = actionEl.dataset.word || '';
+        if (!targetWord) return;
+        ui.chatInput = targetWord;
+        ui.openChatSheetOnEnter = true;
+        window.location.hash = '/search';
         break;
       }
       case 'replay': {
