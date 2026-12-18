@@ -67,7 +67,7 @@ onMounted(() => {
           :class="{ 'is-active': activeNav === item.id }"
           :aria-current="activeNav === item.id ? 'page' : undefined"
         >
-          <span class="nav-pill">
+          <span class="nav-indicator">
             <SvgIcon :name="item.icon" />
             <span v-if="item.badge > 0" class="nav-badge">{{ item.badge > 99 ? '99+' : item.badge }}</span>
           </span>
@@ -154,7 +154,7 @@ onMounted(() => {
         :class="{ 'is-active': activeNav === item.id }"
         :aria-current="activeNav === item.id ? 'page' : undefined"
       >
-        <span class="nav-pill">
+        <span class="nav-indicator">
           <SvgIcon :name="item.icon" />
           <span v-if="item.badge > 0" class="nav-badge">{{ item.badge > 99 ? '99+' : item.badge }}</span>
         </span>
