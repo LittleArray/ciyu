@@ -1,4 +1,4 @@
-package com.getcapacitor.myapp;
+package io.github.littlearray.ciyu;
 
 import static org.junit.Assert.*;
 
