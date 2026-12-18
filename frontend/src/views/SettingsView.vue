@@ -793,18 +793,30 @@ onMounted(() => {
               <SvgIcon name="i-chevron-down" extra-class="settings-disclosure-chevron" />
             </summary>
             <div class="settings-disclosure-body">
-              <label class="field field--inline">
-                <input
-                  v-model="webdavUrl"
-                  type="url"
-                  placeholder=" "
-                  autocomplete="off"
-                  spellcheck="false"
-                />
-                <span>WebDAV 目录地址（如 https://dav.jianguoyun.com/dav/ciyu/）</span>
-              </label>
-
               <div class="field-grid">
+                <label class="field">
+                  <input
+                    v-model="webdavUrl"
+                    type="url"
+                    placeholder=" "
+                    autocomplete="off"
+                    spellcheck="false"
+                  />
+                  <span>WebDAV 地址</span>
+                </label>
+                <label class="field">
+                  <input
+                    v-model="webdavFile"
+                    type="text"
+                    placeholder=" "
+                    autocomplete="off"
+                    spellcheck="false"
+                  />
+                  <span>同步路径</span>
+                </label>
+              </div>
+
+              <div class="field-grid" style="margin-top:12px">
                 <label class="field">
                   <input
                     v-model="webdavUser"
@@ -835,19 +847,8 @@ onMounted(() => {
                 </label>
               </div>
 
-              <label class="field field--inline">
-                <input
-                  v-model="webdavFile"
-                  type="text"
-                  placeholder=" "
-                  autocomplete="off"
-                  spellcheck="false"
-                />
-                <span>同步路径 / 文件名（如 /Temp/ciyu-sync.json 或 ciyu-sync.json）</span>
-              </label>
-
               <p class="field-note">
-                使用标准 WebDAV 协议（PROPFIND / MKCOL / GET / PUT）。坚果云请在网页端「安全选项」生成专用应用密码。
+                地址如 <code>https://dav.jianguoyun.com/dav/ciyu/</code>，路径默认 <code>ciyu-sync.json</code>（也可填 <code>/Temp</code> 或 <code>/Temp/ciyu-sync.json</code>）。坚果云请在网页端「安全选项」生成应用密码。
               </p>
 
               <div class="form-actions">
