@@ -79,6 +79,7 @@ async function toggleMastered(id: string) {
   await db.setMastered(id, next);
   app.refreshStats();
   app.invalidateWeek();
+  app.triggerAutoSync(false);
   refreshTick.value += 1;
   app.toast(next ? '已标记为掌握' : '已取消掌握');
 }
@@ -97,6 +98,7 @@ async function removeWrong(id: string) {
   await db.removeWrong(id);
   app.refreshStats();
   app.invalidateWeek();
+  app.triggerAutoSync(false);
   refreshTick.value += 1;
   app.toast('已移出错词本');
 }

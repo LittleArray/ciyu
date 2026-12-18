@@ -424,7 +424,8 @@
       webdavUser: raw.webdavUser || '',
       webdavPass: raw.webdavPass || '',
       webdavFile: raw.webdavFile || 'ciyu-sync.json',
-      webdavLastSync: Number(raw.webdavLastSync) || 0
+      webdavLastSync: Number(raw.webdavLastSync) || 0,
+      webdavAutoSync: raw.webdavAutoSync !== '0'
     };
   }
 
@@ -448,7 +449,8 @@
         webdavUser: values.webdavUser || '',
         webdavPass: values.webdavPass || '',
         webdavFile: values.webdavFile || 'ciyu-sync.json',
-        webdavLastSync: String(Number(values.webdavLastSync) || 0)
+        webdavLastSync: String(Number(values.webdavLastSync) || 0),
+        webdavAutoSync: values.webdavAutoSync ? '1' : '0'
       };
       for (const [key, value] of Object.entries(pairs)) {
         run('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)', [key, String(value)], false);
@@ -1062,6 +1064,7 @@
     delete settings.webdavPass;
     delete settings.webdavFile;
     delete settings.webdavLastSync;
+    delete settings.webdavAutoSync;
     return JSON.stringify(
       {
         app: 'cet4-vocab-apk',
@@ -1179,7 +1182,8 @@
         webdavUser: local.webdavUser,
         webdavPass: local.webdavPass,
         webdavFile: local.webdavFile,
-        webdavLastSync: local.webdavLastSync
+        webdavLastSync: local.webdavLastSync,
+        webdavAutoSync: local.webdavAutoSync
       };
       saveSettings(merged);
     }

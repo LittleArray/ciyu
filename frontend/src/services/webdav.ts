@@ -400,3 +400,92 @@ export async function downloadWebDav(cfg: WebDavConfig): Promise<WebDavSyncResul
     syncedAt
   };
 }
+
+
+/* ---------------------------------------------------------- auto-sync -- */
+export interface AutoSyncOutcome {
+  ok: boolean;
+  result?: WebDavSyncResult;
+  error?: string;
+}
+
+type AutoSyncCallback = (outcome: AutoSyncOutcome) => void;
+
+let syncInFlight = false;
+let pendingResync = false;
+let debounceTimer: ReturnType<typeof setTimeout> | null = null;
+let lastCallback: AutoSyncCallback | null = null;
+
+export function isAutoSyncEnabled(settings: any): boolean {
+  return Boolean(isWebDavConfigured(settings) && settings?.webdavAutoSync !== false);
+}
+
+async function runLockedAutoSync(onDone?: AutoSyncCallback) {
+  if (onDone) lastCallback = onDone;
+  if (syncInFlight) {
+    pendingResync = true;
+    return;
+  }
+  const settings = db.getSettings();
+  if (!isAutoSyncEnabled(settings)) return;
+
+  syncInFlight = true;
+  pendingResync = false;
+  try {
+    const result = await syncWebDav({
+      webdavUrl: settings.webdavUrl,
+      webdavUser: settings.webdavUser,
+      webdavPass: settings.webdavPass,
+      webdavFile: settings.webdavFile
+    });
+    lastCallback?.({ ok: true, result });
+  } catch (err: any) {
+    lastCallback?.({ ok: false, error: err?.message || '自动同步失败' });
+  } finally {
+    syncInFlight = false;
+    if (pendingResync) {
+      pendingResync = false;
+      void runLockedAutoSync();
+    }
+  }
+}
+
+export function scheduleAutoSync(
+  onDone?: AutoSyncCallback,
+  options: { immediate?: boolean; delayMs?: number } = {}
+) {
+  if (onDone) lastCallback = onDone;
+  const settings = db.getSettings();
+  if (!isAutoSyncEnabled(settings)) return;
+
+  if (debounceTimer) {
+    clearTimeout(debounceTimer);
+    debounceTimer = null;
+  }
+
+  if (options.immediate) {
+    void runLockedAutoSync(onDone);
+    return;
+  }
+
+  const delay = options.delayMs ?? 8000;
+  debounceTimer = setTimeout(() => {
+    debounceTimer = null;
+    void runLockedAutoSync(onDone);
+  }, delay);
+}
+
+export function flushPendingAutoSync(onDone?: AutoSyncCallback) {
+  if (!debounceTimer) return;
+  clearTimeout(debounceTimer);
+  debounceTimer = null;
+  void runLockedAutoSync(onDone);
+}
+
+export function syncIfStale(onDone?: AutoSyncCallback, minIntervalMs = 60000) {
+  const settings = db.getSettings();
+  if (!isAutoSyncEnabled(settings)) return;
+  const last = Number(settings.webdavLastSync) || 0;
+  if (Date.now() - last < minIntervalMs) return;
+  void runLockedAutoSync(onDone);
+}
