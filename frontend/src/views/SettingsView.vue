@@ -21,6 +21,7 @@ const study = useStudyStore();
 const overlay = useOverlayStore();
 
 const platform = detectPlatform();
+const appVersion = __CIYU_VERSION__;
 
 const baseUrl = ref('');
 const apiKey = ref('');
@@ -936,7 +937,7 @@ onMounted(() => {
         <h3 class="settings-group-title">关于</h3>
         <div class="settings-card">
           <RouterLink class="data-action" to="/about">
-            <SvgIcon name="i-info" />关于词屿<span>v1.0.0 · 架构与开源许可</span>
+            <SvgIcon name="i-info" />关于词屿<span>v{{ appVersion }} · 架构与开源许可</span>
           </RouterLink>
         </div>
       </section>

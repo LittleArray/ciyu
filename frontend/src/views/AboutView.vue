@@ -6,8 +6,14 @@ import SvgIcon from '@/components/common/SvgIcon.vue';
 
 const app = useAppStore();
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = __CIYU_VERSION__;
+const GIT_SHA = __CIYU_GIT_SHA__;
+const BUILD_TIME = __CIYU_BUILD_TIME__;
 const REPO_URL = 'https://github.com/LittleArray/ciyu';
+
+const buildVersionLabel = computed(() =>
+  GIT_SHA ? `v${APP_VERSION} (${GIT_SHA})` : `v${APP_VERSION}`
+);
 
 const coreVersion = ref('—');
 const platform = detectPlatform();
@@ -78,6 +84,14 @@ onMounted(async () => {
       <section class="settings-group">
         <h3 class="settings-group-title">运行环境</h3>
         <div class="settings-card">
+          <div class="about-kv">
+            <span>构建版本</span>
+            <b>{{ buildVersionLabel }}</b>
+          </div>
+          <div class="about-kv">
+            <span>构建时间</span>
+            <b>{{ BUILD_TIME }}</b>
+          </div>
           <div class="about-kv">
             <span>运行平台</span>
             <b>{{ platformLabel }}</b>
