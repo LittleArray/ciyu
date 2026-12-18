@@ -77,9 +77,10 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 - 学习总结截图分享
 - 原生 JSON 导出
 
-### 网络
+### 网络与云同步
 
-OpenAPI 请求通过 CapacitorHttp 原生通道发出，不经过 WebView `fetch`，因此不受 CORS 限制。Web 预览仍使用 fetch。
+- OpenAPI 与 WebDAV 请求在 Android 走 `CapacitorHttp` 原生通道、在桌面端走 Go `DesktopService.HttpPost` / `HttpRequest` 原生通道，均不受 WebView CORS 限制；Web 预览退回 `fetch`。
+- 标准 WebDAV 同步实现在 `frontend/src/services/webdav.ts`：采用版本化无损双向合并（`syncMeta.rev`、`sessionUpdatedAt`、90 天 `deletedWrong` 删除墓碑与 `If-Match` / `412` 乐观锁自动重试），并支持启动/防抖/切前台静默自动同步；本机 `apiKey` 与 WebDAV 凭据绝不上传。
 
 ## Desktop
 
@@ -102,6 +103,7 @@ DesktopService
   SetMastered / RemoveWrong / SetAnalysis
   SaveDatabase / LoadDatabase
   StorageInfo / CaptureStats / SaveText
+  HttpPost / HttpRequest
 ```
 
 ### 存储
@@ -118,9 +120,10 @@ DesktopService
 3. 半屏候选面板
 4. 选中问题后：
    - `db.searchWords()` 匹配词条
-   - `prompts.requestFor(query, kind, { words })` 组装请求：系统提示词（输出规范 + 本次模板 + 事实边界）、用户指令与【词库信息】
-   - `llm.chat()` 调用 OpenAPI
-   - 回复按 Markdown 渲染后进入气泡
+   - 新对话首条消息发送前调用 Go core `diagnosis` 并用 `summarizeForModel()` 生成紧凑诊断背景注入 `system` 上下文（不进入用户气泡）
+   - `prompts.requestFor(query, kind, { words })` 组装请求：系统提示词（输出规范 + 本次模板 + 事实边界）、历史多轮对话（纯净文本）、用户指令与【词库信息】
+   - `llm.chat()` 调用 OpenAPI（按配置附带 `reasoning_effort`）
+   - 回复按 Markdown 渲染后进入气泡，并自动持久化至历史对话列表
 5. 键盘弹出时 IME 高度由原生 Insets 提供，输入框和候选面板跟随键盘上移
 
 ### 提示词模板

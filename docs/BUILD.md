@@ -18,20 +18,18 @@
 | --- | --- |
 | `core/*.go` | 决策核心：`Select` / `Answer` / `Summarize` / `Diagnose` |
 | `core/wasm/main.go` | WASM 入口，暴露 `CiyuCore.invoke(method, payload)` |
-| `scripts/build-wasm.sh` | 构建脚本，输出 `www/core/core.wasm` 与 `www/core/wasm_exec.js` |
+| `scripts/build-wasm.mjs` | 跨平台构建脚本（Windows / macOS / Linux），输出 `www/core/core.wasm` 与 `www/core/wasm_exec.js` |
 
 **`core.wasm` 与 `wasm_exec.js` 是构建产物，不入库。** 克隆仓库后必须先构建，
 否则 Android / Web 端启动即报「core 未加载」。
 
 ```bash
-npm run build:core     # 等价于 ./scripts/build-wasm.sh
+npm run build:core     # 跨平台执行 node scripts/build-wasm.mjs
 ```
 
-脚本会从 `go env GOROOT` 复制 `wasm_exec.js`，因此二者始终同版本。若 `go` 不在 PATH：
+脚本会从 `go env GOROOT` 复制 `wasm_exec.js`，因此二者始终同版本。若 `go` 不在 PATH，可通过 `GO_BIN` 环境变量指定 Go 可执行文件路径。
 
-```bash
-GO_BIN=/path/to/go/bin/go ./scripts/build-wasm.sh
-```
+构建前端时，Vite 会自动从 `package.json` 的 `version`（可用 `CIYU_VERSION` 覆盖）、当前 Git 短哈希与构建时间注入版本号到「关于词屿」页面。
 
 打包与预览都会先重建 core，无需手动记得这一步：
 
@@ -124,7 +122,7 @@ mygo build
 npm run build:db
 ```
 
-脚本使用 Node 内置 `node:sqlite`，输入数据在 `data/`，输出到 `www/assets/cet4.db` 与 `database/cet4.db`。
+脚本使用 Node 内置 `node:sqlite` 与 `node:zlib`（无需外部 `unzip` 命令，全平台通用），输入数据在 `data/`，输出到 `www/assets/cet4.db` 与 `database/cet4.db`。
 
 ## 检查
 
