@@ -24,13 +24,14 @@ const navItems = computed(() => [
 
 const activeNav = computed(() => {
   const name = String(route.name || 'words');
-  return name === 'diagnosis' ? 'settings' : name;
+  return name === 'diagnosis' || name === 'about' ? 'settings' : name;
 });
 
 watch(
   () => route.name,
   async (next) => {
     app.hideToast();
+    overlay.setChatHistoryOpen(false);
     if (next === 'search' && search.openSheetOnEnter) {
       search.openSheetOnEnter = false;
       overlay.setChatSheetOpen(true);

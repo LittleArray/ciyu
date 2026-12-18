@@ -142,7 +142,7 @@
     };
   }
 
-  function canUseNativeHttp() {
+  function canUseCapacitorHttp() {
     try {
       return Boolean(
         window.Capacitor &&
@@ -153,6 +153,18 @@
     } catch (error) {
       return false;
     }
+  }
+
+  function canUseDesktopHttp() {
+    try {
+      return Boolean(window.mygo && typeof window.mygo.call === 'function');
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function canUseNativeHttp() {
+    return canUseCapacitorHttp() || canUseDesktopHttp();
   }
 
   function parseResponseData(value) {
@@ -260,9 +272,46 @@
     }
   }
 
+  async function desktopRequest(settings, body, timeout) {
+    try {
+      const response = await window.mygo.call('DesktopService.HttpPost', {
+        url: chatUrl(settings.baseUrl),
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: authHeader(settings.apiKey)
+        },
+        body: JSON.stringify(body),
+        timeoutMs: timeout || TIMEOUT
+      });
+      const status = Number(response && response.status);
+      const data = parseResponseData(response && response.body);
+      if (!status || status < 200 || status >= 300) {
+        const apiError = data && data.error && (data.error.message || data.error);
+        const detail =
+          (typeof apiError === 'string' && apiError.trim() ? apiError.trim() : '') ||
+          (!data && status ? '服务器没有返回内容' : '') ||
+          (typeof data === 'string' && data.trim() ? data.slice(0, 180) : '');
+        throw new Error(nameHttpError(status, detail));
+      }
+      if (!data) throw new Error('响应为空');
+      return data;
+    } catch (error) {
+      if (error && /^(HTTP \d|响应为空)/.test(error.message || '')) throw error;
+      throw nativeError(error);
+    }
+  }
+
   async function request(settings, body, timeout) {
-    if (canUseNativeHttp()) return nativeRequest(settings, body, timeout);
+    if (canUseDesktopHttp()) return desktopRequest(settings, body, timeout);
+    if (canUseCapacitorHttp()) return nativeRequest(settings, body, timeout);
     return browserRequest(settings, body, timeout);
+  }
+
+  function applyReasoningEffort(body, settings) {
+    const effort = settings && settings.reasoningEffort;
+    if (effort === 'low' || effort === 'medium' || effort === 'high') {
+      body.reasoning_effort = effort;
+    }
   }
 
   async function generateAnalysis(word, settings) {
@@ -280,6 +329,7 @@
       temperature: Number.isFinite(Number(settings.temperature)) ? Number(settings.temperature) : 0.4
     };
     if (settings.jsonMode) body.response_format = { type: 'json_object' };
+    applyReasoningEffort(body, settings);
 
     const data = await request(settings, body);
     const content =
@@ -300,6 +350,7 @@
       temperature: Number.isFinite(Number(settings.temperature)) ? Number(settings.temperature) : 0.5,
       max_tokens: 900
     };
+    applyReasoningEffort(body, settings);
     const data = await request(settings, body);
     const content =
       data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;

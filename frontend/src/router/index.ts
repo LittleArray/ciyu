@@ -4,6 +4,7 @@ import WrongView from '@/views/WrongView.vue';
 import SearchView from '@/views/SearchView.vue';
 import SettingsView from '@/views/SettingsView.vue';
 import DiagnosisView from '@/views/DiagnosisView.vue';
+import AboutView from '@/views/AboutView.vue';
 
 export const router = createRouter({
   history: createWebHashHistory(),
@@ -14,6 +15,7 @@ export const router = createRouter({
     { path: '/search', name: 'search', component: SearchView },
     { path: '/settings', name: 'settings', component: SettingsView },
     { path: '/diagnosis', name: 'diagnosis', component: DiagnosisView },
+    { path: '/about', name: 'about', component: AboutView },
     { path: '/:pathMatch(.*)*', redirect: '/words' }
   ],
   scrollBehavior() {

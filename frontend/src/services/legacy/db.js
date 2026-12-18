@@ -398,6 +398,12 @@
     return Object.keys(clean).length ? JSON.stringify(clean) : '';
   }
 
+  const VALID_REASONING_EFFORTS = ['off', 'low', 'medium', 'high'];
+
+  function normalizeReasoningEffort(value) {
+    return VALID_REASONING_EFFORTS.includes(value) ? value : 'off';
+  }
+
   function getSettings() {
     const rows = all('SELECT key, value FROM settings');
     const raw = Object.fromEntries(rows.map((row) => [row.key, row.value]));
@@ -410,6 +416,7 @@
       apiKey: raw.apiKey || '',
       model: raw.model || 'gpt-4o-mini',
       temperature: Number.isFinite(Number(raw.temperature)) ? Number(raw.temperature) : 0.4,
+      reasoningEffort: normalizeReasoningEffort(raw.reasoningEffort),
       jsonMode: raw.jsonMode !== '0',
       prompt: raw.prompt || '',
       promptOverrides: parsePromptOverrides(raw.promptOverrides)
@@ -428,6 +435,7 @@
         apiKey: values.apiKey || '',
         model: values.model || 'gpt-4o-mini',
         temperature: String(values.temperature),
+        reasoningEffort: normalizeReasoningEffort(values.reasoningEffort),
         jsonMode: values.jsonMode ? '1' : '0',
         prompt: values.prompt || '',
         promptOverrides: serializePromptOverrides(values.promptOverrides)

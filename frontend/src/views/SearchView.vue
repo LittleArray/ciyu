@@ -3,8 +3,9 @@ import { ref, computed, watch, onMounted, nextTick } from 'vue';
 import { db } from '@/services';
 import { useAppStore } from '@/stores/app';
 import { useOverlayStore } from '@/stores/overlay';
-import { useSearchStore, CHAT_KIND_ICONS } from '@/stores/search';
+import { useSearchStore, CHAT_KIND_ICONS, type ChatSession } from '@/stores/search';
 import { renderMarkdown } from '@/utils/markdown';
+import { relativeTime } from '@/utils/format';
 import { syncChatViewport } from '@/platform/host';
 import SvgIcon from '@/components/common/SvgIcon.vue';
 
@@ -30,6 +31,8 @@ const dictMatches = computed(() => {
 const suggestions = computed(() => search.getSuggestions(trimmedQuery.value, dictMatches.value));
 const sheetVisible = computed(() => overlay.chatSheetOpen && suggestions.value.length > 0);
 
+const recentSessions = computed(() => search.sessions.slice(0, 3));
+
 const starterItems = computed(() => {
   const recentRows = db.wrongList('all', 2, 0, '', 'all', 'all').rows || [];
   const recentSet = new Set(recentRows.map((entry: any) => entry.word.toLowerCase()));
@@ -48,6 +51,12 @@ const starterItems = computed(() => {
     })
   };
 });
+
+function sessionPreview(s: ChatSession): string {
+  const last = s.messages[s.messages.length - 1];
+  if (!last) return '';
+  return last.text.replace(/[#*`>\n]+/g, ' ').trim().slice(0, 56);
+}
 
 function scrollToEnd() {
   requestAnimationFrame(() => {
@@ -105,8 +114,25 @@ function onSuggestionClick(kindId: string) {
   void search.send(trimmedQuery.value, kindId);
 }
 
+function openHistory() {
+  overlay.setChatSheetOpen(false);
+  overlay.setChatHistoryOpen(true);
+}
+
+async function confirmClearAllHistory() {
+  const ok = await overlay.confirm({
+    title: '清空全部历史对话？',
+    body: `共 ${search.sessions.length} 条历史对话将被删除，此操作不可撤销。`,
+    confirmText: '全部清空',
+    danger: true
+  });
+  if (!ok) return;
+  search.clearAllHistory();
+  app.toast('历史对话已清空');
+}
+
 watch(
-  () => [search.messages.length, search.loading],
+  () => [search.messages.length, search.loading, search.activeSessionId],
   async () => {
     await nextTick();
     scrollToEnd();
@@ -121,22 +147,37 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="page-enter">
-    <div class="chat-page" :class="{ 'is-empty': firstRun }">
+  <div class="search-shell">
+    <div class="chat-page page-enter" :class="{ 'is-empty': firstRun }">
       <div class="chat-head">
         <div class="chat-head-copy">
           <h1>搜搜</h1>
-          <p v-if="!firstRun">{{ search.messages.length }} 条记录</p>
+          <p v-if="!firstRun">
+            {{ search.messages.length }} 条记录 · 可直接继续追问{{ search.activeDiagnosisContext ? ' · 已注入学习诊断' : '' }}
+          </p>
         </div>
-        <button
-          v-if="!firstRun"
-          class="btn btn--text chat-clear-thread"
-          type="button"
-          aria-label="清空对话"
-          @click="search.clearThread()"
-        >
-          <SvgIcon name="i-trash" />清空
-        </button>
+        <div class="chat-head-actions">
+          <button
+            class="btn btn--text chat-history-btn"
+            type="button"
+            aria-label="历史对话"
+            @click="openHistory"
+          >
+            <SvgIcon name="i-clock" />
+            <span>历史</span>
+            <span v-if="search.sessions.length" class="chat-history-count">{{ search.sessions.length }}</span>
+          </button>
+          <button
+            v-if="!firstRun"
+            class="btn btn--tonal chat-new-btn"
+            type="button"
+            aria-label="新对话"
+            @click="search.startNewChat()"
+          >
+            <SvgIcon name="i-pencil" />
+            <span>新对话</span>
+          </button>
+        </div>
       </div>
 
       <div id="chat-thread" ref="threadRef" class="chat-thread">
@@ -194,6 +235,28 @@ onMounted(() => {
               <span><SvgIcon name="i-zap" />易混辨析</span>
             </div>
           </section>
+
+          <div v-if="recentSessions.length" class="chat-recent">
+            <div class="chat-section-label">
+              <span>继续上次对话</span>
+              <button class="chat-section-more" type="button" @click="openHistory">全部 {{ search.sessions.length }}</button>
+            </div>
+            <div class="chat-recent-list">
+              <button
+                v-for="s in recentSessions"
+                :key="s.id"
+                class="chat-recent-item"
+                type="button"
+                @click="search.selectSession(s.id)"
+              >
+                <span class="chat-recent-main">
+                  <b>{{ s.title }}</b>
+                  <small>{{ sessionPreview(s) }}</small>
+                </span>
+                <span class="chat-recent-meta">{{ relativeTime(s.updatedAt) }}</span>
+              </button>
+            </div>
+          </div>
 
           <div class="chat-starters">
             <div class="chat-section-label">
@@ -253,7 +316,7 @@ onMounted(() => {
         ref="inputRef"
         v-model="search.input"
         type="text"
-        placeholder="搜单词、中文释义或直接提问…"
+        :placeholder="firstRun ? '搜单词、中文释义或直接提问…' : '继续追问，或输入新单词…'"
         autocomplete="off"
         enterkeyhint="send"
         @compositionstart="composing = true"
@@ -368,6 +431,80 @@ onMounted(() => {
           </button>
         </div>
       </section>
+
+      <!-- 历史对话面板 -->
+      <div
+        class="chat-history-backdrop"
+        :class="{ 'is-open': overlay.chatHistoryOpen }"
+        @click="overlay.setChatHistoryOpen(false)"
+      ></div>
+      <aside
+        class="chat-history-sheet"
+        :class="{ 'is-open': overlay.chatHistoryOpen }"
+        :aria-hidden="overlay.chatHistoryOpen ? 'false' : 'true'"
+        aria-label="历史对话"
+      >
+        <div class="chat-sheet-handle"></div>
+        <div class="chat-history-head">
+          <div>
+            <b>历史对话</b>
+            <span>点选任意记录即可继续追问</span>
+          </div>
+          <button
+            class="icon-btn"
+            type="button"
+            aria-label="关闭历史对话"
+            @click="overlay.setChatHistoryOpen(false)"
+          >
+            <SvgIcon name="i-x" />
+          </button>
+        </div>
+
+        <div class="chat-history-toolbar">
+          <button class="btn btn--filled btn--sm" type="button" @click="search.startNewChat()">
+            <SvgIcon name="i-pencil" />新建对话
+          </button>
+          <button
+            v-if="search.sessions.length"
+            class="btn btn--text btn--sm"
+            type="button"
+            style="color:var(--md-error)"
+            @click="confirmClearAllHistory"
+          >
+            <SvgIcon name="i-trash" />清空全部
+          </button>
+        </div>
+
+        <div v-if="search.sessions.length" class="chat-history-list">
+          <div
+            v-for="s in search.sessions"
+            :key="s.id"
+            class="chat-history-item"
+            :class="{ 'is-active': s.id === search.activeSessionId }"
+          >
+            <button class="chat-history-item-main" type="button" @click="search.selectSession(s.id)">
+              <div class="chat-history-item-top">
+                <b>{{ s.title }}</b>
+                <span>{{ relativeTime(s.updatedAt) }}</span>
+              </div>
+              <p>{{ sessionPreview(s) }}</p>
+              <small>{{ s.messages.length }} 条消息</small>
+            </button>
+            <button
+              class="icon-btn icon-btn--sm chat-history-del"
+              type="button"
+              aria-label="删除此对话"
+              @click.stop="search.deleteSession(s.id)"
+            >
+              <SvgIcon name="i-trash" />
+            </button>
+          </div>
+        </div>
+        <div v-else class="chat-history-empty">
+          <SvgIcon name="i-clock" />
+          <p>还没有历史对话，输入一个词开始吧</p>
+        </div>
+      </aside>
     </Teleport>
   </div>
 </template>

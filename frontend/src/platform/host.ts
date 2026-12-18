@@ -228,7 +228,7 @@ export async function shareStatsCard(
       Math.round(rect.top),
       Math.round(rect.width),
       Math.round(rect.height),
-      filename
+      window.innerWidth
     );
     if (saved) return { ok: true, message: `截图已保存：${saved}` };
     return { ok: false, message: '截图保存失败' };

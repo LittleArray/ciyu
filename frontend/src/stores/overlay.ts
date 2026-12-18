@@ -11,6 +11,7 @@ export interface ConfirmOptions {
 export const useOverlayStore = defineStore('overlay', () => {
   const statsOpen = ref(false);
   const chatSheetOpen = ref(false);
+  const chatHistoryOpen = ref(false);
   const confirmState = ref<(ConfirmOptions & { open: boolean }) | null>(null);
   let confirmResolver: ((ok: boolean) => void) | null = null;
 
@@ -24,6 +25,10 @@ export const useOverlayStore = defineStore('overlay', () => {
 
   function setChatSheetOpen(open: boolean) {
     chatSheetOpen.value = Boolean(open);
+  }
+
+  function setChatHistoryOpen(open: boolean) {
+    chatHistoryOpen.value = Boolean(open);
   }
 
   function confirm(options: ConfirmOptions): Promise<boolean> {
@@ -59,6 +64,10 @@ export const useOverlayStore = defineStore('overlay', () => {
       closeStats();
       return true;
     }
+    if (chatHistoryOpen.value) {
+      setChatHistoryOpen(false);
+      return true;
+    }
     if (chatSheetOpen.value) {
       setChatSheetOpen(false);
       return true;
@@ -69,10 +78,12 @@ export const useOverlayStore = defineStore('overlay', () => {
   return {
     statsOpen,
     chatSheetOpen,
+    chatHistoryOpen,
     confirmState,
     openStats,
     closeStats,
     setChatSheetOpen,
+    setChatHistoryOpen,
     confirm,
     resolveConfirm,
     closeTop
