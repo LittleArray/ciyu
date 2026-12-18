@@ -16,12 +16,12 @@
 
 | 路径 | 作用 |
 | --- | --- |
-| `core/*.go` | 决策核心：`Select` / `Answer` / `Summarize` |
+| `core/*.go` | 决策核心：`Select` / `Answer` / `Summarize` / `Diagnose` |
 | `core/wasm/main.go` | WASM 入口，暴露 `CiyuCore.invoke(method, payload)` |
 | `scripts/build-wasm.sh` | 构建脚本，输出 `www/core/core.wasm` 与 `www/core/wasm_exec.js` |
 
 **`core.wasm` 与 `wasm_exec.js` 是构建产物，不入库。** 克隆仓库后必须先构建，
-否则 `www/core/` 下只有 `ciyu-core.js`，应用启动即报「core 未加载」。
+否则 Android / Web 端启动即报「core 未加载」。
 
 ```bash
 npm run build:core     # 等价于 ./scripts/build-wasm.sh
@@ -37,10 +37,14 @@ GO_BIN=/path/to/go/bin/go ./scripts/build-wasm.sh
 
 | 命令 | 行为 |
 | --- | --- |
+| `npm run dev` | 启动 Vite 本地开发服务器（带热更新，自动映射 `www/` 静态资产） |
+| `npm run typecheck` | 运行 `vue-tsc` 类型检查 |
 | `npm run build:core` | 只重建 `core.wasm` + `wasm_exec.js` |
-| `npm run sync` | 重建 core，再 `cap sync android` |
-| `npm run apk` | 重建 core → `cap sync` → `gradlew assembleDebug` |
-| `npm run serve` | 本地预览（不重建，用现有产物） |
+| `npm run build:android` | 构建 Vue 前端到 `www/`（供 Android / Web 使用） |
+| `npm run build:desktop` | 构建 Vue 前端到 `desktop/frontend/`（不拷贝 `core.wasm`） |
+| `npm run sync` | 重建 core → 构建 Android 前端 → `cap sync android` |
+| `npm run apk` | `sync` → `gradlew assembleDebug` |
+| `npm run serve` | 预览已构建的 `www/` 静态产物（不重建） |
 
 单测：
 
@@ -55,7 +59,9 @@ cd core && go test ./...
 
 ```bash
 npm install
+npm run build:core
 npm run build:db
+npm run build:android
 npx cap sync android
 cd android
 ./gradlew assembleDebug
@@ -88,7 +94,11 @@ http://127.0.0.1:8090
 
 ## Desktop
 
+前端产物由统一源码 `frontend/` 构建至 `desktop/frontend/`（不入库）：
+
 ```bash
+npm install
+npm run build:desktop
 cd desktop
 go build ./...
 mygo build
@@ -107,12 +117,11 @@ npm run build:db
 ## 检查
 
 ```bash
-node --check www/js/app.js
-node --check www/js/db.js
-node --check www/js/llm.js
-node --check desktop/frontend/js/app.js
-node --check desktop/frontend/js/db.js
-(cd core && go build ./...)
+npm run typecheck
+npm run build:android
+npm run build:desktop
+(cd core && go test ./...)
+(cd desktop && go vet ./...)
 ```
 
 ## 代理

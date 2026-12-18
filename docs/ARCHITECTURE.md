@@ -4,14 +4,16 @@
 
 ```text
 Word Isle
+├── frontend/                   # 唯一 Vue 3 + TypeScript + Pinia + Vite 前端源码
+├── core/                       # 唯一 Go 决策核心
 ├── Android
 │   ├── Capacitor WebView
-│   ├── www/ 前端
+│   ├── www/ 前端构建产物（npm run build:android）
 │   ├── sql.js + IndexedDB
 │   └── Go core WASM
 └── Desktop
     ├── MyGo WebView
-    ├── desktop/ 宿主
+    ├── desktop/ 宿主（desktop/frontend/ 由 npm run build:desktop 生成）
     ├── Go core 原生库
     └── 原生 SQLite
 ```
@@ -50,8 +52,9 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 
 ### 前端
 
-- 原生 HTML / CSS / JavaScript
-- Material Design 3 tokens
+- Vue 3 (`<script setup>`) + TypeScript + Pinia + Vue Router（Hash 模式）+ Vite
+- 单一前端源码位于 `frontend/`，通过平台适配层（`frontend/src/platform/host.ts` 与 `frontend/src/services/index.ts`）统一收口 Android / Desktop / Web 差异
+- Material Design 3 tokens（`frontend/src/styles/tokens.css`）
 - sql.js 1.17（WASM SQLite）
 - IndexedDB 持久化整个数据库
 - 词库：`www/assets/cet4.db`
@@ -59,7 +62,7 @@ Android 通过 `core.wasm` 调用，桌面通过 MyGo bindings 直接调用。
 ### Core
 
 - `www/core/core.wasm` —— **构建产物，不入库**，源码在 `core/`，用 `npm run build:core` 生成
-- `www/core/ciyu-core.js`
+- `frontend/src/services/legacy/ciyu-core.js` —— WASM 加载器（Desktop 端改走 MyGo `CoreService`，不加载 `core.wasm`）
 - 会话选择、答题调度、总结、诊断
 - 改完 `core/` 必须重新跑 `scripts/build-wasm.sh`，否则前端跑的还是旧逻辑
 - 无 JS 兜底：WASM 不可用时直接报错，不静默降级
@@ -84,14 +87,14 @@ OpenAPI 请求通过 CapacitorHttp 原生通道发出，不经过 WebView `fetch
 
 - MyGo
 - `desktop/main.go`
-- `desktop/frontend/`
+- `desktop/frontend/` —— 由 `npm run build:desktop` 生成的构建产物（不入库，且不拷贝 `core.wasm`）
 - `core/`
 
 ### 服务
 
 ```text
 CoreService
-  SelectSession / Answer / Summary / Version
+  SelectSession / Answer / Summary / Diagnose / Version
 
 DesktopService
   Snapshot / SaveAnswer / Summary / WrongList
@@ -122,7 +125,7 @@ DesktopService
 
 ### 提示词模板
 
-`www/js/prompts.js` 负责搜索页的全部请求拼装，对外挂在 `window.CET4.prompts`：
+`frontend/src/services/legacy/prompts.js`（由 `frontend/src/services/index.ts` 统一导出）负责搜索页的全部请求拼装：
 
 | 接口 | 用途 |
 | --- | --- |
@@ -140,7 +143,7 @@ DesktopService
 - **覆盖范围**：用户可改写的是「本次模板」正文（`body`），输出规范与事实边界不可覆盖，避免结构失控。
 - **气泡与请求分离**：`userText` 是气泡显示的文本，模板正文只进入请求，不作为历史消息回灌，避免上一轮的模板指令污染下一轮。
 
-Markdown 渲染器在 `www/js/app.js` 内实现，无第三方依赖。所有文本先经 `esc()`，只输出白名单标签；链接不解析、不产生 `<a>`。
+Markdown 渲染器在 `frontend/src/utils/markdown.ts` 内实现，无第三方依赖。所有文本先经 `esc()`，只输出白名单标签；链接不解析、不产生 `<a>`。
 
 ## 错词选项
 
@@ -158,9 +161,10 @@ Markdown 渲染器在 `www/js/app.js` 内实现，无第三方依赖。所有文
 ## 仓库布局
 
 ```text
+frontend/   唯一 Vue 3 + Vite 前端源码（双端共享）
 android/    Android 原生工程
-www/        WebView 前端与词库
-desktop/    MyGo 桌面宿主
+www/        Android WebView 构建产物与离线词库
+desktop/    MyGo 桌面宿主（desktop/frontend/ 为构建产物，不入库）
 core/       Go 决策核心
 docs/       文档
 scripts/    构建、清洗、抽帧
