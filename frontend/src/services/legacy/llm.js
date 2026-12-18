@@ -307,6 +307,13 @@
     return browserRequest(settings, body, timeout);
   }
 
+  function applyReasoningEffort(body, settings) {
+    const effort = settings && settings.reasoningEffort;
+    if (effort === 'low' || effort === 'medium' || effort === 'high') {
+      body.reasoning_effort = effort;
+    }
+  }
+
   async function generateAnalysis(word, settings) {
     if (!isConfigured(settings)) throw new Error('请先在设置页配置 OpenAPI 接口');
     const prompt = fillPrompt(settings.prompt || FALLBACK_PROMPT, word);
@@ -322,6 +329,7 @@
       temperature: Number.isFinite(Number(settings.temperature)) ? Number(settings.temperature) : 0.4
     };
     if (settings.jsonMode) body.response_format = { type: 'json_object' };
+    applyReasoningEffort(body, settings);
 
     const data = await request(settings, body);
     const content =
@@ -342,6 +350,7 @@
       temperature: Number.isFinite(Number(settings.temperature)) ? Number(settings.temperature) : 0.5,
       max_tokens: 900
     };
+    applyReasoningEffort(body, settings);
     const data = await request(settings, body);
     const content =
       data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
