@@ -585,6 +585,69 @@ func (DesktopService) SaveDatabase(ctx context.Context, encoded string) error {
 	return os.Rename(tmp, target)
 }
 
+type HttpRequestParams struct {
+	Method    string            `json:"method"`
+	URL       string            `json:"url"`
+	Headers   map[string]string `json:"headers"`
+	Body      string            `json:"body"`
+	TimeoutMs int               `json:"timeoutMs"`
+}
+
+type HttpResponse struct {
+	Status  int               `json:"status"`
+	Body    string            `json:"body"`
+	Headers map[string]string `json:"headers,omitempty"`
+}
+
+// HttpRequest performs a native Go HTTP request with any method (GET/PUT/PROPFIND/MKCOL/POST),
+// bypassing WebView CORS restrictions for WebDAV and OpenAPI integrations.
+func (DesktopService) HttpRequest(ctx context.Context, req HttpRequestParams) (HttpResponse, error) {
+	method := strings.ToUpper(strings.TrimSpace(req.Method))
+	if method == "" {
+		method = http.MethodGet
+	}
+	timeout := time.Duration(req.TimeoutMs) * time.Millisecond
+	if timeout <= 0 {
+		timeout = 30 * time.Second
+	}
+	reqCtx, cancel := context.WithTimeout(ctx, timeout)
+	defer cancel()
+
+	var bodyReader io.Reader
+	if req.Body != "" {
+		bodyReader = strings.NewReader(req.Body)
+	}
+	httpReq, err := http.NewRequestWithContext(reqCtx, method, req.URL, bodyReader)
+	if err != nil {
+		return HttpResponse{}, err
+	}
+	for k, v := range req.Headers {
+		httpReq.Header.Set(k, v)
+	}
+	client := &http.Client{Timeout: timeout}
+	resp, err := client.Do(httpReq)
+	if err != nil {
+		return HttpResponse{}, err
+	}
+	defer resp.Body.Close()
+
+	raw, err := io.ReadAll(io.LimitReader(resp.Body, 16<<20))
+	if err != nil {
+		return HttpResponse{Status: resp.StatusCode}, err
+	}
+	headers := map[string]string{}
+	for _, key := range []string{"ETag", "Last-Modified", "Content-Type"} {
+		if v := resp.Header.Get(key); v != "" {
+			headers[strings.ToLower(key)] = v
+		}
+	}
+	return HttpResponse{
+		Status:  resp.StatusCode,
+		Body:    string(raw),
+		Headers: headers,
+	}, nil
+}
+
 type HttpPostRequest struct {
 	URL       string            `json:"url"`
 	Headers   map[string]string `json:"headers"`
