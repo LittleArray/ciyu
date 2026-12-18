@@ -419,7 +419,12 @@
       reasoningEffort: normalizeReasoningEffort(raw.reasoningEffort),
       jsonMode: raw.jsonMode !== '0',
       prompt: raw.prompt || '',
-      promptOverrides: parsePromptOverrides(raw.promptOverrides)
+      promptOverrides: parsePromptOverrides(raw.promptOverrides),
+      webdavUrl: raw.webdavUrl || '',
+      webdavUser: raw.webdavUser || '',
+      webdavPass: raw.webdavPass || '',
+      webdavFile: raw.webdavFile || 'ciyu-sync.json',
+      webdavLastSync: Number(raw.webdavLastSync) || 0
     };
   }
 
@@ -438,7 +443,12 @@
         reasoningEffort: normalizeReasoningEffort(values.reasoningEffort),
         jsonMode: values.jsonMode ? '1' : '0',
         prompt: values.prompt || '',
-        promptOverrides: serializePromptOverrides(values.promptOverrides)
+        promptOverrides: serializePromptOverrides(values.promptOverrides),
+        webdavUrl: values.webdavUrl || '',
+        webdavUser: values.webdavUser || '',
+        webdavPass: values.webdavPass || '',
+        webdavFile: values.webdavFile || 'ciyu-sync.json',
+        webdavLastSync: String(Number(values.webdavLastSync) || 0)
       };
       for (const [key, value] of Object.entries(pairs)) {
         run('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)', [key, String(value)], false);
@@ -1047,6 +1057,11 @@
   function exportData() {
     const settings = getSettings();
     delete settings.apiKey;
+    delete settings.webdavUrl;
+    delete settings.webdavUser;
+    delete settings.webdavPass;
+    delete settings.webdavFile;
+    delete settings.webdavLastSync;
     return JSON.stringify(
       {
         app: 'cet4-vocab-apk',
@@ -1155,7 +1170,17 @@
     });
     normalizeScheduling();
     if (data.settings) {
-      const merged = { ...getSettings(), ...data.settings, apiKey: getSettings().apiKey };
+      const local = getSettings();
+      const merged = {
+        ...local,
+        ...data.settings,
+        apiKey: local.apiKey,
+        webdavUrl: local.webdavUrl,
+        webdavUser: local.webdavUser,
+        webdavPass: local.webdavPass,
+        webdavFile: local.webdavFile,
+        webdavLastSync: local.webdavLastSync
+      };
       saveSettings(merged);
     }
     await persistNow().catch(() => {});

@@ -5874,3 +5874,24 @@ html.is-keyboard-open .chat-sheet {
   line-height: 1.55;
   color: var(--md-on-surface-variant);
 }
+
+
+/* ==========================================================================
+   WebDAV sync bar
+   ========================================================================== */
+.webdav-sync-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 16px 14px;
+}
+
+.webdav-sync-bar > .btn {
+  width: 100%;
+}
+
+.webdav-sync-secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
