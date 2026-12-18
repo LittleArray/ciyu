@@ -1,9 +1,51 @@
 /* Build the bundled CET-4 SQLite database from DictionaryData (Node only). */
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import zlib from 'node:zlib';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
+
+function readZipEntryText(zipPath, entryName) {
+  const buf = fs.readFileSync(zipPath);
+  // Locate End of Central Directory (signature 0x06054b50)
+  let eocdOffset = -1;
+  const minOffset = Math.max(0, buf.length - 65557);
+  for (let i = buf.length - 22; i >= minOffset; i -= 1) {
+    if (buf.readUInt32LE(i) === 0x06054b50) {
+      eocdOffset = i;
+      break;
+    }
+  }
+  if (eocdOffset < 0) throw new Error(`Invalid zip file: ${zipPath}`);
+
+  const totalEntries = buf.readUInt16LE(eocdOffset + 10);
+  let cdOffset = buf.readUInt32LE(eocdOffset + 16);
+
+  for (let i = 0; i < totalEntries; i += 1) {
+    if (buf.readUInt32LE(cdOffset) !== 0x02014b50) {
+      throw new Error(`Invalid zip central directory header in ${zipPath}`);
+    }
+    const method = buf.readUInt16LE(cdOffset + 10);
+    const compSize = buf.readUInt32LE(cdOffset + 20);
+    const nameLen = buf.readUInt16LE(cdOffset + 28);
+    const extraLen = buf.readUInt16LE(cdOffset + 30);
+    const commentLen = buf.readUInt16LE(cdOffset + 32);
+    const localHeaderOffset = buf.readUInt32LE(cdOffset + 42);
+    const name = buf.subarray(cdOffset + 46, cdOffset + 46 + nameLen).toString('utf8');
+
+    if (name === entryName) {
+      const localNameLen = buf.readUInt16LE(localHeaderOffset + 26);
+      const localExtraLen = buf.readUInt16LE(localHeaderOffset + 28);
+      const dataStart = localHeaderOffset + 30 + localNameLen + localExtraLen;
+      const compressed = buf.subarray(dataStart, dataStart + compSize);
+      if (method === 0) return compressed.toString('utf8');
+      if (method === 8) return zlib.inflateRawSync(compressed).toString('utf8');
+      throw new Error(`Unsupported zip compression method ${method} for ${entryName}`);
+    }
+    cdOffset += 46 + nameLen + extraLen + commentLen;
+  }
+  throw new Error(`Entry ${entryName} not found in ${zipPath}`);
+}
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = path.join(root, 'data');
@@ -223,10 +265,10 @@ const orderBook =
   subBooks[0];
 console.log(`  ${subBooks.length} sub-books, order source: ${orderBook.bk_name}`);
 
-const relationText = execFileSync('unzip', ['-p', path.join(dataDir, 'relation_book_word.zip'), 'relation_book_word.csv'], {
-  encoding: 'utf8',
-  maxBuffer: 1024 * 1024 * 512
-}).replace(/^\uFEFF/, '');
+const relationText = readZipEntryText(
+  path.join(dataDir, 'relation_book_word.zip'),
+  'relation_book_word.csv'
+).replace(/^\uFEFF/, '');
 console.log('Parsing relations…');
 const relationRows = parseDelimited(relationText, '>');
 const relationHeader = relationRows.shift();

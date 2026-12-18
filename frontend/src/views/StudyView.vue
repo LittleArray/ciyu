@@ -133,6 +133,15 @@ function onKeydown(event: KeyboardEvent) {
   }
 }
 
+watch(
+  () => app.analysisVersion,
+  () => {
+    if (study.stage === 'gate' && !study.locked) {
+      study.syncFromDb();
+    }
+  }
+);
+
 onMounted(async () => {
   window.addEventListener('keydown', onKeydown);
   await study.ensureSession();

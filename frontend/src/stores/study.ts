@@ -92,6 +92,7 @@ export const useStudyStore = defineStore('study', () => {
     await db.recordAnswer(w, 'unknown', false, '');
     app.refreshStats();
     app.invalidateWeek();
+    app.triggerAutoSync(false);
     if (app.settings?.autoSpeak && direction.value === 'zh2en') {
       spokenFor.value = w.id;
       setTimeout(() => app.speak(w.word), 240);
@@ -116,6 +117,7 @@ export const useStudyStore = defineStore('study', () => {
     await db.recordAnswer(w, 'know', Boolean(picked.correct), picked.correct ? '' : picked.text);
     app.refreshStats();
     app.invalidateWeek();
+    app.triggerAutoSync(false);
     if (app.settings?.autoSpeak && choiceReverse.value) {
       spokenFor.value = w.id;
       setTimeout(() => app.speak(w.word), 240);
@@ -130,6 +132,7 @@ export const useStudyStore = defineStore('study', () => {
     app.refreshStats();
     if (isDone.value) {
       await app.ensureWeek(true);
+      app.triggerAutoSync(true);
     }
   }
 

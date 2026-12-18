@@ -419,7 +419,14 @@
       reasoningEffort: normalizeReasoningEffort(raw.reasoningEffort),
       jsonMode: raw.jsonMode !== '0',
       prompt: raw.prompt || '',
-      promptOverrides: parsePromptOverrides(raw.promptOverrides)
+      promptOverrides: parsePromptOverrides(raw.promptOverrides),
+      webdavUrl: raw.webdavUrl || '',
+      webdavUser: raw.webdavUser || '',
+      webdavPass: raw.webdavPass || '',
+      webdavFile: raw.webdavFile || 'ciyu-sync.json',
+      webdavLastSync: Number(raw.webdavLastSync) || 0,
+      webdavAutoSync: raw.webdavAutoSync !== '0',
+      webdavSyncRev: Number(raw.webdavSyncRev) || 0
     };
   }
 
@@ -438,7 +445,14 @@
         reasoningEffort: normalizeReasoningEffort(values.reasoningEffort),
         jsonMode: values.jsonMode ? '1' : '0',
         prompt: values.prompt || '',
-        promptOverrides: serializePromptOverrides(values.promptOverrides)
+        promptOverrides: serializePromptOverrides(values.promptOverrides),
+        webdavUrl: values.webdavUrl || '',
+        webdavUser: values.webdavUser || '',
+        webdavPass: values.webdavPass || '',
+        webdavFile: values.webdavFile || 'ciyu-sync.json',
+        webdavLastSync: String(Number(values.webdavLastSync) || 0),
+        webdavAutoSync: values.webdavAutoSync ? '1' : '0',
+        webdavSyncRev: String(Number(values.webdavSyncRev) || 0)
       };
       for (const [key, value] of Object.entries(pairs)) {
         run('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)', [key, String(value)], false);
@@ -446,6 +460,42 @@
     });
     persistNow().catch(() => {});
     return getSettings();
+  }
+
+  function getDeletedWrong() {
+    try {
+      const parsed = JSON.parse(getMeta('deleted_wrong') || '{}');
+      return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function setDeletedWrong(map) {
+    const cutoff = Date.now() - 90 * 24 * 60 * 60 * 1000;
+    const pruned = {};
+    for (const [k, ts] of Object.entries(map || {})) {
+      const n = Number(ts) || 0;
+      if (n >= cutoff) pruned[k] = n;
+    }
+    setMeta('deleted_wrong', JSON.stringify(pruned));
+  }
+
+  function getDeviceId() {
+    let id = getMeta('device_id');
+    if (!id) {
+      id = `dev_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
+      setMeta('device_id', id);
+    }
+    return id;
+  }
+
+  function getSessionUpdatedAt() {
+    return Number(getMeta('session_updated_at')) || 0;
+  }
+
+  function touchSessionUpdatedAt(ts = Date.now()) {
+    setMeta('session_updated_at', String(Number(ts) || Date.now()));
   }
 
   function getMeta(key) {
@@ -828,6 +878,11 @@
           ['session', JSON.stringify(session)],
           false
         );
+        run(
+          'INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)',
+          ['session_updated_at', String(now)],
+          false
+        );
       }
     });
     persistNow().catch(() => {});
@@ -843,13 +898,16 @@
       session.done = true;
     }
     saveSession(session);
+    touchSessionUpdatedAt();
     persistNow().catch(() => {});
     return session;
   }
 
   async function resetSession() {
     const settings = getSettings();
-    return await buildSession(settings.dailyGoal);
+    const next = await buildSession(settings.dailyGoal);
+    touchSessionUpdatedAt();
+    return next;
   }
 
   function getStats() {
@@ -983,8 +1041,8 @@
     const dueAt = mastered ? now + interval * DAY_MS : now;
     transaction(() => {
       run(
-        'UPDATE wrong_words SET mastered = ?, correct_streak = ?, reinforced_day = ? WHERE word_id = ?',
-        [mastered ? 1 : 0, mastered ? 5 : 0, null, id],
+        'UPDATE wrong_words SET mastered = ?, correct_streak = ?, reinforced_day = ?, last_at = ? WHERE word_id = ?',
+        [mastered ? 1 : 0, mastered ? 5 : 0, null, now, id],
         false
       );
       run(
@@ -1006,9 +1064,12 @@
   /* 确认框明确写了「错词记录和已生成的解析都会被移除」，这里就要真的删解析；
      之前只删了 wrong_words，解析一直留在库里，和提示不一致。 */
   async function removeWrong(id) {
+    const deleted = getDeletedWrong();
+    deleted[id] = Date.now();
     transaction(() => {
       run('DELETE FROM wrong_words WHERE word_id = ?', [id], false);
       run('DELETE FROM analyses WHERE word_id = ?', [id], false);
+      run('INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)', ['deleted_wrong', JSON.stringify(deleted)], false);
     });
     await persistNow().catch(() => {});
   }
@@ -1047,6 +1108,13 @@
   function exportData() {
     const settings = getSettings();
     delete settings.apiKey;
+    delete settings.webdavUrl;
+    delete settings.webdavUser;
+    delete settings.webdavPass;
+    delete settings.webdavFile;
+    delete settings.webdavLastSync;
+    delete settings.webdavAutoSync;
+    delete settings.webdavSyncRev;
     return JSON.stringify(
       {
         app: 'cet4-vocab-apk',
@@ -1054,6 +1122,12 @@
         dataVersion: 6,
         contentWords: Number((one('SELECT COUNT(*) AS n FROM words') || {}).n || 0),
         exportedAt: new Date().toISOString(),
+        syncMeta: {
+          rev: Number(getSettings().webdavSyncRev) || 0,
+          deviceId: getDeviceId(),
+          sessionUpdatedAt: getSessionUpdatedAt(),
+          deletedWrong: getDeletedWrong()
+        },
         settings,
         session: getSession(),
         progress: all('SELECT * FROM progress'),
@@ -1152,10 +1226,38 @@
       run('INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)', [
         'session', data.session && Array.isArray(data.session.ids) && data.session.ids.length ? JSON.stringify(data.session) : ''
       ], false);
+      if (data.syncMeta && typeof data.syncMeta === 'object') {
+        if (data.syncMeta.sessionUpdatedAt) {
+          run(
+            'INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)',
+            ['session_updated_at', String(Number(data.syncMeta.sessionUpdatedAt) || 0)],
+            false
+          );
+        }
+        if (data.syncMeta.deletedWrong && typeof data.syncMeta.deletedWrong === 'object') {
+          run(
+            'INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)',
+            ['deleted_wrong', JSON.stringify(data.syncMeta.deletedWrong)],
+            false
+          );
+        }
+      }
     });
     normalizeScheduling();
     if (data.settings) {
-      const merged = { ...getSettings(), ...data.settings, apiKey: getSettings().apiKey };
+      const local = getSettings();
+      const merged = {
+        ...local,
+        ...data.settings,
+        apiKey: local.apiKey,
+        webdavUrl: local.webdavUrl,
+        webdavUser: local.webdavUser,
+        webdavPass: local.webdavPass,
+        webdavFile: local.webdavFile,
+        webdavLastSync: local.webdavLastSync,
+        webdavAutoSync: local.webdavAutoSync,
+        webdavSyncRev: local.webdavSyncRev
+      };
       saveSettings(merged);
     }
     await persistNow().catch(() => {});

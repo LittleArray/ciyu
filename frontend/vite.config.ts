@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from 'vite';
 import vue from '@vitejs/plugin-vue';
+import { execSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +9,32 @@ const frontendDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(frontendDir, '..');
 const wwwDir = path.resolve(repoRoot, 'www');
 const desktopFrontendDir = path.resolve(repoRoot, 'desktop', 'frontend');
+
+function readBuildVersion() {
+  let pkgVersion = '0.0.0';
+  try {
+    const pkg = JSON.parse(fs.readFileSync(path.join(repoRoot, 'package.json'), 'utf8'));
+    if (pkg && typeof pkg.version === 'string' && pkg.version.trim()) {
+      pkgVersion = pkg.version.trim();
+    }
+  } catch {
+    /* ignore */
+  }
+  const version = (process.env.CIYU_VERSION || pkgVersion).replace(/^v/i, '');
+
+  let gitSha = '';
+  try {
+    gitSha = execSync('git rev-parse --short HEAD', { cwd: repoRoot, encoding: 'utf8' }).trim();
+  } catch {
+    /* ignore */
+  }
+
+  const now = new Date();
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const buildTime = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+
+  return { version, gitSha, buildTime };
+}
 
 const STATIC_MIME: Record<string, string> = {
   '.wasm': 'application/wasm',
@@ -93,6 +120,7 @@ function desktopAssetsPlugin(isDesktop: boolean): Plugin {
 export default defineConfig(({ mode }) => {
   const isDesktop = mode === 'desktop';
   const target = isDesktop ? 'desktop' : mode === 'android' ? 'android' : 'web';
+  const buildInfo = readBuildVersion();
 
   return {
     root: frontendDir,
@@ -104,7 +132,10 @@ export default defineConfig(({ mode }) => {
       }
     },
     define: {
-      __CIYU_TARGET__: JSON.stringify(target)
+      __CIYU_TARGET__: JSON.stringify(target),
+      __CIYU_VERSION__: JSON.stringify(buildInfo.version),
+      __CIYU_GIT_SHA__: JSON.stringify(buildInfo.gitSha),
+      __CIYU_BUILD_TIME__: JSON.stringify(buildInfo.buildTime)
     },
     server: {
       host: '127.0.0.1',
