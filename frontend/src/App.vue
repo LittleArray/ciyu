@@ -31,6 +31,7 @@ watch(
   () => route.name,
   async (next) => {
     app.hideToast();
+    overlay.setChatHistoryOpen(false);
     if (next === 'search' && search.openSheetOnEnter) {
       search.openSheetOnEnter = false;
       overlay.setChatSheetOpen(true);
