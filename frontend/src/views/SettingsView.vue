@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, watch, onMounted } from 'vue';
-import { db, llm, prompts } from '@/services';
+import { db, llm, prompts, detectPlatform } from '@/services';
 import { useAppStore } from '@/stores/app';
 import { useStudyStore } from '@/stores/study';
 import { useOverlayStore } from '@/stores/overlay';
@@ -11,10 +11,13 @@ const app = useAppStore();
 const study = useStudyStore();
 const overlay = useOverlayStore();
 
+const platform = detectPlatform();
+
 const baseUrl = ref('');
 const apiKey = ref('');
 const model = ref('');
 const temperature = ref(0.4);
+const reasoningEffort = ref<'off' | 'low' | 'medium' | 'high'>('off');
 const jsonMode = ref(true);
 const customPrompt = ref('');
 const showKey = ref(false);
@@ -31,6 +34,27 @@ const kindList = computed(() => prompts.kindList() || []);
 const currentOverrides = computed(() => app.settings?.promptOverrides || {});
 const currentDefinition = computed(() => prompts.definitionFor(tplKind.value));
 
+const httpChannelLabel = computed(() => {
+  if (!configured.value) return '未配置时无法使用搜搜精讲与 AI 构词解析';
+  if (platform === 'desktop') return 'Desktop 原生 HTTP 通道 · 不受 CORS 限制';
+  if (platform === 'android' && llm.canUseNativeHttp()) return 'Android 原生 HTTP 通道 · 不受 CORS 限制';
+  return '浏览器 fetch 通道';
+});
+
+const reasoningOptions = [
+  { value: 'off', label: '关闭' },
+  { value: 'low', label: '低' },
+  { value: 'medium', label: '中' },
+  { value: 'high', label: '高' }
+] as const;
+
+const reasoningHint = computed(() => {
+  if (reasoningEffort.value === 'off') return '不传 reasoning_effort 参数，兼容所有常规模型';
+  if (reasoningEffort.value === 'low') return '轻量推理，响应快，适合日常查词与例句';
+  if (reasoningEffort.value === 'medium') return '均衡推理深度与速度，适合考点与搭配精讲';
+  return '深度推理，适合复杂易混辨析与长难句分析（耗时较长）';
+});
+
 function hasOverride(kind: string): boolean {
   const lines = currentOverrides.value[kind];
   return Array.isArray(lines) && lines.length > 0;
@@ -44,6 +68,9 @@ function syncFormFromSettings() {
   apiKey.value = s.apiKey || '';
   model.value = s.model || '';
   temperature.value = Number.isFinite(Number(s.temperature)) ? Number(s.temperature) : 0.4;
+  reasoningEffort.value = ['off', 'low', 'medium', 'high'].includes(s.reasoningEffort)
+    ? s.reasoningEffort
+    : 'off';
   jsonMode.value = Boolean(s.jsonMode);
   customPrompt.value = s.prompt || '';
   syncTplText();
@@ -71,6 +98,13 @@ function setTheme(theme: string) {
   app.toast(theme === 'system' ? '已跟随系统主题' : theme === 'dark' ? '已切换到深色主题' : '已切换到浅色主题');
 }
 
+function setReasoningEffort(effort: 'off' | 'low' | 'medium' | 'high') {
+  reasoningEffort.value = effort;
+  app.saveSettings({ reasoningEffort: effort });
+  const label = reasoningOptions.find((o) => o.value === effort)?.label || effort;
+  app.toast(`思考强度已设为：${label}`);
+}
+
 function toggleSetting(key: 'autoSpeak' | 'haptics' | 'jsonMode', checked: boolean) {
   if (key === 'jsonMode') {
     jsonMode.value = checked;
@@ -89,6 +123,7 @@ function collectAiConfig() {
     apiKey: apiKey.value.trim(),
     model: model.value.trim() || app.settings.model,
     temperature: Number.isFinite(Number(temperature.value)) ? Number(temperature.value) : 0.4,
+    reasoningEffort: reasoningEffort.value,
     jsonMode: jsonMode.value,
     prompt: customPrompt.value.trim()
   };
@@ -99,7 +134,7 @@ function saveAI() {
     const config = collectAiConfig();
     const ok = llm.isConfigured(config);
     app.saveSettings(config);
-    app.toast(ok ? 'AI 配置已保存' : '已保存；填写密钥后即可调用接口');
+    app.toast(ok ? 'AI 服务配置已保存' : '已保存；填写 Base URL 与 API Key 后即可启用');
   } catch (err: any) {
     app.toast(err?.message || '保存失败', 'error');
   }
@@ -228,6 +263,7 @@ onMounted(() => {
     <div class="page-head">
       <div class="page-head-copy">
         <h1>设置</h1>
+        <p class="page-sub">学习偏好、AI 模型参数与离线数据管理</p>
       </div>
     </div>
 
@@ -236,7 +272,10 @@ onMounted(() => {
         <h3 class="settings-group-title">学习节奏</h3>
         <div class="settings-card">
           <div class="setting-row">
-            <div class="setting-row-copy"><b>每轮词数</b></div>
+            <div class="setting-row-copy">
+              <b>每轮词数</b>
+              <span>修改后会立即重抽本轮词单</span>
+            </div>
             <div class="segmented segmented--compact" role="radiogroup" aria-label="每轮词数">
               <button
                 v-for="val in [10, 20, 30]"
@@ -252,7 +291,10 @@ onMounted(() => {
           </div>
 
           <div class="setting-row">
-            <div class="setting-row-copy"><b>自动发音</b></div>
+            <div class="setting-row-copy">
+              <b>自动发音</b>
+              <span>展示英文词条或揭示答案时自动朗读</span>
+            </div>
             <span class="switch">
               <input
                 type="checkbox"
@@ -265,7 +307,10 @@ onMounted(() => {
           </div>
 
           <div class="setting-row">
-            <div class="setting-row-copy"><b>触感反馈</b></div>
+            <div class="setting-row-copy">
+              <b>触感反馈</b>
+              <span>在支持震动的移动设备上提供答题反馈</span>
+            </div>
             <span class="switch">
               <input
                 type="checkbox"
@@ -283,7 +328,10 @@ onMounted(() => {
         <h3 class="settings-group-title">外观</h3>
         <div class="settings-card">
           <div class="setting-row setting-row--segmented">
-            <div class="setting-row-copy"><b>主题</b></div>
+            <div class="setting-row-copy">
+              <b>主题</b>
+              <span>支持浅色、深色或跟随系统外观</span>
+            </div>
             <div class="segmented" role="radiogroup" aria-label="主题">
               <button
                 v-for="item in [
@@ -305,29 +353,21 @@ onMounted(() => {
       </section>
 
       <section class="settings-group">
-        <h3 class="settings-group-title">AI 构词解析</h3>
+        <h3 class="settings-group-title">AI 模型与接口</h3>
         <div class="settings-card">
           <div class="setting-row setting-row--status">
             <div class="setting-row-copy">
               <b>
                 <span class="status-dot" :class="configured ? 'is-on' : 'is-mock'"></span>
-                {{ configured ? `已连接 · ${app.settings?.model}` : '未配置接口' }}
+                {{ configured ? `已配置 · ${app.settings?.model}` : '未配置接口' }}
               </b>
-              <span>
-                {{
-                  configured
-                    ? llm.canUseNativeHttp()
-                      ? '走原生 HTTP 通道'
-                      : '走浏览器 fetch'
-                    : '未配置时无法生成构词解析'
-                }}
-              </span>
+              <span>{{ httpChannelLabel }}</span>
             </div>
           </div>
 
           <details class="settings-disclosure" :open="!configured">
             <summary>
-              <span class="settings-disclosure-label"><SvgIcon name="i-key" />接口配置</span>
+              <span class="settings-disclosure-label"><SvgIcon name="i-key" />接口与模型参数</span>
               <SvgIcon name="i-chevron-down" extra-class="settings-disclosure-chevron" />
             </summary>
             <div class="settings-disclosure-body">
@@ -355,17 +395,38 @@ onMounted(() => {
                   </button>
                 </label>
               </div>
-              <p class="field-note">兼容 Chat Completions。Key 只保存在本机，不会上传。</p>
+              <p class="field-note">
+                兼容 OpenAPI Chat Completions，同时用于搜搜精讲、多轮追问与错词构词解析。密钥仅保存在本机。
+              </p>
 
               <label class="field field--inline">
                 <input v-model="model" type="text" placeholder=" " autocomplete="off" spellcheck="false" />
-                <span>模型</span>
+                <span>模型名称</span>
               </label>
+
+              <div class="setting-row setting-row--segmented">
+                <div class="setting-row-copy">
+                  <b>思考强度</b>
+                  <span>{{ reasoningHint }}</span>
+                </div>
+                <div class="segmented" role="radiogroup" aria-label="模型思考强度">
+                  <button
+                    v-for="opt in reasoningOptions"
+                    :key="opt.value"
+                    type="button"
+                    role="radio"
+                    :aria-checked="reasoningEffort === opt.value"
+                    @click="setReasoningEffort(opt.value)"
+                  >
+                    {{ opt.label }}
+                  </button>
+                </div>
+              </div>
 
               <div class="setting-row setting-row--slider">
                 <div class="setting-row-copy">
                   <b>温度 <span class="range-value">{{ Number(temperature).toFixed(1) }}</span></b>
-                  <span>越低输出越稳定</span>
+                  <span>越低输出越稳定，越高表达越发散</span>
                 </div>
                 <input
                   v-model.number="temperature"
@@ -378,7 +439,10 @@ onMounted(() => {
               </div>
 
               <div class="setting-row">
-                <div class="setting-row-copy"><b>JSON 模式</b></div>
+                <div class="setting-row-copy">
+                  <b>JSON 模式</b>
+                  <span>生成构词解析时附带 response_format: json_object</span>
+                </div>
                 <span class="switch">
                   <input
                     type="checkbox"
@@ -391,14 +455,15 @@ onMounted(() => {
               </div>
 
               <details class="prompt-details">
-                <summary>提示词模板</summary>
+                <summary>构词解析 JSON 模板（高级）</summary>
                 <label class="field">
                   <textarea v-model="customPrompt" rows="9" placeholder=" " spellcheck="false"></textarea>
                   <span>模板内容</span>
                 </label>
                 <p class="field-note">
-                  留空则使用内置模板。占位符：<code>{word}</code> <code>{phonetic}</code> <code>{pos}</code>
-                  <code>{meaning}</code>。模板必须要求模型输出 <code>JSON</code>，否则构词解析无法解析。
+                  用于错词本与答题反馈的构词拆解；留空使用内置模板。占位符：<code>{word}</code>
+                  <code>{phonetic}</code> <code>{pos}</code> <code>{meaning}</code>，且必须要求模型输出合法
+                  <code>JSON</code>。
                 </p>
               </details>
 
@@ -422,7 +487,7 @@ onMounted(() => {
           <div class="setting-row">
             <div class="setting-row-copy">
               <b>按类别改写模板</b>
-              <span>只改本次模板；输出规范与事实边界全局统一，不受影响</span>
+              <span>仅改写各科模板正文；输出规范、事实边界与学习诊断注入由系统统一管理</span>
             </div>
           </div>
 
@@ -490,26 +555,20 @@ onMounted(() => {
       </section>
 
       <section class="settings-group">
-        <h3 class="settings-group-title">学习诊断</h3>
-        <div class="settings-card">
-          <RouterLink class="data-action" to="/diagnosis">
-            <SvgIcon name="i-target" />学习诊断<span>分层 · 优先词 · 计划</span>
-          </RouterLink>
-        </div>
-      </section>
-
-      <section class="settings-group">
-        <h3 class="settings-group-title">离线词库</h3>
+        <h3 class="settings-group-title">诊断与数据</h3>
         <div class="settings-card">
           <div class="data-actions">
+            <RouterLink class="data-action" to="/diagnosis">
+              <SvgIcon name="i-target" />学习诊断<span>五层分层 · 优先词</span>
+            </RouterLink>
             <button class="data-action" type="button" @click="exportData">
-              <SvgIcon name="i-download" />导出学习数据<span>JSON</span>
+              <SvgIcon name="i-download" />导出学习数据<span>JSON 备份</span>
             </button>
             <button class="data-action" type="button" @click="triggerImport">
-              <SvgIcon name="i-upload" />导入学习数据<span>JSON</span>
+              <SvgIcon name="i-upload" />导入学习数据<span>从备份恢复</span>
             </button>
             <button class="data-action" type="button" @click="resetProgress">
-              <SvgIcon name="i-refresh" />重置学习进度<span>保留解析</span>
+              <SvgIcon name="i-refresh" />重置学习进度<span>保留构词解析</span>
             </button>
             <button class="data-action data-action--danger" type="button" @click="clearWrong">
               <SvgIcon name="i-trash" />清空错词本<span>不可撤销</span>
@@ -522,6 +581,15 @@ onMounted(() => {
             hidden
             @change="onImportFileChange"
           />
+        </div>
+      </section>
+
+      <section class="settings-group">
+        <h3 class="settings-group-title">关于</h3>
+        <div class="settings-card">
+          <RouterLink class="data-action" to="/about">
+            <SvgIcon name="i-info" />关于词屿<span>v1.0.0 · 架构与开源许可</span>
+          </RouterLink>
         </div>
       </section>
     </div>

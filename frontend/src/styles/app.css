@@ -5725,3 +5725,152 @@ html.is-keyboard-open .chat-sheet {
   height: 24px;
   opacity: 0.65;
 }
+
+
+/* ==========================================================================
+   About page
+   ========================================================================== */
+.page-head--back {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-bottom: 24px;
+}
+
+.about-hero {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--md-primary) 16%, transparent);
+  background: color-mix(in srgb, var(--md-primary-container) 26%, var(--md-surface-container-low));
+}
+
+.about-mark {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  flex: none;
+  border-radius: 18px;
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.about-hero-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.about-hero-copy h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.about-hero-copy p {
+  margin: 4px 0 10px;
+  font-size: 13px;
+  color: var(--md-on-surface-variant);
+}
+
+.about-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.about-kv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-bottom: 1px solid color-mix(in srgb, var(--md-outline-variant) 45%, transparent);
+  font-size: 13.5px;
+}
+
+.about-kv:last-child {
+  border-bottom: 0;
+}
+
+.about-kv > span {
+  color: var(--md-on-surface-variant);
+  flex: none;
+}
+
+.about-kv > b {
+  font-weight: 600;
+  text-align: right;
+}
+
+.about-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--md-primary);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 8px;
+}
+
+.about-copy-btn:hover {
+  background: color-mix(in srgb, var(--md-primary) 10%, transparent);
+}
+
+.about-copy-btn .icon {
+  width: 15px;
+  height: 15px;
+}
+
+.about-feature-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid color-mix(in srgb, var(--md-outline-variant) 45%, transparent);
+}
+
+.about-feature:last-child {
+  border-bottom: 0;
+}
+
+.about-feature .icon {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex: none;
+  color: var(--md-primary);
+}
+
+.about-feature b {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.about-feature p {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--md-on-surface-variant);
+}

@@ -24,7 +24,7 @@ const navItems = computed(() => [
 
 const activeNav = computed(() => {
   const name = String(route.name || 'words');
-  return name === 'diagnosis' ? 'settings' : name;
+  return name === 'diagnosis' || name === 'about' ? 'settings' : name;
 });
 
 watch(
