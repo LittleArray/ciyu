@@ -36,10 +36,10 @@ const circumference = 2 * Math.PI * r;
         <p v-if="round.wrong > 0" class="page-sub">错词已加入错词本，复习后重新评估</p>
       </div>
       <div class="progress-ring" :aria-label="`已完成 ${round.total} / ${round.total}`">
-        <svg viewBox="0 0 46 46">
-          <circle class="track" cx="23" cy="23" :r="r" />
+        <svg class="progress-ring-svg" viewBox="0 0 46 46" aria-hidden="true">
+          <circle class="ring-track" cx="23" cy="23" :r="r" />
           <circle
-            class="fill"
+            class="ring-fill"
             cx="23"
             cy="23"
             :r="r"
@@ -47,9 +47,7 @@ const circumference = 2 * Math.PI * r;
             stroke-dashoffset="0"
           />
         </svg>
-        <div class="progress-ring-text">
-          <b>{{ round.total }}</b>/{{ round.total }}
-        </div>
+        <span>{{ round.total }}<small>/{{ round.total }}</small></span>
       </div>
     </div>
 
