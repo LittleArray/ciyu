@@ -13,6 +13,7 @@ export interface WebDavSyncResult {
   wrongCount: number;
   dailyCount: number;
   syncedAt: number;
+  syncRev: number;
 }
 
 interface RawHttpResponse {
@@ -224,15 +225,26 @@ export async function testWebDavConnection(cfg: WebDavConfig): Promise<{
   };
 }
 
-async function putSnapshot(cfg: WebDavConfig, jsonText: string): Promise<void> {
+async function putSnapshot(
+  cfg: WebDavConfig,
+  jsonText: string,
+  ifMatchEtag?: string
+): Promise<{ status: number; etag: string }> {
   const { dirUrl, fileUrl } = resolveUrls(cfg);
-  const headers = buildHeaders(cfg, { 'Content-Type': 'application/json; charset=utf-8' });
+  const extra: Record<string, string> = { 'Content-Type': 'application/json; charset=utf-8' };
+  if (ifMatchEtag) extra['If-Match'] = ifMatchEtag;
+  const headers = buildHeaders(cfg, extra);
   let res = await rawRequest('PUT', fileUrl, headers, jsonText);
+
+  // 412 表示另一台设备刚写入了更新版本，交由上层重新拉取合并后重试
+  if (res.status === 412) {
+    return { status: 412, etag: '' };
+  }
 
   // 若目录尚不存在（404 / 409），尝试 MKCOL 自动创建后重试一次
   if (res.status === 404 || res.status === 409) {
     const mk = await rawRequest('MKCOL', dirUrl, buildHeaders(cfg), '');
-    if (mk.status >= 200 && mk.status < 300 || mk.status === 405) {
+    if ((mk.status >= 200 && mk.status < 300) || mk.status === 405) {
       res = await rawRequest('PUT', fileUrl, headers, jsonText);
     }
   }
@@ -240,9 +252,10 @@ async function putSnapshot(cfg: WebDavConfig, jsonText: string): Promise<void> {
   if (res.status < 200 || res.status >= 300) {
     throw new Error(describeStatus(res.status, '上传'));
   }
+  return { status: res.status, etag: res.headers?.etag || '' };
 }
 
-async function getRemoteSnapshot(cfg: WebDavConfig): Promise<any | null> {
+async function getRemoteSnapshot(cfg: WebDavConfig): Promise<{ data: any; etag: string } | null> {
   const { fileUrl } = resolveUrls(cfg);
   const res = await rawRequest('GET', fileUrl, buildHeaders(cfg));
   if (res.status === 404) return null;
@@ -250,20 +263,42 @@ async function getRemoteSnapshot(cfg: WebDavConfig): Promise<any | null> {
     throw new Error(describeStatus(res.status, '拉取'));
   }
   try {
-    return JSON.parse(res.body);
+    return {
+      data: JSON.parse(res.body),
+      etag: res.headers?.etag || ''
+    };
   } catch {
     throw new Error('云端同步文件不是合法 JSON');
   }
 }
 
 /**
- * 无损双向合并本地与远端学习快照：
- * - progress: 按 word_id 合并，取 last_seen 较新者调度状态，累计次数不倒退
- * - wrong: 按 word_id 合并，取 last_at 较新者，wrong_count 取较大值
- * - analyses: 按 word_id 合并，取 updated_at 较新者
- * - daily: 按 day 合并，取较大值（保证连续天数与学习量不倒退）
+ * 版本化无损双向合并（LWW + 单调不减 + 软删除墓碑）：
+ * - syncMeta.rev: 取 max(localRev, remoteRev) + 1
+ * - deletedWrong: 合并两侧错词删除墓碑；若删除时间晚于对方 last_at，则保持删除不复活
+ * - progress: 按 word_id 取 last_seen 较新者调度状态，累计次数不倒退
+ * - wrong: 按 word_id 取 last_at 较新者状态（含掌握标记），wrong_count 取较大值
+ * - analyses: 按 word_id 取 updated_at 较新者
+ * - daily: 按 day 取较大值
+ * - session: 按 syncMeta.sessionUpdatedAt 取最近操作过的会话
  */
 export function mergeSnapshots(local: any, remote: any) {
+  const localMeta = local.syncMeta || {};
+  const remoteMeta = remote.syncMeta || {};
+
+  // 合并错词删除墓碑（保留 90 天内最新删除时间）
+  const cutoff = Date.now() - 90 * 24 * 60 * 60 * 1000;
+  const deletedWrong: Record<string, number> = {};
+  for (const src of [localMeta.deletedWrong, remoteMeta.deletedWrong]) {
+    if (!src || typeof src !== 'object') continue;
+    for (const [id, ts] of Object.entries(src)) {
+      const n = Number(ts) || 0;
+      if (n >= cutoff && n > (deletedWrong[id] || 0)) {
+        deletedWrong[id] = n;
+      }
+    }
+  }
+
   const progressMap = new Map<string, any>();
   for (const row of local.progress || []) {
     if (row?.word_id) progressMap.set(row.word_id, { ...row });
@@ -299,6 +334,13 @@ export function mergeSnapshots(local: any, remote: any) {
       wrongMap.set(row.word_id, base);
     }
   }
+  // 应用错词删除墓碑：若移出时间晚于该错词最近修改时间，则保持移出状态
+  for (const [id, row] of wrongMap.entries()) {
+    const delAt = deletedWrong[id] || 0;
+    if (delAt > (Number(row.last_at) || 0)) {
+      wrongMap.delete(id);
+    }
+  }
 
   const analysesMap = new Map<string, any>();
   for (const row of local.analyses || []) {
@@ -325,79 +367,119 @@ export function mergeSnapshots(local: any, remote: any) {
     });
   }
 
+  const localSessionTs = Number(localMeta.sessionUpdatedAt) || 0;
+  const remoteSessionTs = Number(remoteMeta.sessionUpdatedAt) || 0;
+  const pickRemoteSession =
+    remote.session &&
+    Array.isArray(remote.session.ids) &&
+    remote.session.ids.length > 0 &&
+    (remoteSessionTs > localSessionTs || !(local.session && local.session.ids?.length));
+
+  const nextRev = Math.max(Number(localMeta.rev) || 0, Number(remoteMeta.rev) || 0) + 1;
+
   return {
     ...local,
     exportedAt: new Date().toISOString(),
+    syncMeta: {
+      rev: nextRev,
+      deviceId: localMeta.deviceId || '',
+      sessionUpdatedAt: Math.max(localSessionTs, remoteSessionTs),
+      deletedWrong
+    },
     progress: [...progressMap.values()],
     wrong: [...wrongMap.values()],
     analyses: [...analysesMap.values()],
     daily: [...dailyMap.values()].sort((a, b) => a.day.localeCompare(b.day)),
-    session: local.session && local.session.ids?.length ? local.session : remote.session || null
+    session: pickRemoteSession ? remote.session : local.session || null
   };
 }
 
 export async function syncWebDav(cfg: WebDavConfig): Promise<WebDavSyncResult> {
-  const local = JSON.parse(db.exportData());
-  const remote = await getRemoteSnapshot(cfg);
+  const MAX_RETRIES = 2;
 
-  if (!remote) {
-    await putSnapshot(cfg, JSON.stringify(local, null, 2));
+  for (let attempt = 0; attempt <= MAX_RETRIES; attempt += 1) {
+    const local = JSON.parse(db.exportData());
+    const remoteRes = await getRemoteSnapshot(cfg);
+
+    if (!remoteRes) {
+      const nextRev = (Number(local.syncMeta?.rev) || 0) + 1;
+      local.syncMeta = { ...(local.syncMeta || {}), rev: nextRev };
+      await putSnapshot(cfg, JSON.stringify(local, null, 2));
+      const syncedAt = Date.now();
+      db.saveSettings({ webdavLastSync: syncedAt, webdavSyncRev: nextRev });
+      return {
+        action: 'uploaded',
+        progressCount: local.progress.length,
+        wrongCount: local.wrong.length,
+        dailyCount: local.daily.length,
+        syncedAt,
+        syncRev: nextRev
+      };
+    }
+
+    const merged = mergeSnapshots(local, remoteRes.data);
+    const nextRev = Number(merged.syncMeta?.rev) || 1;
+    const putRes = await putSnapshot(cfg, JSON.stringify(merged, null, 2), remoteRes.etag || undefined);
+
+    if (putRes.status === 412 && attempt < MAX_RETRIES) {
+      // 另一台设备并发写入了更新版本：重新拉取并再次合并
+      continue;
+    }
+    if (putRes.status === 412) {
+      throw new Error('云端版本并发冲突，请稍后重试同步');
+    }
+
+    await db.importData(merged);
     const syncedAt = Date.now();
-    db.saveSettings({ webdavLastSync: syncedAt });
+    db.saveSettings({ webdavLastSync: syncedAt, webdavSyncRev: nextRev });
+
     return {
-      action: 'uploaded',
-      progressCount: local.progress.length,
-      wrongCount: local.wrong.length,
-      dailyCount: local.daily.length,
-      syncedAt
+      action: 'merged',
+      progressCount: merged.progress.length,
+      wrongCount: merged.wrong.length,
+      dailyCount: merged.daily.length,
+      syncedAt,
+      syncRev: nextRev
     };
   }
 
-  const merged = mergeSnapshots(local, remote);
-  await db.importData(merged);
-  const freshJson = db.exportData();
-  await putSnapshot(cfg, freshJson);
-  const syncedAt = Date.now();
-  db.saveSettings({ webdavLastSync: syncedAt });
-
-  return {
-    action: 'merged',
-    progressCount: merged.progress.length,
-    wrongCount: merged.wrong.length,
-    dailyCount: merged.daily.length,
-    syncedAt
-  };
+  throw new Error('同步重试次数超限，请稍后再试');
 }
 
 export async function uploadWebDav(cfg: WebDavConfig): Promise<WebDavSyncResult> {
-  const jsonText = db.exportData();
-  const parsed = JSON.parse(jsonText);
-  await putSnapshot(cfg, jsonText);
+  const parsed = JSON.parse(db.exportData());
+  const nextRev = (Number(parsed.syncMeta?.rev) || 0) + 1;
+  parsed.syncMeta = { ...(parsed.syncMeta || {}), rev: nextRev };
+  await putSnapshot(cfg, JSON.stringify(parsed, null, 2));
   const syncedAt = Date.now();
-  db.saveSettings({ webdavLastSync: syncedAt });
+  db.saveSettings({ webdavLastSync: syncedAt, webdavSyncRev: nextRev });
   return {
     action: 'uploaded',
     progressCount: parsed.progress.length,
     wrongCount: parsed.wrong.length,
     dailyCount: parsed.daily.length,
-    syncedAt
+    syncedAt,
+    syncRev: nextRev
   };
 }
 
 export async function downloadWebDav(cfg: WebDavConfig): Promise<WebDavSyncResult> {
-  const remote = await getRemoteSnapshot(cfg);
-  if (!remote) {
+  const remoteRes = await getRemoteSnapshot(cfg);
+  if (!remoteRes) {
     throw new Error('云端还没有同步文件，请先上传或执行双向同步');
   }
+  const remote = remoteRes.data;
   await db.importData(remote);
   const syncedAt = Date.now();
-  db.saveSettings({ webdavLastSync: syncedAt });
+  const remoteRev = Number(remote?.syncMeta?.rev) || Number(db.getSettings().webdavSyncRev) || 1;
+  db.saveSettings({ webdavLastSync: syncedAt, webdavSyncRev: remoteRev });
   return {
     action: 'downloaded',
     progressCount: Array.isArray(remote.progress) ? remote.progress.length : 0,
     wrongCount: Array.isArray(remote.wrong) ? remote.wrong.length : 0,
     dailyCount: Array.isArray(remote.daily) ? remote.daily.length : 0,
-    syncedAt
+    syncedAt,
+    syncRev: remoteRev
   };
 }
 
